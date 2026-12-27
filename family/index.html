@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>הספר של המשפחה שלנו</title>
+  <link rel="stylesheet" href="../shared/fonts.css" />
+  <link rel="stylesheet" href="../shared/tokens.css" />
+  <link rel="stylesheet" href="family.css" />
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="#home"><span class="seal" aria-hidden="true">ס</span>הספר של המשפחה שלנו</a>
+    <nav class="pills" aria-label="לאן הולכים?">
+      <a href="#home" data-nav="home">הספר</a>
+      <a href="#stories" data-nav="story">סיפורים</a>
+      <a href="#fan" data-nav="fan">מניפה</a>
+      <a href="#journeys" data-nav="journeys">המסע</a>
+    </nav>
+  </header>
+
+  <main>
+    <section data-view="home">
+      <div class="hero">
+        <img class="hero-photo" src="img/youth_krasnobrod.jpg" alt="" />
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="grain" aria-hidden="true"></div>
+        <div class="hero-body">
+          <p class="eyebrow">יואב וגלי מציגים</p>
+          <h1>הספר של המשפחה שלנו</h1>
+          <p class="lede">מעיירות בפולין ומבוקרשט, דרך הים לחיפה ולקיבוץ אפיקים, וגם על סיפון «אקסודוס».</p>
+          <div class="ctas">
+            <a class="btn btn-solid open-book" href="#stories">לפתוח את הספר</a>
+            <a class="btn btn-ghost" href="#fan">המניפה של המשפחה</a>
+          </div>
+        </div>
+        <p class="photo-cap"><b>בתמונה</b>בני נוער בקרסנוברוד, לפני המלחמה. ביניהם זאב, האח של שמוליק, וגם גרונה גורטלר</p>
+      </div>
+
+      <div class="home-sides" id="homeSides"></div>
+
+      <section class="teaser" id="teaser" aria-labelledby="teaserTitle" hidden></section>
+
+      <section class="stairs-wrap" aria-labelledby="stairsTitle">
+        <div class="stairs-head">
+          <div>
+            <p class="eyebrow">מדרגות אל העבר</p>
+            <h2 id="stairsTitle">כמה שנים אחורה?</h2>
+            <p class="sub">יורדים מדרגה אחרי מדרגה, מיואב וגלי היום ועד האבא הקדמון הכי רחוק שמצאנו.</p>
+          </div>
+          <div class="counter" id="counter"></div>
+        </div>
+        <div class="stairs-sides" id="stairsSides"></div>
+        <p class="stairs-legend" id="stairsLegend"><b aria-hidden="true">~</b> = כנראה</p>
+      </section>
+
+      <p><a class="research-link" href="../index.html">לאתר המחקר (למבוגרים)</a></p>
+    </section>
+
+    <section data-view="fan" hidden>
+      <div class="view-body"></div>
+    </section>
+
+    <section data-view="story" hidden>
+      <div class="view-body"></div>
+    </section>
+
+    <section data-view="journeys" hidden>
+      <div class="view-body"></div>
+    </section>
+  </main>
+
+  <footer class="foot">הספר של המשפחה שלנו · מה שלא בטוח, כתוב בו "כנראה".</footer>
+
+  <script src="../shared/fan.js"></script>
+  <script src="family-data.js"></script>
+  <script src="family.js"></script>
+</body>
+</html>

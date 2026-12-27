@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ארכיון המשפחה וכרוניקת הדורות · 9 דורות (1760–2012)</title>
+  <link rel="stylesheet" href="vendor/maplibre-gl/maplibre-gl.css" />
+  <link rel="stylesheet" href="shared/fonts.css" />
+  <link rel="stylesheet" href="shared/tokens.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- כותרת דקה: סימן, חיפוש, פרטיות, קישור לאתר הילדים -->
+  <header class="masthead">
+    <div class="masthead-inner">
+      <button type="button" class="brand" id="brandHome" title="חזרה למניפה">
+        <span class="brand-mark" id="siteTitle">ספר הדורות</span>
+        <span class="brand-tag" id="siteSubtitle" lang="en" dir="ltr">Gortler · Frysz · Barenblat · Marko · Hasid · Kleiman</span>
+      </button>
+
+      <div class="header-controls">
+        <!-- בטלפון החיפוש מתקפל לכפתור, ונפתח על כל השורה -->
+        <button type="button" class="search-toggle" id="searchToggle" aria-label="חיפוש בארכיון" aria-controls="globalSearch" aria-expanded="false">
+          <svg viewBox="0 0 20 20" width="17" height="17" fill="none" aria-hidden="true">
+            <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6" />
+            <path d="M13.6 13.6L17.5 17.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </button>
+        <div class="search-wrap" role="search">
+          <svg class="search-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" aria-hidden="true">
+            <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6" />
+            <path d="M13.6 13.6L17.5 17.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+          <input
+            type="search"
+            id="globalSearch"
+            placeholder="חיפוש אדם, מקום או מסמך"
+            autocomplete="off"
+            aria-label="חיפוש בארכיון"
+          />
+          <kbd class="search-kbd">/</kbd>
+          <div id="searchDropdown" class="search-dropdown hidden" role="listbox"></div>
+        </div>
+
+
+        <a class="family-link" id="familyLink" href="family/index.html">לאתר של הילדים</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ניווט צף בתחתית המסך -->
+  <nav class="pillnav" role="tablist" aria-label="מדורי הארכיון">
+    <button type="button" class="tab-btn active" data-tab="tree" role="tab" aria-selected="true">עץ</button>
+    <button type="button" class="tab-btn" data-tab="documents" role="tab" aria-selected="false">מסמכים</button>
+    <button type="button" class="tab-btn" data-tab="timeline" role="tab" aria-selected="false">ציר זמן</button>
+    <button type="button" class="tab-btn" data-tab="locations" role="tab" aria-selected="false">מקומות</button>
+    <button type="button" class="tab-btn" data-tab="book" role="tab" aria-selected="false">ספר</button>
+    <button type="button" class="tab-btn" data-tab="research" role="tab" aria-selected="false">מחקר</button>
+  </nav>
+
+  <!-- whose family is shown, when it is not the whole archive -->
+  <div id="centerBar" class="center-bar" hidden>
+    <span>מציג את המשפחה של <b id="centerBarName"></b></span>
+    <span aria-hidden="true">·</span>
+    <button type="button" class="btn-line" id="centerResetBtn">הצג את כולם</button>
+  </div>
+
+  <main class="main-shell">
+    <!-- ==================== עץ: מניפה (ברירת מחדל), סיור ממוקד, עץ מלא ==================== -->
+    <section id="tab-tree" class="tab-panel active" role="tabpanel" data-view="fan">
+      <div class="tree-bar">
+        <div class="tree-views" role="group" aria-label="תצוגת העץ">
+          <button type="button" data-tree-view="fan" aria-pressed="true">מניפה</button>
+          <button type="button" data-tree-view="focus" aria-pressed="false">סיור ממוקד</button>
+          <button type="button" data-tree-view="full" aria-pressed="false">עץ מלא</button>
+        </div>
+        <label class="hyp-switch" id="focusHypLabel">
+          <input type="checkbox" id="focusShowHypotheses" />
+          <span>הצג השערות מחקר</span>
+        </label>
+      </div>
+
+      <!-- מניפה של 9 דורות -->
+      <div class="tree-pane fan-pane" id="treeFan">
+        <div class="fan-legend" aria-label="ענפי המשפחה">
+          <span data-legend-line="barenblat"><i style="background:var(--tint-barenblat)"></i>ברנבלט</span>
+          <span data-legend-line="gurtler"><i style="background:var(--tint-gurtler)"></i>גורטלר</span>
+          <span data-legend-line="frysz"><i style="background:var(--tint-frysz)"></i>פריש וקריגר</span>
+          <span data-legend-line="cohen"><i style="background:var(--tint-cohen)"></i>כהן ומרקו</span>
+          <span data-legend-line="hasid"><i style="background:var(--tint-hasid)"></i>חסיד</span>
+          <span data-legend-line="kleiman"><i style="background:var(--tint-kleiman)"></i>קליימן</span>
+          <span class="fan-legend-hyp"><i></i>השערת מחקר</span>
+        </div>
+        <div class="fan-wrap" id="fanWrap"></div>
+        <p class="fan-no-parents" id="fanNoParents" hidden>ההורים לא ידועים. <button type="button" class="text-btn" id="fanNoParentsBtn">המשפחה בעץ המלא</button></p>
+      </div>
+
+      <!-- סיור ממוקד: כרטיס מרכזי, הורים למעלה, ילדים למטה, בן/בת זוג מימין, אחים משמאל -->
+      <div id="tab-focus" class="tree-pane focus-pane" hidden>
+        <div class="focus-topbar">
+          <div class="focus-nav-history">
+            <button type="button" id="focusBackBtn" class="icon-btn" title="חזרה אחורה בהיסטוריית הסיור" disabled>→</button>
+            <button type="button" id="focusFwdBtn" class="icon-btn" title="קדימה בהיסטוריית הסיור" disabled>←</button>
+            <nav class="focus-breadcrumbs" id="focusBreadcrumbs" aria-label="נתיב סיור"></nav>
+          </div>
+          <span class="kbd-hint" title="ניווט מלא במקלדת">מקשים: ↑ הורים · ↓ ילדים · → בן/בת זוג · ← אחים · Enter פרטים</span>
+        </div>
+
+        <div class="focus-quickjump">
+          <span class="quickjump-label">קפיצה מהירה:</span>
+          <div class="quickjump-pills" id="focusQuickJump"></div>
+        </div>
+
+        <div class="focus-spatial-stage" id="focusSpatialStage">
+          <div class="focus-slot focus-slot-top" id="focusParentsSlot"></div>
+          <div class="focus-middle-row">
+            <div class="focus-slot focus-slot-right" id="focusSpouseSlot"></div>
+            <div class="focus-center-wrap" id="focusCenterWrap"></div>
+            <div class="focus-slot focus-slot-left" id="focusSiblingsSlot"></div>
+          </div>
+          <div class="focus-slot focus-slot-bottom" id="focusChildrenSlot"></div>
+        </div>
+      </div>
+
+      <!-- עץ משפחה מלא -->
+      <div class="tree-pane full-pane" id="treeFull" hidden>
+        <div class="tree-toolbar">
+          <div class="tree-toggles">
+            <label class="toggle-chip active" id="toggleDirectLabel">
+              <input type="checkbox" id="toggleDirect" checked disabled />
+              <span>שושלת ישירה</span>
+            </label>
+            <label class="toggle-chip" id="toggleFullLabel">
+              <input type="checkbox" id="toggleFull" />
+              <span>כל המשפחה</span>
+            </label>
+            <label class="toggle-chip hypothesis-chip" id="toggleHypothesesLabel">
+              <input type="checkbox" id="toggleHypotheses" />
+              <span>הצג השערות (טרנוגרוד 1926)</span>
+            </label>
+          </div>
+
+          <div class="tree-actions">
+            <label class="gen-jump" title="קפיצה לדור">
+              <span>לדור</span>
+              <select id="genJumpSelect" aria-label="קפיצה לדור"></select>
+            </label>
+            <div class="zoom-group">
+              <button id="btnZoomOut" class="icon-btn" title="הקטנה (−)">−</button>
+              <span id="zoomReadout" class="zoom-readout">85%</span>
+              <button id="btnZoomIn" class="icon-btn" title="הגדלה (+)">+</button>
+              <button id="btnFitTree" class="text-btn" title="התאמת העץ למסך">התאם למסך</button>
+              <button id="btnCenterRoot" class="text-btn" title="חזרה למרכז העץ">למרכז העץ</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="tree-legend">
+          <div class="legend-group">
+            <span class="legend-item" data-legend-line="gurtler"><i class="swatch line-gurtler"></i>גורטלר · קרסנוברוד</span>
+            <span class="legend-item" data-legend-line="frysz"><i class="swatch line-frysz"></i>פריש · קריגר · לאשצ'וב</span>
+            <span class="legend-item" data-legend-line="barenblat"><i class="swatch line-barenblat"></i>ברנבלט · פולין</span>
+            <span class="legend-item" data-legend-line="cohen"><i class="swatch line-cohen"></i>כהן · מרקו · בוקרשט</span>
+            <span class="legend-item" data-legend-line="hasid"><i class="swatch line-hasid"></i>חסיד</span>
+            <span class="legend-item" data-legend-line="kleiman"><i class="swatch line-kleiman"></i>קליימן · אפיקים</span>
+            <span class="legend-item"><i class="swatch line-hypothesis"></i>השערת מחקר (טרנוגרוד 1926)</span>
+          </div>
+          <div class="legend-group">
+            <span class="badge tier-strong_signal">אימות חזק</span>
+            <span class="badge tier-moderate_signal">אימות בינוני</span>
+            <span class="badge tier-speculative">השערה</span>
+            <span class="tree-hint">גררו להזזה · גללו לזום · לחיצה פותחת תיק דמות</span>
+          </div>
+        </div>
+
+        <div class="tree-viewport" id="treeViewport" dir="ltr">
+          <div class="tree-stage" id="treeStage">
+            <div class="tree-gen-headers" id="treeGenHeaders"></div>
+            <svg class="tree-svg" id="treeSvg"></svg>
+            <div class="tree-nodes" id="treeNodes"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== לשונית 3: מקומות ומפת נדודים ==================== -->
+    <section id="tab-locations" class="tab-panel" role="tabpanel">
+      <div class="section-intro">
+        <div>
+          <h2>גיאוגרפיית האבות ומפת הנדודים</h2>
+          <p id="locIntro">מעיירות מחוז לובלין בפולין ומקהילת בוקרשט שברומניה, דרך מחנות המעצר בקפריסין ועד חיפה, טבריה, מגדל העמק ורמת גן (1760–היום).</p>
+        </div>
+        <div class="filter-pills" id="locLineFilters" aria-label="ענפי המשפחה"></div>
+        <div class="map-legend-inline">
+          <span class="legend-item"><i class="dot dot-proven"></i>מקום מאומת בארכיון</span>
+          <span class="legend-item"><i class="dot dot-oral"></i>מסורת משפחתית</span>
+          <span class="legend-item"><i class="dot dot-hypothesis"></i>אשכול השערת מחקר</span>
+        </div>
+      </div>
+
+      <div class="map-card" id="mapCard" data-map-state="loading">
+        <div class="live-map" id="liveMap">
+          <div class="map-toolbar">
+            <div class="map-tour" role="group" aria-label="סיור מודרך">
+              <button type="button" class="map-btn map-btn-main" id="tourPlay">▶ סיור מודרך</button>
+              <button type="button" class="map-btn" id="tourPause" disabled>⏸ השהיה</button>
+              <button type="button" class="map-btn" id="tourReplay">↺ מההתחלה</button>
+            </div>
+            <label class="map-follow">
+              <span>בעקבות</span>
+              <select id="mapFollow"><option value="">כל המשפחה</option></select>
+            </label>
+            <div class="map-time">
+              <label for="mapYear">ציר השנים</label>
+              <input type="range" id="mapYear" step="1" />
+              <output id="mapYearLabel" for="mapYear">כל השנים</output>
+            </div>
+          </div>
+          <div class="live-map-canvas" id="liveMapCanvas"></div>
+          <div class="map-caption" id="mapCaption" aria-live="polite"></div>
+          <div class="map-route-legend" aria-label="מקרא הקווים">
+            <span><svg width="34" height="8" aria-hidden="true"><line x1="2" y1="4" x2="32" y2="4" stroke="#534F47" stroke-width="3" stroke-linecap="round" /></svg>מסלול מתועד ברשומה</span>
+            <span><svg width="34" height="8" aria-hidden="true"><line x1="2" y1="4" x2="32" y2="4" stroke="#534F47" stroke-width="2.6" stroke-dasharray="9 5" /></svg>זיכרון משפחתי</span>
+            <span><svg width="34" height="8" aria-hidden="true"><line x1="3" y1="4" x2="32" y2="4" stroke="#534F47" stroke-width="2.6" stroke-dasharray="0.1 6" stroke-linecap="round" /></svg>חיבור משוער: שני המקומות ידועים, הדרך לא</span>
+            <span><svg width="34" height="8" aria-hidden="true"><line x1="2" y1="4" x2="32" y2="4" stroke="#6B5B8D" stroke-width="2.6" stroke-dasharray="6 5 0.1 5" stroke-linecap="round" /></svg>השערת מחקר</span>
+            <span class="map-legend-note">צבע הקו הוא צבע הענף במשפחה</span>
+          </div>
+        </div>
+        <p class="map-offline-note" id="mapOfflineNote" hidden>המפה החיה לא נטענה (אין חיבור לאינטרנט, או שהדפדפן אינו תומך בה), ולכן מוצגת המפה המצוירת. התחברו לרשת ורעננו את הדף כדי לנסות שוב.</p>
+        <div class="map-svg-wrap" id="migrationMapWrap" hidden></div>
+      </div>
+
+      <div class="locations-grid" id="locationsGrid"></div>
+    </section>
+
+    <!-- ==================== לשונית 4: מסמכים ותמונות ==================== -->
+    <section id="tab-documents" class="tab-panel" role="tabpanel">
+      <div class="section-intro">
+        <div>
+          <h2>סריקות מקוריות, מצבות ותצלומים היסטוריים</h2>
+          <p>לחצו על כל תצלום, מצבה או תעודה ארכיונית כדי לפתוח תצוגה מוגדלת (זום וסיבוב) לצד תמלול מלא, תרגום ופרטי ארכיון.</p>
+        </div>
+        <div class="timeline-controls">
+          <div class="filter-pills" id="docLineFilters" aria-label="ענפי המשפחה"></div>
+          <div class="filter-pills" id="docFilterPills">
+            <button class="pill active" data-doc-filter="all">כל הראיות</button>
+            <button class="pill" data-doc-filter="civil_scan">תעודות אזרחיות ומניפסטים</button>
+            <button class="pill" data-doc-filter="headstone">מצבות בחיפה</button>
+            <button class="pill" data-doc-filter="yizkor">ספר היזכור (קרסנוברוד)</button>
+            <button class="pill" data-doc-filter="hypothesis">תיקי השערה ומדריכים</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="docs-grid" id="docsGrid"></div>
+
+      <div class="ref-docs-section" id="refDocsSection">
+        <h3 class="subsection-heading">ספרי עזר, קטעי יזכור ותיקי מחקר</h3>
+        <ol class="ref-docs" id="refDocsGrid"></ol>
+      </div>
+    </section>
+
+    <!-- ==================== לשונית 5: ציר זמן ==================== -->
+    <section id="tab-timeline" class="tab-panel" role="tabpanel">
+      <div class="section-intro">
+        <div>
+          <h2 id="tlTitle">כרוניקת הדורות (1760–2012)</h2>
+          <p id="tlIntro">מארג כרונולוגי של לידות, חתונות בבתי הכנסת בפולין, מאורעות קהילתיים, גלי עלייה והעפלה דרך קפריסין והנצחה בישראל.</p>
+        </div>
+        <div class="timeline-controls">
+          <div class="filter-pills" id="tlLineFilters">
+            <button class="pill active" data-tl-line="all">כל הענפים</button>
+            <button class="pill" data-tl-line="gurtler">גורטלר</button>
+            <button class="pill" data-tl-line="frysz">פריש / קריגר</button>
+            <button class="pill" data-tl-line="barenblat">ברנבלט</button>
+            <button class="pill" data-tl-line="cohen">כהן / מרקו</button>
+            <button class="pill" data-tl-line="hasid">חסיד</button>
+            <button class="pill" data-tl-line="kleiman">קליימן</button>
+          </div>
+          <div class="filter-pills" id="tlTypeFilters">
+            <button class="pill active" data-tl-type="all">כל האירועים</button>
+            <button class="pill" data-tl-type="birth">לידה</button>
+            <button class="pill" data-tl-type="marriage">נישואין</button>
+            <button class="pill" data-tl-type="aliyah">עלייה והעפלה</button>
+            <button class="pill" data-tl-type="community">קהילה</button>
+            <button class="pill" data-tl-type="death">פטירה</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-container" id="timelineContainer"></div>
+    </section>
+
+    <!-- ==================== לשונית 6: מרכז מחקר ==================== -->
+    <section id="tab-research" class="tab-panel" role="tabpanel">
+      <div class="section-intro">
+        <div>
+          <h2>מרכז המחקר</h2>
+          <p>תמונת מצב עדכנית מן הכספת: ההשערה שבבדיקה, שאלות המחקר הבאות וכללי אזהרה למניעת מיזוג שגוי.</p>
+        </div>
+        <div class="vault-meta" id="vaultMetaStamp"></div>
+      </div>
+
+      <p class="research-stats" id="researchStats"></p>
+
+      <div class="research-two-col">
+        <article class="research-panel" id="hypothesisPanel"></article>
+        <article class="research-panel" id="openQuestionsPanel"></article>
+      </div>
+
+      <section class="guardrails-section">
+        <h3 class="subsection-heading">כללי בידול (למניעת מיזוג אנשים שונים בעלי שם זהה)</h3>
+        <ol class="guardrails" id="guardRailsGrid"></ol>
+      </section>
+    </section>
+
+    <!-- ==================== ספר: פרק לכל אב קדמון, מן הדור הרחוק ==================== -->
+    <section id="tab-book" class="tab-panel" role="tabpanel">
+      <div class="book-layout">
+        <nav class="book-toc" id="bookToc" aria-label="תוכן הספר"></nav>
+        <div class="book">
+          <header class="book-head">
+            <h2>ספר הדורות</h2>
+            <p>פרק לכל אב ואם קדמונים, מן הדור הרחוק אל הקרוב. הטקסט מן הכספת, ההערות למסמכים.</p>
+          </header>
+          <label class="book-toc-select">
+            <span>לפרק</span>
+            <select id="bookTocSelect" aria-label="מעבר לפרק"></select>
+          </label>
+          <div id="bookChapters"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== מגירת אדם: כרטיס צף במסך רחב, גיליון תחתון בטלפון ==================== -->
+  <div id="drawerBackdrop" class="drawer-backdrop hidden" aria-hidden="true"></div>
+  <aside id="personDrawer" class="person-drawer" aria-hidden="true" role="dialog" aria-label="תיק דמות">
+    <div class="drawer-topbar">
+      <div class="drawer-nav-btns">
+        <button id="drawerBackBtn" class="round-btn hidden" title="דמות קודמת" aria-label="דמות קודמת">→</button>
+        <span class="drawer-eyebrow" id="drawerEyebrow"></span>
+      </div>
+      <button id="drawerCloseBtn" class="round-btn" aria-label="סגירת המגירה">✕</button>
+    </div>
+    <div class="drawer-scroll" id="drawerScroll">
+      <div class="drawer-head">
+        <div class="drawer-avatar" id="drawerAvatar" aria-hidden="true"></div>
+        <div class="drawer-head-text">
+          <h2 class="drawer-name" id="drawerName" tabindex="-1"></h2>
+          <div class="drawer-rel" id="drawerRel"></div>
+          <div class="drawer-orig" id="drawerOrig" dir="auto"></div>
+          <div class="drawer-sub" id="drawerSub"></div>
+          <button type="button" class="btn-line" id="drawerCenterBtn">מרכז את העץ כאן</button>
+        </div>
+      </div>
+      <div class="drawer-btns">
+        <button type="button" id="drawerFocusTreeBtn" class="btn-dark"><span aria-hidden="true">⌖</span> הצג בעץ</button>
+        <button type="button" id="drawerFocusCardBtn" class="btn-line">פתח דף מלא</button>
+      </div>
+      <div class="drawer-tabs" role="tablist" aria-label="תיק הדמות">
+        <button type="button" role="tab" data-drawer-tab="story" aria-selected="true">סיפור</button>
+        <button type="button" role="tab" data-drawer-tab="family" aria-selected="false">משפחה</button>
+        <button type="button" role="tab" data-drawer-tab="sources" aria-selected="false">מקורות</button>
+        <button type="button" role="tab" data-drawer-tab="notes" aria-selected="false">הערות</button>
+        <button type="button" role="tab" data-drawer-tab="photos" aria-selected="false">תמונות</button>
+      </div>
+      <div class="drawer-body" id="drawerBody"></div>
+    </div>
+  </aside>
+
+  <!-- a person's photo, large (the drawer's Photos tab) -->
+  <div id="photoView" class="ph-view hidden" role="dialog" aria-modal="true" aria-label="תמונה">
+    <button type="button" class="ph-close" aria-label="סגירה">×</button>
+    <figure><img alt="" /><figcaption></figcaption></figure>
+  </div>
+
+  <!-- ==================== צפיין המסמכים: סריקה כהה, טקסט מקביל ==================== -->
+  <div id="lightboxModal" class="lightbox viewer hidden" role="dialog" aria-modal="true" aria-label="צפיין מסמכים">
+    <div class="viewer-top">
+      <span class="viewer-count" id="lbCounter" dir="ltr">0001 / 0001</span>
+      <div class="viewer-icons">
+        <a id="lbOriginal" class="v-icon" href="#" target="_blank" rel="noopener" title="פתיחת המקור" aria-label="פתיחת המקור">↗</a>
+        <button type="button" id="lbInfo" class="v-icon" title="הצגה והסתרה של פרטי המסמך" aria-label="פרטי המסמך" aria-pressed="true">ⓘ</button>
+        <button type="button" id="lbClose" class="v-icon" title="סגירה (Esc)" aria-label="סגירת צפיין">✕</button>
+      </div>
+    </div>
+
+    <div class="viewer-body">
+      <div class="viewer-stage">
+        <button type="button" id="lbPrev" class="viewer-arrow prev" title="המסמך הקודם" aria-label="המסמך הקודם">›</button>
+        <button type="button" id="lbNext" class="viewer-arrow next" title="המסמך הבא" aria-label="המסמך הבא">‹</button>
+        <div class="viewer-frame" id="lbImagePane">
+          <div class="lb-img-stage" id="lbImgStage">
+            <img id="lbImage" src="" alt="סריקה ארכיונית" draggable="false" />
+            <div class="viewer-band" id="lbBand" hidden></div>
+          </div>
+        </div>
+        <div class="viewer-foot">
+          <div class="viewer-cite" id="lbCite"></div>
+          <div class="viewer-zoom" role="group" aria-label="תצוגת הסריקה">
+            <button type="button" id="lbZoomIn" title="הגדלה" aria-label="הגדלה">+</button>
+            <span id="lbZoomPct" class="lb-zoom-pct">100%</span>
+            <button type="button" id="lbZoomOut" title="הקטנה" aria-label="הקטנה">−</button>
+            <button type="button" id="lbZoomFit" title="איפוס תצוגה">התאם</button>
+            <button type="button" id="lbRotate" title="סיבוב ב-90°" aria-label="סיבוב">↻</button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="viewer-panel" id="lbTextPane"></aside>
+    </div>
+  </div>
+
+  <!-- קבצי הנתונים והיישום (100% אופליין, גם מהדיסק) -->
+  <script src="vendor/maplibre-gl/maplibre-gl.js"></script>
+  <script src="data.js"></script>
+  <script src="shared/fan.js"></script>
+  <script src="shared/kin.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

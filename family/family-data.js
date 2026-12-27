@@ -1,0 +1,5019 @@
+window.FAMILY_DATA = {
+  "people": {
+    "Avraham_Unknown_Surname": {
+      "id": "Avraham_Unknown_Surname",
+      "name": "אברהם מרקו",
+      "living": false,
+      "probable": false,
+      "father": "Shimon_Marko",
+      "mother": "Rachel_Marko",
+      "children": [
+        "Paula_Pnina_Cohen",
+        "Yitzhak_Marko",
+        "Lazar_Marko"
+      ],
+      "spouses": [
+        "Clara_Unknown_Surname"
+      ],
+      "siblings": [],
+      "born": "1905, רומניה",
+      "died": "כנראה לפני אוגוסט 1989; קבור בטבריה",
+      "places": [
+        "בוקרשט",
+        "טבריה"
+      ],
+      "story": "אברהם מרקו נולד ברומניה בשנת 1905, וגר בבוקרשט עם אשתו קלרה ושלושת הילדים, ביניהם פאולה ויצחק. בשנת 1947 יצאו פאולה ויצחק לארץ ישראל לפני ההורים. שנתיים אחר כך, בנובמבר 1949, הגיעו גם אברהם וקלרה בספינה \"טרנסילבניה\" לחיפה. המשפחה הייתה שוב ביחד, ואברהם וקלרה גרו בטבריה, עיר ליד הכנרת.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "איחוד משפחות",
+        "meaning": "כשבני משפחה שחיו רחוק זה מזה חוזרים לגור יחד."
+      },
+      "line": "marko",
+      "side": "father"
+    },
+    "Beniamin_Buterman": {
+      "id": "Beniamin_Buterman",
+      "name": "בנימין בוטרמן",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Perla_Buterman_Gortler"
+      ],
+      "spouses": [
+        "Ita_Buterman"
+      ],
+      "siblings": [],
+      "born": "1815–1827",
+      "died": "אחרי יוני 1866",
+      "places": [
+        "טרנוגרוד"
+      ],
+      "story": "בנימין בוטרמן ואשתו איטה גרו בטרנוגרוד, עיירה קטנה בפולין, לפני כ-200 שנה. הבת שלהם פרלה התחתנה בשנת 1866, כשהייתה בת 19, עם וולף גורטלר. השם של בנימין כתוב בדף החתונה שלה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "תעודת נישואין",
+        "meaning": "דף חשוב שכתוב בו מי התחתן, מתי ואיפה, ומי ההורים של החתן והכלה."
+      },
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Chaim_Barenblat": {
+      "id": "Chaim_Barenblat",
+      "name": "חיים פלטיאל ברנבלט",
+      "living": false,
+      "probable": false,
+      "father": "Szmul_Barenblat",
+      "mother": "Bajla_Frajman",
+      "children": [
+        "Yaakov_Barenblat",
+        "Tzvi_Barenblat"
+      ],
+      "spouses": [
+        "Sarah_Barenblat"
+      ],
+      "siblings": [
+        "Col_Meir_Barenblat",
+        "Col_Moshe_Barenblat",
+        "Col_Dvora_Barenblat"
+      ],
+      "born": "בערך 1901, טומשוב לובלסקי",
+      "died": "4 בינואר 1972, חיפה",
+      "places": [
+        "טומשוב לובלסקי",
+        "חיפה"
+      ],
+      "story": "חיים פלטיאל ברנבלט נולד בערך בשנת 1901 בטומשוב, עיירה קטנה בפולין, ועבד במאפייה של אבא שלו. הוא התחתן עם שרה, ונולדו להם שני בנים: יעקב וצבי. שרה נפטרה כשהבנים היו קטנים מאוד, וחיים גידל אותם לבד. צבי כתב עליו: \"אבא שלי היה לי אמא ואבא גם יחד\". בזמן המלחמה הוא והבנים היו רחוק, בסיביר ובקירגיזסטן, ושם הוא עבד במאפייה. אחרי המלחמה הגיע לישראל, גר בחיפה, ונפטר שם בשנת 1972, כשהיה בן 71.",
+      "photo": "img/chaim_barenblat.jpg",
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_photo_chaim_barenblat_with_sons_yaakov_tzvi.jpg",
+          "kind": "photo",
+          "caption": "מימין לשמאל: יעקב, חיים וצבי (הילד עם הכובע)"
+        },
+        {
+          "src": "../assets/evidence/tomaszow_barenblat_house_address_today.jpg",
+          "kind": "photo",
+          "caption": "הבניין שעומד היום בטומשוב, במקום שבו גרה כנראה המשפחה של חיים"
+        }
+      ],
+      "newWord": {
+        "word": "ארכיון",
+        "meaning": "מקום ששומרים בו מסמכים ודפים ישנים, ואפשר לחפש בהם מידע."
+      },
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Chaja_Kornblit_Gortler": {
+      "id": "Chaja_Kornblit_Gortler",
+      "name": "חיה גורטלר לבית קורנבליט",
+      "living": false,
+      "probable": false,
+      "father": "Jakob_Kornblit",
+      "mother": "Hena_Kornblit",
+      "children": [
+        "Wolf_Gortler"
+      ],
+      "spouses": [
+        "Lejzor_Gortler"
+      ],
+      "siblings": [],
+      "born": "1822–1826, קרסנוברוד",
+      "died": "אחרי יוני 1866",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "חיה קורנבליט נולדה לפני כ-200 שנה, הבת של יעקב והנה קורנבליט. בשנת 1842 התחתנה עם לייזור גורטלר בקרסנוברוד, עיירה קטנה בפולין. נולדו להם 11 ילדים, ואחד מהם היה וולף.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "משק בית",
+        "meaning": "כל העבודות בבית: בישול, כביסה, ניקיון ודאגה לילדים."
+      },
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Chaja_Ruchla_Frysz": {
+      "id": "Chaja_Ruchla_Frysz",
+      "name": "חיה רחל פריש",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Dawid_Frysz"
+      ],
+      "spouses": [
+        "Szloma_Frysz"
+      ],
+      "siblings": [],
+      "born": "1820–1832, לאשצ'וב",
+      "died": "אחרי יוני 1869",
+      "places": [
+        "לאשצ'וב"
+      ],
+      "story": "חיה רחל פריש גרה בלאשצ'וב, עיירה קטנה בפולין, עם בעלה שלמה. בשנת 1869 התחתן הבן שלהם דוד עם דינה קריגר בטישובצה, עיירה קרובה, והשם של חיה רחל כתוב בדף החתונה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "שם כפול",
+        "meaning": "כשיש לאדם שני שמות פרטיים ביחד, כמו חיה רחל."
+      },
+      "line": "neutral",
+      "side": "father"
+    },
+    "Chaya_Unknown_Surname_Krasnobrod": {
+      "id": "Chaya_Unknown_Surname_Krasnobrod",
+      "name": "חיה לייטר (לבית שטמר)",
+      "living": false,
+      "probable": false,
+      "father": "Lejzor_Sztemer",
+      "mother": "Ruchla_Gajst",
+      "children": [
+        "Golda_Gurtler",
+        "Col_Tzipora_Sharf",
+        "Col_Avraham_Lajter"
+      ],
+      "spouses": [
+        "David_Unknown_Surname_Krasnobrod"
+      ],
+      "siblings": [],
+      "born": "בערך 1872, פולין",
+      "died": "9 באוקטובר 1955, חיפה",
+      "places": [
+        "יוזפוב",
+        "חיפה"
+      ],
+      "story": "חיה היא אמא של גולדה גורטלר. היא נולדה בפולין, הבת של אליעזר שטמר, וגרה בעיירה יוזפוב עם בעלה דוד לייטר והילדים. אחרי המלחמה עלתה לישראל, גרה ליד הילדים שלה, ונפטרה בחיפה בשנת 1955, כשהייתה בת 83 בערך. על המצבה שלה כתוב \"אמנו היקרה\".",
+      "photo": "",
+      "pictures": [
+        {
+          "src": "../assets/evidence/kdh_11118_chaya_lajter_bat_eliezer_1955.jpg",
+          "kind": "document",
+          "caption": "המצבה של חיה בחיפה"
+        }
+      ],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Clara_Unknown_Surname": {
+      "id": "Clara_Unknown_Surname",
+      "name": "קלרה מרקו (לבית פייביש)",
+      "living": false,
+      "probable": false,
+      "father": "Shmuel_Feibish",
+      "mother": "Rachel_Feibish",
+      "children": [
+        "Paula_Pnina_Cohen",
+        "Yitzhak_Marko",
+        "Lazar_Marko"
+      ],
+      "spouses": [
+        "Avraham_Unknown_Surname"
+      ],
+      "siblings": [
+        "Col_Yanku"
+      ],
+      "born": "1903, בוקרשט",
+      "died": "כנראה 9 בספטמבר 1983 (ב' בתשרי תשמ\"ד); קבורה בטבריה",
+      "places": [
+        "בוקרשט",
+        "טבריה"
+      ],
+      "story": "קלרה מרקו נולדה ברומניה בשנת 1903. בשנת 1947 שלחה את שני הילדים הגדולים, פאולה ויצחק, לארץ ישראל. שנתיים אחר כך הפליגה בעצמה עם בעלה אברהם בספינה \"טרנסילבניה\". בישראל היא שוב הייתה יחד עם הילדים, והיא ואברהם גרו בטבריה, עיר ליד הכנרת.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "הפלגה",
+        "meaning": "נסיעה בים בספינה או באונייה, לפעמים במשך כמה ימים."
+      },
+      "line": "marko",
+      "side": "father"
+    },
+    "David_Unknown_Surname_Krasnobrod": {
+      "id": "David_Unknown_Surname_Krasnobrod",
+      "name": "דוד-שלמה לייטר (אבי גולדה)",
+      "living": false,
+      "probable": false,
+      "father": "Jankiel_Lajter",
+      "mother": "Brana_Kagan",
+      "children": [
+        "Golda_Gurtler",
+        "Col_Tzipora_Sharf",
+        "Col_Baruch_Lajter",
+        "Col_Avraham_Lajter",
+        "Col_Rachela_Lajter",
+        "Col_Pesia_Lajter"
+      ],
+      "spouses": [
+        "Chaya_Unknown_Surname_Krasnobrod"
+      ],
+      "siblings": [],
+      "born": "בערך 1867, יוזפוב",
+      "died": "לפני המלחמה, בפולין (ממחלה)",
+      "places": [
+        "יוזפוב"
+      ],
+      "story": "דוד-שלמה לייטר הוא אבא של גולדה גורטלר. הוא גר ביוזפוב, עיירה קטנה בפולין, עם אשתו חיה והילדים. את שם המשפחה שלו מצאנו בניירות של החתונה של גולדה משנת 1931. הוא חלה ונפטר צעיר, עוד לפני המלחמה, וחיה המשיכה לגדל את המשפחה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "כתובת",
+        "meaning": "כאן זו לא כתובת של בית, אלא מילים שחורטים על אבן, למשל על מצבה, כדי שיישארו הרבה שנים."
+      },
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Dawid_Frysz": {
+      "id": "Dawid_Frysz",
+      "name": "דוד פריש",
+      "living": false,
+      "probable": false,
+      "father": "Szloma_Frysz",
+      "mother": "Chaja_Ruchla_Frysz",
+      "children": [
+        "Mindl_Gurtler"
+      ],
+      "spouses": [
+        "Dyna_Kryger_Frysz"
+      ],
+      "siblings": [],
+      "born": "1849–1850, לאשצ'וב",
+      "died": "1882, טישובצה / לאשצ'וב",
+      "places": [
+        "לאשצ'וב",
+        "טישובצה"
+      ],
+      "story": "דוד פריש נולד בלאשצ'וב, עיירה קטנה בפולין, בערך בשנת 1850, הבן של שלמה וחיה רחל פריש. בשנת 1869, כשהיה בן 19, התחתן עם דינה קריגר בטישובצה, עיירה קרובה. דינה נפטרה בשנת 1879, ודוד נפטר שלוש שנים אחריה, כשהיה עוד צעיר. הבת שלהם מינדל נשארה בלי הורים בגיל 12.",
+      "photo": "",
+      "pictures": [
+        {
+          "src": "../assets/evidence/tyszowce_1869_marriage_6_duwid_frysz_dyna_kryger.jpg",
+          "kind": "document",
+          "caption": "תעודת הנישואין שלהם מ-1869, עם חתימות בעברית"
+        }
+      ],
+      "newWord": {
+        "word": "אלמן",
+        "meaning": "גבר שאשתו נפטרה."
+      },
+      "line": "neutral",
+      "side": "father"
+    },
+    "Dawid_Kryger": {
+      "id": "Dawid_Kryger",
+      "name": "דוד קריגר",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Lejbus_Kryger"
+      ],
+      "spouses": [
+        "Mindla_Kryger"
+      ],
+      "siblings": [],
+      "born": "לא ידוע (לפני 1805 בערך)",
+      "died": "לפני ינואר 1842, לאשצ'וב",
+      "places": [
+        "לאשצ'וב"
+      ],
+      "story": "דוד קריגר ואשתו מינדל גרו בלאשצ'וב, עיירה קטנה בפולין, לפני יותר מ-200 שנה. הבן שלהם לייבוש התחתן בשנת 1842, ובדף החתונה שלו כתוב ששני ההורים כבר נפטרו. הבן הראשון של לייבוש, הנכד של דוד, נקרא דוד, כנראה על שמו.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Dov_Cohen": {
+      "id": "Dov_Cohen",
+      "name": "דוב (ברנרד) כהן",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Rafael_Cohen",
+        "Col_Fanny_Cohen",
+        "Col_Dora_Cohen",
+        "Col_Harry_Cohen",
+        "Iosif_Cohn",
+        "Col_Meir_Cohen"
+      ],
+      "spouses": [
+        "Mina_Cohen"
+      ],
+      "siblings": [],
+      "born": "1885–1902, רומניה",
+      "died": "כנראה 1933, בוקרשט",
+      "places": [
+        "בוקרשט"
+      ],
+      "story": "דוב כהן גר בבוקרשט, עיר הבירה של רומניה, והיה אבא למשפחה גדולה עם הרבה ילדים, ביניהם רפאל. ברומנית קראו לו ברנרד. המשפחה זוכרת שהוא היה ספר - גזר לאנשים שיער. המשפחה זוכרת שהוא נפטר כשהבן הקטן שלו, חארי, היה תינוק בן 8 חודשים, כנראה ב-1933, ונקבר בבוקרשט.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "עיר בירה",
+        "meaning": "העיר החשובה ביותר במדינה, שבה נמצאת הממשלה."
+      },
+      "line": "cohen",
+      "side": "father"
+    },
+    "Dyna_Kryger_Frysz": {
+      "id": "Dyna_Kryger_Frysz",
+      "name": "דינה פריש לבית קריגר",
+      "living": false,
+      "probable": false,
+      "father": "Lejbus_Kryger",
+      "mother": "Malka_Borg_Kryger",
+      "children": [
+        "Mindl_Gurtler"
+      ],
+      "spouses": [
+        "Dawid_Frysz"
+      ],
+      "siblings": [],
+      "born": "1852, טישובצה",
+      "died": "1879, טישובצה",
+      "places": [
+        "טישובצה",
+        "לאשצ'וב"
+      ],
+      "story": "דינה קריגר נולדה בשנת 1852 בטישובצה, עיירה קטנה בפולין, הבת של לייבוש ומלכה קריגר. בגיל 16 התחתנה עם דוד פריש, ונולדה להם מינדל. דינה נפטרה צעירה מאוד, בגיל 27, בשנת 1879 - באותה שנה שבה נפטרה גם אמא שלה, מלכה.",
+      "photo": "",
+      "pictures": [
+        {
+          "src": "../assets/evidence/tyszowce_1869_marriage_6_duwid_frysz_dyna_kryger.jpg",
+          "kind": "document",
+          "caption": "תעודת הנישואין שלהם מ-1869, עם חתימות בעברית"
+        }
+      ],
+      "newWord": {
+        "word": "פנקס",
+        "meaning": "מחברת שרושמים בה דברים. בעיירות רשמו בפנקס גדול מי נולד, מי התחתן ומי נפטר."
+      },
+      "line": "neutral",
+      "side": "father"
+    },
+    "Etla_Libel_Gortler": {
+      "id": "Etla_Libel_Gortler",
+      "name": "אתלה גורטלר (לבית ליבל)",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Shmuel_Gurtler",
+        "Zeev_Welwel_Gurtler",
+        "Yocheved_Gurtler_Nus"
+      ],
+      "spouses": [
+        "Yaakov_Gurtler"
+      ],
+      "siblings": [],
+      "born": "כנראה כ-1872",
+      "died": "",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "אתלה, שלפני החתונה קראו לה אתלה ליבל, היא אמא של שמואל גורטלר. היא גרה בקרסנוברוד, עיירה קטנה בפולין, והייתה האישה השנייה של יעקב גורטלר. כששמואל נולד, בשנת 1905, שכחו לרשום אותו. רק כשהיה בן 15 הלך אבא שלו יעקב לרשום אותו, וכך נשמר בדף הזה גם השם של אתלה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Golda_Gurtler": {
+      "id": "Golda_Gurtler",
+      "name": "גולדה גורטלר (לבית לייטר)",
+      "living": false,
+      "probable": false,
+      "father": "David_Unknown_Surname_Krasnobrod",
+      "mother": "Chaya_Unknown_Surname_Krasnobrod",
+      "children": [
+        "Tzipora_Barenblat",
+        "Yaakov_Gal"
+      ],
+      "spouses": [
+        "Shmuel_Gurtler"
+      ],
+      "siblings": [
+        "Col_Tzipora_Sharf",
+        "Col_Baruch_Lajter",
+        "Col_Avraham_Lajter",
+        "Col_Rachela_Lajter",
+        "Col_Pesia_Lajter"
+      ],
+      "born": "1909, יוזפוב (מחוז בילגוראי)",
+      "died": "3 בינואר 1991, חיפה",
+      "places": [
+        "קרסנוברוד",
+        "ביסק",
+        "רוזנהיים",
+        "חיפה"
+      ],
+      "story": "גולדה נולדה בשם גולדה לייטר, הבת של דוד וחיה, ביוזפוב, עיירה קטנה בפולין, בשנת 1909, ובמשפחה קראו לה גם גולדע. היו לה הרבה אחים ואחיות: צפורה, ברוך, אברהם, רחלה ופסיה. חלקם עברו אחרי המלחמה לברזיל, רחוק מאוד. בשנת 1931 היא התחתנה עם שמואל גורטלר מקרסנוברוד, עיירה קרובה, ושם ניהלה מאפייה. בזמן המלחמה המשפחה גרה רחוק, בברית המועצות, בעיר שנקראת ביסק בסיביר. אחרי המלחמה הם גרו זמן מה במחנה בגרמניה, ואז הגיעו לישראל. גולדה גרה בחיפה, ונפטרה בשנת 1991.",
+      "photo": "",
+      "pictures": [
+        {
+          "src": "../assets/evidence/kdh_801944.jpg",
+          "kind": "document",
+          "caption": "המצבה של גולדה בחיפה"
+        }
+      ],
+      "newWord": {
+        "word": "מאפייה",
+        "meaning": "מקום שבו אופים לחם ועוגות."
+      },
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Iosif_Cohn": {
+      "id": "Iosif_Cohn",
+      "name": "יוסף (יונל) כהן",
+      "living": false,
+      "probable": false,
+      "father": "Dov_Cohen",
+      "mother": "Mina_Cohen",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Rafael_Cohen",
+        "Col_Fanny_Cohen",
+        "Col_Dora_Cohen",
+        "Col_Harry_Cohen",
+        "Col_Meir_Cohen"
+      ],
+      "born": "15 באוגוסט 1926, בוקרשט",
+      "died": "נפטר",
+      "places": [
+        "בוקרשט"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Ita_Borg": {
+      "id": "Ita_Borg",
+      "name": "איטה בורג",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Malka_Borg_Kryger"
+      ],
+      "spouses": [
+        "Szloma_Borg"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "אחרי ינואר 1842",
+      "places": [
+        "טישובצה"
+      ],
+      "story": "איטה בורג ובעלה שלמה גרו בטישובצה, עיירה קטנה בפולין, לפני יותר מ-200 שנה. הבת שלהם מלכה התחתנה בשנת 1842 עם לייבוש קריגר, והשם של איטה כתוב בדף החתונה שלה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Jakob_Kornblit": {
+      "id": "Jakob_Kornblit",
+      "name": "יעקב קורנבליט",
+      "living": false,
+      "probable": true,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Chaja_Kornblit_Gortler"
+      ],
+      "spouses": [
+        "Hena_Kornblit"
+      ],
+      "siblings": [],
+      "born": "1790–1805, אזור קרסנוברוד",
+      "died": "",
+      "places": [
+        "אזור קרסנוברוד"
+      ],
+      "story": "יעקב קורנבליט ואשתו הנה גרו כנראה ליד קרסנוברוד, עיירה קטנה בפולין, לפני יותר מ-200 שנה. הבת שלהם חיה התחתנה בשנת 1842 עם לייזור גורטלר, והשם של יעקב כתוב בדף החתונה שלה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "אינדקס",
+        "meaning": "רשימה מסודרת שעוזרת למצוא מהר מידע, כמו שמות בתעודות ישנות."
+      },
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Lazar_Marko": {
+      "id": "Lazar_Marko",
+      "name": "לזר מרקו",
+      "living": true,
+      "probable": false,
+      "father": "Avraham_Unknown_Surname",
+      "mother": "Clara_Unknown_Surname",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Paula_Pnina_Cohen",
+        "Yitzhak_Marko"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Lejbus_Kryger": {
+      "id": "Lejbus_Kryger",
+      "name": "לייבוש (לייב) קריגר",
+      "living": false,
+      "probable": false,
+      "father": "Dawid_Kryger",
+      "mother": "Mindla_Kryger",
+      "children": [
+        "Dyna_Kryger_Frysz"
+      ],
+      "spouses": [
+        "Malka_Borg_Kryger"
+      ],
+      "siblings": [],
+      "born": "סביב 1823-1824, לאשצ'וב",
+      "died": "1884, טישובצה",
+      "places": [
+        "לאשצ'וב",
+        "טישובצה"
+      ],
+      "story": "לייבוש קריגר, שקראו לו לייב, גר בטישובצה, עיירה קטנה בפולין. בשנת 1842 התחתן עם מלכה בורג, ונולדו להם שישה ילדים. בשנת 1869, בחתונה של הבת שלו דינה, הוא חתם בעברית: \"לייב קריגר\", והחתימה נשמרה עד היום. הוא נפטר בשנת 1884.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "כתב יד",
+        "meaning": "הצורה שבה אדם כותב בעצמו, בעט או בעיפרון, בלי מחשב."
+      },
+      "line": "neutral",
+      "side": "father"
+    },
+    "Lejzor_Gortler": {
+      "id": "Lejzor_Gortler",
+      "name": "לייזור (אליעזר) גורטלר",
+      "living": false,
+      "probable": false,
+      "father": "Tewel_Chaim_Gortler",
+      "mother": "Ryfka_Lerner_Gortler",
+      "children": [
+        "Wolf_Gortler"
+      ],
+      "spouses": [
+        "Chaja_Kornblit_Gortler"
+      ],
+      "siblings": [],
+      "born": "1820–1824, קרסנוברוד",
+      "died": "אחרי 20 ביוני 1866",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "לייזור גורטלר, שבעברית זה אליעזר, נולד בקרסנוברוד, עיירה קטנה בפולין, לפני יותר מ-200 שנה. בשנת 1842 התחתן עם חיה קורנבליט, ונולדו להם 11 ילדים. הוא היה מהאנשים שדאגו לבית הכנסת של העיירה, וגם לקח בשכירות חווה גדולה בשם רוסקיה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "חוכר",
+        "meaning": "מי ששוכר אדמה או חווה של מישהו אחר כדי לעבוד בה."
+      },
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Malka_Borg_Kryger": {
+      "id": "Malka_Borg_Kryger",
+      "name": "מלכה קריגר לבית בורג",
+      "living": false,
+      "probable": false,
+      "father": "Szloma_Borg",
+      "mother": "Ita_Borg",
+      "children": [
+        "Dyna_Kryger_Frysz"
+      ],
+      "spouses": [
+        "Lejbus_Kryger"
+      ],
+      "siblings": [],
+      "born": "סביב 1823, טישובצה",
+      "died": "1879, טישובצה",
+      "places": [
+        "טישובצה",
+        "לאשצ'וב"
+      ],
+      "story": "מלכה בורג גרה בטישובצה, עיירה קטנה בפולין. בשנת 1842 התחתנה עם לייבוש קריגר, והבת שלהם דינה הייתה אחת מששת הילדים שלהם. מלכה נפטרה בשנת 1879 - ובאותה שנה עצובה נפטרה גם דינה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "אֵבֶל",
+        "meaning": "הזמן שבו אנשים עצובים וזוכרים מישהו קרוב שנפטר."
+      },
+      "line": "neutral",
+      "side": "father"
+    },
+    "Mina_Cohen": {
+      "id": "Mina_Cohen",
+      "name": "מינה כהן (לבית נדלר)",
+      "living": false,
+      "probable": false,
+      "father": "Yaakov_Nadler",
+      "mother": "Bella_Nadler",
+      "children": [
+        "Rafael_Cohen",
+        "Col_Fanny_Cohen",
+        "Col_Dora_Cohen",
+        "Col_Harry_Cohen",
+        "Iosif_Cohn",
+        "Col_Meir_Cohen"
+      ],
+      "spouses": [
+        "Dov_Cohen"
+      ],
+      "siblings": [
+        "Col_Chava_Weissman",
+        "Col_Zehava_Fisz"
+      ],
+      "born": "1898, רומניה",
+      "died": "13 בנובמבר 1983, חיפה",
+      "places": [
+        "בוקרשט",
+        "חיפה"
+      ],
+      "story": "מינה כהן נולדה ברומניה, בת יעקב ובלה נדלר, וגרה בבוקרשט, עיר הבירה, עם בעלה דוב. ביחד הם גידלו משפחה גדולה עם הרבה ילדים, ביניהם רפאל, פאני, דורה והארי. אחרי שדוב נפטר היא נשארה אלמנה, ועלתה לארץ לבד עם ששת ילדיה. בחיפה גרה עם בתה דורה, וקרוב לאחותה חוה. בכל שבת באה אליה כל המשפחה. המרפסת שלה הייתה קטנה, אז המבוגרים ישבו בה, והילדים עמדו בחוץ ונשענו על המעקה כדי לשמוע ולהשתתף בשיחה. גם חוה הייתה אלמנה, והשתיים היו קשורות מאוד זו לזו.",
+      "photo": "",
+      "pictures": [
+        {
+          "src": "../assets/evidence/kdh_51965_mina_cohen_chava_bnot_yaakov_nadler_1983.jpg",
+          "kind": "document",
+          "caption": "המצבה של מינה ואחותה חוה"
+        }
+      ],
+      "newWord": {
+        "word": "משפחה מורחבת",
+        "meaning": "המשפחה הגדולה: לא רק הורים וילדים, אלא גם סבים, דודים ובני דודים."
+      },
+      "line": "cohen",
+      "side": "father"
+    },
+    "Mindl_Gurtler": {
+      "id": "Mindl_Gurtler",
+      "name": "מינדל (מינדלה) גורטלר לבית פריש",
+      "living": false,
+      "probable": false,
+      "father": "Dawid_Frysz",
+      "mother": "Dyna_Kryger_Frysz",
+      "children": [
+        "Col_Mojsze_Mordko_Gortler",
+        "Col_Szlema_Gortler",
+        "Col_Perla_Kam",
+        "Col_Ruvin_Gortler"
+      ],
+      "spouses": [
+        "Yaakov_Gurtler"
+      ],
+      "siblings": [],
+      "born": "1870, לאשצ'וב / טישובצה",
+      "died": "כנראה אחרי 1902",
+      "places": [
+        "לאשצ'וב",
+        "קרסנוברוד"
+      ],
+      "story": "מינדל פריש נולדה בשנת 1870 בלאשצ'וב, עיירה קטנה בפולין. כשהייתה בת 9 נפטרה אמא שלה, וכשהייתה בת 12 נפטר גם אבא שלה, אז קרובי משפחה גידלו אותה. בשנת 1890 התחתנה עם יעקב גורטלר בקרסנוברוד, עיירה לא רחוקה, וגידלה איתו את הילדים. היא הייתה אשתו הראשונה של יעקב והאמא של משה, שלמה ופרלה. היא נפטרה כנראה לפני שנת 1905, ונכדה שנולדה אחר כך קיבלה את השם מינדל על שמה.",
+      "photo": "",
+      "pictures": [
+        {
+          "src": "../assets/evidence/krasnobrod_1890_marriage_5_jankel_gortler_mindla_frysz.jpg",
+          "kind": "document",
+          "caption": "תעודת הנישואין שלהם מ-1890, כתובה ברוסית"
+        }
+      ],
+      "newWord": {
+        "word": "יתומה",
+        "meaning": "ילדה ששני ההורים שלה נפטרו."
+      },
+      "line": "neutral",
+      "side": "father"
+    },
+    "Mindla_Kryger": {
+      "id": "Mindla_Kryger",
+      "name": "מינדל קריגר",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Lejbus_Kryger"
+      ],
+      "spouses": [
+        "Dawid_Kryger"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "לפני ינואר 1842, לאשצ'וב",
+      "places": [
+        "לאשצ'וב"
+      ],
+      "story": "מינדל קריגר ובעלה דוד גרו בלאשצ'וב, עיירה קטנה בפולין, לפני יותר מ-200 שנה. היא נפטרה לפני שהבן שלה לייבוש התחתן בשנת 1842. נכדה ונינה שלה נקראו מינדל, כנראה על שמה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Mordechai_Yosef_Bar": {
+      "id": "Mordechai_Yosef_Bar",
+      "name": "מרדכי יוסף (מוטי) בר",
+      "living": false,
+      "probable": false,
+      "father": "Yaakov_Barenblat",
+      "mother": "Tzipora_Barenblat",
+      "children": [
+        "Nimrod_Bar",
+        "Arnon_Bar",
+        "Hadar_Bar"
+      ],
+      "spouses": [
+        "Rachel_Bar"
+      ],
+      "siblings": [
+        "Living_Tziona"
+      ],
+      "born": "4 ביוני 1954, חיפה",
+      "died": "2010",
+      "places": [
+        "חיפה"
+      ],
+      "story": "מוטי בר נולד בישראל, הבן של יעקב וצפורה ברנבלט, וגדל בחיפה. מוטי היה איש קבע בצבא. כשנשלח בשליחות לארצות הברית ולאיטליה, ביקשו מהמשפחה לבחור שם משפחה עברי, וכך \"ברנבלט\" הפך ל\"בר\". מוטי התחתן עם רחל, הסבתא של יואב וגלי, ונולדו להם שלושה ילדים: נמרוד, ארנון והדר. הוא נפטר בשנת 2010.",
+      "photo": "img/moti_bar.jpg",
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+          "kind": "photo",
+          "caption": "מוטי, נער (שלישי מימין, בסוודר הלבן), בברית של נתן, הבן של הדוד צבי. מאחוריו אבא שלו יעקב, ובאמצע אמא שלו צפורה ואחותו ציונה"
+        },
+        {
+          "src": "img/moti_new_york_liberty.jpg",
+          "kind": "photo",
+          "caption": "מוטי בניו יורק, ליד פסל החירות, בזמן השליחות שלו בארצות הברית"
+        },
+        {
+          "src": "img/moti_alps.jpg",
+          "kind": "photo",
+          "caption": "מוטי בהרים המושלגים של האלפים, בשווייץ"
+        },
+        {
+          "src": "img/moti_rachel_bench.jpg",
+          "kind": "photo",
+          "caption": "מוטי ורחל בטיול"
+        },
+        {
+          "src": "img/moti_trip_2008.jpg",
+          "kind": "photo",
+          "caption": "מוטי בטיול, 2008"
+        },
+        {
+          "src": "img/moti_seder_2009.jpg",
+          "kind": "photo",
+          "caption": "מוטי מוזג יין בליל הסדר, 2009. מימין יושב אבא שלו, יעקב"
+        }
+      ],
+      "newWord": {
+        "word": "צאצאים",
+        "meaning": "הילדים, הנכדים וכל מי שנולד אחריהם במשפחה."
+      },
+      "line": "neutral",
+      "side": "father"
+    },
+    "Paula_Pnina_Cohen": {
+      "id": "Paula_Pnina_Cohen",
+      "name": "פאולה (פנינה) כהן (לבית מרקו)",
+      "living": false,
+      "probable": false,
+      "father": "Avraham_Unknown_Surname",
+      "mother": "Clara_Unknown_Surname",
+      "children": [
+        "Rachel_Bar",
+        "Col_Dov_Cohen_Son"
+      ],
+      "spouses": [
+        "Rafael_Cohen"
+      ],
+      "siblings": [
+        "Yitzhak_Marko",
+        "Lazar_Marko"
+      ],
+      "born": "8 ביולי 1931, בוקרשט",
+      "died": "13 באוגוסט 1989, חיפה",
+      "places": [
+        "בוקרשט",
+        "קפריסין",
+        "חיפה"
+      ],
+      "story": "פאולה, שבעברית נקראה פנינה, נולדה בשנת 1931 ברומניה, כנראה בבוקרשט, עיר הבירה. ההורים שלה היו אברהם וקלרה מרקו. בשנת 1947 יצאה עם אחיה הקטן יצחק לארץ ישראל, בלי ההורים. הבריטים עצרו אותם ושלחו אותם למחנה באי קפריסין, ובמרץ 1948, כשהייתה בת 16, הגיעה פאולה בספינה \"דולורס\" לחיפה. בחתונה של ינקו, אח של אמא שלה, היא הכירה את רפאל כהן. הם התאהבו והתחתנו באולם \"בית הרופא\" בחיפה, והם הקימו משפחה בחיפה.",
+      "photo": "",
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_album_wedding_rafael_paula.jpg",
+          "kind": "photo",
+          "caption": "החתונה של רפא ופאולה"
+        },
+        {
+          "src": "../assets/evidence/kdh_63755.jpg",
+          "kind": "document",
+          "caption": "המצבה של פנינה"
+        }
+      ],
+      "newWord": {
+        "word": "העפלה",
+        "meaning": "עלייה לארץ ישראל בספינות בסתר, בזמן שהבריטים לא נתנו ליהודים להיכנס."
+      },
+      "line": "marko",
+      "side": "father"
+    },
+    "Perla_Buterman_Gortler": {
+      "id": "Perla_Buterman_Gortler",
+      "name": "פרלה גורטלר לבית בוטרמן",
+      "living": false,
+      "probable": false,
+      "father": "Beniamin_Buterman",
+      "mother": "Ita_Buterman",
+      "children": [
+        "Yaakov_Gurtler"
+      ],
+      "spouses": [
+        "Wolf_Gortler"
+      ],
+      "siblings": [],
+      "born": "26 בנובמבר 1846, כנראה טרנוגרוד",
+      "died": "אחרי יוני 1890",
+      "places": [
+        "טרנוגרוד",
+        "קרסנוברוד"
+      ],
+      "story": "פרלה בוטרמן נולדה בשנת 1846, כנראה בטרנוגרוד, עיירה קטנה בפולין, הבת של בנימין ואיטה בוטרמן. בגיל 19 התחתנה עם וולף גורטלר בקרסנוברוד. בשנת 1890 היא ווולף היו בחתונה של הבן שלהם יעקב, ונתנו לו את ברכתם. הנכדה שלה, שנולדה בשנת 1902, נקראה כנראה פרלה על שמה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "על שם",
+        "meaning": "כשנותנים לתינוק שם של קרוב משפחה, כדי לזכור ולכבד אותו."
+      },
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Rachel_Marko": {
+      "id": "Rachel_Marko",
+      "name": "רחל מרקו",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Avraham_Unknown_Surname"
+      ],
+      "spouses": [
+        "Shimon_Marko"
+      ],
+      "siblings": [],
+      "born": "1872–1887, רומניה",
+      "died": "",
+      "places": [
+        "רומניה"
+      ],
+      "story": "רחל מרקו חיה ברומניה לפני יותר מ-100 שנה, עם בעלה שמעון. כשהבן שלהם אברהם הגיע לישראל בשנת 1949, רשמו ברשימת העולים שאמא שלו היא רחל. כך אנחנו יודעים את השם שלה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "רשימת עולים",
+        "meaning": "רשימה שכתבו בה את השמות והפרטים של כל מי שהגיע בספינה לגור בארץ."
+      },
+      "line": "marko",
+      "side": "father"
+    },
+    "Rafael_Cohen": {
+      "id": "Rafael_Cohen",
+      "name": "רפאל (רפא) כהן",
+      "living": false,
+      "probable": false,
+      "father": "Dov_Cohen",
+      "mother": "Mina_Cohen",
+      "children": [
+        "Rachel_Bar",
+        "Col_Dov_Cohen_Son"
+      ],
+      "spouses": [
+        "Paula_Pnina_Cohen"
+      ],
+      "siblings": [
+        "Col_Fanny_Cohen",
+        "Col_Dora_Cohen",
+        "Col_Harry_Cohen",
+        "Iosif_Cohn",
+        "Col_Meir_Cohen"
+      ],
+      "born": "15 בנובמבר 1922, בוקרשט",
+      "died": "8 באוקטובר 1991, חיפה",
+      "places": [
+        "בוקרשט",
+        "חיפה"
+      ],
+      "story": "רפאל כהן, שקראו לו רפא, נולד בשנת 1922 ברומניה, כנראה בבוקרשט, עיר הבירה. הוא גדל במשפחה גדולה עם הרבה אחים ואחיות. לפי מה שהמשפחה מספרת, הוא עבד כספר - גזר לאנשים שיער, כמו אבא שלו דוב. כבר כשהיה ילד קטן הוא עבד במספרה של המשפחה וטאטא את השערות מהרצפה, ואחרי שאבא שלו נפטר הוא המשיך לעבוד בה. בזמן המלחמה השלטון ברומניה, שהיה נגד היהודים, שלח אותו, כשהיה בן 19, לעבודה קשה בכוח. המשפחה סיפרה על כך, ושמו נמצא גם ברשימה ישנה של עובדי הכפייה בבוקרשט משנת 1942. בשנת 1948 עלה לישראל, התחתן עם פאולה, שנקראה גם פנינה, וגר איתה בחיפה.",
+      "photo": "",
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_album_wedding_rafael_paula.jpg",
+          "kind": "photo",
+          "caption": "החתונה של רפא ופאולה"
+        },
+        {
+          "src": "../assets/evidence/kdh_8010533.jpg",
+          "kind": "document",
+          "caption": "המצבה של רפאל"
+        }
+      ],
+      "newWord": {
+        "word": "מספרה",
+        "meaning": "מקום שבו ספר גוזר ומסדר לאנשים את השיער."
+      },
+      "line": "cohen",
+      "side": "father"
+    },
+    "Ryfka_Lerner_Gortler": {
+      "id": "Ryfka_Lerner_Gortler",
+      "name": "רבקה גורטלר לבית לרנר",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Lejzor_Gortler"
+      ],
+      "spouses": [
+        "Tewel_Chaim_Gortler"
+      ],
+      "siblings": [],
+      "born": "סביב 1794, כנראה קרסנוברוד",
+      "died": "14 בדצמבר 1854, קרסנוברוד",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "רבקה לרנר נולדה לפני יותר מ-200 שנה, והתחתנה עם טבל חיים גורטלר בקרסנוברוד, עיירה קטנה בפולין. הבן שלהם היה לייזור. אחרי שבעלה נפטר היא חיה עוד שש שנים, ונפטרה בשנת 1854.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "אלמנה",
+        "meaning": "אישה שבעלה נפטר."
+      },
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Sarah_Barenblat": {
+      "id": "Sarah_Barenblat",
+      "name": "שרה (סרקה) ברנבלט (לבית וייסמן)",
+      "living": false,
+      "probable": false,
+      "father": "Zelman_Wajsman",
+      "mother": "Sura_Fajga_Braunsztajn",
+      "children": [
+        "Yaakov_Barenblat",
+        "Tzvi_Barenblat"
+      ],
+      "spouses": [
+        "Chaim_Barenblat"
+      ],
+      "siblings": [],
+      "born": "15 במרץ 1898, טרנוגרוד",
+      "died": "בערך דצמבר 1931, לבוב",
+      "places": [
+        "טרנוגרוד"
+      ],
+      "story": "שרה, שבבית קראו לה סרקה, נולדה בעיירה טרנוגרוד בפולין, הבת של זלמן ושל שרה פייגה וייסמן. בשנת 1926 התחתנה עם חיים פלטיאל ברנבלט, ונולדו להם שני בנים: יעקב וצבי. היא חלתה ונפטרה צעירה, כשצבי היה תינוק בן שנה וקצת. על המצבה של יעקב בחיפה כתוב: \"בן חיים ושרה\", ואחד הנכדים שלה קיבל את השם שלה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "מצבה",
+        "meaning": "אבן שמציבים על קבר. כותבים עליה את שם האדם, ולפעמים גם את שמות ההורים שלו."
+      },
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Shimon_Marko": {
+      "id": "Shimon_Marko",
+      "name": "שמעון מרקו",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Avraham_Unknown_Surname"
+      ],
+      "spouses": [
+        "Rachel_Marko"
+      ],
+      "siblings": [],
+      "born": "1870–1885, רומניה",
+      "died": "",
+      "places": [
+        "רומניה"
+      ],
+      "story": "שמעון מרקו חי ברומניה לפני יותר מ-100 שנה, עם אשתו רחל. כשהבן שלהם אברהם הגיע לישראל בשנת 1949, רשמו ברשימת העולים שאבא שלו הוא שמעון. כך אנחנו יודעים את השם שלו.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "שושלת",
+        "meaning": "שורה של דורות במשפחה: סבא, אבא, בן, נכד וכך הלאה."
+      },
+      "line": "marko",
+      "side": "father"
+    },
+    "Shmuel_Gurtler": {
+      "id": "Shmuel_Gurtler",
+      "name": "שמואל (שמוליק) גורטלר",
+      "living": false,
+      "probable": false,
+      "father": "Yaakov_Gurtler",
+      "mother": "Etla_Libel_Gortler",
+      "children": [
+        "Tzipora_Barenblat",
+        "Yaakov_Gal"
+      ],
+      "spouses": [
+        "Golda_Gurtler"
+      ],
+      "siblings": [
+        "Col_Mojsze_Mordko_Gortler",
+        "Col_Szlema_Gortler",
+        "Col_Perla_Kam",
+        "Col_Ruvin_Gortler",
+        "Zeev_Welwel_Gurtler",
+        "Yocheved_Gurtler_Nus",
+        "Col_Sucha_Gortler",
+        "Col_Hena_Gortler",
+        "Col_Itel_Gortler"
+      ],
+      "born": "1905, קרסנוברוד",
+      "died": "5 ביולי 1976, חיפה",
+      "places": [
+        "קרסנוברוד",
+        "ביסק",
+        "רוזנהיים",
+        "חיפה"
+      ],
+      "story": "שמואל גורטלר, שקראו לו שמוליק, נולד בקרסנוברוד, עיירה קטנה בפולין, לפני יותר מ-120 שנה. כשהיה צעיר, הוא וחברים פתחו ספרייה של ספרים בעברית עוד לפני שקיבלו רשות, ולכן עבדו בסתר. כשהשוטרים באו לחפש, חלק מהספרים היו מוסתרים בבית של המשפחה שלו. בזמן המלחמה הוא גר עם אשתו גולדה והילדים צפורה ויעקב רחוק, בברית המועצות, בעיר שנקראת ביסק בסיביר. אחרי המלחמה הם גרו זמן מה במחנה בגרמניה, ואז עברו לגור בחיפה. בישראל הוא כתב פרק בספר שנכתב כדי לזכור את העיירה שלו.",
+      "photo": "",
+      "pictures": [
+        {
+          "src": "img/azkara1955.jpg",
+          "kind": "photo",
+          "caption": "יוצאי קרסנוברוד נפגשים בישראל כדי לזכור את העיירה, 1955",
+          "marker": {
+            "label": "כנראה שמוליק",
+            "x": 13,
+            "y": 31
+          }
+        },
+        {
+          "src": "img/youth_krasnobrod.jpg",
+          "kind": "photo",
+          "caption": "בני נוער בקרסנוברוד, לפני המלחמה. ביניהם זאב, האח של שמוליק, וגם גרונה גורטלר"
+        },
+        {
+          "src": "../assets/evidence/kdh_38384.jpg",
+          "kind": "document",
+          "caption": "המצבה של שמוליק בחיפה"
+        }
+      ],
+      "newWord": {
+        "word": "ספר יזכור",
+        "meaning": "ספר שכתבו אנשים מעיירה אחת, כדי לזכור את המקום ואת האנשים שחיו בו."
+      },
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Szloma_Borg": {
+      "id": "Szloma_Borg",
+      "name": "שלמה בורג",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Malka_Borg_Kryger"
+      ],
+      "spouses": [
+        "Ita_Borg"
+      ],
+      "siblings": [],
+      "born": "לא ידוע (לפני 1805 בערך)",
+      "died": "אחרי ינואר 1842",
+      "places": [
+        "טישובצה"
+      ],
+      "story": "שלמה בורג ואשתו איטה גרו בטישובצה, עיירה קטנה בפולין, לפני יותר מ-200 שנה. בשנת 1842 הוא היה בחתונה של הבת שלו מלכה עם לייבוש קריגר, ונתן לה את ברכתו. השם שלו כתוב בדף החתונה שלה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Szloma_Frysz": {
+      "id": "Szloma_Frysz",
+      "name": "שלמה פריש",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Dawid_Frysz"
+      ],
+      "spouses": [
+        "Chaja_Ruchla_Frysz"
+      ],
+      "siblings": [],
+      "born": "1820–1830, לאשצ'וב",
+      "died": "אחרי יוני 1869",
+      "places": [
+        "לאשצ'וב"
+      ],
+      "story": "שלמה פריש גר בלאשצ'וב, עיירה קטנה בפולין, עם אשתו חיה רחל. בשנת 1869 נסע לחתונה של הבן שלו דוד, וחתם שם על הדף בעברית: \"שלמה פריש\". החתימה שלו נשמרה עד היום - יותר מ-150 שנה!",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "חתימה",
+        "meaning": "השם שאדם כותב בכתב היד שלו, כדי להראות שהוא היה שם או מסכים."
+      },
+      "line": "neutral",
+      "side": "father"
+    },
+    "Tewel_Chaim_Gortler": {
+      "id": "Tewel_Chaim_Gortler",
+      "name": "טבל חיים גורטלר",
+      "living": false,
+      "probable": false,
+      "father": "Wolf_Gortler_Elder",
+      "mother": null,
+      "children": [
+        "Lejzor_Gortler"
+      ],
+      "spouses": [
+        "Ryfka_Lerner_Gortler"
+      ],
+      "siblings": [],
+      "born": "1785–1795, קרסנוברוד",
+      "died": "1848, קרסנוברוד",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "טבל חיים גורטלר נולד בקרסנוברוד, עיירה קטנה בפולין, לפני יותר מ-230 שנה, הבן של וולף הזקן. הוא התחתן עם רבקה לרנר. הוא נפטר בשנת 1848, ומיד אחרי זה ארבעה מילדיו נתנו לתינוק שלהם את השם \"חיים טבל\", על שמו.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "מסורת",
+        "meaning": "דבר שמשפחה או עם עושים שוב ושוב, ומעבירים מדור לדור."
+      },
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Tzipora_Barenblat": {
+      "id": "Tzipora_Barenblat",
+      "name": "צפורה פייגה ברנבלט (לבית גורטלר)",
+      "living": false,
+      "probable": false,
+      "father": "Shmuel_Gurtler",
+      "mother": "Golda_Gurtler",
+      "children": [
+        "Mordechai_Yosef_Bar",
+        "Living_Tziona"
+      ],
+      "spouses": [
+        "Yaakov_Barenblat"
+      ],
+      "siblings": [
+        "Yaakov_Gal"
+      ],
+      "born": "24 בדצמבר 1932, קרסנוברוד",
+      "died": "29 באוקטובר 1986, חיפה",
+      "places": [
+        "קרסנוברוד",
+        "ביסק",
+        "רוזנהיים",
+        "חיפה"
+      ],
+      "story": "צפורה נולדה בשנת 1932 בקרסנוברוד, עיירה קטנה בפולין, הבת של שמואל וגולדה גורטלר. כשהייתה בת 6 פרצה מלחמת העולם השנייה. רוב היהודים בעיירה שלה נהרגו במלחמה, אבל צפורה, אבא, אמא ואחיה הקטן גרו אז רחוק, בברית המועצות, בעיר שנקראת ביסק בסיביר, ונשארו בחיים. אחרי המלחמה הם גרו זמן מה במחנה בגרמניה. אחרי המלחמה היא הגיעה לחיפה, התחתנה עם יעקב ברנבלט ונולדו להם שני ילדים, מוטי וציונה.",
+      "photo": "img/tzipora_barenblat.jpg",
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_photo_wedding_1952_yaakov_tzipora_barenblat.jpg",
+          "kind": "photo",
+          "caption": "צפורה ויעקב ביום החתונה שלהם, ביום ההולדת העשרים של צפורה"
+        },
+        {
+          "src": "../assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+          "kind": "photo",
+          "caption": "צפורה (באמצע, בשמלה המפוספסת) בברית של נתן, הבן של צבי. לפניה הבת שלה ציונה, ומימין בעלה יעקב והבן מוטי"
+        },
+        {
+          "src": "../assets/evidence/kdh_113921_upright.jpg",
+          "kind": "document",
+          "caption": "המצבה של יעקב וצפורה"
+        }
+      ],
+      "newWord": {
+        "word": "ניצולה",
+        "meaning": "מי שנשארה בחיים אחרי סכנה גדולה, כמו המלחמה."
+      },
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Tzvi_Barenblat": {
+      "id": "Tzvi_Barenblat",
+      "name": "צבי (משה הירש) ברנבלט",
+      "living": false,
+      "probable": false,
+      "father": "Chaim_Barenblat",
+      "mother": "Sarah_Barenblat",
+      "children": [],
+      "spouses": [
+        "Col_Tzipi_Barenblat"
+      ],
+      "siblings": [
+        "Yaakov_Barenblat"
+      ],
+      "born": "20 בספטמבר 1930, טומשוב לובלסקי",
+      "died": "4 באפריל 2016, תל אביב",
+      "places": [
+        "טומשוב לובלסקי",
+        "רמת גן"
+      ],
+      "story": "צבי ברנבלט, שבבית קראו לו הרש, נולד בשנת 1930 בעיירה טומשוב לובלסקי שבפולין, והיה האח הצעיר של יעקב. אמא שלו נפטרה כשהיה תינוק, ואבא שלו, חיים, גידל את שני הבנים לבד. בזמן המלחמה המשפחה הייתה רחוק, בסיביר הקרה ואחר כך בקירגיזסטן. פעם אחת, כשהיה בן 11, הוא נשאר לבד בלילה בתחנת רכבת, ובבוקר מצא בעצמו את אבא ואת יעקב. בשנת 1948 הגיע לישראל במטוס, ואחר כך גר ברמת גן עם אשתו, שקראו לה ציפורה, בדיוק כמו לאשתו של יעקב! את כל זה צבי כתב בעצמו, בסיפור החיים שלו.",
+      "photo": "",
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+          "kind": "photo",
+          "caption": "הברית של נתן: צבי (שני משמאל, מאחור), ציפי מחזיקה את נתן התינוק, ומסביב יעקב, צפורה, מוטי, ציונה, דודה דבורה ואיצה מאיר"
+        }
+      ],
+      "newWord": {
+        "word": "יידיש",
+        "meaning": "השפה שדיברו הרבה יהודים בפולין. הירש הוא השם צבי ביידיש."
+      },
+      "line": "neutral",
+      "side": "father"
+    },
+    "Wolf_Gortler": {
+      "id": "Wolf_Gortler",
+      "name": "וולף (זאב) גורטלר",
+      "living": false,
+      "probable": false,
+      "father": "Lejzor_Gortler",
+      "mother": "Chaja_Kornblit_Gortler",
+      "children": [
+        "Yaakov_Gurtler"
+      ],
+      "spouses": [
+        "Perla_Buterman_Gortler"
+      ],
+      "siblings": [],
+      "born": "18 במאי 1846, קרסנוברוד",
+      "died": "אחרי יוני 1890",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "וולף גורטלר, שבעברית זה זאב, נולד בשנת 1846 בקרסנוברוד, עיירה קטנה בפולין, הבן של לייזור וחיה. בשנת 1866, כשהיה בן 20, התחתן עם פרלה בוטרמן. בשנת 1890 הוא ופרלה היו בחתונה של הבן שלהם יעקב, ונתנו לו את ברכתם.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "חופה",
+        "meaning": "גגון מבד שהחתן והכלה עומדים מתחתיו בחתונה יהודית."
+      },
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Wolf_Gortler_Elder": {
+      "id": "Wolf_Gortler_Elder",
+      "name": "וולף (זאב) גורטלר הזקן",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Tewel_Chaim_Gortler"
+      ],
+      "spouses": [],
+      "siblings": [],
+      "born": "1760–1775, קרסנוברוד",
+      "died": "ייתכן 1831",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "וולף גורטלר הזקן הוא האבא הקדמון הכי רחוק שמצאנו בעץ המשפחה. הוא נולד בקרסנוברוד, עיירה קטנה בפולין, לפני יותר מ-250 שנה, והבן שלו היה טבל חיים. אם סופרים מיואב וגלי אחורה, וולף הזקן נמצא תשעה דורות לפניהם! השם וולף, שבעברית זה זאב, חזר במשפחה: גם וולף גורטלר שנולד בשנת 1846 נקרא כך.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "אב קדמון",
+        "meaning": "אדם מהמשפחה שחי לפני הרבה מאוד דורות, ושהמשפחה שלנו באה ממנו."
+      },
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Yaakov_Barenblat": {
+      "id": "Yaakov_Barenblat",
+      "name": "יעקב ברנבלט",
+      "living": false,
+      "probable": false,
+      "father": "Chaim_Barenblat",
+      "mother": "Sarah_Barenblat",
+      "children": [
+        "Mordechai_Yosef_Bar",
+        "Living_Tziona"
+      ],
+      "spouses": [
+        "Tzipora_Barenblat"
+      ],
+      "siblings": [
+        "Tzvi_Barenblat"
+      ],
+      "born": "10 במאי 1928, פולין",
+      "died": "20 באוקטובר 2012, חיפה",
+      "places": [
+        "פולין",
+        "רוסיה",
+        "קפריסין",
+        "חיפה"
+      ],
+      "story": "יעקב ברנבלט נולד בפולין בשנת 1928. בבית קראו לו שרול יענקל, על שם סבא של אבא שלו. לפי מה שהמשפחה מספרת, אמא שלו, שרה, נפטרה כשהוא היה ילד קטן. בשנת 1939, כשהיה בן 11, פרצה מלחמת העולם השנייה. יעקב, אבא שלו חיים ואחיו צבי היו אז רחוק, בסיביר ובקירגיזסטן, ונשארו בחיים. אחרי המלחמה הוא הפליג בספינה לארץ ישראל, אבל הבריטים, ששלטו אז בארץ, עצרו את הספינה ושלחו אותו ואת אבא שלו למחנה באי קפריסין. בשנת 1948 הגיע סוף סוף לארץ, גר בחיפה והתחתן עם צפורה גורטלר.",
+      "photo": "img/yaakov_barenblat.jpg",
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_photo_wedding_1952_yaakov_tzipora_barenblat.jpg",
+          "kind": "photo",
+          "caption": "יעקב וצפורה ביום החתונה שלהם, בחיפה, 1952"
+        },
+        {
+          "src": "../assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+          "kind": "photo",
+          "caption": "יעקב (שני מימין, מאחור) בברית של נתן, הבן של אחיו צבי, עם כל המשפחה. לפניו הבן שלו מוטי, ובאמצע אשתו צפורה והבת ציונה"
+        },
+        {
+          "src": "img/moti_seder_2009.jpg",
+          "kind": "photo",
+          "caption": "יעקב (מימין) בליל הסדר, 2009, והבן שלו מוטי מוזג יין"
+        },
+        {
+          "src": "../assets/evidence/haifa_1952_wedding_invitation_tzipora_gurtler_yaakov_barenblat.jpg",
+          "kind": "document",
+          "caption": "ההזמנה לחתונה של צפורה ויעקב"
+        },
+        {
+          "src": "../assets/evidence/kdh_113921_upright.jpg",
+          "kind": "document",
+          "caption": "המצבה של יעקב וצפורה"
+        }
+      ],
+      "newWord": {
+        "word": "מחנה מעצר",
+        "meaning": "מקום סגור שמחזיקים בו אנשים, ואסור להם לצאת ממנו כשהם רוצים."
+      },
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Yaakov_Gal": {
+      "id": "Yaakov_Gal",
+      "name": "יעקב גל (גורטלר)",
+      "living": false,
+      "probable": false,
+      "father": "Shmuel_Gurtler",
+      "mother": "Golda_Gurtler",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Tzipora_Barenblat"
+      ],
+      "born": "24 בינואר 1934, קרסנוברוד",
+      "died": "25 באוקטובר 1997, חיפה",
+      "places": [
+        "קרסנוברוד",
+        "ביסק",
+        "רוזנהיים",
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Yaakov_Gurtler": {
+      "id": "Yaakov_Gurtler",
+      "name": "יעקב (ינקל) גורטלר",
+      "living": false,
+      "probable": false,
+      "father": "Wolf_Gortler",
+      "mother": "Perla_Buterman_Gortler",
+      "children": [
+        "Shmuel_Gurtler",
+        "Col_Mojsze_Mordko_Gortler",
+        "Col_Szlema_Gortler",
+        "Col_Perla_Kam",
+        "Col_Ruvin_Gortler",
+        "Zeev_Welwel_Gurtler",
+        "Yocheved_Gurtler_Nus",
+        "Col_Sucha_Gortler",
+        "Col_Hena_Gortler",
+        "Col_Itel_Gortler"
+      ],
+      "spouses": [
+        "Mindl_Gurtler",
+        "Etla_Libel_Gortler"
+      ],
+      "siblings": [],
+      "born": "1869, קרסנוברוד",
+      "died": "לפני 1933, קרסנוברוד",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "יעקב גורטלר, שקראו לו ינקל, נולד בשנת 1869 בקרסנוברוד, עיירה קטנה בפולין. הוא עבד כפועל - בכל יום בעבודה אחרת. בשנת 1890 התחתן עם מינדל פריש, בחתונה שהתחילה בשמונה בערב, ונולדו להם משה, שלמה ופרלה. אחרי שמינדל נפטרה הוא התחתן עם אתלה, ונולדו להם שמואל, זאב וכנראה גם יוכבד. יעקב נפטר לפני שנת 1933, ושני נכדים שנולדו אחרי זה קיבלו את השם יעקב על שמו.",
+      "photo": "",
+      "pictures": [
+        {
+          "src": "../assets/evidence/krasnobrod_1890_marriage_5_jankel_gortler_mindla_frysz.jpg",
+          "kind": "document",
+          "caption": "תעודת הנישואין שלהם מ-1890, כתובה ברוסית"
+        }
+      ],
+      "newWord": {
+        "word": "פועל יום",
+        "meaning": "אדם שמקבל עבודה וכסף רק ליום אחד. לכן לפעמים בכל יום הוא עובד במקום אחר."
+      },
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Yitzhak_Marko": {
+      "id": "Yitzhak_Marko",
+      "name": "סמל יצחק מרקו ז\"ל",
+      "living": false,
+      "probable": false,
+      "father": "Avraham_Unknown_Surname",
+      "mother": "Clara_Unknown_Surname",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Paula_Pnina_Cohen",
+        "Lazar_Marko"
+      ],
+      "born": "1933, בוקרשט",
+      "died": "15 במרץ 1971, החרמון",
+      "places": [
+        "בוקרשט",
+        "קפריסין",
+        "טבריה"
+      ],
+      "story": "",
+      "photo": "img/yitzhak_marko_izkor.jpg",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Yocheved_Gurtler_Nus": {
+      "id": "Yocheved_Gurtler_Nus",
+      "name": "יוכבד גורטלר-נוס",
+      "living": false,
+      "probable": false,
+      "father": "Yaakov_Gurtler",
+      "mother": "Etla_Libel_Gortler",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Shmuel_Gurtler",
+        "Zeev_Welwel_Gurtler",
+        "Col_Mojsze_Mordko_Gortler",
+        "Col_Szlema_Gortler",
+        "Col_Perla_Kam",
+        "Col_Ruvin_Gortler",
+        "Col_Sucha_Gortler",
+        "Col_Hena_Gortler",
+        "Col_Itel_Gortler"
+      ],
+      "born": "2 במאי 1917, קרסנוברוד",
+      "died": "אחרי 1956, חיפה",
+      "places": [
+        "קרסנוברוד",
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Zeev_Welwel_Gurtler": {
+      "id": "Zeev_Welwel_Gurtler",
+      "name": "זאב («וועלוועל») גורטלר",
+      "living": false,
+      "probable": false,
+      "father": "Yaakov_Gurtler",
+      "mother": "Etla_Libel_Gortler",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Shmuel_Gurtler",
+        "Yocheved_Gurtler_Nus",
+        "Col_Mojsze_Mordko_Gortler",
+        "Col_Szlema_Gortler",
+        "Col_Perla_Kam",
+        "Col_Ruvin_Gortler",
+        "Col_Sucha_Gortler",
+        "Col_Hena_Gortler",
+        "Col_Itel_Gortler"
+      ],
+      "born": "שנות ה-1905–1915, קרסנוברוד",
+      "died": "כנראה 24 ביוני 1936, קרסנוברוד",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Nimrod_Bar": {
+      "id": "Nimrod_Bar",
+      "name": "נמרוד בר",
+      "living": true,
+      "probable": false,
+      "father": "Mordechai_Yosef_Bar",
+      "mother": "Rachel_Bar",
+      "children": [
+        "Yoav_Bar",
+        "Gali_Bar"
+      ],
+      "spouses": [
+        "Tami_Kleiman_Bar"
+      ],
+      "siblings": [
+        "Arnon_Bar",
+        "Hadar_Bar"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "img/nimrod_bar.jpg",
+      "pictures": [
+        {
+          "src": "img/nimrod_arnon_lake.jpg",
+          "kind": "photo",
+          "caption": "נמרוד (מימין) ואחיו ארנון בטיול"
+        },
+        {
+          "src": "img/nimrod_glacier.jpg",
+          "kind": "photo",
+          "caption": "נמרוד ליד קרחון פריטו מורנו, בארגנטינה"
+        },
+        {
+          "src": "img/nimrod_tami_wedding.jpg",
+          "kind": "photo",
+          "caption": "החתונה של נמרוד ותמי. מימין לשמאל: ארנון, נמרוד, רחל, תמי והדר"
+        },
+        {
+          "src": "img/nimrod_tami_yoav_baby.jpg",
+          "kind": "photo",
+          "caption": "נמרוד ותמי עם יואב התינוק"
+        },
+        {
+          "src": "img/nimrod_family_studio.jpg",
+          "kind": "photo",
+          "caption": "נמרוד ותמי עם יואב וגלי התינוקת"
+        },
+        {
+          "src": "img/nimrod_family_costume.jpg",
+          "kind": "photo",
+          "caption": "נמרוד ותמי עם יואב המחופש"
+        },
+        {
+          "src": "img/nimrod_tami_desert.jpg",
+          "kind": "photo",
+          "caption": "נמרוד ותמי בטיול במדבר"
+        },
+        {
+          "src": "img/nimrod_family_train.jpg",
+          "kind": "photo",
+          "caption": "נמרוד, תמי, יואב וגלי בטיול ברכבת"
+        }
+      ],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Tami_Kleiman_Bar": {
+      "id": "Tami_Kleiman_Bar",
+      "name": "תמי קליימן בר",
+      "living": true,
+      "probable": false,
+      "father": "Meir_Hasid",
+      "mother": "Tzviya_Kleiman",
+      "children": [
+        "Yoav_Bar",
+        "Gali_Bar"
+      ],
+      "spouses": [
+        "Nimrod_Bar"
+      ],
+      "siblings": [
+        "Amit_Kleiman"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Yoav_Bar": {
+      "id": "Yoav_Bar",
+      "name": "יואב בר",
+      "living": true,
+      "probable": false,
+      "father": "Nimrod_Bar",
+      "mother": "Tami_Kleiman_Bar",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Gali_Bar"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "both"
+    },
+    "Gali_Bar": {
+      "id": "Gali_Bar",
+      "name": "גלי בר",
+      "living": true,
+      "probable": false,
+      "father": "Nimrod_Bar",
+      "mother": "Tami_Kleiman_Bar",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Yoav_Bar"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "both"
+    },
+    "Arnon_Bar": {
+      "id": "Arnon_Bar",
+      "name": "ארנון בר",
+      "living": true,
+      "probable": false,
+      "father": "Mordechai_Yosef_Bar",
+      "mother": "Rachel_Bar",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Nimrod_Bar",
+        "Hadar_Bar"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Hadar_Bar": {
+      "id": "Hadar_Bar",
+      "name": "הדר בר",
+      "living": true,
+      "probable": false,
+      "father": "Mordechai_Yosef_Bar",
+      "mother": "Rachel_Bar",
+      "children": [
+        "Emma_Hadar"
+      ],
+      "spouses": [],
+      "siblings": [
+        "Nimrod_Bar",
+        "Arnon_Bar"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Emma_Hadar": {
+      "id": "Emma_Hadar",
+      "name": "אמה בר",
+      "living": true,
+      "probable": false,
+      "father": null,
+      "mother": "Hadar_Bar",
+      "children": [],
+      "spouses": [],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Rachel_Bar": {
+      "id": "Rachel_Bar",
+      "name": "רחל בר",
+      "living": true,
+      "probable": false,
+      "father": "Rafael_Cohen",
+      "mother": "Paula_Pnina_Cohen",
+      "children": [
+        "Nimrod_Bar",
+        "Arnon_Bar",
+        "Hadar_Bar"
+      ],
+      "spouses": [
+        "Mordechai_Yosef_Bar"
+      ],
+      "siblings": [
+        "Col_Dov_Cohen_Son"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "img/rachel_bar.jpg",
+      "pictures": [
+        {
+          "src": "img/rachel_young.jpg",
+          "kind": "photo",
+          "caption": "רחל כשהייתה צעירה"
+        },
+        {
+          "src": "img/moti_rachel_bench.jpg",
+          "kind": "photo",
+          "caption": "רחל ומוטי בטיול"
+        },
+        {
+          "src": "img/rachel_nimrod_alps.jpg",
+          "kind": "photo",
+          "caption": "רחל ונמרוד בהרי האלפים, בשווייץ"
+        },
+        {
+          "src": "img/rachel_nimrod_cowboy.jpg",
+          "kind": "photo",
+          "caption": "רחל ונמרוד, מחופש לקאובוי"
+        },
+        {
+          "src": "img/rachel_nimrod_birthday.jpg",
+          "kind": "photo",
+          "caption": "רחל ונמרוד ביום ההולדת הרביעי שלו בגן"
+        },
+        {
+          "src": "img/rachel_dov.jpg",
+          "kind": "photo",
+          "caption": "רחל ואחיה דובי"
+        },
+        {
+          "src": "img/rachel_reading.jpg",
+          "kind": "photo",
+          "caption": "רחל קוראת ספר לנכד שלה"
+        }
+      ],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Dov_Cohen_Son": {
+      "id": "Col_Dov_Cohen_Son",
+      "name": "דוב (דובי) כהן (בן רפאל ופאולה)",
+      "living": false,
+      "probable": false,
+      "father": "Rafael_Cohen",
+      "mother": "Paula_Pnina_Cohen",
+      "children": [
+        "Col_Maor_Cohen",
+        "Living_Pnina_Dubi",
+        "Living_Roni_Dubi"
+      ],
+      "spouses": [],
+      "siblings": [
+        "Rachel_Bar"
+      ],
+      "born": "",
+      "died": "נפטר, קבור במגדל העמק",
+      "places": [
+        "חיפה",
+        "מגדל העמק"
+      ],
+      "story": "",
+      "photo": "img/dov_cohen.jpg",
+      "pictures": [
+        {
+          "src": "img/rachel_dov.jpg",
+          "kind": "photo",
+          "caption": "דובי ואחותו רחל, 2015"
+        }
+      ],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Fanny_Cohen": {
+      "id": "Col_Fanny_Cohen",
+      "name": "פאני סטולרו (לבית כהן)",
+      "living": false,
+      "probable": false,
+      "father": "Dov_Cohen",
+      "mother": "Mina_Cohen",
+      "children": [
+        "Living_Beni",
+        "Living_Rivka"
+      ],
+      "spouses": [
+        "Col_Zigo_Stoleru"
+      ],
+      "siblings": [
+        "Rafael_Cohen",
+        "Col_Dora_Cohen",
+        "Col_Harry_Cohen",
+        "Iosif_Cohn",
+        "Col_Meir_Cohen"
+      ],
+      "born": "28 בפברואר 1920, רומניה",
+      "died": "18 באוגוסט 2003, חיפה",
+      "places": [
+        "בוקרשט",
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Zigo_Stoleru": {
+      "id": "Col_Zigo_Stoleru",
+      "name": "זיגו סטולרו",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Living_Beni",
+        "Living_Rivka"
+      ],
+      "spouses": [
+        "Col_Fanny_Cohen"
+      ],
+      "siblings": [],
+      "born": "1919, רומניה",
+      "died": "14 ביוני 1984, חיפה",
+      "places": [
+        "רומניה",
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Living_Beni": {
+      "id": "Living_Beni",
+      "name": "בני (בן פאני וזיגו)",
+      "living": true,
+      "probable": false,
+      "father": "Col_Zigo_Stoleru",
+      "mother": "Col_Fanny_Cohen",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Rivka"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Living_Rivka": {
+      "id": "Living_Rivka",
+      "name": "רבקה (בת פאני וזיגו)",
+      "living": true,
+      "probable": false,
+      "father": "Col_Zigo_Stoleru",
+      "mother": "Col_Fanny_Cohen",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Beni"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Dora_Cohen": {
+      "id": "Col_Dora_Cohen",
+      "name": "דורינה (דורה) פייביש, לבית כהן",
+      "living": false,
+      "probable": false,
+      "father": "Dov_Cohen",
+      "mother": "Mina_Cohen",
+      "children": [
+        "Living_Bella",
+        "Living_Rachel"
+      ],
+      "spouses": [
+        "Col_Yanku"
+      ],
+      "siblings": [
+        "Rafael_Cohen",
+        "Col_Fanny_Cohen",
+        "Col_Harry_Cohen",
+        "Iosif_Cohn",
+        "Col_Meir_Cohen"
+      ],
+      "born": "28 באוקטובר 1928, בוקרשט",
+      "died": "18 ביולי 2015, חיפה",
+      "places": [
+        "בוקרשט",
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Yanku": {
+      "id": "Col_Yanku",
+      "name": "יעקב (ינקו) פייביש",
+      "living": false,
+      "probable": false,
+      "father": "Shmuel_Feibish",
+      "mother": "Rachel_Feibish",
+      "children": [
+        "Living_Bella",
+        "Living_Rachel"
+      ],
+      "spouses": [
+        "Col_Dora_Cohen"
+      ],
+      "siblings": [
+        "Clara_Unknown_Surname"
+      ],
+      "born": "1 ביולי 1923, רומניה",
+      "died": "6 באוגוסט 2019, חיפה",
+      "places": [
+        "רומניה",
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Living_Bella": {
+      "id": "Living_Bella",
+      "name": "בלה (בת דורה וינקו)",
+      "living": true,
+      "probable": true,
+      "father": "Col_Yanku",
+      "mother": "Col_Dora_Cohen",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Rachel"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Living_Rachel": {
+      "id": "Living_Rachel",
+      "name": "רחל (קוקה, בת דורה וינקו)",
+      "living": true,
+      "probable": true,
+      "father": "Col_Yanku",
+      "mother": "Col_Dora_Cohen",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Bella"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Harry_Cohen": {
+      "id": "Col_Harry_Cohen",
+      "name": "משה (הארי) כהן",
+      "living": false,
+      "probable": false,
+      "father": "Dov_Cohen",
+      "mother": "Mina_Cohen",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Rafael_Cohen",
+        "Col_Fanny_Cohen",
+        "Col_Dora_Cohen",
+        "Iosif_Cohn",
+        "Col_Meir_Cohen"
+      ],
+      "born": "15 באוקטובר 1932, רומניה",
+      "died": "26 ביוני 1995, חיפה",
+      "places": [
+        "בוקרשט",
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Meir_Cohen": {
+      "id": "Col_Meir_Cohen",
+      "name": "מאיר כהן",
+      "living": false,
+      "probable": false,
+      "father": "Dov_Cohen",
+      "mother": "Mina_Cohen",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Rafael_Cohen",
+        "Col_Fanny_Cohen",
+        "Col_Dora_Cohen",
+        "Col_Harry_Cohen",
+        "Iosif_Cohn"
+      ],
+      "born": "1919, רומניה",
+      "died": "16 בדצמבר 1979, חיפה",
+      "places": [
+        "בוקרשט",
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Mojsze_Mordko_Gortler": {
+      "id": "Col_Mojsze_Mordko_Gortler",
+      "name": "משה מרדכי גורטלר הי\"ד",
+      "living": false,
+      "probable": false,
+      "father": "Yaakov_Gurtler",
+      "mother": "Mindl_Gurtler",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Shmuel_Gurtler",
+        "Col_Szlema_Gortler",
+        "Col_Perla_Kam",
+        "Col_Ruvin_Gortler",
+        "Zeev_Welwel_Gurtler",
+        "Yocheved_Gurtler_Nus",
+        "Col_Sucha_Gortler",
+        "Col_Hena_Gortler",
+        "Col_Itel_Gortler"
+      ],
+      "born": "19 באוגוסט 1895, קרסנוברוד",
+      "died": "נספה בשואה (לבון, אוקראינה)",
+      "places": [
+        "קרסנוברוד",
+        "זמושץ'"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Szlema_Gortler": {
+      "id": "Col_Szlema_Gortler",
+      "name": "שלמה (שלמה'לה) גורטלר",
+      "living": false,
+      "probable": false,
+      "father": "Yaakov_Gurtler",
+      "mother": "Mindl_Gurtler",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Shmuel_Gurtler",
+        "Col_Mojsze_Mordko_Gortler",
+        "Col_Perla_Kam",
+        "Col_Ruvin_Gortler",
+        "Zeev_Welwel_Gurtler",
+        "Yocheved_Gurtler_Nus",
+        "Col_Sucha_Gortler",
+        "Col_Hena_Gortler",
+        "Col_Itel_Gortler"
+      ],
+      "born": "17 ביוני 1899, קרסנוברוד",
+      "died": "",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Perla_Kam": {
+      "id": "Col_Perla_Kam",
+      "name": "פרלה (פריל) קם לבית גורטלר הי\"ד",
+      "living": false,
+      "probable": false,
+      "father": "Yaakov_Gurtler",
+      "mother": "Mindl_Gurtler",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Shmuel_Gurtler",
+        "Col_Mojsze_Mordko_Gortler",
+        "Col_Szlema_Gortler",
+        "Zeev_Welwel_Gurtler",
+        "Yocheved_Gurtler_Nus",
+        "Col_Ruvin_Gortler",
+        "Col_Sucha_Gortler",
+        "Col_Hena_Gortler",
+        "Col_Itel_Gortler"
+      ],
+      "born": "כנראה כ-1902, קרסנוברוד",
+      "died": "נספתה בשואה (איזביצה)",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Ruvin_Gortler": {
+      "id": "Col_Ruvin_Gortler",
+      "name": "ראובן (רובין) גורטלר",
+      "living": false,
+      "probable": false,
+      "father": "Yaakov_Gurtler",
+      "mother": "Mindl_Gurtler",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Shmuel_Gurtler",
+        "Col_Mojsze_Mordko_Gortler",
+        "Col_Szlema_Gortler",
+        "Zeev_Welwel_Gurtler",
+        "Yocheved_Gurtler_Nus",
+        "Col_Perla_Kam",
+        "Col_Sucha_Gortler",
+        "Col_Hena_Gortler",
+        "Col_Itel_Gortler"
+      ],
+      "born": "19 באוגוסט 1902, קרסנוברוד",
+      "died": "",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Chava_Weissman": {
+      "id": "Col_Chava_Weissman",
+      "name": "חוה ויסמן (לבית נדלר)",
+      "living": false,
+      "probable": false,
+      "father": "Yaakov_Nadler",
+      "mother": "Bella_Nadler",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Mina_Cohen",
+        "Col_Zehava_Fisz"
+      ],
+      "born": "1 ביוני 1902, פולין",
+      "died": "6 בינואר 1989, חיפה",
+      "places": [
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Yaakov_Nadler": {
+      "id": "Yaakov_Nadler",
+      "name": "יעקב נדלר",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Mina_Cohen",
+        "Col_Chava_Weissman",
+        "Col_Zehava_Fisz"
+      ],
+      "spouses": [
+        "Bella_Nadler"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [
+        "רומניה"
+      ],
+      "story": "יעקב נדלר ואשתו בלה גרו ברומניה לפני יותר מ-100 שנה. היו להם שלוש בנות: מינה, אמא של רפאל, חוה וזהבה. השם של יעקב כתוב על הקבר של מינה בחיפה: «בת יעקב ובלה».",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "cohen",
+      "side": "father"
+    },
+    "Bella_Nadler": {
+      "id": "Bella_Nadler",
+      "name": "בלה נדלר",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Mina_Cohen",
+        "Col_Chava_Weissman",
+        "Col_Zehava_Fisz"
+      ],
+      "spouses": [
+        "Yaakov_Nadler"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [
+        "רומניה"
+      ],
+      "story": "בלה נדלר ובעלה יעקב גרו ברומניה לפני יותר מ-100 שנה. לבנות שלהם, מינה וחוה, היה קשר חזק מאוד כל החיים, ושתיהן גרו בסוף בחיפה. הייתה להן גם אחות צעירה, זהבה. השם של בלה כתוב על הקבר של מינה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "cohen",
+      "side": "father"
+    },
+    "Ita_Buterman": {
+      "id": "Ita_Buterman",
+      "name": "איטה בוטרמן",
+      "living": false,
+      "probable": true,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Perla_Buterman_Gortler"
+      ],
+      "spouses": [
+        "Beniamin_Buterman"
+      ],
+      "siblings": [],
+      "born": "1818–1829",
+      "died": "אחרי יוני 1866",
+      "places": [
+        "טרנוגרוד"
+      ],
+      "story": "איטה בוטרמן ובעלה בנימין גרו בטרנוגרוד, עיירה קטנה בפולין, לפני כ-200 שנה. הבת שלהם פרלה התחתנה בשנת 1866, כשהייתה בת 19, עם וולף גורטלר. השם של איטה כתוב בדף החתונה שלה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "שם נעורים",
+        "meaning": "שם המשפחה שהיה לאישה לפני שהתחתנה."
+      },
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Hena_Kornblit": {
+      "id": "Hena_Kornblit",
+      "name": "הנה קורנבליט",
+      "living": false,
+      "probable": true,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Chaja_Kornblit_Gortler"
+      ],
+      "spouses": [
+        "Jakob_Kornblit"
+      ],
+      "siblings": [],
+      "born": "1792–1807, אזור קרסנוברוד",
+      "died": "",
+      "places": [
+        "אזור קרסנוברוד"
+      ],
+      "story": "הנה קורנבליט ובעלה יעקב גרו כנראה ליד קרסנוברוד, עיירה קטנה בפולין, לפני יותר מ-200 שנה. הבת שלהם חיה התחתנה בשנת 1842 עם לייזור גורטלר, והשם של הנה כתוב בדף החתונה שלה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": {
+        "word": "שורשים",
+        "meaning": "המקומות והאנשים שמהם באה המשפחה שלנו, לפני הרבה שנים."
+      },
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Col_Zehava_Fisz": {
+      "id": "Col_Zehava_Fisz",
+      "name": "זהבה (גולדה) פיסז, לבית נדלר",
+      "living": false,
+      "probable": false,
+      "father": "Yaakov_Nadler",
+      "mother": "Bella_Nadler",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Mina_Cohen",
+        "Col_Chava_Weissman"
+      ],
+      "born": "1910, פולין",
+      "died": "10 בפברואר 1991, חיפה",
+      "places": [
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Shmuel_Feibish": {
+      "id": "Shmuel_Feibish",
+      "name": "שמואל פייביש",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Clara_Unknown_Surname",
+        "Col_Yanku"
+      ],
+      "spouses": [
+        "Rachel_Feibish"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [
+        "בוקרשט"
+      ],
+      "story": "שמואל פייביש ואשתו רחל גרו בבוקרשט, הבירה של רומניה, לפני יותר מ-100 שנה. היו להם הרבה ילדים, ביניהם קלרה, אמא של פנינה, וינקו. השם שלו כתוב על הקבר של ינקו בחיפה: «בן שמואל ורחל».",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "marko",
+      "side": "father"
+    },
+    "Rachel_Feibish": {
+      "id": "Rachel_Feibish",
+      "name": "רחל פייביש",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Clara_Unknown_Surname",
+        "Col_Yanku"
+      ],
+      "spouses": [
+        "Shmuel_Feibish"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [
+        "בוקרשט"
+      ],
+      "story": "רחל פייביש ובעלה שמואל גרו בבוקרשט לפני יותר מ-100 שנה. הבת שלהם קלרה היא אמא של פנינה, והבן שלהם ינקו התחתן בישראל עם דורה, אחות של רפאל. בחתונה הזאת הכירו סבא רפאל וסבתא פנינה. רחל נפטרה בשנה שבה נולדה הבת של פנינה, והתינוקת קיבלה את השם שלה, כדי לזכור אותה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "marko",
+      "side": "father"
+    },
+    "Col_Tzipora_Sharf": {
+      "id": "Col_Tzipora_Sharf",
+      "name": "צפורה (פייגה) שרף (לבית לייטר)",
+      "living": false,
+      "probable": false,
+      "father": "David_Unknown_Surname_Krasnobrod",
+      "mother": "Chaya_Unknown_Surname_Krasnobrod",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Golda_Gurtler",
+        "Col_Baruch_Lajter",
+        "Col_Avraham_Lajter",
+        "Col_Rachela_Lajter",
+        "Col_Pesia_Lajter"
+      ],
+      "born": "",
+      "died": "21 במרץ 1992, גן חיים",
+      "places": [
+        "יוזפוב",
+        "ישראל"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Maor_Cohen": {
+      "id": "Col_Maor_Cohen",
+      "name": "מאור כהן (בן דובי)",
+      "living": false,
+      "probable": false,
+      "father": "Col_Dov_Cohen_Son",
+      "mother": null,
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Pnina_Dubi",
+        "Living_Roni_Dubi"
+      ],
+      "born": "",
+      "died": "נפטר בגיל 9",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Living_Pnina_Dubi": {
+      "id": "Living_Pnina_Dubi",
+      "name": "פנינה (בת דובי)",
+      "living": true,
+      "probable": false,
+      "father": "Col_Dov_Cohen_Son",
+      "mother": null,
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Col_Maor_Cohen",
+        "Living_Roni_Dubi"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Living_Roni_Dubi": {
+      "id": "Living_Roni_Dubi",
+      "name": "רוני (בת דובי)",
+      "living": true,
+      "probable": false,
+      "father": "Col_Dov_Cohen_Son",
+      "mother": null,
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Col_Maor_Cohen",
+        "Living_Pnina_Dubi"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Living_Tziona": {
+      "id": "Living_Tziona",
+      "name": "ציונה (בת יעקב וצפורה)",
+      "living": true,
+      "probable": false,
+      "father": "Yaakov_Barenblat",
+      "mother": "Tzipora_Barenblat",
+      "children": [
+        "Living_Lior",
+        "Living_Shahar"
+      ],
+      "spouses": [
+        "Living_Yoni"
+      ],
+      "siblings": [
+        "Mordechai_Yosef_Bar"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+          "kind": "photo",
+          "caption": "ציונה (שלישית משמאל, ילדה בסוודר לבן) בברית של נתן, הבן של הדוד צבי. מאחוריה אמא שלה צפורה"
+        }
+      ],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Living_Yoni": {
+      "id": "Living_Yoni",
+      "name": "יוני (בעלה של ציונה)",
+      "living": true,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Living_Lior",
+        "Living_Shahar"
+      ],
+      "spouses": [
+        "Living_Tziona"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Living_Lior": {
+      "id": "Living_Lior",
+      "name": "ליאור (בת ציונה ויוני)",
+      "living": true,
+      "probable": false,
+      "father": "Living_Yoni",
+      "mother": "Living_Tziona",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Shahar"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Living_Shahar": {
+      "id": "Living_Shahar",
+      "name": "שחר (בן ציונה ויוני)",
+      "living": true,
+      "probable": false,
+      "father": "Living_Yoni",
+      "mother": "Living_Tziona",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Lior"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Baruch_Lajter": {
+      "id": "Col_Baruch_Lajter",
+      "name": "ברוך לייטר",
+      "living": true,
+      "probable": false,
+      "father": "David_Unknown_Surname_Krasnobrod",
+      "mother": null,
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Golda_Gurtler",
+        "Col_Tzipora_Sharf",
+        "Col_Avraham_Lajter",
+        "Col_Rachela_Lajter",
+        "Col_Pesia_Lajter"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Avraham_Lajter": {
+      "id": "Col_Avraham_Lajter",
+      "name": "אברהם לייטר",
+      "living": true,
+      "probable": false,
+      "father": "David_Unknown_Surname_Krasnobrod",
+      "mother": "Chaya_Unknown_Surname_Krasnobrod",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Golda_Gurtler",
+        "Col_Tzipora_Sharf",
+        "Col_Baruch_Lajter",
+        "Col_Rachela_Lajter",
+        "Col_Pesia_Lajter"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Rachela_Lajter": {
+      "id": "Col_Rachela_Lajter",
+      "name": "רחלה (לבית לייטר)",
+      "living": true,
+      "probable": false,
+      "father": "David_Unknown_Surname_Krasnobrod",
+      "mother": null,
+      "children": [
+        "Living_Yehudit_Rachela",
+        "Living_Baruch_Rachela",
+        "Col_Miriam_Rachela"
+      ],
+      "spouses": [],
+      "siblings": [
+        "Golda_Gurtler",
+        "Col_Tzipora_Sharf",
+        "Col_Baruch_Lajter",
+        "Col_Avraham_Lajter",
+        "Col_Pesia_Lajter"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Pesia_Lajter": {
+      "id": "Col_Pesia_Lajter",
+      "name": "פסיה (פשה) (לבית לייטר)",
+      "living": true,
+      "probable": false,
+      "father": "David_Unknown_Surname_Krasnobrod",
+      "mother": null,
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Golda_Gurtler",
+        "Col_Tzipora_Sharf",
+        "Col_Baruch_Lajter",
+        "Col_Avraham_Lajter",
+        "Col_Rachela_Lajter"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Living_Yehudit_Rachela": {
+      "id": "Living_Yehudit_Rachela",
+      "name": "יהודית (בת רחלה)",
+      "living": true,
+      "probable": false,
+      "father": null,
+      "mother": "Col_Rachela_Lajter",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Baruch_Rachela",
+        "Col_Miriam_Rachela"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Living_Baruch_Rachela": {
+      "id": "Living_Baruch_Rachela",
+      "name": "ברוך (בן רחלה)",
+      "living": true,
+      "probable": false,
+      "father": null,
+      "mother": "Col_Rachela_Lajter",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Yehudit_Rachela",
+        "Col_Miriam_Rachela"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Miriam_Rachela": {
+      "id": "Col_Miriam_Rachela",
+      "name": "מרים (בת רחלה)",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": "Col_Rachela_Lajter",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Yehudit_Rachela",
+        "Living_Baruch_Rachela"
+      ],
+      "born": "",
+      "died": "נפטרה",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Sucha_Gortler": {
+      "id": "Col_Sucha_Gortler",
+      "name": "סוצ׳ה (לבית גורטלר)",
+      "living": true,
+      "probable": false,
+      "father": "Yaakov_Gurtler",
+      "mother": null,
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Shmuel_Gurtler",
+        "Col_Mojsze_Mordko_Gortler",
+        "Col_Szlema_Gortler",
+        "Col_Perla_Kam",
+        "Col_Ruvin_Gortler",
+        "Zeev_Welwel_Gurtler",
+        "Yocheved_Gurtler_Nus",
+        "Col_Hena_Gortler",
+        "Col_Itel_Gortler"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Hena_Gortler": {
+      "id": "Col_Hena_Gortler",
+      "name": "הנה (לבית גורטלר)",
+      "living": true,
+      "probable": false,
+      "father": "Yaakov_Gurtler",
+      "mother": null,
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Shmuel_Gurtler",
+        "Col_Mojsze_Mordko_Gortler",
+        "Col_Szlema_Gortler",
+        "Col_Perla_Kam",
+        "Col_Ruvin_Gortler",
+        "Zeev_Welwel_Gurtler",
+        "Yocheved_Gurtler_Nus",
+        "Col_Sucha_Gortler",
+        "Col_Itel_Gortler"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Itel_Gortler": {
+      "id": "Col_Itel_Gortler",
+      "name": "איתל (לבית גורטלר)",
+      "living": true,
+      "probable": false,
+      "father": "Yaakov_Gurtler",
+      "mother": null,
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Shmuel_Gurtler",
+        "Col_Mojsze_Mordko_Gortler",
+        "Col_Szlema_Gortler",
+        "Col_Perla_Kam",
+        "Col_Ruvin_Gortler",
+        "Zeev_Welwel_Gurtler",
+        "Yocheved_Gurtler_Nus",
+        "Col_Sucha_Gortler",
+        "Col_Hena_Gortler"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Szmul_Barenblat": {
+      "id": "Szmul_Barenblat",
+      "name": "שמואל ברנבלט",
+      "living": false,
+      "probable": false,
+      "father": "Israel_Yaakov_Barenblat",
+      "mother": "Rajza_Brucha_Gajperman",
+      "children": [
+        "Chaim_Barenblat",
+        "Col_Meir_Barenblat",
+        "Col_Moshe_Barenblat",
+        "Col_Dvora_Barenblat"
+      ],
+      "spouses": [
+        "Bajla_Frajman"
+      ],
+      "siblings": [],
+      "born": "10 באפריל 1869, מיונצ'ין (ליד גרבובייץ)",
+      "died": "21 בדצמבר 1950 (י\"ב טבת תשי\"א), חיפה",
+      "places": [
+        "טומשוב לובלסקי",
+        "חיפה"
+      ],
+      "story": "שמואל ברנבלט הוא אבא של חיים פלטיאל ברנבלט. הוא גר בטומשוב לובלסקי, עיירה קטנה בפולין, ובשנת 1892 התחתן שם עם ביילה. נולדו להם הרבה ילדים, ואחד מהם היה חיים. לשמואל הייתה מאפייה בבית גדול בכיכר השוק של העיירה, והבנים שלו עבדו בה. אחרי המלחמה הגיע שמואל לישראל, ונפטר בחיפה בשנת 1950. על המצבה שלו הוא ביקש לכתוב גם את השמות של ביילה ושל בני המשפחה שלא זכו להגיע איתו, כדי שיזכרו אותם.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Bajla_Frajman": {
+      "id": "Bajla_Frajman",
+      "name": "ביילה סעריל (צרלה) ברנבלט (לבית פריימן)",
+      "living": false,
+      "probable": false,
+      "father": "Chaim_Paltiel_Frajman",
+      "mother": "Ita_Frajman",
+      "children": [
+        "Chaim_Barenblat",
+        "Col_Meir_Barenblat",
+        "Col_Moshe_Barenblat",
+        "Col_Dvora_Barenblat"
+      ],
+      "spouses": [
+        "Szmul_Barenblat"
+      ],
+      "siblings": [],
+      "born": "9 במאי 1874, טומשוב לובלסקי",
+      "died": "פברואר 1937 (ח' אדר תרצ\"ז), טומשוב לובלסקי",
+      "places": [
+        "טומשוב לובלסקי"
+      ],
+      "story": "ביילה היא אמא של חיים פלטיאל ברנבלט. היא נולדה בשנת 1874 בטומשוב לובלסקי, הבת של חיים פלטיאל ואיטה רייזלה פריימן - ולכן, כנראה, גם הבן שלה קיבל את השם חיים פלטיאל. היא התחתנה עם שמואל ברנבלט בשנת 1892, גרה בטומשוב לובלסקי ונפטרה שם בשנת 1937.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Zelman_Wajsman": {
+      "id": "Zelman_Wajsman",
+      "name": "זלמן פינחס וייסמן",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Sarah_Barenblat"
+      ],
+      "spouses": [
+        "Sura_Fajga_Braunsztajn"
+      ],
+      "siblings": [],
+      "born": "שנות ה-1870",
+      "died": "",
+      "places": [
+        "טרנוגרוד"
+      ],
+      "story": "זלמן פינחס וייסמן הוא אבא של שרה (סרקה), אמא של יעקב ברנבלט. הוא גר עם אשתו שרה פייגה בטרנוגרוד, עיירה קטנה בפולין. בשנת 1926 התחתנה שם הבת שלהם, סרקה, עם חיים פלטיאל ברנבלט, והשם של זלמן נכתב בתעודת הנישואין.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Sura_Fajga_Braunsztajn": {
+      "id": "Sura_Fajga_Braunsztajn",
+      "name": "שרה פייגה וייסמן (לבית בראונשטיין)",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Sarah_Barenblat"
+      ],
+      "spouses": [
+        "Zelman_Wajsman"
+      ],
+      "siblings": [],
+      "born": "שנות ה-1870",
+      "died": "",
+      "places": [
+        "טרנוגרוד"
+      ],
+      "story": "שרה פייגה היא אמא של שרה (סרקה), אמא של יעקב ברנבלט. לפני החתונה קראו לה שרה פייגה בראונשטיין. היא גרה עם בעלה זלמן פינחס וייסמן בטרנוגרוד שבפולין, ושם, בשנת 1926, התחתנה הבת שלהם עם חיים פלטיאל ברנבלט.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Col_Meir_Barenblat": {
+      "id": "Col_Meir_Barenblat",
+      "name": "מאיר ברנבלט",
+      "living": false,
+      "probable": false,
+      "father": "Szmul_Barenblat",
+      "mother": "Bajla_Frajman",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Chaim_Barenblat",
+        "Col_Moshe_Barenblat",
+        "Col_Dvora_Barenblat"
+      ],
+      "born": "26 באפריל 1909",
+      "died": "31 באוגוסט 1993, חיפה",
+      "places": [
+        "טומשוב לובלסקי",
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Moshe_Barenblat": {
+      "id": "Col_Moshe_Barenblat",
+      "name": "משה ברנבלט",
+      "living": false,
+      "probable": false,
+      "father": "Szmul_Barenblat",
+      "mother": "Bajla_Frajman",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Chaim_Barenblat",
+        "Col_Meir_Barenblat",
+        "Col_Dvora_Barenblat"
+      ],
+      "born": "1914",
+      "died": "30 בנובמבר 1986, חיפה",
+      "places": [
+        "טומשוב לובלסקי",
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Dvora_Barenblat": {
+      "id": "Col_Dvora_Barenblat",
+      "name": "דבורה שמחה גולדשטיין (לבית ברנבלט)",
+      "living": false,
+      "probable": false,
+      "father": "Szmul_Barenblat",
+      "mother": "Bajla_Frajman",
+      "children": [
+        "Living_Yaakov_Goldstein",
+        "Living_Yehoshua_Goldstein"
+      ],
+      "spouses": [
+        "Col_Itche_Meir_Goldstein"
+      ],
+      "siblings": [
+        "Chaim_Barenblat",
+        "Col_Meir_Barenblat",
+        "Col_Moshe_Barenblat"
+      ],
+      "born": "בערך 1905-1911, טומשוב לובלסקי",
+      "died": "17 בפברואר 1978, חיפה",
+      "places": [
+        "טומשוב לובלסקי",
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "img/dvora_goldstein.jpg",
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_photo_brit_natan_yaakov_dvora_itche_meir.jpg",
+          "kind": "photo",
+          "caption": "דבורה (באמצע) בברית של נתן, הבן של צבי. משמאל בעלה איצה מאיר מחזיק את התינוק, ומימין יעקב"
+        },
+        {
+          "src": "../assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+          "kind": "photo",
+          "caption": "דבורה (ראשונה משמאל) בתמונה משפחתית מהברית של נתן. בעלה איצה מאיר עומד בקצה השני, עם הכובע"
+        }
+      ],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Itche_Meir_Goldstein": {
+      "id": "Col_Itche_Meir_Goldstein",
+      "name": "יצחק מאיר (איצה מאיר) גולדשטיין",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Living_Yaakov_Goldstein",
+        "Living_Yehoshua_Goldstein"
+      ],
+      "spouses": [
+        "Col_Dvora_Barenblat"
+      ],
+      "siblings": [],
+      "born": "15 במרץ 1901, פולין",
+      "died": "8 בדצמבר 1992, חיפה",
+      "places": [
+        "טומשוב לובלסקי",
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "img/itche_meir_goldstein.jpg",
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_photo_brit_natan_yaakov_dvora_itche_meir.jpg",
+          "kind": "photo",
+          "caption": "איצה מאיר (עם הכובע) מחזיק את נתן התינוק, הבן של צבי, בברית שלו. לידו אשתו דבורה, ומימין יעקב"
+        },
+        {
+          "src": "../assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+          "kind": "photo",
+          "caption": "איצה מאיר (ראשון מימין, עם הכובע) בתמונה משפחתית מהברית של נתן. אשתו דבורה עומדת בקצה השני"
+        }
+      ],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Living_Yaakov_Goldstein": {
+      "id": "Living_Yaakov_Goldstein",
+      "name": "יעקב (בן דבורה ואיצה מאיר)",
+      "living": true,
+      "probable": false,
+      "father": "Col_Itche_Meir_Goldstein",
+      "mother": "Col_Dvora_Barenblat",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Yehoshua_Goldstein"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Living_Yehoshua_Goldstein": {
+      "id": "Living_Yehoshua_Goldstein",
+      "name": "יהושע (בן דבורה ואיצה מאיר)",
+      "living": true,
+      "probable": false,
+      "father": "Col_Itche_Meir_Goldstein",
+      "mother": "Col_Dvora_Barenblat",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Yaakov_Goldstein"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Israel_Yaakov_Barenblat": {
+      "id": "Israel_Yaakov_Barenblat",
+      "name": "ישראל יעקב ברנבלט",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Szmul_Barenblat"
+      ],
+      "spouses": [
+        "Rajza_Brucha_Gajperman"
+      ],
+      "siblings": [],
+      "born": "בערך 1850",
+      "died": "",
+      "places": [
+        "מיונצ'ין",
+        "טומשוב לובלסקי"
+      ],
+      "story": "ישראל יעקב ברנבלט הוא אבא של שמואל ברנבלט. הוא חי בפולין לפני יותר מ-150 שנה, באזור העיירה טומשוב לובלסקי. את השם שלו אנחנו יודעים מהמצבה של הבן שלו שמואל בחיפה, שכתוב עליה: \"שמואל בן ישראל יעקב\".",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Chaim_Paltiel_Frajman": {
+      "id": "Chaim_Paltiel_Frajman",
+      "name": "חיים פלטיאל פריימן",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Bajla_Frajman"
+      ],
+      "spouses": [
+        "Ita_Frajman"
+      ],
+      "siblings": [],
+      "born": "בערך 1836, איזביצה",
+      "died": "",
+      "places": [
+        "איזביצה",
+        "טומשוב לובלסקי"
+      ],
+      "story": "חיים פלטיאל פריימן הוא אבא של ביילה, אמא של חיים פלטיאל ברנבלט. הוא נולד בעיירה איזביצה שבפולין, והמשפחה שלו הייתה רוכלים, אנשים שמוכרים סחורה מבית לבית ובשוק. בשנת 1855, כשהיה בן 18, הוא התחתן עם איטה רייזלה בעיירה טומשוב לובלסקי, ושם עבד כחייט. כשנולד לביילה בן בשנת 1901, היא קראה לו על שם אבא שלה: חיים פלטיאל.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Rajza_Brucha_Gajperman": {
+      "id": "Rajza_Brucha_Gajperman",
+      "name": "רייזלה ברכה ברנבלט (לבית גייפרמן)",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Szmul_Barenblat"
+      ],
+      "spouses": [
+        "Israel_Yaakov_Barenblat"
+      ],
+      "siblings": [],
+      "born": "בערך 1849",
+      "died": "",
+      "places": [
+        "מיונצ'ין",
+        "ליד גרבובייץ"
+      ],
+      "story": "רייזלה ברכה היא אמא של שמואל ברנבלט. היא חיה בפולין לפני יותר מ-150 שנה, בכפר קטן בשם מיונצ'ין. כשהייתה בת 20 נולד לה בן, שמואל. את השם שלה אנחנו יודעים מתעודת הלידה של שמואל, שנכתבה ברוסית.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Ita_Frajman": {
+      "id": "Ita_Frajman",
+      "name": "איטה רייזלה פריימן (לבית צובל)",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Bajla_Frajman"
+      ],
+      "spouses": [
+        "Chaim_Paltiel_Frajman"
+      ],
+      "siblings": [],
+      "born": "בערך 1836, טומשוב לובלסקי",
+      "died": "",
+      "places": [
+        "טומשוב לובלסקי"
+      ],
+      "story": "איטה רייזלה היא אמא של ביילה, אמא של חיים פלטיאל ברנבלט. לפני החתונה קראו לה צובל. היא נולדה בעיירה טומשוב לובלסקי שבפולין, וההורים שלה, ברוך ואיטה, היו אופים. בשנת 1855, כשהייתה בת 18, היא התחתנה עם חיים פלטיאל, שבא מאיזביצה, והם גרו בטומשוב.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Jankiel_Lajter": {
+      "id": "Jankiel_Lajter",
+      "name": "יאנקל לייטר",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "David_Unknown_Surname_Krasnobrod"
+      ],
+      "spouses": [
+        "Brana_Kagan"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "כנראה 1868, יוזפוב",
+      "places": [
+        "יוזפוב"
+      ],
+      "story": "יאנקל לייטר הוא אבא של דוד-שלמה לייטר, וסבא של גולדה גורטלר. הוא גר בעיירה יוזפוב שבפולין לפני יותר מ-150 שנה, עם אשתו ברנה. כנראה נפטר כשדוד היה תינוק. את השם שלו אנחנו יודעים מתעודת הנישואין של דוד וחיה משנת 1898, שנכתבה ברוסית.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Brana_Kagan": {
+      "id": "Brana_Kagan",
+      "name": "ברנה לייטר (לבית כגן)",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "David_Unknown_Surname_Krasnobrod"
+      ],
+      "spouses": [
+        "Jankiel_Lajter"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [
+        "יוזפוב"
+      ],
+      "story": "ברנה היא אמא של דוד-שלמה לייטר, וסבתא של גולדה גורטלר. לפני החתונה קראו לה ברנה כגן. היא גרה בעיירה יוזפוב שבפולין לפני יותר מ-150 שנה. את השם שלה אנחנו יודעים מתעודת הנישואין של דוד וחיה משנת 1898.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Lejzor_Sztemer": {
+      "id": "Lejzor_Sztemer",
+      "name": "אליעזר (לייזר) שטמר",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Chaya_Unknown_Surname_Krasnobrod"
+      ],
+      "spouses": [
+        "Ruchla_Gajst"
+      ],
+      "siblings": [],
+      "born": "בערך 1839",
+      "died": "לפני מאי 1898",
+      "places": [
+        "יוזפוב"
+      ],
+      "story": "אליעזר (לייזר) שטמר הוא אבא של חיה, וסבא של גולדה גורטלר. בשנת 1858, כשהיה בן 19, הוא התחתן עם רוחלה בעיירה יוזפוב שבפולין. ההורים שלו, יאנקל וטאובה, כבר לא היו אז בחיים, ולשניים מהילדים שלו הוא קרא על שמם. אחת מהילדים שלו היא חיה. הוא נפטר עוד לפני שחיה התחתנה עם דוד לייטר בשנת 1898. על המצבה של חיה בחיפה כתוב שהיא \"בת אליעזר\".",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Ruchla_Gajst": {
+      "id": "Ruchla_Gajst",
+      "name": "רוחלה שטמר (לבית גייסט)",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Chaya_Unknown_Surname_Krasnobrod"
+      ],
+      "spouses": [
+        "Lejzor_Sztemer"
+      ],
+      "siblings": [],
+      "born": "בערך 1837, טרנוגרוד",
+      "died": "אחרי 1898",
+      "places": [
+        "טרנוגרוד",
+        "יוזפוב"
+      ],
+      "story": "רוחלה היא אמא של חיה, וסבתא של גולדה גורטלר. לפני החתונה קראו לה רוחלה גייסט. היא נולדה בעיירה טרנוגרוד שבפולין, להורים שלמה ודבורה. בשנת 1858, כשהייתה בת 21, היא התחתנה עם אליעזר שטמר ביוזפוב, וגרה שם עם המשפחה. כשחיה התחתנה עם דוד לייטר בשנת 1898, רוחלה עוד הייתה בחיים.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Raaya": {
+      "id": "Raaya",
+      "name": "רעייה קליימן (לבית ברד)",
+      "living": false,
+      "probable": false,
+      "father": "Tzvi_Bard",
+      "mother": "Rosa_Bard",
+      "children": [
+        "Shoshana_Brosh",
+        "Tzviya_Kleiman",
+        "Living_Roni_Raaya",
+        "Living_Nirit_Raaya",
+        "Living_Moran_Raaya"
+      ],
+      "spouses": [
+        "Moshe_Kleiman"
+      ],
+      "siblings": [
+        "Living_Genya_Abramovski",
+        "Col_Bela_Bard",
+        "Col_Yitzhak_Bard",
+        "Col_Yehoshua_Bard",
+        "Col_Yocheved_Bard"
+      ],
+      "born": "25 באפריל 1925, רפאלובקה",
+      "died": "23 בינואר 2016",
+      "places": [
+        "רפאלובקה",
+        "אפיקים"
+      ],
+      "story": "רעייה נולדה בשנת 1925 בעיירה רפאלובקה שבפולין. כשהייתה נערה פרצה המלחמה, והיא ואחותה הגדולה גניה ברחו לרוסיה ועבדו שם במפעלים. אחרי המלחמה פגשה את משה קליימן, ושבוע אחר כך הוא ביקש את ידה. הם הפליגו לארץ ישראל באונייה «אקסודוס», והבריטים החזירו אותה לגרמניה, אבל הם לא ויתרו, ובדצמבר 1947 הגיעו לחיפה באונייה אחרת. בחיפה נולדה בתם הראשונה, שושנה, ואז הצטרפה רעייה למשה בקיבוץ אפיקים. שם גידלו חמש בנות, ובהן צבייה, סבתא של יואב וגלי.",
+      "photo": "",
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_album_garden_raaya_kleiman.png",
+          "kind": "photo",
+          "caption": "רעייה (מימין) בגינה, כנראה באפיקים בשנות ה-60"
+        },
+        {
+          "src": "../assets/evidence/family_album_beach_raaya_moshe_kleiman.png",
+          "kind": "photo",
+          "caption": "רעייה ומשה עם חברים על שפת המים, כנראה בשנות ה-60"
+        }
+      ],
+      "newWord": {
+        "word": "קיבוץ",
+        "meaning": "כפר שבו כל החברים עובדים יחד, ומה שיש בו שייך לכולם."
+      },
+      "line": "kleiman",
+      "side": "mother"
+    },
+    "Shoshana_Brosh": {
+      "id": "Shoshana_Brosh",
+      "name": "שושנה (שושי) ברוש",
+      "living": false,
+      "probable": false,
+      "father": "Moshe_Kleiman",
+      "mother": "Raaya",
+      "children": [],
+      "spouses": [
+        "Yonatan_Brosh"
+      ],
+      "siblings": [
+        "Tzviya_Kleiman",
+        "Living_Roni_Raaya",
+        "Living_Nirit_Raaya",
+        "Living_Moran_Raaya"
+      ],
+      "born": "1 בינואר 1948 (י\"ט בטבת תש\"ח), חיפה",
+      "died": "7 באוקטובר 2023, נחל עוז",
+      "places": [
+        "אפיקים"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Yonatan_Brosh": {
+      "id": "Yonatan_Brosh",
+      "name": "יונתן (יונצ'י) ברוש",
+      "living": true,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [],
+      "spouses": [
+        "Shoshana_Brosh"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Tzviya_Kleiman": {
+      "id": "Tzviya_Kleiman",
+      "name": "צבייה קליימן",
+      "living": true,
+      "probable": false,
+      "father": "Moshe_Kleiman",
+      "mother": "Raaya",
+      "children": [
+        "Tami_Kleiman_Bar",
+        "Amit_Kleiman"
+      ],
+      "spouses": [
+        "Meir_Hasid"
+      ],
+      "siblings": [
+        "Shoshana_Brosh",
+        "Living_Roni_Raaya",
+        "Living_Nirit_Raaya",
+        "Living_Moran_Raaya"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Amit_Kleiman": {
+      "id": "Amit_Kleiman",
+      "name": "אמית קליימן",
+      "living": true,
+      "probable": false,
+      "father": "Meir_Hasid",
+      "mother": "Tzviya_Kleiman",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Tami_Kleiman_Bar"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Living_Roni_Raaya": {
+      "id": "Living_Roni_Raaya",
+      "name": "רוני (בת רעייה)",
+      "living": true,
+      "probable": false,
+      "father": "Moshe_Kleiman",
+      "mother": "Raaya",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Shoshana_Brosh",
+        "Tzviya_Kleiman",
+        "Living_Nirit_Raaya",
+        "Living_Moran_Raaya"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Living_Nirit_Raaya": {
+      "id": "Living_Nirit_Raaya",
+      "name": "נירית (בת רעייה)",
+      "living": true,
+      "probable": false,
+      "father": "Moshe_Kleiman",
+      "mother": "Raaya",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Shoshana_Brosh",
+        "Tzviya_Kleiman",
+        "Living_Roni_Raaya",
+        "Living_Moran_Raaya"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Living_Moran_Raaya": {
+      "id": "Living_Moran_Raaya",
+      "name": "מורן (בת רעייה)",
+      "living": true,
+      "probable": false,
+      "father": "Moshe_Kleiman",
+      "mother": "Raaya",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Shoshana_Brosh",
+        "Tzviya_Kleiman",
+        "Living_Roni_Raaya",
+        "Living_Nirit_Raaya"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Moshe_Kleiman": {
+      "id": "Moshe_Kleiman",
+      "name": "משה קליימן",
+      "living": false,
+      "probable": false,
+      "father": "Eliyahu_Kleiman",
+      "mother": "Tova_Kleiman",
+      "children": [
+        "Shoshana_Brosh",
+        "Tzviya_Kleiman",
+        "Living_Roni_Raaya",
+        "Living_Nirit_Raaya",
+        "Living_Moran_Raaya"
+      ],
+      "spouses": [
+        "Raaya"
+      ],
+      "siblings": [],
+      "born": "25 בספטמבר 1924, פולין",
+      "died": "2 בינואר 2013",
+      "places": [
+        "פולין",
+        "אפיקים"
+      ],
+      "story": "משה קליימן הוא אבא של צבייה, ולכן סבא-רבא של יואב וגלי. ממנו בא שם המשפחה קליימן. הוא נולד בפולין בשנת 1924. במלחמה הוא, אביו ואחיו נשלחו למחנה עבודה קשה ברוסיה, ומשה, שהיה נער חזק, שרד. אחרי המלחמה פגש את רעייה, ויחד עלו לארץ באונייה «אקסודוס». בקיבוץ אפיקים היה הנהג של הקיבוץ, ואחר כך נהג האמבולנס.",
+      "photo": "",
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_album_beach_raaya_moshe_kleiman.png",
+          "kind": "photo",
+          "caption": "רעייה ומשה עם חברים על שפת המים, כנראה בשנות ה-60"
+        }
+      ],
+      "newWord": {
+        "word": "הכשרה",
+        "meaning": "מקום שבו צעירים גרו ועבדו יחד, ולמדו לעבוד באדמה, כדי להתכונן לחיים בארץ ישראל."
+      },
+      "line": "kleiman",
+      "side": "mother"
+    },
+    "Tzvi_Bard": {
+      "id": "Tzvi_Bard",
+      "name": "צבי (הירש) ברד",
+      "living": false,
+      "probable": false,
+      "father": "Moshe_Bard",
+      "mother": "Lea_Bard",
+      "children": [
+        "Living_Genya_Abramovski",
+        "Raaya",
+        "Col_Bela_Bard",
+        "Col_Yitzhak_Bard",
+        "Col_Yehoshua_Bard",
+        "Col_Yocheved_Bard"
+      ],
+      "spouses": [
+        "Rosa_Bard"
+      ],
+      "siblings": [],
+      "born": "בערך 1897–1900",
+      "died": "1942, נרצח (רפאלובקה)",
+      "places": [
+        "רפאלובקה"
+      ],
+      "story": "צבי ברד הוא אבא של רעייה קליימן. הוא גר בעיירה רפאלובקה שבפולין, והיתה לו חנות מכולת, ואחר כך הוא סחר בעצים. היו לו ולרוזה שישה ילדים. בשנת 1942 הנאצים רצחו אותו, את רוזה ואת ארבעת הילדים הקטנים. רק רעייה ואחותה הגדולה גניה, שברחו לרוסיה, נשארו בחיים. כנראה שצבייה, סבתא של יואב וגלי, קיבלה את שמה על שמו.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "kleiman",
+      "side": "mother"
+    },
+    "Rosa_Bard": {
+      "id": "Rosa_Bard",
+      "name": "רוזה ברד (לבית ברט)",
+      "living": false,
+      "probable": false,
+      "father": "Yehoshua_Bart",
+      "mother": "Tova_Bart",
+      "children": [
+        "Living_Genya_Abramovski",
+        "Raaya",
+        "Col_Bela_Bard",
+        "Col_Yitzhak_Bard",
+        "Col_Yehoshua_Bard",
+        "Col_Yocheved_Bard"
+      ],
+      "spouses": [
+        "Tzvi_Bard"
+      ],
+      "siblings": [],
+      "born": "בערך 1899–1902",
+      "died": "1942, נרצחה (רפאלובקה)",
+      "places": [
+        "רפאלובקה"
+      ],
+      "story": "רוזה ברד היא אמא של רעייה קליימן. לפני החתונה קראו לה רוזה ברט. היא גרה עם המשפחה בעיירה רפאלובקה שבפולין וגידלה שישה ילדים. בשנת 1942 היא נרצחה בשואה יחד עם בעלה צבי וארבעת הילדים הקטנים.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "kleiman",
+      "side": "mother"
+    },
+    "Eliyahu_Kleiman": {
+      "id": "Eliyahu_Kleiman",
+      "name": "אליהו קליימן",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Moshe_Kleiman"
+      ],
+      "spouses": [
+        "Tova_Kleiman"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "במלחמה, במחנה עבודה ברוסיה",
+      "places": [
+        "פולין"
+      ],
+      "story": "אליהו הוא אבא של משה קליימן. במלחמה הוא נשלח עם שני בניו למחנה עבודה ברוסיה, ושם מת מרוב עייפות ורעב.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "kleiman",
+      "side": "mother"
+    },
+    "Tova_Kleiman": {
+      "id": "Tova_Kleiman",
+      "name": "טובה קליימן",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Moshe_Kleiman"
+      ],
+      "spouses": [
+        "Eliyahu_Kleiman"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "נספתה בשואה, בפולין",
+      "places": [
+        "פולין"
+      ],
+      "story": "טובה היא אמא של משה קליימן. במלחמה היא חזרה לפולין ונספתה בשואה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "kleiman",
+      "side": "mother"
+    },
+    "Moshe_Bard": {
+      "id": "Moshe_Bard",
+      "name": "משה ברד",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Tzvi_Bard"
+      ],
+      "spouses": [
+        "Lea_Bard"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "משה ברד הוא אבא של צבי ברד, וסבא של רעייה קליימן. את השם שלו אנחנו יודעים מהדפים שכתבו נכדותיו ביד ושם, לזכר בנו צבי.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "kleiman",
+      "side": "mother"
+    },
+    "Lea_Bard": {
+      "id": "Lea_Bard",
+      "name": "לאה (או חוה) ברד",
+      "living": false,
+      "probable": true,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Tzvi_Bard"
+      ],
+      "spouses": [
+        "Moshe_Bard"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "לאה היא אמא של צבי ברד, וסבתא של רעייה קליימן. כנראה קראו לה לאה, ואולי גם חוה. את השם שלה אנחנו יודעים מהדפים שכתבו נכדותיה ובתה ביד ושם.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "kleiman",
+      "side": "mother"
+    },
+    "Yehoshua_Bart": {
+      "id": "Yehoshua_Bart",
+      "name": "יהושע ברט",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Rosa_Bard"
+      ],
+      "spouses": [
+        "Tova_Bart"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "יהושע ברט הוא אבא של רוזה ברד, וסבא של רעייה קליימן. כנראה שנכדו, יהושע, קיבל את שמו על שמו.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "kleiman",
+      "side": "mother"
+    },
+    "Tova_Bart": {
+      "id": "Tova_Bart",
+      "name": "טובה (או רייזל) ברט",
+      "living": false,
+      "probable": true,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Rosa_Bard"
+      ],
+      "spouses": [
+        "Yehoshua_Bart"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "טובה היא אמא של רוזה ברד, וסבתא של רעייה קליימן. כנראה קראו לה טובה, ואולי רייזל. את השם שלה אנחנו יודעים מהדפים שכתבו נכדותיה ביד ושם.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "kleiman",
+      "side": "mother"
+    },
+    "Col_Bela_Bard": {
+      "id": "Col_Bela_Bard",
+      "name": "בלה ברד",
+      "living": false,
+      "probable": false,
+      "father": "Tzvi_Bard",
+      "mother": "Rosa_Bard",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Genya_Abramovski",
+        "Raaya",
+        "Col_Yitzhak_Bard",
+        "Col_Yehoshua_Bard",
+        "Col_Yocheved_Bard"
+      ],
+      "born": "1927",
+      "died": "1942, נרצחה (רפאלובקה)",
+      "places": [
+        "רפאלובקה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Col_Yitzhak_Bard": {
+      "id": "Col_Yitzhak_Bard",
+      "name": "יצחק (אליהו) ברד",
+      "living": false,
+      "probable": false,
+      "father": "Tzvi_Bard",
+      "mother": "Rosa_Bard",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Genya_Abramovski",
+        "Raaya",
+        "Col_Bela_Bard",
+        "Col_Yehoshua_Bard",
+        "Col_Yocheved_Bard"
+      ],
+      "born": "1929",
+      "died": "1942, נרצח (רפאלובקה)",
+      "places": [
+        "רפאלובקה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Col_Yehoshua_Bard": {
+      "id": "Col_Yehoshua_Bard",
+      "name": "יהושע ברד",
+      "living": false,
+      "probable": false,
+      "father": "Tzvi_Bard",
+      "mother": "Rosa_Bard",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Genya_Abramovski",
+        "Raaya",
+        "Col_Bela_Bard",
+        "Col_Yitzhak_Bard",
+        "Col_Yocheved_Bard"
+      ],
+      "born": "1931",
+      "died": "1942, נרצח (רפאלובקה)",
+      "places": [
+        "רפאלובקה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Col_Yocheved_Bard": {
+      "id": "Col_Yocheved_Bard",
+      "name": "יוכבד ברד",
+      "living": false,
+      "probable": false,
+      "father": "Tzvi_Bard",
+      "mother": "Rosa_Bard",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Genya_Abramovski",
+        "Raaya",
+        "Col_Bela_Bard",
+        "Col_Yitzhak_Bard",
+        "Col_Yehoshua_Bard"
+      ],
+      "born": "1934",
+      "died": "1942, נרצחה (רפאלובקה)",
+      "places": [
+        "רפאלובקה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Living_Genya_Abramovski": {
+      "id": "Living_Genya_Abramovski",
+      "name": "גניה אברמובסקי (לבית ברד)",
+      "living": true,
+      "probable": false,
+      "father": "Tzvi_Bard",
+      "mother": "Rosa_Bard",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Raaya",
+        "Col_Bela_Bard",
+        "Col_Yitzhak_Bard",
+        "Col_Yehoshua_Bard",
+        "Col_Yocheved_Bard"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Col_Tzipi_Barenblat": {
+      "id": "Col_Tzipi_Barenblat",
+      "name": "ציפורה (ציפי) ברנבלט (לבית מילגרוב)",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [],
+      "spouses": [
+        "Tzvi_Barenblat"
+      ],
+      "siblings": [],
+      "born": "בערך 1942",
+      "died": "נפטרה",
+      "places": [
+        "רמת גן"
+      ],
+      "story": "ציפי, שהשם המלא שלה היה ציפורה, הייתה אשתו של צבי ברנבלט. היא גדלה ברמת גן, ולהורים שלה הייתה שם מכולת. בשנת 1960 התחתנה עם צבי, ונולדו להם שלושה ילדים. ציפי הייתה זמרת: היא הקליטה תקליטים, ושרה שירי ארץ ישראל ושירים ביידיש. כמו לאשתו של יעקב, האח של צבי, גם לה קראו ציפורה!",
+      "photo": "",
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+          "kind": "photo",
+          "caption": "ציפי מחזיקה את נתן, הבן שלה ושל צבי, ביום הברית שלו, מוקפת במשפחה"
+        }
+      ],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Meir_Hasid": {
+      "id": "Meir_Hasid",
+      "name": "מאיר (רחמים) חסיד",
+      "living": false,
+      "probable": true,
+      "father": "Zecharia_Hasid",
+      "mother": "Yona_Hasid",
+      "children": [
+        "Tami_Kleiman_Bar",
+        "Amit_Kleiman"
+      ],
+      "spouses": [
+        "Tzviya_Kleiman"
+      ],
+      "siblings": [
+        "Living_Rachel_Eisenbach"
+      ],
+      "born": "",
+      "died": "לא ידוע (קבור בנתניה)",
+      "places": [
+        "ישראל"
+      ],
+      "story": "מאיר הוא אבא של תמי ושל אמית. ההורים שלו באו מתימן ומעדן. כשהיה נער הוא גר כנראה בקיבוץ נצר סרני. הוא קבור בנתניה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Zecharia_Hasid": {
+      "id": "Zecharia_Hasid",
+      "name": "זכריה חסיד",
+      "living": false,
+      "probable": true,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Meir_Hasid",
+        "Living_Rachel_Eisenbach"
+      ],
+      "spouses": [
+        "Yona_Hasid"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [
+        "צנעא",
+        "תימן"
+      ],
+      "story": "זכריה הוא אבא של מאיר. הוא בא מהעיר צנעא שבתימן.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "hasid",
+      "side": "mother"
+    },
+    "Yona_Hasid": {
+      "id": "Yona_Hasid",
+      "name": "יונה חסיד",
+      "living": false,
+      "probable": true,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Meir_Hasid",
+        "Living_Rachel_Eisenbach"
+      ],
+      "spouses": [
+        "Zecharia_Hasid"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [
+        "עדן"
+      ],
+      "story": "יונה היא אמא של מאיר. היא באה מהעיר עדן.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "hasid",
+      "side": "mother"
+    },
+    "Living_Rachel_Eisenbach": {
+      "id": "Living_Rachel_Eisenbach",
+      "name": "רחל אייזנבך (לבית חסיד)",
+      "living": true,
+      "probable": true,
+      "father": "Zecharia_Hasid",
+      "mother": "Yona_Hasid",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Meir_Hasid"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    }
+  },
+  "fan": {
+    "2": "Nimrod_Bar",
+    "3": "Tami_Kleiman_Bar",
+    "4": "Mordechai_Yosef_Bar",
+    "5": "Rachel_Bar",
+    "6": "Meir_Hasid",
+    "7": "Tzviya_Kleiman",
+    "8": "Yaakov_Barenblat",
+    "9": "Tzipora_Barenblat",
+    "10": "Rafael_Cohen",
+    "11": "Paula_Pnina_Cohen",
+    "12": "Zecharia_Hasid",
+    "13": "Yona_Hasid",
+    "14": "Moshe_Kleiman",
+    "15": "Raaya",
+    "16": "Chaim_Barenblat",
+    "17": "Sarah_Barenblat",
+    "18": "Shmuel_Gurtler",
+    "19": "Golda_Gurtler",
+    "20": "Dov_Cohen",
+    "21": "Mina_Cohen",
+    "22": "Avraham_Unknown_Surname",
+    "23": "Clara_Unknown_Surname",
+    "28": "Eliyahu_Kleiman",
+    "29": "Tova_Kleiman",
+    "30": "Tzvi_Bard",
+    "31": "Rosa_Bard",
+    "32": "Szmul_Barenblat",
+    "33": "Bajla_Frajman",
+    "34": "Zelman_Wajsman",
+    "35": "Sura_Fajga_Braunsztajn",
+    "36": "Yaakov_Gurtler",
+    "37": "Etla_Libel_Gortler",
+    "38": "David_Unknown_Surname_Krasnobrod",
+    "39": "Chaya_Unknown_Surname_Krasnobrod",
+    "42": "Yaakov_Nadler",
+    "43": "Bella_Nadler",
+    "44": "Shimon_Marko",
+    "45": "Rachel_Marko",
+    "46": "Shmuel_Feibish",
+    "47": "Rachel_Feibish",
+    "60": "Moshe_Bard",
+    "61": "Lea_Bard",
+    "62": "Yehoshua_Bart",
+    "63": "Tova_Bart",
+    "64": "Israel_Yaakov_Barenblat",
+    "65": "Rajza_Brucha_Gajperman",
+    "66": "Chaim_Paltiel_Frajman",
+    "67": "Ita_Frajman",
+    "72": "Wolf_Gortler",
+    "73": "Perla_Buterman_Gortler",
+    "76": "Jankiel_Lajter",
+    "77": "Brana_Kagan",
+    "78": "Lejzor_Sztemer",
+    "79": "Ruchla_Gajst",
+    "144": "Lejzor_Gortler",
+    "145": "Chaja_Kornblit_Gortler",
+    "146": "Beniamin_Buterman",
+    "147": "Ita_Buterman",
+    "288": "Tewel_Chaim_Gortler",
+    "289": "Ryfka_Lerner_Gortler",
+    "290": "Jakob_Kornblit",
+    "291": "Hena_Kornblit",
+    "576": "Wolf_Gortler_Elder"
+  },
+  "lineOfSlot": {
+    "1": "neutral",
+    "2": "neutral",
+    "3": "neutral",
+    "4": "neutral",
+    "5": "neutral",
+    "6": "neutral",
+    "7": "neutral",
+    "8": "barenblat",
+    "9": "gurtler",
+    "10": "cohen",
+    "11": "marko",
+    "12": "hasid",
+    "13": "hasid",
+    "14": "kleiman",
+    "15": "kleiman",
+    "16": "barenblat",
+    "17": "barenblat",
+    "18": "gurtler",
+    "19": "gurtler",
+    "20": "cohen",
+    "21": "cohen",
+    "22": "marko",
+    "23": "marko",
+    "24": "hasid",
+    "25": "hasid",
+    "26": "hasid",
+    "27": "hasid",
+    "28": "kleiman",
+    "29": "kleiman",
+    "30": "kleiman",
+    "31": "kleiman",
+    "32": "barenblat",
+    "33": "barenblat",
+    "34": "barenblat",
+    "35": "barenblat",
+    "36": "gurtler",
+    "37": "gurtler",
+    "38": "gurtler",
+    "39": "gurtler",
+    "40": "cohen",
+    "41": "cohen",
+    "42": "cohen",
+    "43": "cohen",
+    "44": "marko",
+    "45": "marko",
+    "46": "marko",
+    "47": "marko",
+    "48": "hasid",
+    "49": "hasid",
+    "50": "hasid",
+    "51": "hasid",
+    "52": "hasid",
+    "53": "hasid",
+    "54": "hasid",
+    "55": "hasid",
+    "56": "kleiman",
+    "57": "kleiman",
+    "58": "kleiman",
+    "59": "kleiman",
+    "60": "kleiman",
+    "61": "kleiman",
+    "62": "kleiman",
+    "63": "kleiman",
+    "64": "barenblat",
+    "65": "barenblat",
+    "66": "barenblat",
+    "67": "barenblat",
+    "68": "barenblat",
+    "69": "barenblat",
+    "70": "barenblat",
+    "71": "barenblat",
+    "72": "gurtler",
+    "73": "gurtler",
+    "74": "gurtler",
+    "75": "gurtler",
+    "76": "gurtler",
+    "77": "gurtler",
+    "78": "gurtler",
+    "79": "gurtler",
+    "80": "cohen",
+    "81": "cohen",
+    "82": "cohen",
+    "83": "cohen",
+    "84": "cohen",
+    "85": "cohen",
+    "86": "cohen",
+    "87": "cohen",
+    "88": "marko",
+    "89": "marko",
+    "90": "marko",
+    "91": "marko",
+    "92": "marko",
+    "93": "marko",
+    "94": "marko",
+    "95": "marko",
+    "96": "hasid",
+    "97": "hasid",
+    "98": "hasid",
+    "99": "hasid",
+    "100": "hasid",
+    "101": "hasid",
+    "102": "hasid",
+    "103": "hasid",
+    "104": "hasid",
+    "105": "hasid",
+    "106": "hasid",
+    "107": "hasid",
+    "108": "hasid",
+    "109": "hasid",
+    "110": "hasid",
+    "111": "hasid",
+    "112": "kleiman",
+    "113": "kleiman",
+    "114": "kleiman",
+    "115": "kleiman",
+    "116": "kleiman",
+    "117": "kleiman",
+    "118": "kleiman",
+    "119": "kleiman",
+    "120": "kleiman",
+    "121": "kleiman",
+    "122": "kleiman",
+    "123": "kleiman",
+    "124": "kleiman",
+    "125": "kleiman",
+    "126": "kleiman",
+    "127": "kleiman",
+    "144": "gurtler",
+    "145": "gurtler",
+    "146": "gurtler",
+    "147": "gurtler",
+    "288": "gurtler",
+    "289": "gurtler",
+    "290": "gurtler",
+    "291": "gurtler",
+    "576": "gurtler"
+  },
+  "children": [
+    "Yoav_Bar",
+    "Gali_Bar"
+  ],
+  "generations": 10,
+  "timeContext": [
+    {
+      "fromYear": 1772,
+      "toYear": 1795,
+      "place": "פולין",
+      "textHe": "פולין חולקה בין שלוש מדינות שכנות: רוסיה, פרוסיה (חלק מגרמניה של היום) ואוסטריה. במשך יותר מ-100 שנה לא הייתה מדינה בשם פולין, ולכן חלק מהדפים הישנים של המשפחה כתובים ברוסית.",
+      "people": [
+        "Wolf_Gortler_Elder",
+        "Tewel_Chaim_Gortler"
+      ]
+    },
+    {
+      "fromYear": 1800,
+      "toYear": 1939,
+      "place": "קרסנוברוד",
+      "textHe": "בקרסנוברוד, עיירה קטנה בפולין, גרו הרבה משפחות יהודיות, והיה בה בית כנסת. בשנת 1921 יותר ממחצית האנשים בעיירה היו יהודים.",
+      "people": [
+        "Tewel_Chaim_Gortler",
+        "Ryfka_Lerner_Gortler",
+        "Lejzor_Gortler",
+        "Chaja_Kornblit_Gortler",
+        "Wolf_Gortler",
+        "Perla_Buterman_Gortler",
+        "Yaakov_Gurtler",
+        "Mindl_Gurtler",
+        "Shmuel_Gurtler",
+        "Golda_Gurtler",
+        "Tzipora_Barenblat",
+        "Yaakov_Gal",
+        "Col_Mojsze_Mordko_Gortler",
+        "Col_Szlema_Gortler",
+        "Col_Perla_Kam",
+        "Zeev_Welwel_Gurtler",
+        "Yocheved_Gurtler_Nus"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_krasnobrod_synagogue_1926.jpg",
+          "caption": "בית הכנסת של קרסנוברוד, 1926",
+          "credit": "Public domain, Wikimedia Commons"
+        },
+        {
+          "src": "img/place_krasnobrod_wieprz_today.jpg",
+          "caption": "נהר וייפש שעובר בקרסנוברוד, היום",
+          "credit": "Szater, CC BY-SA 3.0, Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1800,
+      "toYear": 1939,
+      "place": "העיירות שליד קרסנוברוד",
+      "textHe": "ליד קרסנוברוד היו עוד עיירות קטנות שבהן גרו בני המשפחה: טומשוב, טרנוגרוד, לשצ'וב, טישובצה ובילגוראי. בכל עיירה היו שוק, בית כנסת והרבה בתים מעץ. היום כמעט לא גרים בהן יהודים, אבל חלק מהבתים ובתי הכנסת הישנים עדיין עומדים.",
+      "people": [
+        "Yaakov_Barenblat",
+        "Tzvi_Barenblat",
+        "Chaim_Barenblat",
+        "Sarah_Barenblat",
+        "Perla_Buterman_Gortler",
+        "Beniamin_Buterman",
+        "Ita_Buterman",
+        "Mindl_Gurtler",
+        "Dawid_Frysz",
+        "Dyna_Kryger_Frysz",
+        "Szloma_Frysz",
+        "Chaja_Ruchla_Frysz",
+        "Lejbus_Kryger",
+        "Malka_Borg_Kryger",
+        "Dawid_Kryger",
+        "Mindla_Kryger",
+        "Szloma_Borg",
+        "Ita_Borg",
+        "Golda_Gurtler"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_tomaszow_synagogue_1900s.jpg",
+          "caption": "בית הכנסת הגדול של טומשוב לובלסקי, לפני כ-120 שנה",
+          "credit": "Public domain, Wikimedia Commons"
+        },
+        {
+          "src": "img/place_bilgoraj_market_1900s.jpg",
+          "caption": "כיכר השוק בבילגוראי, לפני כ-120 שנה",
+          "credit": "Public domain, Wikimedia Commons"
+        },
+        {
+          "src": "img/place_laszczow_synagogue_today.jpg",
+          "caption": "מה שנשאר מבית הכנסת של לשצ'וב, היום",
+          "credit": "Vandaniel89, CC BY-SA 4.0, Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1918,
+      "toYear": 1918,
+      "place": "פולין",
+      "textHe": "אחרי מלחמת העולם הראשונה פולין חזרה להיות מדינה.",
+      "people": [
+        "Yaakov_Gurtler",
+        "Shmuel_Gurtler",
+        "Golda_Gurtler",
+        "Col_Mojsze_Mordko_Gortler",
+        "Col_Perla_Kam",
+        "Zeev_Welwel_Gurtler",
+        "Chaim_Barenblat",
+        "Sarah_Barenblat"
+      ]
+    },
+    {
+      "fromYear": 1920,
+      "toYear": 1947,
+      "place": "בוקרשט",
+      "textHe": "בבוקרשט, עיר הבירה של רומניה, גרו אז הרבה יהודים, ורבים מהם גרו בשכונות שליד מרכז העיר. היו שם בתי כנסת, חנויות קטנות ושווקים, וילדים שיחקו ברחובות. מוכרים מכרו בפינות הרחוב כעכים (בייגלה) שנקראים \"קוֹבְרִיג\".",
+      "people": [
+        "Rafael_Cohen",
+        "Paula_Pnina_Cohen",
+        "Yitzhak_Marko",
+        "Iosif_Cohn",
+        "Col_Fanny_Cohen",
+        "Col_Dora_Cohen",
+        "Col_Harry_Cohen",
+        "Col_Meir_Cohen",
+        "Dov_Cohen",
+        "Mina_Cohen",
+        "Avraham_Unknown_Surname",
+        "Clara_Unknown_Surname",
+        "Shmuel_Feibish",
+        "Rachel_Feibish"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_bucharest_flood_1930s.jpg",
+          "caption": "ילדים משחקים ברחוב מוצף בבוקרשט, שנות ה-30",
+          "credit": "Iosif Berman, public domain, Wikimedia Commons"
+        },
+        {
+          "src": "img/place_bucharest_covrigi_1930s.jpg",
+          "caption": "ערימות של קוֹבְרִיג למכירה בבוקרשט, שנות ה-30",
+          "credit": "Iosif Berman, public domain, Wikimedia Commons"
+        },
+        {
+          "src": "img/place_bucharest_great_synagogue_today.jpg",
+          "caption": "בית הכנסת הגדול בשכונה היהודית הישנה של בוקרשט, היום",
+          "credit": "DMY, CC BY-SA 4.0, Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1939,
+      "toYear": 1945,
+      "place": "פולין",
+      "textHe": "בספטמבר 1939 צבא גרמניה הנאצית נכנס לפולין, וכך התחילה מלחמת העולם השנייה. הנאצים רדפו את היהודים. רבים מבני המשפחה שנשארו בפולין נהרגו במלחמה.",
+      "people": [
+        "Yaakov_Barenblat",
+        "Tzipora_Barenblat",
+        "Shmuel_Gurtler",
+        "Golda_Gurtler",
+        "Yaakov_Gal",
+        "Yocheved_Gurtler_Nus",
+        "Col_Mojsze_Mordko_Gortler",
+        "Col_Perla_Kam",
+        "Moshe_Kleiman",
+        "Raaya"
+      ]
+    },
+    {
+      "fromYear": 1939,
+      "toYear": 1946,
+      "place": "ביסק, סיביר",
+      "textHe": "בזמן המלחמה חלק מבני המשפחה ברחו מזרחה, לברית המועצות, וגרו בעיר ביסק שבסיביר, רחוק מאוד מהבית. החורף שם קר מאוד, והחיים היו קשים, אבל שם הם נשארו בחיים.",
+      "people": [
+        "Shmuel_Gurtler",
+        "Golda_Gurtler",
+        "Tzipora_Barenblat",
+        "Yaakov_Gal",
+        "Col_Tzipora_Sharf"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_biysk_street_1900s.jpg",
+          "caption": "רחוב בביסק עם בתי עץ, לפני כ-120 שנה",
+          "credit": "Bruno Belling, public domain, Wikimedia Commons"
+        },
+        {
+          "src": "img/place_biysk_street_today.jpg",
+          "caption": "בניין ישן ברחוב סובייטסקאיה בביסק, היום",
+          "credit": "Ludvig14, CC BY-SA 4.0, Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1940,
+      "toYear": 1944,
+      "place": "רומניה",
+      "textHe": "ברומניה שלט שלטון שהיה נגד היהודים. היו חוקים קשים, וגברים יהודים נשלחו לעבודה קשה בכוח. רוב היהודים בבוקרשט שרדו את המלחמה.",
+      "people": [
+        "Rafael_Cohen",
+        "Iosif_Cohn",
+        "Dov_Cohen",
+        "Mina_Cohen",
+        "Paula_Pnina_Cohen",
+        "Yitzhak_Marko",
+        "Avraham_Unknown_Surname",
+        "Clara_Unknown_Surname"
+      ]
+    },
+    {
+      "fromYear": 1945,
+      "toYear": 1948,
+      "place": "אירופה",
+      "textHe": "אחרי המלחמה הרבה יהודים רצו לעלות לארץ ישראל. הבריטים, ששלטו אז בארץ, נתנו להיכנס רק למעטים, אז יהודים הפליגו לארץ בספינות בסתר.",
+      "people": [
+        "Yaakov_Barenblat",
+        "Tzipora_Barenblat",
+        "Shmuel_Gurtler",
+        "Golda_Gurtler",
+        "Yaakov_Gal",
+        "Rafael_Cohen",
+        "Paula_Pnina_Cohen",
+        "Yitzhak_Marko",
+        "Avraham_Unknown_Surname",
+        "Clara_Unknown_Surname",
+        "Moshe_Kleiman",
+        "Raaya"
+      ]
+    },
+    {
+      "fromYear": 1946,
+      "toYear": 1949,
+      "place": "קפריסין",
+      "textHe": "קפריסין היא אי בים התיכון, לא רחוק מישראל. הבריטים עצרו את הספינות של היהודים ושלחו את האנשים למחנות סגורים בקפריסין. היו שם עשרות אלפי יהודים, וגם הרבה ילדים, עד שיכלו לעלות לארץ.",
+      "people": [
+        "Yaakov_Barenblat",
+        "Paula_Pnina_Cohen",
+        "Yitzhak_Marko"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_cyprus_tents_1947.jpg",
+          "caption": "האוהלים במחנות בקפריסין",
+          "credit": "Public domain (PikiWiki Israel), Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1947,
+      "toYear": 1947,
+      "place": "רומניה",
+      "textHe": "בשנת 1947 יצאו מרומניה קבוצות של ילדים ובני נוער לארץ ישראל, לפעמים בלי ההורים שלהם. פאולה מרקו, אמא של סבתא רחל, ואחיה יצחק היו בין הילדים האלה.",
+      "people": [
+        "Paula_Pnina_Cohen",
+        "Yitzhak_Marko",
+        "Avraham_Unknown_Surname",
+        "Clara_Unknown_Surname"
+      ]
+    },
+    {
+      "fromYear": 1947,
+      "toYear": 1947,
+      "place": "«אקסודוס»",
+      "textHe": "בקיץ 1947 הפליגה מצרפת לארץ ישראל אונייה בשם «אקסודוס», ועליה בערך 4,500 יהודים. הבריטים תפסו את האונייה ליד חיפה, ולא נתנו לאנשים להישאר בארץ. הם החזירו אותם באוניות לאירופה, עד גרמניה. כל העולם שמע על זה. האנשים לא ויתרו, ורבים מהם ניסו שוב והגיעו לארץ. גם משה ורעייה היו באונייה, ובדצמבר 1947 הגיעו לחיפה באונייה אחרת.",
+      "people": [
+        "Moshe_Kleiman",
+        "Raaya"
+      ]
+    },
+    {
+      "fromYear": 1948,
+      "toYear": 1948,
+      "place": "ישראל",
+      "textHe": "ב-14 במאי 1948 קמה מדינת ישראל. מאז כל יהודי יכול לעלות לארץ, ובחודשים שאחרי זה גם המחנות בקפריסין התרוקנו.",
+      "people": [
+        "Yaakov_Barenblat",
+        "Rafael_Cohen",
+        "Paula_Pnina_Cohen",
+        "Yitzhak_Marko",
+        "Yaakov_Gal"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_haifa_welcome_1949.jpg",
+          "caption": "\"ברוכים הבאים\": קבלת פנים בנמל חיפה לעולים שחזרו מקפריסין, 1949",
+          "credit": "Fred Csasznik, public domain (PikiWiki Israel), Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1948,
+      "toYear": 1951,
+      "place": "ישראל",
+      "textHe": "בשנים הראשונות של המדינה הגיעו מאות אלפי עולים, הרבה מהם בספינות לנמל חיפה. רבים התחילו את החיים בארץ במחנה \"שער העלייה\" ליד חיפה.",
+      "people": [
+        "Yaakov_Barenblat",
+        "Tzipora_Barenblat",
+        "Shmuel_Gurtler",
+        "Golda_Gurtler",
+        "Yaakov_Gal",
+        "Rafael_Cohen",
+        "Paula_Pnina_Cohen",
+        "Yitzhak_Marko",
+        "Avraham_Unknown_Surname",
+        "Clara_Unknown_Surname"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_haifa_port_1948.jpg",
+          "caption": "ספינה מלאה עולים בנמל חיפה, 1948",
+          "credit": "Hans Pinn, public domain (PikiWiki Israel), Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1948,
+      "toYear": 2016,
+      "place": "קיבוץ אפיקים",
+      "textHe": "אפיקים הוא קיבוץ בעמק הירדן, לא רחוק מהכנרת. בקיבוצים של אז כולם אכלו יחד בחדר האוכל, וכל אחד עבד במה שהקיבוץ היה צריך. משה היה הנהג של הקיבוץ, ואחר כך נהג האמבולנס. משה ורעייה היו חברים באפיקים מ-1948, ושם גידלו חמש בנות.",
+      "people": [
+        "Moshe_Kleiman",
+        "Raaya"
+      ]
+    },
+    {
+      "fromYear": 1949,
+      "toYear": 1956,
+      "place": "ישראל",
+      "textHe": "אנשים מקרסנוברוד שגרו בישראל נפגשו כדי לזכור את העיירה שלהם. בשנת 1956 הם הוציאו ספר זיכרון עם סיפורים ותמונות מהעיירה, ושמואל גורטלר, אבא של צפורה ברנבלט, כתב בו פרק.",
+      "people": [
+        "Shmuel_Gurtler",
+        "Golda_Gurtler",
+        "Tzipora_Barenblat",
+        "Yaakov_Gal",
+        "Yocheved_Gurtler_Nus"
+      ]
+    },
+    {
+      "fromYear": 1949,
+      "toYear": 1983,
+      "place": "טבריה",
+      "textHe": "טבריה היא עיר עתיקה על שפת הכנרת. בשנים שאחרי קום המדינה הגיעו אליה עולים רבים, וגרו בה גם אברהם וקלרה מרקו.",
+      "people": [
+        "Avraham_Unknown_Surname",
+        "Clara_Unknown_Surname"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_tiberias_view_1950s.jpg",
+          "caption": "טבריה והכנרת, שנות ה-50",
+          "credit": "Public domain (PikiWiki Israel), Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1952,
+      "toYear": 1964,
+      "place": "מגדל העמק",
+      "textHe": "מגדל העמק היא עיר שנבנתה בשנות ה-50 על גבעה מעל עמק יזרעאל, בשביל עולים חדשים. בהתחלה גרו בה באוהלים ובצריפים, ואחר כך נבנו בה שכונות של בתים.",
+      "people": [
+        "Col_Dov_Cohen_Son"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_migdal_haemek_1964.jpg",
+          "caption": "ילדים והורים ברחוב במגדל העמק, 1964",
+          "credit": "Boris Carmi, CC BY 4.0, Wikimedia Commons"
+        },
+        {
+          "src": "img/place_migdal_haemek_today.jpg",
+          "caption": "מגדל העמק, היום",
+          "credit": "Almog, public domain, Wikimedia Commons"
+        }
+      ]
+    }
+  ],
+  "journeys": [
+    {
+      "id": "gurtler",
+      "titleHe": "משפחת גורטלר: מקרסנוברוד לחיפה",
+      "people": [
+        "Shmuel_Gurtler",
+        "Golda_Gurtler",
+        "Tzipora_Barenblat"
+      ],
+      "stops": [
+        {
+          "placeHe": "קרסנוברוד",
+          "lat": 50.55,
+          "lon": 23.21,
+          "year": 1932
+        },
+        {
+          "placeHe": "חיפה",
+          "lat": 32.82,
+          "lon": 34.99,
+          "year": null
+        }
+      ]
+    },
+    {
+      "id": "barenblat",
+      "titleHe": "יעקב ברנבלט: מפולין דרך קפריסין לחיפה",
+      "people": [
+        "Yaakov_Barenblat"
+      ],
+      "stops": [
+        {
+          "placeHe": "פולין",
+          "lat": 52.0,
+          "lon": 19.4,
+          "year": 1928
+        },
+        {
+          "placeHe": "קפריסין",
+          "lat": 35.12,
+          "lon": 33.94,
+          "year": 1948
+        },
+        {
+          "placeHe": "חיפה",
+          "lat": 32.82,
+          "lon": 34.99,
+          "year": 1948
+        }
+      ]
+    },
+    {
+      "id": "marko-children",
+      "titleHe": "פאולה ויצחק: מבוקרשט דרך קפריסין לחיפה",
+      "people": [
+        "Paula_Pnina_Cohen",
+        "Yitzhak_Marko"
+      ],
+      "stops": [
+        {
+          "placeHe": "בוקרשט",
+          "lat": 44.43,
+          "lon": 26.1,
+          "year": 1947
+        },
+        {
+          "placeHe": "קפריסין",
+          "lat": 35.12,
+          "lon": 33.94,
+          "year": 1947
+        },
+        {
+          "placeHe": "חיפה",
+          "lat": 32.82,
+          "lon": 34.99,
+          "year": 1948
+        }
+      ]
+    },
+    {
+      "id": "marko-parents",
+      "titleHe": "אברהם וקלרה: מבוקרשט לחיפה ולטבריה",
+      "people": [
+        "Avraham_Unknown_Surname",
+        "Clara_Unknown_Surname"
+      ],
+      "stops": [
+        {
+          "placeHe": "בוקרשט",
+          "lat": 44.43,
+          "lon": 26.1,
+          "year": 1949
+        },
+        {
+          "placeHe": "חיפה",
+          "lat": 32.82,
+          "lon": 34.99,
+          "year": 1949
+        },
+        {
+          "placeHe": "טבריה",
+          "lat": 32.79,
+          "lon": 35.53,
+          "year": 1949
+        }
+      ]
+    },
+    {
+      "id": "cohen",
+      "titleHe": "רפאל: כנראה מבוקרשט לחיפה",
+      "people": [
+        "Rafael_Cohen"
+      ],
+      "stops": [
+        {
+          "placeHe": "בוקרשט",
+          "lat": 44.43,
+          "lon": 26.1,
+          "year": 1922,
+          "probable": true
+        },
+        {
+          "placeHe": "חיפה",
+          "lat": 32.82,
+          "lon": 34.99,
+          "year": 1948
+        }
+      ]
+    },
+    {
+      "id": "kleiman",
+      "titleHe": "משה ורעייה: מפולין, דרך האקסודוס, לאפיקים",
+      "people": [
+        "Moshe_Kleiman",
+        "Raaya"
+      ],
+      "stops": [
+        {
+          "placeHe": "רפאלובקה",
+          "lat": 51.3647,
+          "lon": 25.8836,
+          "year": 1925,
+          "note": "כאן נולדה רעייה"
+        },
+        {
+          "placeHe": "גרמניה",
+          "lat": 51.2,
+          "lon": 10.4,
+          "year": null
+        },
+        {
+          "placeHe": "סט, צרפת",
+          "lat": 43.4028,
+          "lon": 3.6967,
+          "year": 1947
+        },
+        {
+          "placeHe": "חיפה",
+          "lat": 32.82,
+          "lon": 34.99,
+          "year": 1947,
+          "turnedBack": true,
+          "note": "הבריטים החזירו את האונייה"
+        },
+        {
+          "placeHe": "גרמניה",
+          "lat": 53.9288,
+          "lon": 10.8081,
+          "year": 1947,
+          "probable": true
+        },
+        {
+          "placeHe": "חיפה",
+          "lat": 32.82,
+          "lon": 34.99,
+          "year": 1947,
+          "note": "דרך צרפת, באונייה «פרובידנס», בדצמבר"
+        },
+        {
+          "placeHe": "אפיקים",
+          "lat": 32.6763,
+          "lon": 35.5794,
+          "year": null
+        }
+      ]
+    }
+  ]
+};

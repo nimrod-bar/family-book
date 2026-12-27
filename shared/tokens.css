@@ -1,0 +1,23 @@
+/* Tokens both sites share: the paper palette, the ink, the fan tints and the display face.
+   Each site adds its own accent and UI face on top. */
+:root {
+  --display: "Frank Ruhl Libre", "David", serif;
+  --latin: "EB Garamond", Georgia, serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --paper: #f5f2ea;
+  --paper-2: #ede8dc;
+  --card: #fcfaf5;
+  --ink: #1c1a17;
+  --ink-2: #4f4a43;
+  --ink-3: #857e73;
+  --rule: #e0d9cb;
+  --tint-barenblat: #dccba9;
+  --tint-gurtler: #c3d0b8;
+  --tint-frysz: #e3c8bf;
+  --tint-cohen: #c0cdd8;
+  --tint-marko: #c0cdd8;
+  --tint-hasid: #bfd9d6;
+  --tint-kleiman: #dbc3d1;
+  --tint-neutral: #e4ddcf;
+  --tint-empty: #e6dfd1;
+}
