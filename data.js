@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 27.12.2026 · 16:40
+// נבנה בתאריך: 27.12.2026 · 20:13
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -8,15 +8,15 @@ window.GENEALOGY_DATA = {
   "stats": {
     "generationsReached": 9,
     "earliestEra": "1760–1775 בקירוב",
-    "deceasedProfiled": 110,
-    "totalPeopleNodes": 140,
-    "strongSignalCount": 102,
-    "moderateSignalCount": 8,
-    "scansArchived": 98,
+    "deceasedProfiled": 111,
+    "totalPeopleNodes": 141,
+    "strongSignalCount": 105,
+    "moderateSignalCount": 6,
+    "scansArchived": 101,
     "yizkorPhotosCount": 9,
     "provenPlaces": 11,
     "timelineEvents": 58,
-    "generatedAt": "27.12.2026 · 16:40"
+    "generatedAt": "27.12.2026 · 20:13"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -343,7 +343,7 @@ window.GENEALOGY_DATA = {
     "Chaja_Kornblit_Gortler": {
       "id": "Chaja_Kornblit_Gortler",
       "nameHe": "חיה גורטלר לבית קורנבליט",
-      "nameOrig": "Chaja Gortler née Kornblit",
+      "nameOrig": "Chaja Gortler née Kornblith",
       "initials": "חק",
       "generation": 7,
       "line": "gurtler",
@@ -351,10 +351,10 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "1822–1826, קרסנוברוד",
+      "bornShort": "בערך 1820, כנראה זמושץ'",
       "aliyahShort": "",
       "diedShort": "אחרי יוני 1866",
-      "originShort": "קרסנוברוד",
+      "originShort": "זמושץ' ← קרסנוברוד",
       "occupationShort": "",
       "father": "Jakob_Kornblit",
       "mother": "Hena_Kornblit",
@@ -364,7 +364,7 @@ window.GENEALOGY_DATA = {
         "Lejzor_Gortler"
       ],
       "marriageInfo": {
-        "Lejzor_Gortler": "נישואין: 1842, קרסנוברוד (#4)"
+        "Lejzor_Gortler": "נישואין: 12 ביוני 1842, קרסנוברוד (#4)"
       },
       "children": [
         "Wolf_Gortler"
@@ -374,11 +374,12 @@ window.GENEALOGY_DATA = {
       "siblings": [],
       "hypothesisLinks": [],
       "locations": [
-        "krasnobrod"
+        "krasnobrod",
+        "bilgoraj"
       ],
       "primaryDoc": "",
       "summaryHe": "בת יעקב והנה קורנבליט. נישאה ללייזור גורטלר בקרסנוברוד בשנת 1842 וגידלה עמו 11 ילדים מתועדים, ביניהם אבינו הקדמון וולף גורטלר (1846).",
-      "biography": "חיה קורנבליט נולדה סביב 1822–1826 ליעקב והנה קורנבליט. ב-1842 נישאה ללייזור גורטלר בקרסנוברוד (תעודת נישואין #4). ביוני 1866 הייתה בחיים (לפי תעודת הנישואין של בנה וולף).",
+      "biography": "חיה קורנבליט (Kornblith) הייתה בת 22 כשנישאה ללייזור גורטלר בקרסנוברוד ב-12 ביוני 1842 (תעודת נישואין 4), ולכן נולדה בערך ב-1820. לפי התעודה נולדה כנראה בעיר זמושץ' וגרה שם \"אצל המשפחה\", כי הוריה יעקב והנה כבר נפטרו; ההכרזות על החתונה נקראו בקרסנוברוד ובזמושץ'. ביוני 1866 הייתה בחיים (לפי תעודת הנישואין של בנה וולף).",
       "vitals": [
         {
           "field": "שם מלא",
@@ -422,6 +423,7 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1842_marriage_lejzor_chaja",
         "doc_1866_marriage_gortler"
       ],
       "sex": "F",
@@ -1629,11 +1631,11 @@ window.GENEALOGY_DATA = {
       "category": "direct",
       "isHypothesis": false,
       "hypothesisOf": null,
-      "evidenceTier": "moderate_signal",
-      "bornShort": "1790–1805, אזור קרסנוברוד",
+      "evidenceTier": "strong_signal",
+      "bornShort": "לפני 1800",
       "aliyahShort": "",
-      "diedShort": "לא ידוע",
-      "originShort": "אזור קרסנוברוד",
+      "diedShort": "לפני יוני 1842",
+      "originShort": "כנראה זמושץ'",
       "occupationShort": "",
       "father": null,
       "mother": null,
@@ -1651,11 +1653,12 @@ window.GENEALOGY_DATA = {
       "siblings": [],
       "hypothesisLinks": [],
       "locations": [
-        "krasnobrod"
+        "krasnobrod",
+        "bilgoraj"
       ],
       "primaryDoc": "",
-      "summaryHe": "אביה של חיה קורנבליט (אשת לייזור גורטלר, נישואין 1842). מתועד באינדקס נישואי קרסנוברוד (1842 #4).",
-      "biography": "יעקב והנה קורנבליט מתועדים כהוריה של הכלה חיה קורנבליט בתעודת הנישואין שלה משנת 1842 בקרסנוברוד (#4).",
+      "summaryHe": "אביה של חיה קורנבליט (אשת לייזור גורטלר). כבר נפטר ביוני 1842, לפי תעודת הנישואין של בתו. המשפחה גרה כנראה בזמושץ'.",
+      "biography": "בתעודת הנישואין של חיה (קרסנוברוד 1842, מעשה 4) היא \"בת יעקב והנה, בני הזוג קורנבליט, שכבר נפטרו\", שנולדה כנראה בזמושץ' וגרה שם אצל המשפחה. ייתכן שהוא יעקב קורנבליט, סוחר בזמושץ', שחתם ב-1826 על נישואי בנו הרש לייב (אפשרות, לא הוכח).",
       "vitals": [
         {
           "field": "שם מלא",
@@ -1682,7 +1685,9 @@ window.GENEALOGY_DATA = {
       "externalUrls": [],
       "vaultFile": "",
       "vaultUrl": "",
-      "documents": [],
+      "documents": [
+        "doc_1842_marriage_lejzor_chaja"
+      ],
       "sex": "M",
       "photos": []
     },
@@ -1902,7 +1907,7 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "1820–1824, קרסנוברוד",
+      "bornShort": "בערך 1823, קרסנוברוד",
       "aliyahShort": "",
       "diedShort": "אחרי 20 ביוני 1866",
       "originShort": "קרסנוברוד",
@@ -1915,7 +1920,7 @@ window.GENEALOGY_DATA = {
         "Chaja_Kornblit_Gortler"
       ],
       "marriageInfo": {
-        "Chaja_Kornblit_Gortler": "נישואין: 1842, קרסנוברוד (#4)"
+        "Chaja_Kornblit_Gortler": "נישואין: 12 ביוני 1842, קרסנוברוד (#4)"
       },
       "children": [
         "Wolf_Gortler"
@@ -1997,6 +2002,7 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1842_marriage_lejzor_chaja",
         "doc_1866_marriage_gortler"
       ],
       "sex": "M",
@@ -3111,6 +3117,8 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1842_marriage_lejzor_chaja",
+        "doc_1848_death_tewel_chaim",
         "doc_1854_krasnobrod_death23_index_scan23",
         "doc_1854_death_ryfka"
       ],
@@ -3643,13 +3651,13 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "1785–1795, קרסנוברוד",
+      "bornShort": "בערך 1797",
       "aliyahShort": "",
-      "diedShort": "1848, קרסנוברוד (#35)",
+      "diedShort": "13 בנובמבר 1848, קרסנוברוד (#35)",
       "originShort": "קרסנוברוד",
-      "occupationShort": "",
+      "occupationShort": "משגיח (גבאי) בית הכנסת",
       "father": "Wolf_Gortler_Elder",
-      "mother": null,
+      "mother": "Tyta_Gortler",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [
@@ -3668,7 +3676,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "בנו של וולף גורטלר הזקן ובעלה של רבקה לרנר. מייד לאחר פטירתו בשנת 1848, ארבעה מילדיו — לייזור, שמואל, רובין ואיטה — קראו לבניהם הנולדים «חיים טבל» על שמו!",
-      "biography": "טבל חיים גורטלר נולד בקרסנוברוד בשלהי המאה ה-18 (1785–1795) ונפטר בשנת 1848 (קרסנוברוד, תעודת פטירה #35). הוא האב הקדמון המשותף שמאחד את שני ענפי משפחת גורטלר בקרסנוברוד (דרך בניו לייזור ושמואל).",
+      "biography": "טבל חיים גורטלר, בן וולף וטיטה, נפטר בקרסנוברוד ב-13 בנובמבר 1848 בגיל 51 (תעודת פטירה 35), ולכן נולד בערך ב-1797. בתעודה הוא נקרא \"Dozorca Bóżniczny\", משגיח (גבאי) בית הכנסת, ובחתונת בנו לייזור ב-1842 נכח, נתן את הסכמתו וחתם בעברית. הוא האב הקדמון המשותף של שני ענפי משפחת גורטלר בקרסנוברוד (דרך בניו לייזור ושמואל). אשתו רבקה נפטרה כאלמנה ב-1854.",
       "vitals": [
         {
           "field": "שם מלא",
@@ -3721,7 +3729,10 @@ window.GENEALOGY_DATA = {
       "externalUrls": [],
       "vaultFile": "",
       "vaultUrl": "",
-      "documents": [],
+      "documents": [
+        "doc_1842_marriage_lejzor_chaja",
+        "doc_1848_death_tewel_chaim"
+      ],
       "sex": "M",
       "photos": []
     },
@@ -4132,14 +4143,16 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "1760–1775, קרסנוברוד",
       "aliyahShort": "",
-      "diedShort": "ייתכן 1831",
+      "diedShort": "לפני נובמבר 1848",
       "originShort": "קרסנוברוד (האיחוד הפולני-ליטאי)",
       "occupationShort": "",
       "father": null,
       "mother": null,
       "hypothesisFather": null,
       "hypothesisMother": null,
-      "spouses": [],
+      "spouses": [
+        "Tyta_Gortler"
+      ],
       "marriageInfo": {},
       "children": [
         "Tewel_Chaim_Gortler"
@@ -4152,8 +4165,8 @@ window.GENEALOGY_DATA = {
         "krasnobrod"
       ],
       "primaryDoc": "",
-      "summaryHe": "האב הקדמון המתועד העתיק ביותר בעץ המשפחה — דור 9! נולד בעשורים האחרונים של האיחוד הפולני-ליטאי (1760–1775), ומתועד כאביו של טבל חיים גורטלר בתעודת הפטירה משנת 1848.",
-      "biography": "וולף גורטלר הזקן הוא שיאו של שרשור בן שש תעודות ארכיוניות רצופות בקרסנוברוד — החל ממצבת יעקב גל בחיפה ועד שנות ה-1760 בפולין. שמו נזכר כאבי המנוח בתעודת הפטירה של בנו טבל חיים גורטלר (1848, קרסנוברוד #35).",
+      "summaryHe": "האב הקדמון המתועד העתיק ביותר בענף גורטלר, דור 9. בעלה של טיטה ואביו של טבל חיים גורטלר, לפי תעודת הפטירה של טבל חיים מ-1848, שבה שניהם כבר \"ז״ל\".",
+      "biography": "וולף גורטלר הזקן נולד כנראה בשנות ה-60 או ה-70 של המאה ה-18. שמו ושם אשתו טיטה כתובים בתעודת הפטירה של בנם טבל חיים (קרסנוברוד 1848, מעשה 35): \"בן המנוחים וולף וטיטה, בני הזוג גורטלר\". מתי ואיפה נפטר לא ידוע. וולף גורטלר שנפטר בקרסנוברוד ב-1831 (בן 69, אלמן) הוא מועמד בלבד: אשתו, שנפטרה ב-1829, נקראה דבורה ולא טיטה.",
       "vitals": [
         {
           "field": "שם מלא",
@@ -4188,8 +4201,8 @@ window.GENEALOGY_DATA = {
       ],
       "anecdotes": [
         {
-          "title": "דור 9 — גשר בן כ-265 שנה מקרסנוברוד לחיפה",
-          "text": "נולד טרם חלוקות פולין (1760–1775), ושמו «וולף / זאב» התגלגל בדורות המשפחה שוב ושוב: נכדו וולף (1846) ונינו זאב («וועלוועל») מנהיג הנוער בקרסנוברוד."
+          "title": "השם וולף חוזר במשפחה",
+          "text": "שמו «וולף», זאב, חזר בדורות הבאים: נינו וולף (נולד 1846) ונין-נינו זאב («וועלוועל»), מנהיג הנוער בקרסנוברוד."
         }
       ],
       "discrepancies": [],
@@ -4200,7 +4213,9 @@ window.GENEALOGY_DATA = {
       "externalUrls": [],
       "vaultFile": "",
       "vaultUrl": "",
-      "documents": [],
+      "documents": [
+        "doc_1848_death_tewel_chaim"
+      ],
       "sex": "M",
       "photos": []
     },
@@ -6869,11 +6884,11 @@ window.GENEALOGY_DATA = {
       "isLiving": false,
       "isHypothesis": false,
       "hypothesisOf": null,
-      "evidenceTier": "moderate_signal",
-      "bornShort": "1792–1807, אזור קרסנוברוד",
+      "evidenceTier": "strong_signal",
+      "bornShort": "לפני 1805",
       "aliyahShort": "",
-      "diedShort": "לא ידוע",
-      "originShort": "אזור קרסנוברוד",
+      "diedShort": "לפני יוני 1842",
+      "originShort": "כנראה זמושץ'",
       "occupationShort": "",
       "father": null,
       "mother": null,
@@ -6891,11 +6906,12 @@ window.GENEALOGY_DATA = {
       "siblings": [],
       "hypothesisLinks": [],
       "locations": [
-        "krasnobrod"
+        "krasnobrod",
+        "bilgoraj"
       ],
       "primaryDoc": "",
-      "summaryHe": "רעייתו של יעקב קורנבליט ואמה של חיה קורנבליט (נישאה ללייזור גורטלר ב-1842).",
-      "biography": "הנה קורנבליט מתועדת באינדקס תעודת הנישואין מ-1842 (קרסנוברוד #4, מיקרופילם 715421).",
+      "summaryHe": "אמה של חיה קורנבליט (אשת לייזור גורטלר). כבר נפטרה ביוני 1842, לפי תעודת הנישואין של בתה.",
+      "biography": "בתעודת הנישואין של חיה (קרסנוברוד 1842, מעשה 4) נכתב שם האם \"Hana\" (חנה/הנה), ושהיא ובעלה יעקב כבר נפטרו. שם הנעורים שלה לא כתוב. המשפחה גרה כנראה בזמושץ'.",
       "vitals": [
         {
           "field": "דור",
@@ -6904,17 +6920,17 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "לידה",
-          "value": "1792–1807, אזור קרסנוברוד",
+          "value": "לפני 1805",
           "source": "ארכיון משפחתי"
         },
         {
           "field": "מוצא ומגורים",
-          "value": "אזור קרסנוברוד",
+          "value": "כנראה זמושץ'",
           "source": "ארכיון משפחתי"
         },
         {
           "field": "פטירה",
-          "value": "לא ידוע",
+          "value": "לפני יוני 1842",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -6925,7 +6941,82 @@ window.GENEALOGY_DATA = {
       "externalUrls": [],
       "vaultFile": "",
       "vaultUrl": "",
-      "documents": [],
+      "documents": [
+        "doc_1842_marriage_lejzor_chaja"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Tyta_Gortler": {
+      "id": "Tyta_Gortler",
+      "nameHe": "טיטה גורטלר",
+      "nameOrig": "Tyta Gortler",
+      "initials": "טג",
+      "generation": 9,
+      "line": "gurtler",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לא ידוע",
+      "aliyahShort": "",
+      "diedShort": "לפני נובמבר 1848",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Wolf_Gortler_Elder"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Tewel_Chaim_Gortler"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אמו של טבל חיים גורטלר ואשתו של וולף גורטלר הזקן, דור 9. שמה נמצא בתעודת הפטירה של בנה מ-1848.",
+      "biography": "טיטה (Tyta, כנראה צורה פולנית של שם יידי כמו טיטה או טייטל) היא האישה הראשונה שידוע שמה בדור 9 של העץ. בתעודת הפטירה של בנה טבל חיים (קרסנוברוד, 15 בנובמבר 1848, מעשה 35) הוא נקרא \"בן המנוחים וולף וטיטה, בני הזוג גורטלר\". שם הנעורים שלה לא כתוב שם. ב-1851 נפטרה בקרסנוברוד טיטה ביילה גורטלר, אולי נכדה שנקראה על שמה.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 9",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לפני נובמבר 1848",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1848_death_tewel_chaim"
+      ],
       "sex": "F",
       "photos": []
     },
@@ -11596,6 +11687,130 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_1842_marriage_lejzor_chaja",
+      "title": "תעודת נישואין #4 בקרסנוברוד (1842) - לייזור גורטלר וחיה קורנבליט",
+      "category": "civil_scan",
+      "date": "12 ביוני 1842",
+      "year": 1842,
+      "location": "krasnobrod",
+      "locationLabel": "קרסנוברוד, פולין",
+      "archive": "ארכיון זמושץ', 88/777/0/2.1/16, סריקה 18",
+      "language": "פולנית בכתב יד",
+      "summary": "תעודת הנישואין של לייזור גורטלר, בן 19, בן טבל ורבקה מקרסנוברוד, וחיה קורנבליט, בת 22, בת המנוחים יעקב והנה קורנבליט, שנולדה כנראה בזמושץ' וגרה שם אצל המשפחה. האב טבל נכח, הסכים וחתם בעברית. הרב: מנדל ראף.",
+      "image": "assets/evidence/szukaj_2026-12-27/krasnobrod_1842_marriage_4_lejzor_gortler_chaja_kornblith.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Lejzor_Gortler",
+        "Chaja_Kornblit_Gortler",
+        "Tewel_Chaim_Gortler",
+        "Ryfka_Lerner_Gortler",
+        "Jakob_Kornblit",
+        "Hena_Kornblit"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/32684380?p_p_id=Jednostka&_Jednostka_delta=1&_Jednostka_cur=18",
+      "externalLabel": "הארכיון הלאומי הפולני (סריקה 18)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text (key passages; a few words uncertain, marked [?])",
+          "text": "4. Działo się w Mieście Krasnobrodzie dnia Dwunastego Czerwca Tysiąc\nOśmset Czterdziestego drugiego roku o godzinie czwartej po południu. Sta-\nwił się Starozakonny Mendel Raff Rabin tutejszy, wraz\nz Starozakonnym Lejzorem Gortler handlarzem Łojem [?] w Kras-\nnobrodzie zamieszkałym, lat Dziewiętnaście liczącym, urodzonym\ntu w Krasnobrodzie z Tewy i Rywki małżonków Gortlerów\nw Krasnobrodzie mieszkających wyrobkiem utrzymujących się, i\nChają Kornblith lat dwadzieścia dwa mającą, z Jakoba\ni Hany Małżonków Kornblith juz zmarłych. Urodzoną [?]\nw Mieście Zamościu przy familii mieszkającą, w przytom-\nności Tewy Gortler Ojca Lejzora, tudzież w Obec-\nności Jelka [?] Libel Szynkarza [?] [...] lat Czterdzieści dwa,\ni Anzelma Barana Szkolnika lat Trzydzieści Siedm\nliczącego, także tu mieszkających, oświadczył, iż przed\nnim na dniu dzisiejszym między Lejzorem Gortler\nkawalerem a Panną Chają Kornblith religijnie\nzawarte zostało Małżeństwo, że takowe poprze-\ndziły trzy zapowiedzi w Krasnobrodzie i Zamościu\nw dniu dwudziestym ósmym Maja, czwartym i\njedenastym Czerwca Roku bieżącego [...]\nże na też Małżeństwo nastąpiło zezwolenie ust-\nne obecnego tu Tewy Gortler, Ojca nowo zaś-\nlubionego, [...] umowy przedślubnej nie zawarli. [...]\nRabin Mendel Raff                    [Hebrew: מענדיל ראף]\nOjciec nowo zaślubionego Tewel Gortler [Hebrew, roughly: טעביל גארטליר]\nŚwiadkowie { Jelko [?] Libel          [Hebrew signature]\n            { Anzelm Baran            [Hebrew signature]\nUtrzymujący Akta Stanu Cywilnego Burmistrz Jan W[...]ski [?]",
+          "dir": "rtl"
+        }
+      ],
+      "translations": [
+        "4. נעשה בעיר קרסנוברוד ביום השנים-עשר ביוני אלף שמונה מאות ארבעים ושתיים, בשעה ארבע אחר הצהריים. התייצב בן דת משה מנדל ראף (Mendel Raff), הרב המקומי, יחד עם בן דת משה לייזור גורטלר, סוחר (כנראה בחֵלֶב), תושב קרסנוברוד, בן תשע-עשרה, שנולד כאן בקרסנוברוד לטבל ורבקה, בני הזוג גורטלר, הגרים בקרסנוברוד ומתפרנסים מעבודת כפיים; ועם חיה קורנבליט (Kornblith), בת עשרים ושתיים, בת יעקב והנה (Hana), בני הזוג קורנבליט שכבר נפטרו, שנולדה (קריאה לא ודאית) בעיר זמושץ' וגרה שם אצל המשפחה. בנוכחות טבל גורטלר, אבי לייזור, ובנוכחות העדים [ילקו?] ליבל, [מוזג?], בן ארבעים ושתיים, ואנזלם באראן, שמש בית הכנסת, בן שלושים ושבע, הצהיר הרב כי היום נערכו לפניו נישואין דתיים בין הרווק לייזור גורטלר לבין העלמה חיה קורנבליט; שקדמו להם שלוש הכרזות, בקרסנוברוד ובזמושץ', ב-28 במאי וב-4 וב-11 ביוני השנה; שלנישואין ניתנה הסכמה בעל-פה של טבל גורטלר, אבי החתן, שנכח במקום; ושבני הזוג לא ערכו הסכם קדם-נישואין. התעודה נקראה ונחתמה בידי הרב, אבי החתן והעדים. החתן עצמו לא חתם."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "תעודת נישואין, ספר הרישום האזרחי היהודי (העותק הכפול) של קרסנוברוד, 1842, מעשה 4 (ארכיון זמושץ' 88/777/0/2.1/16, סריקה 18)"
+        },
+        {
+          "field": "תאריך",
+          "value": "12 ביוני 1842, קרסנוברוד; הרב מנדל ראף"
+        },
+        {
+          "field": "החתן",
+          "value": "לייזור גורטלר, בן 19 (נולד בערך 1823), נולד בקרסנוברוד; הוריו טבל ורבקה, בחיים; האב נכח, הסכים וחתם"
+        },
+        {
+          "field": "הכלה",
+          "value": "חיה קורנבליט, בת 22 (נולדה בערך 1820), כנראה נולדה בזמושץ' וגרה שם; הוריה יעקב והנה קורנבליט, שניהם כבר נפטרו"
+        },
+        {
+          "field": "ההכרזות",
+          "value": "בקרסנוברוד ובזמושץ'"
+        },
+        {
+          "field": "לא כתוב",
+          "value": "שמות הנעורים של האמהות (רבקה לא נקראת כאן \"לרנר\")"
+        }
+      ],
+      "notes": [
+        "Significance\nעד עכשיו התעודה הזאת הייתה ידועה רק מאינדקס. הסריקה קובעת את שם המשפחה Kornblith, מראה שמשפחת הכלה הייתה בזמושץ' ושהוריה נפטרו לפני 1842, ונותנת את חתימתו העברית של טבל חיים."
+      ]
+    },
+    {
+      "id": "doc_1848_death_tewel_chaim",
+      "title": "תעודת פטירה #35 בקרסנוברוד (1848) - טבל חיים גורטלר",
+      "category": "civil_scan",
+      "date": "13 בנובמבר 1848 (נרשם 15 בנובמבר)",
+      "year": 1848,
+      "location": "krasnobrod",
+      "locationLabel": "קרסנוברוד, פולין",
+      "archive": "ארכיון זמושץ', 88/777/0/2.1/22, סריקה 47",
+      "language": "פולנית בכתב יד",
+      "summary": "תעודת הפטירה של טבל חיים גורטלר, דור 8: משגיח בית הכנסת, נשוי, בן 51, נפטר בקרסנוברוד ב-13 בנובמבר 1848, \"בן המנוחים וולף וטיטה, בני הזוג גורטלר\", והשאיר אלמנה, רבקה. כאן מופיע לראשונה שם אמו, טיטה.",
+      "image": "assets/evidence/szukaj_2026-12-27/krasnobrod_1848_death_35_tewel_chaim_gortler.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Tewel_Chaim_Gortler",
+        "Wolf_Gortler_Elder",
+        "Tyta_Gortler",
+        "Ryfka_Lerner_Gortler"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/32684386?p_p_id=Jednostka&_Jednostka_delta=1&_Jednostka_cur=47",
+      "externalLabel": "הארכיון הלאומי הפולני (סריקה 47)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "35. Działo się w Mieście Krasnobrodzie, dnia piętnastego Listopada\nTysiąc ośmset czterdziestego ósmego roku, o godzinie ósmej rano.\nStawił się Starozakonny Josef Bank Wyrobnik lat sześćdzie-\nsiąt sześć, i Anzelm Baran Szkolnik lat czterdzieści trzy li-\nczący, tu w Krasnobrodzie zamieszkali, i oświadczyli: że w\ndniu trzynastym Miesiąca bieżącego i roku, o godzinie dru-\ngiej w nocy, umarł Starozakonny Tewel Chaim\nDwojga imion Gortler, Dozorca Bożniczny, żonaty,\nlat pięćdziesiąt jeden mający, syn niegdyś Wolfa i Tyty\nmałżonków Gortlerów już zmarłych, w Mieście Krasno-\nbrodzie zamieszkały, pozostawiwszy po sobie owdowiałą\nżonę Ryfkę tu w Krasnobrodzie. Po przekonaniu się\nnaocznie podpisanego o zejściu Tewla Chaima Gortler\nAkt ten Stawającym Świadkom przeczytany i przez\ntychże podpisany został.\nŚwiadkowie { Josef Bank          [Hebrew signature: יוסף באנק]\n            { Anzelm Baran        [Hebrew signature, roughly: אנשיל באראן [?]]\nUtrzymujący Akta Stanu Cywilnego Burmistrz\nJan W[...]ski [?]",
+          "dir": "rtl"
+        }
+      ],
+      "translations": [
+        "35. נעשה בעיר קרסנוברוד, ביום החמישה-עשר בנובמבר אלף שמונה מאות ארבעים ושמונה, בשעה שמונה בבוקר. התייצבו בן דת משה יוסף באנק (Josef Bank), פועל, בן שישים ושש, ואנזלם באראן (Anzelm Baran), שמש בית הכנסת, בן ארבעים ושלוש, תושבי קרסנוברוד, והצהירו כי ביום השלושה-עשר בחודש הנוכחי ובשנה הנוכחית, בשעה שתיים בלילה, נפטר בן דת משה טבל חיים, בעל שני שמות, גורטלר, משגיח (גבאי) בית הכנסת, נשוי, בן חמישים ואחת, בן המנוחים וולף וטיטה (Tyta), בני הזוג גורטלר, שכבר נפטרו, תושב העיר קרסנוברוד, והשאיר אחריו אישה אלמנה, רבקה (Ryfka), כאן בקרסנוברוד. לאחר שהחתום מטה נוכח במו עיניו בפטירתו של טבל חיים גורטלר, נקראה תעודה זו לפני העדים המצהירים ונחתמה על ידם.\n\nעדים: יוסף באנק, אנזלם באראן (חתמו באותיות לטיניות ובעברית). רושם האוכלוסין: ראש העיר יאן ו[...]סקי (קריאה לא ודאית)."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "תעודת פטירה, ספר הרישום האזרחי היהודי (העותק הכפול) של קרסנוברוד, 1848, מעשה 35 (ארכיון זמושץ' 88/777/0/2.1/22, סריקה 47)"
+        },
+        {
+          "field": "הנפטר",
+          "value": "טבל חיים גורטלר, משגיח בית הכנסת, נשוי, בן 51 (נולד בערך 1797)"
+        },
+        {
+          "field": "תאריך הפטירה",
+          "value": "13 בנובמבר 1848, שתיים בלילה, קרסנוברוד"
+        },
+        {
+          "field": "הורים",
+          "value": "וולף וטיטה גורטלר, שניהם כבר נפטרו (בלי שם נעורים ובלי מקום)"
+        },
+        {
+          "field": "אלמנה",
+          "value": "רבקה (Ryfka)"
+        }
+      ],
+      "notes": [
+        "Significance\nכאן נמצא לראשונה שם אמו של טבל חיים, טיטה: אישה בדור 9 של העץ. הגיל 51 מקדים את שנת הלידה המשוערת שלו לבערך 1797."
+      ]
+    },
+    {
       "id": "doc_1854_krasnobrod_death23_index_scan23",
       "title": "דף מספר הפטירות של קרסנוברוד (1854) - פטירת רבקה גורטלר ומפתח השנה",
       "category": "civil_scan",
@@ -15837,6 +16052,60 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_headstone_tzvia_hassar_hasid",
+      "title": "מצבת צביה חסיד (חאסר) בת זכריה, נתניה",
+      "category": "headstone",
+      "date": "22 במאי 1994 (י\"א בסיון תשנ\"ד)",
+      "year": 1994,
+      "location": "netanya",
+      "locationLabel": "בית העלמין שיכון ותיקים, נתניה (גוש 41, חלקה ד, שורה 5, קבר 6)",
+      "archive": "תצלום שנשלח על ידי נמרוד (כנראה BillionGraves 124871455)",
+      "language": "עברית",
+      "summary": "קרובה אפשרית, לא מוכחת: אם אביה זכריה הוא זכריה אביו של מאיר, היא אחות למחצה של מאיר (אמה הוידא, לא יונה). על המצבה כתוב «חסיד (חאסר)», כלומר שני שמות המשפחה יחד. לא מקושרת לעץ.",
+      "image": "assets/evidence/headstone_netanya_tzvia_hassar_hasid.png",
+      "vaultImageUrl": "",
+      "people": [],
+      "externalUrl": "https://billiongraves.com/jewish-genealogy/Tzvia---%D7%A6%D7%91%D7%99%D7%94-HASSAR---%D7%97%D7%90%D7%A1%D7%A8/124871455",
+      "externalLabel": "BillionGraves (מקור כנראה)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "[שורות עליונות: לא קריא ברזולוציה הזו, מעל ציור מנורה]\nחסיד (חאסר) צביה\nבת [לא קריא, כנראה זכריה] ז\"ל\nנפ' [כנראה י\"א סיון תשנ\"ד]\nת.נ.צ.ב.ה.",
+          "dir": "rtl"
+        }
+      ],
+      "translations": [
+        "מצבה שטוחה מאבן בהירה, עם ראש מצבה מוגבה. השורה הגדולה ברורה: «חסיד (חאסר) צביה». השורות הקטנות מטושטשות בתמונה (440×587 פיקסלים), והקריאה שלהן נשענת על רשומת החברה קדישא נתניה: «צביה חאסר (חסיד) - בת זכריה», נפטרה י\"א בסיון תשנ\"ד (22.5.1994). מימין לה ומאחוריה מצבות של משפחת «...מרדכי» ו«בצלאל מרדכי», שאינן קשורות."
+      ],
+      "facts": [
+        {
+          "field": "שם",
+          "value": "צביה, שם משפחה «חסיד (חאסר)» - כאן חסיד ראשון, ברשומת החברה קדישא חאסר ראשון"
+        },
+        {
+          "field": "אב",
+          "value": "זכריה (לפי החברה קדישא ו-BillionGraves); אם: הוידא (לפי BillionGraves / JewishGen J_ISRAEL_0130292)"
+        },
+        {
+          "field": "פטירה",
+          "value": "22 במאי 1994 (י\"א בסיון תשנ\"ד); לידה 1927 (לפי BillionGraves)"
+        },
+        {
+          "field": "מקום",
+          "value": "בית העלמין שיכון ותיקים, נתניה, גוש 41 חלקה ד שורה 5 קבר 6"
+        },
+        {
+          "field": "מקור התמונה",
+          "value": "נשלחה על ידי נמרוד, כנראה מ-BillionGraves 124871455"
+        }
+      ],
+      "notes": [
+        "Significance\nהמצבה עצמה מראה ששני שמות המשפחה, חסיד וחאסר, שייכים לאותה אישה, ובנתניה. זה מחזק את ההשערה שהשם המקורי של משפחת מאיר היה חאסר («חס'ר» בזיכרון המשפחה). אבל זו רק קרבה אפשרית: אמה הוידא ולא יונה, והיא מבוגרת ממאיר בכ-15-20 שנה, כך שאם היא מהמשפחה היא אחות למחצה של מאיר מנישואים קודמים של זכריה. לא מקושרת לעץ עד שמקור יחבר את זכריה שלה לזכריה של מאיר. בתמונה ברזולוציה גבוהה אפשר יהיה לקרוא את השורות העליונות, שאולי מזכירות ילדים או בעל."
+      ]
+    },
+    {
       "id": "doc_headstone_moshe_harry_cohen",
       "title": "מצבה - משה (הרי) כהן בן ברנרד (כנראה אחיו של רפאל)",
       "category": "headstone",
@@ -18030,9 +18299,12 @@ window.GENEALOGY_DATA = {
         "Tewel_Chaim_Gortler",
         "Jakob_Kornblit",
         "Ryfka_Lerner_Gortler",
-        "Wolf_Gortler_Elder"
+        "Wolf_Gortler_Elder",
+        "Tyta_Gortler"
       ],
       "documents": [
+        "doc_1842_marriage_lejzor_chaja",
+        "doc_1848_death_tewel_chaim",
         "doc_1854_krasnobrod_death23_index_scan23",
         "doc_1854_death_ryfka",
         "doc_1866_marriage_gortler",
@@ -18199,7 +18471,10 @@ window.GENEALOGY_DATA = {
         "Lejzor_Sztemer",
         "Brana_Kagan",
         "Jankiel_Lajter",
-        "Ruchla_Gajst"
+        "Ruchla_Gajst",
+        "Chaja_Kornblit_Gortler",
+        "Hena_Kornblit",
+        "Jakob_Kornblit"
       ],
       "documents": [
         "doc_1858_marriage_lejzor_sztemer_ruchla_gajst",
@@ -18513,6 +18788,35 @@ window.GENEALOGY_DATA = {
       ],
       "documents": [],
       "firstYear": 2023
+    },
+    {
+      "id": "netanya",
+      "name": "נתניה, ישראל",
+      "nativeName": "נתניה · השרון",
+      "region": "השרון, ישראל",
+      "status": "oral",
+      "statusLabel": "מקום קבורתו של מאיר חסיד (לפי נמרוד)",
+      "lat": 32.3215,
+      "lng": 34.8532,
+      "mainMap": {
+        "x": 568,
+        "y": 455
+      },
+      "line": "hasid",
+      "period": "לא ידוע (צביה נקברה בה ב-1994)",
+      "summary": "לפי נמרוד, מאיר (רחמים) חסיד, אבא של תמי, קבור בנתניה. הקבר עוד לא אותר. בנתניה קבורה גם צביה חסיד (חאסר) בת זכריה (1927-1994), אולי קרובת משפחה.",
+      "archivalFond": "חברה קדישא נתניה (ck-natanya.co.il).",
+      "links": [
+        {
+          "label": "חברה קדישא נתניה - חיפוש נפטרים",
+          "url": "https://ck-natanya.co.il/search-deceased/"
+        }
+      ],
+      "people": [],
+      "documents": [
+        "doc_headstone_tzvia_hassar_hasid"
+      ],
+      "firstYear": 1994
     },
     {
       "id": "rafalowka",
