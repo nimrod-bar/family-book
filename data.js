@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 28.12.2026 · 16:04
+// נבנה בתאריך: 28.12.2026 · 16:08
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -16,7 +16,7 @@ window.GENEALOGY_DATA = {
     "yizkorPhotosCount": 9,
     "provenPlaces": 16,
     "timelineEvents": 59,
-    "generatedAt": "28.12.2026 · 16:04"
+    "generatedAt": "28.12.2026 · 16:08"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -5163,12 +5163,16 @@ window.GENEALOGY_DATA = {
       "sex": "F",
       "photos": [
         {
+          "src": "family/img/tami_kleiman_bar.jpg",
+          "caption": ""
+        },
+        {
           "src": "family/img/tami_amit_tank.jpg",
-          "caption": "התאומים תמי ועמית על טנק, כשהיו ילדים"
+          "caption": "התאומים אמית (משמאל, עם הקסדה) ותמי על טנק, כשהיו ילדים"
         },
         {
           "src": "family/img/raaya_tami_amit.jpg",
-          "caption": "רעייה עם הנכדים התאומים, תמי ועמית"
+          "caption": "רעייה עם הנכדים התאומים: אמית (משמאל) ותמי (מימין)"
         }
       ]
     },
@@ -10036,7 +10040,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "src": "family/img/raaya_tami_amit.jpg",
-          "caption": "רעייה עם הנכדים התאומים, תמי ועמית"
+          "caption": "רעייה עם הנכדים התאומים: אמית (משמאל) ותמי (מימין)"
         }
       ]
     },
@@ -10295,12 +10299,16 @@ window.GENEALOGY_DATA = {
       "sex": "M",
       "photos": [
         {
+          "src": "family/img/amit_kleiman.jpg",
+          "caption": ""
+        },
+        {
           "src": "family/img/tami_amit_tank.jpg",
-          "caption": "התאומים תמי ועמית על טנק, כשהיו ילדים"
+          "caption": "התאומים אמית (משמאל, עם הקסדה) ותמי על טנק, כשהיו ילדים"
         },
         {
           "src": "family/img/raaya_tami_amit.jpg",
-          "caption": "רעייה עם הנכדים התאומים, תמי ועמית"
+          "caption": "רעייה עם הנכדים התאומים: אמית (משמאל) ותמי (מימין)"
         }
       ]
     },

@@ -1754,17 +1754,17 @@ window.FAMILY_DATA = {
       "died": "",
       "places": [],
       "story": "",
-      "photo": "",
+      "photo": "img/tami_kleiman_bar.jpg",
       "pictures": [
         {
           "src": "img/tami_amit_tank.jpg",
           "kind": "photo",
-          "caption": "התאומים תמי ועמית על טנק, כשהיו ילדים"
+          "caption": "התאומים אמית (משמאל, עם הקסדה) ותמי על טנק, כשהיו ילדים"
         },
         {
           "src": "img/raaya_tami_amit.jpg",
           "kind": "photo",
-          "caption": "רעייה עם הנכדים התאומים, תמי ועמית"
+          "caption": "רעייה עם הנכדים התאומים: אמית (משמאל) ותמי (מימין)"
         }
       ],
       "newWord": null,
@@ -3795,7 +3795,7 @@ window.FAMILY_DATA = {
         {
           "src": "img/raaya_tami_amit.jpg",
           "kind": "photo",
-          "caption": "רעייה עם הנכדים התאומים, תמי ועמית"
+          "caption": "רעייה עם הנכדים התאומים: אמית (משמאל) ותמי (מימין)"
         }
       ],
       "newWord": {
@@ -3906,17 +3906,17 @@ window.FAMILY_DATA = {
       "died": "",
       "places": [],
       "story": "",
-      "photo": "",
+      "photo": "img/amit_kleiman.jpg",
       "pictures": [
         {
           "src": "img/tami_amit_tank.jpg",
           "kind": "photo",
-          "caption": "התאומים תמי ועמית על טנק, כשהיו ילדים"
+          "caption": "התאומים אמית (משמאל, עם הקסדה) ותמי על טנק, כשהיו ילדים"
         },
         {
           "src": "img/raaya_tami_amit.jpg",
           "kind": "photo",
-          "caption": "רעייה עם הנכדים התאומים, תמי ועמית"
+          "caption": "רעייה עם הנכדים התאומים: אמית (משמאל) ותמי (מימין)"
         }
       ],
       "newWord": null,
