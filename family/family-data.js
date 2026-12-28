@@ -1646,13 +1646,15 @@ window.FAMILY_DATA = {
     },
     "Yitzhak_Marko": {
       "id": "Yitzhak_Marko",
-      "name": "סמל יצחק מרקו ז\"ל",
+      "name": "יצחק מרקו ז\"ל",
       "living": false,
       "probable": false,
       "father": "Avraham_Unknown_Surname",
       "mother": "Clara_Unknown_Surname",
       "children": [],
-      "spouses": [],
+      "spouses": [
+        "Col_Julie_Marko"
+      ],
       "siblings": [
         "Paula_Pnina_Cohen",
         "Lazar_Marko"
@@ -1664,7 +1666,7 @@ window.FAMILY_DATA = {
         "קפריסין",
         "טבריה"
       ],
-      "story": "",
+      "story": "יצחק היה אחיה של פנינה. הוא נולד בבוקרשט ועלה לארץ לבד, כשהיה בן 14. בהתחלה גר אצל משפחה מאמצת בתל מונד, ואחר כך הגיעו גם ההורים שלו, וכולם עברו לטבריה, ליד הכנרת שהוא כל כך אהב. הוא אהב מאוד כדורגל: עזר לנהל את קבוצת הפועל טבריה, שיחק עם ילדי השכונה והסביר להם את החוקים. השכנים זוכרים איש צנוע עם עיניים טובות. הוא נפל בשירות מילואים בהר החרמון ב-1971.",
       "photo": "img/yitzhak_marko_izkor.jpg",
       "pictures": [],
       "newWord": null,
@@ -2423,6 +2425,31 @@ window.FAMILY_DATA = {
       "line": "neutral",
       "side": "father",
       "spouseLine": ""
+    },
+    "Col_Julie_Marko": {
+      "id": "Col_Julie_Marko",
+      "name": "ג'וליה (ג'ולי) מרקו (לבית שאקי)",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [],
+      "spouses": [
+        "Yitzhak_Marko"
+      ],
+      "siblings": [],
+      "born": "טבריה",
+      "died": "נפטרה",
+      "places": [
+        "טבריה"
+      ],
+      "story": "ג'ולי נולדה בטבריה והתחתנה עם יצחק, אחיה של פנינה. השכנים זוכרים אישה חזקה עם חיוך ומילה טובה לכל אחד, שהכינה קלסונס לשבועות וקובה לחגי תשרי. אחרי שיצחק נפל, היא גידלה לבדה את שלושת הילדים שלהם.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": "אשתו של יצחק"
     },
     "Col_Fanny_Cohen": {
       "id": "Col_Fanny_Cohen",
