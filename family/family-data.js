@@ -846,7 +846,7 @@ window.FAMILY_DATA = {
       "photo": "img/moti_bar.jpg",
       "pictures": [
         {
-          "src": "../assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+          "src": "../assets/evidence/family_photo_brit_natan_group.jpg",
           "kind": "photo",
           "caption": "מוטי, נער (שלישי מימין, בסוודר הלבן), בברית של נתן, הבן של הדוד צבי. מאחוריו אבא שלו יעקב, ובאמצע אמא שלו צפורה ואחותו ציונה"
         },
@@ -1361,7 +1361,7 @@ window.FAMILY_DATA = {
           "caption": "צפורה ויעקב ביום החתונה שלהם, ביום ההולדת העשרים של צפורה"
         },
         {
-          "src": "../assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+          "src": "../assets/evidence/family_photo_brit_natan_group.jpg",
           "kind": "photo",
           "caption": "צפורה (באמצע, בשמלה המפוספסת) בברית של נתן, הבן של צבי. לפניה הבת שלה ציונה, ומימין בעלה יעקב והבן מוטי"
         },
@@ -1418,9 +1418,9 @@ window.FAMILY_DATA = {
       "photo": "",
       "pictures": [
         {
-          "src": "../assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+          "src": "../assets/evidence/family_photo_brit_natan_group.jpg",
           "kind": "photo",
-          "caption": "הברית של נתן: צבי (שני משמאל, מאחור), ציפי מחזיקה את נתן התינוק, ומסביב יעקב, צפורה, מוטי, ציונה, דודה דבורה ואיצה מאיר"
+          "caption": "הברית של נתן: צבי (שני משמאל, מאחור), ציפי מחזיקה את נתן התינוק, ומסביב יעקב, צפורה, מוטי, ציונה, וההורים של ציפי, דורה ושמעון"
         }
       ],
       "newWord": {
@@ -1526,7 +1526,7 @@ window.FAMILY_DATA = {
           "caption": "יעקב וצפורה ביום החתונה שלהם, בחיפה, 1952"
         },
         {
-          "src": "../assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+          "src": "../assets/evidence/family_photo_brit_natan_group.jpg",
           "kind": "photo",
           "caption": "יעקב (שני מימין, מאחור) בברית של נתן, הבן של אחיו צבי, עם כל המשפחה. לפניו הבן שלו מוטי, ובאמצע אשתו צפורה והבת ציונה"
         },
@@ -3252,7 +3252,7 @@ window.FAMILY_DATA = {
       "photo": "img/face_tziona.jpg",
       "pictures": [
         {
-          "src": "../assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+          "src": "../assets/evidence/family_photo_brit_natan_group.jpg",
           "kind": "photo",
           "caption": "ציונה (שלישית משמאל, ילדה בסוודר לבן) בברית של נתן, הבן של הדוד צבי. מאחוריה אמא שלה צפורה"
         },
@@ -3935,19 +3935,8 @@ window.FAMILY_DATA = {
         "חיפה"
       ],
       "story": "",
-      "photo": "img/dvora_goldstein.jpg",
-      "pictures": [
-        {
-          "src": "../assets/evidence/family_photo_brit_natan_yaakov_dvora_itche_meir.jpg",
-          "kind": "photo",
-          "caption": "דבורה (באמצע) בברית של נתן, הבן של צבי. משמאל בעלה איצה מאיר מחזיק את התינוק, ומימין יעקב"
-        },
-        {
-          "src": "../assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
-          "kind": "photo",
-          "caption": "דבורה (ראשונה משמאל) בתמונה משפחתית מהברית של נתן. בעלה איצה מאיר עומד בקצה השני, עם הכובע"
-        }
-      ],
+      "photo": "",
+      "pictures": [],
       "newWord": null,
       "line": "neutral",
       "side": "father",
@@ -3975,19 +3964,8 @@ window.FAMILY_DATA = {
         "חיפה"
       ],
       "story": "",
-      "photo": "img/itche_meir_goldstein.jpg",
-      "pictures": [
-        {
-          "src": "../assets/evidence/family_photo_brit_natan_yaakov_dvora_itche_meir.jpg",
-          "kind": "photo",
-          "caption": "איצה מאיר (עם הכובע) מחזיק את נתן התינוק, הבן של צבי, בברית שלו. לידו אשתו דבורה, ומימין יעקב"
-        },
-        {
-          "src": "../assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
-          "kind": "photo",
-          "caption": "איצה מאיר (ראשון מימין, עם הכובע) בתמונה משפחתית מהברית של נתן. אשתו דבורה עומדת בקצה השני"
-        }
-      ],
+      "photo": "",
+      "pictures": [],
       "newWord": null,
       "line": "neutral",
       "side": "father",
@@ -5064,9 +5042,14 @@ window.FAMILY_DATA = {
       "photo": "",
       "pictures": [
         {
-          "src": "../assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+          "src": "../assets/evidence/family_photo_brit_natan_group.jpg",
           "kind": "photo",
-          "caption": "ציפי מחזיקה את נתן, הבן שלה ושל צבי, ביום הברית שלו, מוקפת במשפחה"
+          "caption": "ציפי מחזיקה את נתן, הבן שלה ושל צבי, ביום הברית שלו. בשני הקצוות ההורים שלה: אבא שמעון עם הכובע מימין, ואמא דורה משמאל"
+        },
+        {
+          "src": "../assets/evidence/family_photo_brit_natan_hall.jpg",
+          "kind": "photo",
+          "caption": "סבא שמעון, אבא של ציפי, מחזיק את נתן התינוק בברית שלו. לידו אמא של ציפי, דורה, ומימין יעקב, האח של צבי"
         }
       ],
       "newWord": null,

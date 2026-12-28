@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 28.12.2026 · 18:30
+// נבנה בתאריך: 28.12.2026 · 19:17
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -16,7 +16,7 @@ window.GENEALOGY_DATA = {
     "yizkorPhotosCount": 9,
     "provenPlaces": 16,
     "timelineEvents": 63,
-    "generatedAt": "28.12.2026 · 18:30"
+    "generatedAt": "28.12.2026 · 19:17"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -2571,7 +2571,7 @@ window.GENEALOGY_DATA = {
           "caption": ""
         },
         {
-          "src": "assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+          "src": "assets/evidence/family_photo_brit_natan_group.jpg",
           "caption": "מוטי, נער (שלישי מימין, בסוודר הלבן), בברית של נתן, הבן של הדוד צבי. מאחוריו אבא שלו יעקב, ובאמצע אמא שלו צפורה ואחותו ציונה"
         },
         {
@@ -3996,7 +3996,7 @@ window.GENEALOGY_DATA = {
           "caption": "צפורה ויעקב ביום החתונה שלהם, ביום ההולדת העשרים של צפורה"
         },
         {
-          "src": "assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+          "src": "assets/evidence/family_photo_brit_natan_group.jpg",
           "caption": "צפורה (באמצע, בשמלה המפוספסת) בברית של נתן, הבן של צבי. לפניה הבת שלה ציונה, ומימין בעלה יעקב והבן מוטי"
         },
         {
@@ -4139,8 +4139,8 @@ window.GENEALOGY_DATA = {
       "sex": "M",
       "photos": [
         {
-          "src": "assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
-          "caption": "הברית של נתן: צבי (שני משמאל, מאחור), ציפי מחזיקה את נתן התינוק, ומסביב יעקב, צפורה, מוטי, ציונה, דודה דבורה ואיצה מאיר"
+          "src": "assets/evidence/family_photo_brit_natan_group.jpg",
+          "caption": "הברית של נתן: צבי (שני משמאל, מאחור), ציפי מחזיקה את נתן התינוק, ומסביב יעקב, צפורה, מוטי, ציונה, וההורים של ציפי, דורה ושמעון"
         }
       ]
     },
@@ -4491,7 +4491,7 @@ window.GENEALOGY_DATA = {
           "caption": "יעקב וצפורה ביום החתונה שלהם, בחיפה, 1952"
         },
         {
-          "src": "assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+          "src": "assets/evidence/family_photo_brit_natan_group.jpg",
           "caption": "יעקב (שני מימין, מאחור) בברית של נתן, הבן של אחיו צבי, עם כל המשפחה. לפניו הבן שלו מוטי, ובאמצע אשתו צפורה והבת ציונה"
         },
         {
@@ -8179,7 +8179,7 @@ window.GENEALOGY_DATA = {
           "caption": ""
         },
         {
-          "src": "assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+          "src": "assets/evidence/family_photo_brit_natan_group.jpg",
           "caption": "ציונה (שלישית משמאל, ילדה בסוודר לבן) בברית של נתן, הבן של הדוד צבי. מאחוריה אמא שלה צפורה"
         },
         {
@@ -9791,25 +9791,10 @@ window.GENEALOGY_DATA = {
       "documents": [
         "doc_1936_marriage_itche_meir_dvora",
         "doc_headstone_dvora_goldstein",
-        "doc_press_1979_dvora_goldstein",
-        "doc_photo_brit_natan",
-        "doc_photo_brit_natan_group"
+        "doc_press_1979_dvora_goldstein"
       ],
       "sex": "F",
-      "photos": [
-        {
-          "src": "family/img/dvora_goldstein.jpg",
-          "caption": ""
-        },
-        {
-          "src": "assets/evidence/family_photo_brit_natan_yaakov_dvora_itche_meir.jpg",
-          "caption": "דבורה (באמצע) בברית של נתן, הבן של צבי. משמאל בעלה איצה מאיר מחזיק את התינוק, ומימין יעקב"
-        },
-        {
-          "src": "assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
-          "caption": "דבורה (ראשונה משמאל) בתמונה משפחתית מהברית של נתן. בעלה איצה מאיר עומד בקצה השני, עם הכובע"
-        }
-      ]
+      "photos": []
     },
     "Col_Itche_Meir_Goldstein": {
       "id": "Col_Itche_Meir_Goldstein",
@@ -9883,25 +9868,10 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [
         "doc_1936_marriage_itche_meir_dvora",
-        "doc_headstone_yitzhak_meir_goldstein",
-        "doc_photo_brit_natan",
-        "doc_photo_brit_natan_group"
+        "doc_headstone_yitzhak_meir_goldstein"
       ],
       "sex": "M",
-      "photos": [
-        {
-          "src": "family/img/itche_meir_goldstein.jpg",
-          "caption": ""
-        },
-        {
-          "src": "assets/evidence/family_photo_brit_natan_yaakov_dvora_itche_meir.jpg",
-          "caption": "איצה מאיר (עם הכובע) מחזיק את נתן התינוק, הבן של צבי, בברית שלו. לידו אשתו דבורה, ומימין יעקב"
-        },
-        {
-          "src": "assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
-          "caption": "איצה מאיר (ראשון מימין, עם הכובע) בתמונה משפחתית מהברית של נתן. אשתו דבורה עומדת בקצה השני"
-        }
-      ]
+      "photos": []
     },
     "Living_Yaakov_Goldstein": {
       "id": "Living_Yaakov_Goldstein",
@@ -12518,13 +12488,18 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [
         "doc_grave_record_tzipi_barenblat",
+        "doc_photo_brit_natan",
         "doc_photo_brit_natan_group"
       ],
       "sex": "F",
       "photos": [
         {
-          "src": "assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
-          "caption": "ציפי מחזיקה את נתן, הבן שלה ושל צבי, ביום הברית שלו, מוקפת במשפחה"
+          "src": "assets/evidence/family_photo_brit_natan_group.jpg",
+          "caption": "ציפי מחזיקה את נתן, הבן שלה ושל צבי, ביום הברית שלו. בשני הקצוות ההורים שלה: אבא שמעון עם הכובע מימין, ואמא דורה משמאל"
+        },
+        {
+          "src": "assets/evidence/family_photo_brit_natan_hall.jpg",
+          "caption": "סבא שמעון, אבא של ציפי, מחזיק את נתן התינוק בברית שלו. לידו אמא של ציפי, דורה, ומימין יעקב, האח של צבי"
         }
       ]
     },
@@ -26502,7 +26477,7 @@ window.GENEALOGY_DATA = {
     },
     {
       "id": "doc_photo_brit_natan",
-      "title": "הברית של נתן, הבן של צבי: יעקב, דבורה ואיצה מאיר",
+      "title": "הברית של נתן, הבן של צבי: יעקב וההורים של ציפי",
       "category": "photo",
       "date": "לא ידוע",
       "year": null,
@@ -26510,13 +26485,12 @@ window.GENEALOGY_DATA = {
       "locationLabel": "לא ידוע",
       "archive": "מאלבום המשפחה, נשלח על ידי נמרוד, דצמבר 2026",
       "language": "",
-      "summary": "הברית של נתן, הבן של צבי ברנבלט. משמאל לימין, לפי נמרוד: איצה מאיר גולדשטיין עם הכובע, מחזיק את התינוק; דבורה, אשתו ואחותו של חיים; ילד לא מזוהה מאחור; ויעקב, אחיו של צבי, בעניבה. התמונה הראשונה שלנו של איצה מאיר ודבורה.",
-      "image": "assets/evidence/family_photo_brit_natan_yaakov_dvora_itche_meir.jpg",
+      "summary": "הברית של נתן, הבן של צבי ברנבלט. משמאל לימין, לפי נמרוד: אביה של ציפי עם הכובע, מחזיק את התינוק; אמה של ציפי; ילד לא מזוהה מאחור; ויעקב, אחיו של צבי, בעניבה. ההורים של ציפי הם דורה ושמעון מילגרוב; לפי זיכרונותיו של צבי, שמעון היה אביה החורג.",
+      "image": "assets/evidence/family_photo_brit_natan_hall.jpg",
       "vaultImageUrl": "",
       "people": [
         "Yaakov_Barenblat",
-        "Col_Dvora_Barenblat",
-        "Col_Itche_Meir_Goldstein",
+        "Col_Tzipi_Barenblat",
         "Tzvi_Barenblat"
       ],
       "externalUrl": "",
@@ -26531,12 +26505,12 @@ window.GENEALOGY_DATA = {
         }
       ],
       "translations": [
-        "תצלום בשחור-לבן, בתוך אולם. משמאל לימין (לפי נמרוד): איצה מאיר גולדשטיין, איש מבוגר עם כובע לבד, מחזיק את התינוק העטוף בלבן; דבורה, אשתו ואחותו של חיים ברנבלט; ילד לא מזוהה מאחור; ויעקב ברנבלט בחליפה ועניבה. התינוק הוא נתן, הבן של צבי ברנבלט, ביום הברית שלו. התמונה צולמה מחדש בטלפון, ויושרה וחותכה."
+        "תצלום בשחור-לבן, בתוך אולם. משמאל לימין (לפי נמרוד): אביה של ציפי (שמעון מילגרוב), איש מבוגר עם כובע לבד, מחזיק את התינוק העטוף בלבן; אמה של ציפי (דורה); ילד לא מזוהה מאחור; ויעקב ברנבלט בחליפה ועניבה. התינוק הוא נתן, הבן של צבי ברנבלט, ביום הברית שלו. התמונה צולמה מחדש בטלפון, ויושרה וחותכה."
       ],
       "facts": [
         {
           "field": "מי בתמונה (משמאל לימין)",
-          "value": "איצה מאיר (עם הכובע, מחזיק את התינוק), דבורה, ילד לא מזוהה, יעקב (בעניבה)"
+          "value": "אביה של ציפי, שמעון (עם הכובע, מחזיק את התינוק), אמה דורה, ילד לא מזוהה, יעקב (בעניבה)"
         },
         {
           "field": "האירוע",
@@ -26544,11 +26518,15 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "הזיהוי",
-          "value": "נמרוד, 27 בדצמבר 2026. בהתחלה חשב שזו הברית של מוטי, ואחר כך תיקן."
+          "value": "נמרוד, 27 בדצמבר 2026. בהתחלה חשב שזו הברית של מוטי, ואחר כך תיקן. את הזוג המבוגר זיהה בהתחלה כדבורה ואיצה מאיר גולדשטיין, וב-28 בדצמבר 2026 תיקן, על התמונה הקבוצתית מאותו אירוע: אלה ההורים של ציפי. אותו זוג, באותם בגדים, מופיע גם כאן."
+        },
+        {
+          "field": "השמות",
+          "value": "שמעון ודורה, לפי רישום הקבורה של ציפי; לפי זיכרונותיו של צבי, שמעון היה אביה החורג"
         }
       ],
       "notes": [
-        "Significance\nהתמונה הראשונה שלנו של איצה מאיר ושל דבורה."
+        "Significance\nהתמונה הראשונה שלנו של ההורים של ציפי."
       ]
     },
     {
@@ -26561,18 +26539,16 @@ window.GENEALOGY_DATA = {
       "locationLabel": "לא ידוע",
       "archive": "מאלבום המשפחה, נשלח על ידי נמרוד, דצמבר 2026",
       "language": "",
-      "summary": "תמונה משפחתית מהברית של נתן, הבן של צבי. מימין לשמאל, לפי נמרוד: איצה מאיר עם הכובע, יעקב, מוטי (נער), ציפי (אשתו של צבי) עם נתן התינוק, צפורה (אשתו של יעקב), ציונה, צבי ודבורה.",
-      "image": "assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
+      "summary": "תמונה משפחתית מהברית של נתן, הבן של צבי. מימין לשמאל, לפי נמרוד: אביה של ציפי (שמעון מילגרוב) עם הכובע, יעקב, מוטי (נער), ציפי (אשתו של צבי) עם נתן התינוק, צפורה (אשתו של יעקב), ציונה, צבי, ואמה של ציפי (דורה).",
+      "image": "assets/evidence/family_photo_brit_natan_group.jpg",
       "vaultImageUrl": "",
       "people": [
-        "Col_Itche_Meir_Goldstein",
         "Yaakov_Barenblat",
         "Mordechai_Yosef_Bar",
         "Col_Tzipi_Barenblat",
         "Tzipora_Barenblat",
         "Living_Tziona",
-        "Tzvi_Barenblat",
-        "Col_Dvora_Barenblat"
+        "Tzvi_Barenblat"
       ],
       "externalUrl": "",
       "externalLabel": "",
@@ -26586,12 +26562,12 @@ window.GENEALOGY_DATA = {
         }
       ],
       "translations": [
-        "תצלום קבוצתי בשחור-לבן, בתוך חדר, מאותו אירוע כמו Doc Photo Brit Natan Yaakov Dvora Itche Meir. מימין לשמאל (לפי נמרוד): איצה מאיר גולדשטיין עם כובע; יעקב ברנבלט, מאחור; מוטי, נער בסוודר לבן; ציפי, אשתו של צבי, מחזיקה את נתן התינוק; צפורה, אשתו של יעקב, בשמלה מפוספסת; ציונה, ילדה בסוודר לבן; צבי ברנבלט, מאחור בעניבה; ודבורה גולדשטיין. התמונה צולמה מחדש בטלפון וחותכה."
+        "תצלום קבוצתי בשחור-לבן, בתוך חדר, מאותו אירוע כמו Doc Photo Brit Natan Hall. מימין לשמאל (לפי נמרוד): אביה של ציפי (שמעון מילגרוב) עם כובע; יעקב ברנבלט, מאחור; מוטי, נער בסוודר לבן; ציפי, אשתו של צבי, מחזיקה את נתן התינוק; צפורה, אשתו של יעקב, בשמלה מפוספסת; ציונה, ילדה בסוודר לבן; צבי ברנבלט, מאחור בעניבה; ואמה של ציפי (דורה). התמונה צולמה מחדש בטלפון וחותכה."
       ],
       "facts": [
         {
           "field": "מי בתמונה (מימין לשמאל)",
-          "value": "איצה מאיר, יעקב, מוטי, ציפי עם נתן, צפורה, ציונה, צבי, דבורה"
+          "value": "אביה של ציפי (שמעון), יעקב, מוטי, ציפי עם נתן, צפורה, ציונה, צבי, אמה של ציפי (דורה)"
         },
         {
           "field": "האירוע",
@@ -26599,7 +26575,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "הזיהוי",
-          "value": "נמרוד, 27 בדצמבר 2026"
+          "value": "נמרוד, 27 בדצמבר 2026. את הזוג המבוגר זיהה בהתחלה כדבורה ואיצה מאיר גולדשטיין, וב-28 בדצמבר 2026 תיקן: אלה ההורים של ציפי"
         }
       ],
       "notes": [
