@@ -2177,7 +2177,9 @@ window.FAMILY_DATA = {
       "father": "Dov_Cohen",
       "mother": "Mina_Cohen",
       "children": [],
-      "spouses": [],
+      "spouses": [
+        "Col_Adela_Cohen"
+      ],
       "siblings": [
         "Rafael_Cohen",
         "Col_Fanny_Cohen",
@@ -2189,6 +2191,31 @@ window.FAMILY_DATA = {
       "died": "16 בדצמבר 1979, חיפה",
       "places": [
         "בוקרשט",
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Adela_Cohen": {
+      "id": "Col_Adela_Cohen",
+      "name": "אדלה כהן",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [],
+      "spouses": [
+        "Col_Meir_Cohen"
+      ],
+      "siblings": [],
+      "born": "5 ביוני 1919, רומניה",
+      "died": "21 בפברואר 2002, חיפה",
+      "places": [
+        "רומניה",
         "חיפה"
       ],
       "story": "",
@@ -3886,7 +3913,7 @@ window.FAMILY_DATA = {
       "siblings": [
         "Col_Sima_Bard",
         "Col_Yehoshua_Avigdor_Bard",
-        "Col_Glika_Bard",
+        "Col_Toiba_Bard",
         "Col_Yosef_Bard"
       ],
       "born": "בערך 1897–1900",
@@ -3927,7 +3954,7 @@ window.FAMILY_DATA = {
         "Tzvi_Bard"
       ],
       "siblings": [
-        "Col_Mina_Bart"
+        "Col_Michael_Bart"
       ],
       "born": "בערך 1899–1902",
       "died": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
@@ -4010,7 +4037,7 @@ window.FAMILY_DATA = {
         "Tzvi_Bard",
         "Col_Sima_Bard",
         "Col_Yehoshua_Avigdor_Bard",
-        "Col_Glika_Bard",
+        "Col_Toiba_Bard",
         "Col_Yosef_Bard"
       ],
       "spouses": [
@@ -4046,7 +4073,7 @@ window.FAMILY_DATA = {
         "Tzvi_Bard",
         "Col_Sima_Bard",
         "Col_Yehoshua_Avigdor_Bard",
-        "Col_Glika_Bard",
+        "Col_Toiba_Bard",
         "Col_Yosef_Bard"
       ],
       "spouses": [
@@ -4075,7 +4102,7 @@ window.FAMILY_DATA = {
       "mother": null,
       "children": [
         "Rosa_Bard",
-        "Col_Mina_Bart"
+        "Col_Michael_Bart"
       ],
       "spouses": [
         "Tova_Bart"
@@ -4100,7 +4127,7 @@ window.FAMILY_DATA = {
       "mother": null,
       "children": [
         "Rosa_Bard",
-        "Col_Mina_Bart"
+        "Col_Michael_Bart"
       ],
       "spouses": [
         "Yehoshua_Bart"
@@ -4936,7 +4963,7 @@ window.FAMILY_DATA = {
       "siblings": [
         "Tzvi_Bard",
         "Col_Yehoshua_Avigdor_Bard",
-        "Col_Glika_Bard",
+        "Col_Toiba_Bard",
         "Col_Yosef_Bard"
       ],
       "born": "בערך 1893 או 1910, אוסובה",
@@ -4964,7 +4991,7 @@ window.FAMILY_DATA = {
       "siblings": [
         "Tzvi_Bard",
         "Col_Sima_Bard",
-        "Col_Glika_Bard",
+        "Col_Toiba_Bard",
         "Col_Yosef_Bard"
       ],
       "born": "1902, אוסובה",
@@ -4980,11 +5007,11 @@ window.FAMILY_DATA = {
       "line": "neutral",
       "side": "mother"
     },
-    "Col_Glika_Bard": {
-      "id": "Col_Glika_Bard",
-      "name": "גליקה ברד",
+    "Col_Toiba_Bard": {
+      "id": "Col_Toiba_Bard",
+      "name": "טויבה ברד",
       "living": false,
-      "probable": true,
+      "probable": false,
       "father": "Moshe_Bard",
       "mother": "Lea_Bard",
       "children": [],
@@ -4995,7 +5022,7 @@ window.FAMILY_DATA = {
         "Col_Yehoshua_Avigdor_Bard",
         "Col_Yosef_Bard"
       ],
-      "born": "1906, אוסובה",
+      "born": "1906/1895, אוסובה",
       "died": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), אוסובה",
       "places": [
         "אוסובה",
@@ -5008,11 +5035,11 @@ window.FAMILY_DATA = {
       "line": "neutral",
       "side": "mother"
     },
-    "Col_Mina_Bart": {
-      "id": "Col_Mina_Bart",
-      "name": "מינה ברט",
+    "Col_Michael_Bart": {
+      "id": "Col_Michael_Bart",
+      "name": "מיכאל ברט",
       "living": false,
-      "probable": true,
+      "probable": false,
       "father": "Yehoshua_Bart",
       "mother": "Tova_Bart",
       "children": [],
@@ -5755,7 +5782,7 @@ window.FAMILY_DATA = {
         "Tzvi_Bard",
         "Col_Sima_Bard",
         "Col_Yehoshua_Avigdor_Bard",
-        "Col_Glika_Bard"
+        "Col_Toiba_Bard"
       ],
       "born": "1907, אוסובה",
       "died": "1942, רוסיה",
