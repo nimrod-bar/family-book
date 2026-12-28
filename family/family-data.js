@@ -176,7 +176,12 @@ window.FAMILY_DATA = {
       "children": [
         "Golda_Gurtler",
         "Col_Tzipora_Sharf",
-        "Col_Avraham_Lajter"
+        "Col_Avraham_Lajter",
+        "Col_Mordchaj_Lajter",
+        "Col_Izaak_Lajter",
+        "Col_Baruch_Lajter",
+        "Col_Rachela_Lajter",
+        "Col_Pesia_Lajter"
       ],
       "spouses": [
         "David_Unknown_Surname_Krasnobrod"
@@ -248,14 +253,16 @@ window.FAMILY_DATA = {
         "Col_Baruch_Lajter",
         "Col_Avraham_Lajter",
         "Col_Rachela_Lajter",
-        "Col_Pesia_Lajter"
+        "Col_Pesia_Lajter",
+        "Col_Mordchaj_Lajter",
+        "Col_Izaak_Lajter"
       ],
       "spouses": [
         "Chaya_Unknown_Surname_Krasnobrod"
       ],
       "siblings": [],
       "born": "בערך 1867, יוזפוב",
-      "died": "לפני המלחמה, בפולין (ממחלה)",
+      "died": "בין אוקטובר 1922 ליולי 1929, יוזפוב",
       "places": [
         "יוזפוב"
       ],
@@ -411,7 +418,8 @@ window.FAMILY_DATA = {
       "children": [
         "Shmuel_Gurtler",
         "Zeev_Welwel_Gurtler",
-        "Yocheved_Gurtler_Nus"
+        "Yocheved_Gurtler_Nus",
+        "Col_Sara_Gortler_Tauman"
       ],
       "spouses": [
         "Yaakov_Gurtler"
@@ -448,7 +456,9 @@ window.FAMILY_DATA = {
         "Col_Baruch_Lajter",
         "Col_Avraham_Lajter",
         "Col_Rachela_Lajter",
-        "Col_Pesia_Lajter"
+        "Col_Pesia_Lajter",
+        "Col_Mordchaj_Lajter",
+        "Col_Izaak_Lajter"
       ],
       "born": "1909, יוזפוב (מחוז בילגוראי)",
       "died": "3 בינואר 1991, חיפה",
@@ -1038,7 +1048,9 @@ window.FAMILY_DATA = {
       "spouses": [
         "Chaim_Barenblat"
       ],
-      "siblings": [],
+      "siblings": [
+        "Col_Wolf_Wajsman"
+      ],
       "born": "15 במרץ 1898, טרנוגרוד",
       "died": "בערך דצמבר 1931, לבוב",
       "places": [
@@ -1106,7 +1118,8 @@ window.FAMILY_DATA = {
         "Yocheved_Gurtler_Nus",
         "Col_Sucha_Gortler",
         "Col_Hena_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "born": "1905, קרסנוברוד",
       "died": "5 ביולי 1976, חיפה",
@@ -1481,7 +1494,8 @@ window.FAMILY_DATA = {
         "Yocheved_Gurtler_Nus",
         "Col_Sucha_Gortler",
         "Col_Hena_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "spouses": [
         "Mindl_Gurtler",
@@ -1522,7 +1536,7 @@ window.FAMILY_DATA = {
         "Paula_Pnina_Cohen",
         "Lazar_Marko"
       ],
-      "born": "1933, בוקרשט",
+      "born": "8 בינואר 1933, בוקרשט",
       "died": "15 במרץ 1971, החרמון",
       "places": [
         "בוקרשט",
@@ -1554,7 +1568,8 @@ window.FAMILY_DATA = {
         "Col_Ruvin_Gortler",
         "Col_Sucha_Gortler",
         "Col_Hena_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "born": "2 במאי 1917, קרסנוברוד",
       "died": "אחרי 1956, חיפה",
@@ -1587,7 +1602,8 @@ window.FAMILY_DATA = {
         "Col_Ruvin_Gortler",
         "Col_Sucha_Gortler",
         "Col_Hena_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "born": "שנות ה-1905–1915, קרסנוברוד",
       "died": "כנראה 24 ביוני 1936, קרסנוברוד",
@@ -1603,7 +1619,7 @@ window.FAMILY_DATA = {
     },
     "Nimrod_Bar": {
       "id": "Nimrod_Bar",
-      "name": "נמרוד בר",
+      "name": "נמרוד (שמואל) בר",
       "living": true,
       "probable": false,
       "father": "Mordechai_Yosef_Bar",
@@ -1743,13 +1759,15 @@ window.FAMILY_DATA = {
     },
     "Arnon_Bar": {
       "id": "Arnon_Bar",
-      "name": "ארנון בר",
+      "name": "ארנון (חיים) בר",
       "living": true,
       "probable": false,
       "father": "Mordechai_Yosef_Bar",
       "mother": "Rachel_Bar",
       "children": [],
-      "spouses": [],
+      "spouses": [
+        "Mor_Bar"
+      ],
       "siblings": [
         "Nimrod_Bar",
         "Hadar_Bar"
@@ -1766,7 +1784,7 @@ window.FAMILY_DATA = {
     },
     "Hadar_Bar": {
       "id": "Hadar_Bar",
-      "name": "הדר בר",
+      "name": "הדר (קלרה) בר",
       "living": true,
       "probable": false,
       "father": "Mordechai_Yosef_Bar",
@@ -2198,7 +2216,8 @@ window.FAMILY_DATA = {
         "Yocheved_Gurtler_Nus",
         "Col_Sucha_Gortler",
         "Col_Hena_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "born": "19 באוגוסט 1895, קרסנוברוד",
       "died": "נספה בשואה (לבון, אוקראינה)",
@@ -2231,7 +2250,8 @@ window.FAMILY_DATA = {
         "Yocheved_Gurtler_Nus",
         "Col_Sucha_Gortler",
         "Col_Hena_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "born": "17 ביוני 1899, קרסנוברוד",
       "died": "",
@@ -2263,7 +2283,8 @@ window.FAMILY_DATA = {
         "Col_Ruvin_Gortler",
         "Col_Sucha_Gortler",
         "Col_Hena_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "born": "כנראה כ-1902, קרסנוברוד",
       "died": "נספתה בשואה (איזביצה)",
@@ -2295,7 +2316,8 @@ window.FAMILY_DATA = {
         "Col_Perla_Kam",
         "Col_Sucha_Gortler",
         "Col_Hena_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "born": "19 באוגוסט 1902, קרסנוברוד",
       "died": "",
@@ -2567,9 +2589,11 @@ window.FAMILY_DATA = {
         "Col_Baruch_Lajter",
         "Col_Avraham_Lajter",
         "Col_Rachela_Lajter",
-        "Col_Pesia_Lajter"
+        "Col_Pesia_Lajter",
+        "Col_Mordchaj_Lajter",
+        "Col_Izaak_Lajter"
       ],
-      "born": "",
+      "born": "15 בינואר 1921, יוזפוב",
       "died": "21 במרץ 1992, גן חיים",
       "places": [
         "יוזפוב",
@@ -2756,10 +2780,10 @@ window.FAMILY_DATA = {
     "Col_Baruch_Lajter": {
       "id": "Col_Baruch_Lajter",
       "name": "ברוך לייטר",
-      "living": true,
+      "living": false,
       "probable": false,
       "father": "David_Unknown_Surname_Krasnobrod",
-      "mother": null,
+      "mother": "Chaya_Unknown_Surname_Krasnobrod",
       "children": [],
       "spouses": [],
       "siblings": [
@@ -2767,11 +2791,17 @@ window.FAMILY_DATA = {
         "Col_Tzipora_Sharf",
         "Col_Avraham_Lajter",
         "Col_Rachela_Lajter",
-        "Col_Pesia_Lajter"
+        "Col_Pesia_Lajter",
+        "Col_Mordchaj_Lajter",
+        "Col_Izaak_Lajter"
       ],
-      "born": "",
+      "born": "12 במאי 1913, יוזפוב",
       "died": "",
-      "places": [],
+      "places": [
+        "יוזפוב",
+        "כפר סבא",
+        "ברזיל"
+      ],
       "story": "",
       "photo": "",
       "pictures": [],
@@ -2782,22 +2812,29 @@ window.FAMILY_DATA = {
     "Col_Avraham_Lajter": {
       "id": "Col_Avraham_Lajter",
       "name": "אברהם לייטר",
-      "living": true,
+      "living": false,
       "probable": false,
       "father": "David_Unknown_Surname_Krasnobrod",
       "mother": "Chaya_Unknown_Surname_Krasnobrod",
-      "children": [],
+      "children": [
+        "Col_Dawid_Saloma_Lajter_Jr"
+      ],
       "spouses": [],
       "siblings": [
         "Golda_Gurtler",
         "Col_Tzipora_Sharf",
         "Col_Baruch_Lajter",
         "Col_Rachela_Lajter",
-        "Col_Pesia_Lajter"
+        "Col_Pesia_Lajter",
+        "Col_Mordchaj_Lajter",
+        "Col_Izaak_Lajter"
       ],
-      "born": "",
+      "born": "בערך 1908, יוזפוב",
       "died": "",
-      "places": [],
+      "places": [
+        "יוזפוב",
+        "ברזיל"
+      ],
       "story": "",
       "photo": "",
       "pictures": [],
@@ -2807,11 +2844,11 @@ window.FAMILY_DATA = {
     },
     "Col_Rachela_Lajter": {
       "id": "Col_Rachela_Lajter",
-      "name": "רחלה (לבית לייטר)",
-      "living": true,
+      "name": "רחלה רפפורט (לבית לייטר)",
+      "living": false,
       "probable": false,
       "father": "David_Unknown_Surname_Krasnobrod",
-      "mother": null,
+      "mother": "Chaya_Unknown_Surname_Krasnobrod",
       "children": [
         "Living_Yehudit_Rachela",
         "Living_Baruch_Rachela",
@@ -2823,11 +2860,15 @@ window.FAMILY_DATA = {
         "Col_Tzipora_Sharf",
         "Col_Baruch_Lajter",
         "Col_Avraham_Lajter",
-        "Col_Pesia_Lajter"
+        "Col_Pesia_Lajter",
+        "Col_Mordchaj_Lajter",
+        "Col_Izaak_Lajter"
       ],
-      "born": "",
+      "born": "1916, יוזפוב",
       "died": "",
-      "places": [],
+      "places": [
+        "יוזפוב"
+      ],
       "story": "",
       "photo": "",
       "pictures": [],
@@ -2837,11 +2878,11 @@ window.FAMILY_DATA = {
     },
     "Col_Pesia_Lajter": {
       "id": "Col_Pesia_Lajter",
-      "name": "פסיה (פשה) (לבית לייטר)",
-      "living": true,
+      "name": "פסיה (פשה) גרינבאום (לבית לייטר)",
+      "living": false,
       "probable": false,
       "father": "David_Unknown_Surname_Krasnobrod",
-      "mother": null,
+      "mother": "Chaya_Unknown_Surname_Krasnobrod",
       "children": [],
       "spouses": [],
       "siblings": [
@@ -2849,11 +2890,17 @@ window.FAMILY_DATA = {
         "Col_Tzipora_Sharf",
         "Col_Baruch_Lajter",
         "Col_Avraham_Lajter",
-        "Col_Rachela_Lajter"
+        "Col_Rachela_Lajter",
+        "Col_Mordchaj_Lajter",
+        "Col_Izaak_Lajter"
       ],
-      "born": "",
+      "born": "15 באוקטובר 1918, יוזפוב",
       "died": "",
-      "places": [],
+      "places": [
+        "יוזפוב",
+        "כפר סבא",
+        "ברזיל"
+      ],
       "story": "",
       "photo": "",
       "pictures": [],
@@ -2948,7 +2995,8 @@ window.FAMILY_DATA = {
         "Zeev_Welwel_Gurtler",
         "Yocheved_Gurtler_Nus",
         "Col_Hena_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "born": "",
       "died": "",
@@ -2978,7 +3026,8 @@ window.FAMILY_DATA = {
         "Zeev_Welwel_Gurtler",
         "Yocheved_Gurtler_Nus",
         "Col_Sucha_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "born": "",
       "died": "",
@@ -3008,7 +3057,8 @@ window.FAMILY_DATA = {
         "Zeev_Welwel_Gurtler",
         "Yocheved_Gurtler_Nus",
         "Col_Sucha_Gortler",
-        "Col_Hena_Gortler"
+        "Col_Hena_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "born": "",
       "died": "",
@@ -3036,7 +3086,9 @@ window.FAMILY_DATA = {
       "spouses": [
         "Bajla_Frajman"
       ],
-      "siblings": [],
+      "siblings": [
+        "Col_Merla_Berenblat_Bronsztajn"
+      ],
       "born": "10 באפריל 1869, מיונצ'ין (ליד גרבובייץ)",
       "died": "21 בדצמבר 1950 (י\"ב טבת תשי\"א), חיפה",
       "places": [
@@ -3066,7 +3118,9 @@ window.FAMILY_DATA = {
       "spouses": [
         "Szmul_Barenblat"
       ],
-      "siblings": [],
+      "siblings": [
+        "Col_Henia_Frajman"
+      ],
       "born": "9 במאי 1874, טומשוב לובלסקי",
       "died": "פברואר 1937 (ח' אדר תרצ\"ז), טומשוב לובלסקי",
       "places": [
@@ -3087,7 +3141,8 @@ window.FAMILY_DATA = {
       "father": null,
       "mother": null,
       "children": [
-        "Sarah_Barenblat"
+        "Sarah_Barenblat",
+        "Col_Wolf_Wajsman"
       ],
       "spouses": [
         "Sura_Fajga_Braunsztajn"
@@ -3113,7 +3168,8 @@ window.FAMILY_DATA = {
       "father": null,
       "mother": null,
       "children": [
-        "Sarah_Barenblat"
+        "Sarah_Barenblat",
+        "Col_Wolf_Wajsman"
       ],
       "spouses": [
         "Zelman_Wajsman"
@@ -3204,7 +3260,7 @@ window.FAMILY_DATA = {
         "Col_Meir_Barenblat",
         "Col_Moshe_Barenblat"
       ],
-      "born": "בערך 1905-1911, טומשוב לובלסקי",
+      "born": "בערך 1904-1905, טומשוב לובלסקי",
       "died": "17 בפברואר 1978, חיפה",
       "places": [
         "טומשוב לובלסקי",
@@ -3316,17 +3372,18 @@ window.FAMILY_DATA = {
       "name": "ישראל יעקב ברנבלט",
       "living": false,
       "probable": false,
-      "father": null,
-      "mother": null,
+      "father": "Shaul_Berenblat",
+      "mother": "Dwojra_Berenblat",
       "children": [
-        "Szmul_Barenblat"
+        "Szmul_Barenblat",
+        "Col_Merla_Berenblat_Bronsztajn"
       ],
       "spouses": [
         "Rajza_Brucha_Gajperman"
       ],
       "siblings": [],
       "born": "בערך 1850",
-      "died": "",
+      "died": "אחרי אפריל 1887",
       "places": [
         "מיונצ'ין",
         "טומשוב לובלסקי"
@@ -3343,17 +3400,21 @@ window.FAMILY_DATA = {
       "name": "חיים פלטיאל פריימן",
       "living": false,
       "probable": false,
-      "father": null,
-      "mother": null,
+      "father": "Herszek_Frajman",
+      "mother": "Bajla_Frajman_Elder",
       "children": [
-        "Bajla_Frajman"
+        "Bajla_Frajman",
+        "Col_Henia_Frajman"
       ],
       "spouses": [
         "Ita_Frajman"
       ],
-      "siblings": [],
+      "siblings": [
+        "Col_Chana_Blima_Frajman",
+        "Col_Icek_Jankiel_Frajman"
+      ],
       "born": "בערך 1836, איזביצה",
-      "died": "",
+      "died": "בין דצמבר 1887 ל-1901",
       "places": [
         "איזביצה",
         "טומשוב לובלסקי"
@@ -3370,17 +3431,18 @@ window.FAMILY_DATA = {
       "name": "רייזלה ברכה ברנבלט (לבית גייפרמן)",
       "living": false,
       "probable": false,
-      "father": null,
-      "mother": null,
+      "father": "Majer_Gajperman",
+      "mother": "Symka_Gajperman",
       "children": [
-        "Szmul_Barenblat"
+        "Szmul_Barenblat",
+        "Col_Merla_Berenblat_Bronsztajn"
       ],
       "spouses": [
         "Israel_Yaakov_Barenblat"
       ],
       "siblings": [],
       "born": "בערך 1849",
-      "died": "",
+      "died": "אחרי אפריל 1887",
       "places": [
         "מיונצ'ין",
         "ליד גרבובייץ"
@@ -3397,17 +3459,18 @@ window.FAMILY_DATA = {
       "name": "איטה רייזלה פריימן (לבית צובל)",
       "living": false,
       "probable": false,
-      "father": null,
-      "mother": null,
+      "father": "Boruch_Cobel",
+      "mother": "Ita_Mala_Blajser_Cobel",
       "children": [
-        "Bajla_Frajman"
+        "Bajla_Frajman",
+        "Col_Henia_Frajman"
       ],
       "spouses": [
         "Chaim_Paltiel_Frajman"
       ],
       "siblings": [],
-      "born": "בערך 1836, טומשוב לובלסקי",
-      "died": "",
+      "born": "31 במאי 1836, טומשוב לובלסקי",
+      "died": "אחרי 1892",
       "places": [
         "טומשוב לובלסקי"
       ],
@@ -3475,8 +3538,8 @@ window.FAMILY_DATA = {
       "name": "אליעזר (לייזר) שטמר",
       "living": false,
       "probable": false,
-      "father": null,
-      "mother": null,
+      "father": "Ankiel_Sztemer",
+      "mother": "Tajba_Sztemer",
       "children": [
         "Chaya_Unknown_Surname_Krasnobrod"
       ],
@@ -3501,8 +3564,8 @@ window.FAMILY_DATA = {
       "name": "רוחלה שטמר (לבית גייסט)",
       "living": false,
       "probable": false,
-      "father": null,
-      "mother": null,
+      "father": "Szloma_Gajst",
+      "mother": "Dwojra_Krejtner_Gajst",
       "children": [
         "Chaya_Unknown_Surname_Krasnobrod"
       ],
@@ -3810,11 +3873,16 @@ window.FAMILY_DATA = {
       "spouses": [
         "Rosa_Bard"
       ],
-      "siblings": [],
+      "siblings": [
+        "Col_Sima_Bard",
+        "Col_Yehoshua_Avigdor_Bard",
+        "Col_Glika_Bard"
+      ],
       "born": "בערך 1897–1900",
-      "died": "1942, נרצח (רפאלובקה)",
+      "died": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
       "places": [
-        "רפאלובקה"
+        "אוסובה ורפאלובקה",
+        "פולין"
       ],
       "story": "צבי ברד הוא אבא של רעייה קליימן. הוא גר בעיירה רפאלובקה שבפולין, והיתה לו חנות מכולת, ואחר כך הוא סחר בעצים. היו לו ולרוזה שישה ילדים. בשנת 1942 הנאצים רצחו אותו, את רוזה ואת ארבעת הילדים הקטנים. רק רעייה ואחותה הגדולה גניה, שברחו לרוסיה, נשארו בחיים. כנראה שצבייה, סבתא של יואב וגלי, קיבלה את שמה על שמו.",
       "photo": "",
@@ -3841,9 +3909,11 @@ window.FAMILY_DATA = {
       "spouses": [
         "Tzvi_Bard"
       ],
-      "siblings": [],
+      "siblings": [
+        "Col_Mina_Bart"
+      ],
       "born": "בערך 1899–1902",
-      "died": "1942, נרצחה (רפאלובקה)",
+      "died": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
       "places": [
         "רפאלובקה"
       ],
@@ -3911,19 +3981,25 @@ window.FAMILY_DATA = {
       "name": "משה ברד",
       "living": false,
       "probable": false,
-      "father": null,
-      "mother": null,
+      "father": "Zissel_Bard",
+      "mother": "Henia_Bard",
       "children": [
-        "Tzvi_Bard"
+        "Tzvi_Bard",
+        "Col_Sima_Bard",
+        "Col_Yehoshua_Avigdor_Bard",
+        "Col_Glika_Bard"
       ],
       "spouses": [
         "Lea_Bard"
       ],
       "siblings": [],
-      "born": "",
-      "died": "",
-      "places": [],
-      "story": "משה ברד הוא אבא של צבי ברד, וסבא של רעייה קליימן. את השם שלו אנחנו יודעים מהדפים שכתבו נכדותיו ביד ושם, לזכר בנו צבי.",
+      "born": "1877",
+      "died": "יולי 1942 (אב תש\"ב), אוסובה",
+      "places": [
+        "אוסובה",
+        "פולין"
+      ],
+      "story": "משה ברד הוא אבא של צבי ברד, וסבא של רעייה קליימן. הוא נולד בשנת 1877, עבד כצבע בעיירה אוסובה שבפולין והיה חבר תנועת המזרחי. נכדתו גניה רשמה את שמו ואת שמות הוריו זיסל והניה בדף עד ביד ושם.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -3932,22 +4008,28 @@ window.FAMILY_DATA = {
     },
     "Lea_Bard": {
       "id": "Lea_Bard",
-      "name": "לאה (או חוה) ברד",
+      "name": "לאה ברד (לבית פוסטרמן)",
       "living": false,
-      "probable": true,
-      "father": null,
+      "probable": false,
+      "father": "Yitzhak_Eliyahu_Fosterman",
       "mother": null,
       "children": [
-        "Tzvi_Bard"
+        "Tzvi_Bard",
+        "Col_Sima_Bard",
+        "Col_Yehoshua_Avigdor_Bard",
+        "Col_Glika_Bard"
       ],
       "spouses": [
         "Moshe_Bard"
       ],
       "siblings": [],
-      "born": "",
-      "died": "",
-      "places": [],
-      "story": "לאה היא אמא של צבי ברד, וסבתא של רעייה קליימן. כנראה קראו לה לאה, ואולי גם חוה. את השם שלה אנחנו יודעים מהדפים שכתבו נכדותיה ובתה ביד ושם.",
+      "born": "1877",
+      "died": "יולי 1942 (אב תש\"ב), אוסובה",
+      "places": [
+        "אוסובה",
+        "פולין"
+      ],
+      "story": "לאה ברד (לבית פוסטרמן) הייתה אמא של צבי ברד ואשתו של משה. היא נולדה בשנת 1877, בתו של יצחק אליהו פוסטרמן, וחיה עם משפחתה באוסובה שבפולין.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -3962,7 +4044,8 @@ window.FAMILY_DATA = {
       "father": null,
       "mother": null,
       "children": [
-        "Rosa_Bard"
+        "Rosa_Bard",
+        "Col_Mina_Bart"
       ],
       "spouses": [
         "Tova_Bart"
@@ -3980,22 +4063,26 @@ window.FAMILY_DATA = {
     },
     "Tova_Bart": {
       "id": "Tova_Bart",
-      "name": "טובה (או רייזל) ברט",
+      "name": "טובה רייזל ברט",
       "living": false,
-      "probable": true,
+      "probable": false,
       "father": null,
       "mother": null,
       "children": [
-        "Rosa_Bard"
+        "Rosa_Bard",
+        "Col_Mina_Bart"
       ],
       "spouses": [
         "Yehoshua_Bart"
       ],
       "siblings": [],
-      "born": "",
-      "died": "",
-      "places": [],
-      "story": "טובה היא אמא של רוזה ברד, וסבתא של רעייה קליימן. כנראה קראו לה טובה, ואולי רייזל. את השם שלה אנחנו יודעים מהדפים שכתבו נכדותיה ביד ושם.",
+      "born": "בערך 1862",
+      "died": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
+      "places": [
+        "רפאלובקה",
+        "פולין"
+      ],
+      "story": "טובה רייזל ברט הייתה אמא של רוזה ברד, וסבתא של רעייה קליימן. היא חיה ברפאלובקה, ברחוב פילסודסקי, ונספתה בשואה בשנת 1942 בגיל 80.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -4019,7 +4106,7 @@ window.FAMILY_DATA = {
         "Col_Yocheved_Bard"
       ],
       "born": "1927",
-      "died": "1942, נרצחה (רפאלובקה)",
+      "died": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
       "places": [
         "רפאלובקה"
       ],
@@ -4047,7 +4134,7 @@ window.FAMILY_DATA = {
         "Col_Yocheved_Bard"
       ],
       "born": "1929",
-      "died": "1942, נרצח (רפאלובקה)",
+      "died": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
       "places": [
         "רפאלובקה"
       ],
@@ -4075,7 +4162,7 @@ window.FAMILY_DATA = {
         "Col_Yocheved_Bard"
       ],
       "born": "1931",
-      "died": "1942, נרצח (רפאלובקה)",
+      "died": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
       "places": [
         "רפאלובקה"
       ],
@@ -4103,7 +4190,7 @@ window.FAMILY_DATA = {
         "Col_Yehoshua_Bard"
       ],
       "born": "1934",
-      "died": "1942, נרצחה (רפאלובקה)",
+      "died": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
       "places": [
         "רפאלובקה"
       ],
@@ -4275,6 +4362,860 @@ window.FAMILY_DATA = {
       "newWord": null,
       "line": "neutral",
       "side": "mother"
+    },
+    "Shaul_Berenblat": {
+      "id": "Shaul_Berenblat",
+      "name": "שאול ברנבלט",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Israel_Yaakov_Barenblat"
+      ],
+      "spouses": [
+        "Dwojra_Berenblat"
+      ],
+      "siblings": [],
+      "born": "לפני 1835",
+      "died": "אחרי אפריל 1887",
+      "places": [
+        "טומשוב לובלסקי"
+      ],
+      "story": "שאול ברנבלט הוא אבא של ישראל יעקב, האב הכי ותיק שאנחנו מכירים בענף ברנבלט. בשנת 1887 הוא ואשתו דבורה הגיעו לחתונה האזרחית של בנם בטומשוב לובלסקי ונתנו לה את ברכתם.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Dwojra_Berenblat": {
+      "id": "Dwojra_Berenblat",
+      "name": "דבורה ברנבלט",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Israel_Yaakov_Barenblat"
+      ],
+      "spouses": [
+        "Shaul_Berenblat"
+      ],
+      "siblings": [],
+      "born": "לפני 1835",
+      "died": "אחרי אפריל 1887",
+      "places": [
+        "טומשוב לובלסקי"
+      ],
+      "story": "דבורה ברנבלט הייתה אמא של ישראל יעקב ואשתו של שאול. הם חיו בטומשוב לובלסקי בפולין, ובשנת 1887 נכחו יחד בחתונה של בנם. שנים אחר כך נקראה נינתה דבורה ברנבלט כנראה על שמה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Majer_Gajperman": {
+      "id": "Majer_Gajperman",
+      "name": "מאיר גייפרמן",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Rajza_Brucha_Gajperman"
+      ],
+      "spouses": [
+        "Symka_Gajperman"
+      ],
+      "siblings": [],
+      "born": "לפני 1835",
+      "died": "לפני אפריל 1887",
+      "places": [
+        "טומשוב לובלסקי"
+      ],
+      "story": "מאיר גייפרמן הוא אבא של רייזלה ברכה, אשתו של ישראל יעקב ברנבלט. את שמו מצאנו בתעודת הנישואין של בתו בטומשוב לובלסקי משנת 1887.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Symka_Gajperman": {
+      "id": "Symka_Gajperman",
+      "name": "סיקה / סימקה גייפרמן",
+      "living": false,
+      "probable": true,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Rajza_Brucha_Gajperman"
+      ],
+      "spouses": [
+        "Majer_Gajperman"
+      ],
+      "siblings": [],
+      "born": "לפני 1835",
+      "died": "לפני אפריל 1887",
+      "places": [
+        "טומשוב לובלסקי"
+      ],
+      "story": "אמא של רייזלה ברכה ואשתו של מאיר גייפרמן. בתעודת הנישואין של בתה מ-1887 קשה לקרוא אות אחת בשמה, ולכן שמה הוא כנראה סיקה או סימקה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Herszek_Frajman": {
+      "id": "Herszek_Frajman",
+      "name": "הרשק פריימן",
+      "living": false,
+      "probable": false,
+      "father": "Lejba_Frajman",
+      "mother": "Chana_Frajman",
+      "children": [
+        "Col_Chana_Blima_Frajman",
+        "Chaim_Paltiel_Frajman",
+        "Col_Icek_Jankiel_Frajman"
+      ],
+      "spouses": [
+        "Bajla_Frajman_Elder"
+      ],
+      "siblings": [
+        "Col_Berek_Frajman"
+      ],
+      "born": "בערך 1787, איזביצה",
+      "died": "26 בדצמבר 1854, איזביצה",
+      "places": [
+        "איזביצה",
+        "פולין"
+      ],
+      "story": "הרשק פריימן הוא אבא של חיים פלטיאל פריימן, ובנם של לייבה וחנה פריימן. הוא נולד באיזביצה בערך בשנת 1787, התפרנס שם מרוכלות יחד עם אשתו ביילה, וגידל ארבעה ילדים. הוא נפטר בסוף 1854, כמה חודשים לפני חתונת בנו.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Bajla_Frajman_Elder": {
+      "id": "Bajla_Frajman_Elder",
+      "name": "ביילה פריימן",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Col_Chana_Blima_Frajman",
+        "Chaim_Paltiel_Frajman",
+        "Col_Icek_Jankiel_Frajman"
+      ],
+      "spouses": [
+        "Herszek_Frajman"
+      ],
+      "siblings": [],
+      "born": "בערך 1809",
+      "died": "אחרי מאי 1855",
+      "places": [
+        "איזביצה",
+        "פולין"
+      ],
+      "story": "ביילה פריימן הייתה אמא של חיים פלטיאל ואשתו של הרשק מאיזביצה. היא הייתה עדיין בחיים כשבנה התחתן ב-1855, ונכדתה ביילה (אמא של חיים פלטיאל ברנבלט) נקראה כנראה על שמה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Boruch_Cobel": {
+      "id": "Boruch_Cobel",
+      "name": "ברוך צובל",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Ita_Frajman"
+      ],
+      "spouses": [
+        "Ita_Mala_Blajser_Cobel"
+      ],
+      "siblings": [],
+      "born": "בערך 1812",
+      "died": "אחרי מאי 1855",
+      "places": [
+        "טומשוב לובלסקי"
+      ],
+      "story": "ברוך צובל הוא אבא של איטה רייזלה צובל. הוא ואשתו איטה מאלי היו אופים בעיירה טומשוב לובלסקי, וכך מתברר שמקצוע האפייה מלווה את המשפחה עוד מלפני שנת 1855.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Ita_Mala_Blajser_Cobel": {
+      "id": "Ita_Mala_Blajser_Cobel",
+      "name": "איטה מאלי צובל (לבית בלייזר)",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Ita_Frajman"
+      ],
+      "spouses": [
+        "Boruch_Cobel"
+      ],
+      "siblings": [],
+      "born": "בערך 1816",
+      "died": "אחרי מאי 1855",
+      "places": [
+        "טומשוב לובלסקי"
+      ],
+      "story": "איטה מאלי צובל (לבית בלייזר) הייתה אמא של איטה רייזלה ואשתו של ברוך. שניהם היו אופים בטומשוב לובלסקי, ושניהם באו לחתונה של בתם בשנת 1855.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Ankiel_Sztemer": {
+      "id": "Ankiel_Sztemer",
+      "name": "אנקל (יענקל) שטמר",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Lejzor_Sztemer"
+      ],
+      "spouses": [
+        "Tajba_Sztemer"
+      ],
+      "siblings": [],
+      "born": "לפני 1820",
+      "died": "לפני אוקטובר 1858, יוזפוב",
+      "places": [
+        "יוזפוב",
+        "פולין"
+      ],
+      "story": "אנקל (יענקל) שטמר הוא אבא של לייזר שטמר מהעיירה יוזפוב שבפולין. בנו לייזר קרא לאחד מילדיו יענקל על שמו.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Tajba_Sztemer": {
+      "id": "Tajba_Sztemer",
+      "name": "טייבה (טאובה) שטמר",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Lejzor_Sztemer"
+      ],
+      "spouses": [
+        "Ankiel_Sztemer"
+      ],
+      "siblings": [],
+      "born": "לפני 1820",
+      "died": "לפני אוקטובר 1858, יוזפוב",
+      "places": [
+        "יוזפוב",
+        "פולין"
+      ],
+      "story": "טייבה (טאובה) שטמר הייתה אמא של לייזר שטמר ואשתו של אנקל מיוזפוב. בנו לייזר קרא לבתו טאובה על שמה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Szloma_Gajst": {
+      "id": "Szloma_Gajst",
+      "name": "שלמה גייסט",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Ruchla_Gajst"
+      ],
+      "spouses": [
+        "Dwojra_Krejtner_Gajst"
+      ],
+      "siblings": [],
+      "born": "לפני 1800",
+      "died": "לפני אוקטובר 1858, טרנוגרוד",
+      "places": [
+        "טרנוגרוד",
+        "פולין"
+      ],
+      "story": "שלמה גייסט הוא אבא של רוחלה, סבתא-רבתא של גולדה גורטלר. הוא ואשתו דבורה חיו בעיירה טרנוגרוד שבפולין כבר בשנת 1819.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Dwojra_Krejtner_Gajst": {
+      "id": "Dwojra_Krejtner_Gajst",
+      "name": "דבורה גייסט (לבית קרייטנר)",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Ruchla_Gajst"
+      ],
+      "spouses": [
+        "Szloma_Gajst"
+      ],
+      "siblings": [],
+      "born": "לפני 1802",
+      "died": "לפני אוקטובר 1858, טרנוגרוד",
+      "places": [
+        "טרנוגרוד",
+        "פולין"
+      ],
+      "story": "דבורה גייסט (לבית קרייטנר) הייתה אמא של רוחלה ואשתו של שלמה. הם חיו בטרנוגרוד שבפולין בתחילת המאה ה-19, לפני יותר ממאתיים שנה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father"
+    },
+    "Zissel_Bard": {
+      "id": "Zissel_Bard",
+      "name": "זיסל ברד",
+      "living": false,
+      "probable": true,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Moshe_Bard"
+      ],
+      "spouses": [
+        "Henia_Bard"
+      ],
+      "siblings": [],
+      "born": "לפני 1860",
+      "died": "",
+      "places": [
+        "ווהלין",
+        "פולין"
+      ],
+      "story": "זיסל ברד הוא אבא של משה ברד, הסבא הכי ותיק שאנחנו מכירים מצד אמא תמי. את שמו כתבה נינתו גניה בדף עד שמילאה ביד ושם בשנת 1999.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "kleiman",
+      "side": "mother"
+    },
+    "Henia_Bard": {
+      "id": "Henia_Bard",
+      "name": "הניה ברד",
+      "living": false,
+      "probable": true,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Moshe_Bard"
+      ],
+      "spouses": [
+        "Zissel_Bard"
+      ],
+      "siblings": [],
+      "born": "לפני 1860",
+      "died": "",
+      "places": [
+        "ווהלין",
+        "פולין"
+      ],
+      "story": "הניה ברד הייתה אמא של משה ברד ואשתו של זיסל. נינתה גניה (שחתמה לפעמים גם בשם הניה) כתבה את שמה בדף העד ביד ושם בשנת 1999.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "kleiman",
+      "side": "mother"
+    },
+    "Yitzhak_Eliyahu_Fosterman": {
+      "id": "Yitzhak_Eliyahu_Fosterman",
+      "name": "יצחק אליהו פוסטרמן",
+      "living": false,
+      "probable": true,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Lea_Bard"
+      ],
+      "spouses": [],
+      "siblings": [],
+      "born": "לפני 1860",
+      "died": "",
+      "places": [
+        "ווהלין",
+        "פולין"
+      ],
+      "story": "יצחק אליהו פוסטרמן הוא אבא של לאה ברד (לבית פוסטרמן), סבתה של רעייה קליימן. כנראה שאחיה של רעייה, יצחק אליהו ברד, נקרא על שמו.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "kleiman",
+      "side": "mother"
+    },
+    "Col_Izaak_Lajter": {
+      "id": "Col_Izaak_Lajter",
+      "name": "יצחק לייטר",
+      "living": false,
+      "probable": false,
+      "father": "David_Unknown_Surname_Krasnobrod",
+      "mother": "Chaya_Unknown_Surname_Krasnobrod",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Golda_Gurtler",
+        "Col_Mordchaj_Lajter",
+        "Col_Avraham_Lajter",
+        "Col_Baruch_Lajter",
+        "Col_Rachela_Lajter",
+        "Col_Pesia_Lajter",
+        "Col_Tzipora_Sharf"
+      ],
+      "born": "1 באוקטובר 1922, יוזפוב",
+      "died": "12 ביוני 1929, יוזפוב",
+      "places": [
+        "יוזפוב",
+        "פולין"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Mordchaj_Lajter": {
+      "id": "Col_Mordchaj_Lajter",
+      "name": "מרדכי לייטר",
+      "living": false,
+      "probable": false,
+      "father": "David_Unknown_Surname_Krasnobrod",
+      "mother": "Chaya_Unknown_Surname_Krasnobrod",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Golda_Gurtler",
+        "Col_Izaak_Lajter",
+        "Col_Avraham_Lajter",
+        "Col_Baruch_Lajter",
+        "Col_Rachela_Lajter",
+        "Col_Pesia_Lajter"
+      ],
+      "born": "3 בספטמבר 1901, יוזפוב",
+      "died": "",
+      "places": [
+        "יוזפוב",
+        "פולין"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Henia_Frajman": {
+      "id": "Col_Henia_Frajman",
+      "name": "הניה קץ (לבית פריימן)",
+      "living": false,
+      "probable": false,
+      "father": "Chaim_Paltiel_Frajman",
+      "mother": "Ita_Frajman",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Bajla_Frajman"
+      ],
+      "born": "בערך 1870, טומשוב לובלסקי",
+      "died": "",
+      "places": [
+        "טומשוב לובלסקי"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Sima_Bard": {
+      "id": "Col_Sima_Bard",
+      "name": "סימה ברד",
+      "living": false,
+      "probable": false,
+      "father": "Moshe_Bard",
+      "mother": "Lea_Bard",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Tzvi_Bard",
+        "Col_Yehoshua_Avigdor_Bard",
+        "Col_Glika_Bard"
+      ],
+      "born": "בערך 1893 או 1910, אוסובה",
+      "died": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
+      "places": [
+        "אוסובה ורפאלובקה",
+        "פולין"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Col_Yehoshua_Avigdor_Bard": {
+      "id": "Col_Yehoshua_Avigdor_Bard",
+      "name": "יהושע (אביגדור) ברד",
+      "living": false,
+      "probable": true,
+      "father": "Moshe_Bard",
+      "mother": "Lea_Bard",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Tzvi_Bard",
+        "Col_Sima_Bard",
+        "Col_Glika_Bard"
+      ],
+      "born": "1902, אוסובה",
+      "died": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), אוסובה / קוסטופול",
+      "places": [
+        "אוסובה",
+        "פולין"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Col_Glika_Bard": {
+      "id": "Col_Glika_Bard",
+      "name": "גליקה ברד",
+      "living": false,
+      "probable": true,
+      "father": "Moshe_Bard",
+      "mother": "Lea_Bard",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Tzvi_Bard",
+        "Col_Sima_Bard",
+        "Col_Yehoshua_Avigdor_Bard"
+      ],
+      "born": "1906, אוסובה",
+      "died": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), אוסובה",
+      "places": [
+        "אוסובה",
+        "פולין"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Col_Mina_Bart": {
+      "id": "Col_Mina_Bart",
+      "name": "מינה ברט",
+      "living": false,
+      "probable": true,
+      "father": "Yehoshua_Bart",
+      "mother": "Tova_Bart",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Rosa_Bard"
+      ],
+      "born": "1888, רפאלובקה",
+      "died": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
+      "places": [
+        "רפאלובקה",
+        "פולין"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Lejba_Frajman": {
+      "id": "Lejba_Frajman",
+      "name": "לייבה פריימן",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Herszek_Frajman",
+        "Col_Berek_Frajman"
+      ],
+      "spouses": [
+        "Chana_Frajman"
+      ],
+      "siblings": [],
+      "born": "לפני 1770",
+      "died": "לפני אפריל 1850, איזביצה",
+      "places": [
+        "איזביצה",
+        "פולין"
+      ],
+      "story": "לייבה פריימן הוא האבא הקדמון הכי רחוק שמצאנו עד היום בענף פריימן-ברנבלט - שמונה דורות אחורה! הוא חי בעיירה איזביצה שבפולין במאה ה-18 יחד עם אשתו חנה, ושני בניהם הרשק (שנולד בערך ב-1787) וברק (אופה) נשארו לחיות בעיירה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Chana_Frajman": {
+      "id": "Chana_Frajman",
+      "name": "חנה פריימן",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Herszek_Frajman",
+        "Col_Berek_Frajman"
+      ],
+      "spouses": [
+        "Lejba_Frajman"
+      ],
+      "siblings": [],
+      "born": "לפני 1770",
+      "died": "לפני אפריל 1850, איזביצה",
+      "places": [
+        "איזביצה",
+        "פולין"
+      ],
+      "story": "חנה פריימן הייתה אשתו של לייבה פריימן ואמם של הרשק וברק מאיזביצה - שמונה דורות אחורה בענף פריימן-ברנבלט. היא חיה בפולין במאה ה-18, ונכדתה הבכורה חנה בלימה נקראה כנראה על שמה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father"
+    },
+    "Col_Berek_Frajman": {
+      "id": "Col_Berek_Frajman",
+      "name": "ברק פריימן",
+      "living": false,
+      "probable": false,
+      "father": "Lejba_Frajman",
+      "mother": "Chana_Frajman",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Herszek_Frajman"
+      ],
+      "born": "בערך 1798, איזביצה",
+      "died": "3 באפריל 1850, איזביצה",
+      "places": [
+        "איזביצה",
+        "פולין"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Chana_Blima_Frajman": {
+      "id": "Col_Chana_Blima_Frajman",
+      "name": "חנה בלימה פריימן",
+      "living": false,
+      "probable": false,
+      "father": "Herszek_Frajman",
+      "mother": "Bajla_Frajman_Elder",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Chaim_Paltiel_Frajman",
+        "Col_Icek_Jankiel_Frajman"
+      ],
+      "born": "בערך 1833, איזביצה",
+      "died": "אחרי דצמבר 1854",
+      "places": [
+        "איזביצה",
+        "פולין"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Icek_Jankiel_Frajman": {
+      "id": "Col_Icek_Jankiel_Frajman",
+      "name": "איצק ינקיל פריימן",
+      "living": false,
+      "probable": false,
+      "father": "Herszek_Frajman",
+      "mother": "Bajla_Frajman_Elder",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Col_Chana_Blima_Frajman",
+        "Chaim_Paltiel_Frajman"
+      ],
+      "born": "בערך 1846, איזביצה",
+      "died": "25 באפריל 1855, איזביצה",
+      "places": [
+        "איזביצה",
+        "פולין"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Mor_Bar": {
+      "id": "Mor_Bar",
+      "name": "מור בר (לבית גלעד)",
+      "living": true,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [],
+      "spouses": [
+        "Arnon_Bar"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Sara_Gortler_Tauman": {
+      "id": "Col_Sara_Gortler_Tauman",
+      "name": "שרה טאומן (לבית גורטלר)",
+      "living": false,
+      "probable": false,
+      "father": "Yaakov_Gurtler",
+      "mother": "Etla_Libel_Gortler",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Shmuel_Gurtler",
+        "Col_Mojsze_Mordko_Gortler",
+        "Col_Szlema_Gortler",
+        "Col_Perla_Kam",
+        "Col_Ruvin_Gortler",
+        "Zeev_Welwel_Gurtler",
+        "Yocheved_Gurtler_Nus",
+        "Col_Sucha_Gortler",
+        "Col_Hena_Gortler",
+        "Col_Itel_Gortler"
+      ],
+      "born": "15 במאי 1910, קרסנוברוד",
+      "died": "אחרי השואה (ישראל)",
+      "places": [
+        "קרסנוברוד",
+        "ישראל"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Wolf_Wajsman": {
+      "id": "Col_Wolf_Wajsman",
+      "name": "וולף (זאב) וייסמן",
+      "living": false,
+      "probable": false,
+      "father": "Zelman_Wajsman",
+      "mother": "Sura_Fajga_Braunsztajn",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Sarah_Barenblat"
+      ],
+      "born": "15 בינואר 1895, טרנוגרוד",
+      "died": "אחרי השואה (ישראל)",
+      "places": [
+        "טרנוגרוד",
+        "ישראל"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Merla_Berenblat_Bronsztajn": {
+      "id": "Col_Merla_Berenblat_Bronsztajn",
+      "name": "מרלה ברונשטיין (לבית ברנבלט)",
+      "living": false,
+      "probable": false,
+      "father": "Israel_Yaakov_Barenblat",
+      "mother": "Rajza_Brucha_Gajperman",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Szmul_Barenblat"
+      ],
+      "born": "20 בספטמבר 1892, טומשוב לובלסקי",
+      "died": "אחרי השואה (צרפת / ישראל)",
+      "places": [
+        "טומשוב לובלסקי",
+        "צרפת",
+        "ישראל"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Dawid_Saloma_Lajter_Jr": {
+      "id": "Col_Dawid_Saloma_Lajter_Jr",
+      "name": "דוד-שלמה לייטר (בן אברהם)",
+      "living": true,
+      "probable": false,
+      "father": "Col_Avraham_Lajter",
+      "mother": null,
+      "children": [],
+      "spouses": [],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
     }
   },
   "fan": {
@@ -4332,10 +5273,27 @@ window.FAMILY_DATA = {
     "77": "Brana_Kagan",
     "78": "Lejzor_Sztemer",
     "79": "Ruchla_Gajst",
+    "120": "Zissel_Bard",
+    "121": "Henia_Bard",
+    "122": "Yitzhak_Eliyahu_Fosterman",
+    "128": "Shaul_Berenblat",
+    "129": "Dwojra_Berenblat",
+    "130": "Majer_Gajperman",
+    "131": "Symka_Gajperman",
+    "132": "Herszek_Frajman",
+    "133": "Bajla_Frajman_Elder",
+    "134": "Boruch_Cobel",
+    "135": "Ita_Mala_Blajser_Cobel",
     "144": "Lejzor_Gortler",
     "145": "Chaja_Kornblit_Gortler",
     "146": "Beniamin_Buterman",
     "147": "Ita_Buterman",
+    "156": "Ankiel_Sztemer",
+    "157": "Tajba_Sztemer",
+    "158": "Szloma_Gajst",
+    "159": "Dwojra_Krejtner_Gajst",
+    "264": "Lejba_Frajman",
+    "265": "Chana_Frajman",
     "288": "Tewel_Chaim_Gortler",
     "289": "Ryfka_Lerner_Gortler",
     "290": "Jakob_Kornblit",
@@ -4471,10 +5429,24 @@ window.FAMILY_DATA = {
     "125": "kleiman",
     "126": "kleiman",
     "127": "kleiman",
+    "128": "barenblat",
+    "129": "barenblat",
+    "130": "barenblat",
+    "131": "barenblat",
+    "132": "barenblat",
+    "133": "barenblat",
+    "134": "barenblat",
+    "135": "barenblat",
     "144": "gurtler",
     "145": "gurtler",
     "146": "gurtler",
     "147": "gurtler",
+    "156": "gurtler",
+    "157": "gurtler",
+    "158": "gurtler",
+    "159": "gurtler",
+    "264": "barenblat",
+    "265": "barenblat",
     "288": "gurtler",
     "289": "gurtler",
     "290": "gurtler",

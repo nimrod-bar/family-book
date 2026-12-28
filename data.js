@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 27.12.2026 · 20:13
+// נבנה בתאריך: 28.12.2026 · 09:56
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -8,15 +8,15 @@ window.GENEALOGY_DATA = {
   "stats": {
     "generationsReached": 9,
     "earliestEra": "1760–1775 בקירוב",
-    "deceasedProfiled": 111,
-    "totalPeopleNodes": 141,
-    "strongSignalCount": 105,
-    "moderateSignalCount": 6,
-    "scansArchived": 101,
+    "deceasedProfiled": 141,
+    "totalPeopleNodes": 173,
+    "strongSignalCount": 130,
+    "moderateSignalCount": 11,
+    "scansArchived": 122,
     "yizkorPhotosCount": 9,
-    "provenPlaces": 11,
+    "provenPlaces": 12,
     "timelineEvents": 58,
-    "generatedAt": "27.12.2026 · 20:13"
+    "generatedAt": "28.12.2026 · 09:56"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -299,6 +299,10 @@ window.GENEALOGY_DATA = {
         {
           "title": "התמונה מ-1998",
           "text": "בדף העד של לאה גרוס לבית ברנבלט ביד ושם רשום שהתמונה סופקה ב-24.8.98 על ידי צבי ברנבלט - כנראה צבי, אחיו של יעקב."
+        },
+        {
+          "title": "השם ממשיך לדור הנינים",
+          "text": "נינו ארנון (חיים) בר נקרא בשמו השני על שמו."
         }
       ],
       "discrepancies": [],
@@ -533,7 +537,12 @@ window.GENEALOGY_DATA = {
       "children": [
         "Golda_Gurtler",
         "Col_Tzipora_Sharf",
-        "Col_Avraham_Lajter"
+        "Col_Avraham_Lajter",
+        "Col_Mordchaj_Lajter",
+        "Col_Izaak_Lajter",
+        "Col_Baruch_Lajter",
+        "Col_Rachela_Lajter",
+        "Col_Pesia_Lajter"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -580,8 +589,12 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [
         "doc_1898_marriage_dawid_lajter_chaja_sztemer",
+        "doc_1922_birth_izaak_lajter",
+        "doc_1929_marriage_mordchaj_lajter",
+        "doc_1929_death_izaak_lajter",
         "doc_1921_birth_testimony_golda",
         "doc_1931_banns_shmuel_golda",
+        "doc_1934_marriage_abram_lajter",
         "doc_headstone_chaya_lajter",
         "doc_kdh_list_golda_mother"
       ],
@@ -672,6 +685,10 @@ window.GENEALOGY_DATA = {
         {
           "title": "איחוד המשפחה בטבריה לאחר שנתיים של פרידה",
           "text": "לאחר שפאולה ויצחק עברו דרך מחנות המעצר בקפריסין, זכתה קלרה להתאחד עם כל שלושת ילדיה בישראל בנובמבר 1949."
+        },
+        {
+          "title": "השם ממשיך לדור הנינים",
+          "text": "נינתה הדר (קלרה) בר נקראה בשמה השני על שמה (בהמשך הסירה הדר באופן רשמי את השם השני מתעודת הזהות שלה)."
         }
       ],
       "discrepancies": [],
@@ -706,7 +723,7 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "בערך 1867, יוזפוב",
       "aliyahShort": "",
-      "diedShort": "לפני המלחמה, בפולין (ממחלה)",
+      "diedShort": "בין אוקטובר 1922 ליולי 1929, יוזפוב",
       "originShort": "יוזפוב (מחוז בילגוראי)",
       "occupationShort": "",
       "father": "Jankiel_Lajter",
@@ -725,7 +742,9 @@ window.GENEALOGY_DATA = {
         "Col_Baruch_Lajter",
         "Col_Avraham_Lajter",
         "Col_Rachela_Lajter",
-        "Col_Pesia_Lajter"
+        "Col_Pesia_Lajter",
+        "Col_Mordchaj_Lajter",
+        "Col_Izaak_Lajter"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -736,7 +755,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "אביה של גולדה גורטלר. בניירות החתונה של גולדה מ-1931 הוא דוד-שלמה לייטר מיוזפוב, נשוי לחיה לבית שטמר. ב-1921 רשם את לידתה של גולדה (1909) ביוזפוב, והעיד שהוא והאם לא יודעים לכתוב. לפי המשפחה (2026) נפטר צעיר ממחלה בפולין, לפני המלחמה.",
-      "biography": "דוד-שלמה לייטר (Dawid-Szloma Lajter) גר ביוזפוב שליד בילגוראי, בגמינה אלכסנדרוב. ב-26 באפריל 1921 בא למשרד הגמינה עם שני עדים, איצק ניקלסברג וברק פפר, ורשם שבתו גולדה, מאשתו חיה לבית שטמר, נולדה ביוזפוב ב-1909. ההורים לא ידעו לכתוב. ב-1931 נכתב שמו גם בתעודת ההכרזות לנישואי גולדה עם שמואל גורטלר. על מצבת גולדה בחיפה הוא «דוד», וברישום הקבורה שלה ההורים הם דוד וחיה. לפי המשפחה (נמרוד, 2026) הוא נפטר צעיר ממחלה, בפולין, לפני מלחמת העולם השנייה. ב-1921 עוד היה בחיים, ובהכרזות של 1931 הוא לא מסומן כנפטר (אבל זו לא הוכחה), כך שכנראה נפטר בשנות ה-30. חיה נשארה אלמנה, ואחרי המלחמה עלתה לישראל. תעודת הנישואין שלו עם חיה שטמר (יוזפוב, 20 במאי 1898, #4): דוד שלמה לייטר, אלמן, בן 31, נולד וגר ביוזפוב, «בן יאנקל וברנה לבית כגן, בני הזוג לייטר». כלומר נולד בערך ב-1867, וחיה הייתה אשתו השנייה; שם אשתו הראשונה לא ידוע. שני בני הזוג לא ידעו לכתוב.",
+      "biography": "דוד-שלמה לייטר (Dawid-Szloma Lajter) גר ביוזפוב שליד בילגוראי, בגמינה אלכסנדרוב. ב-26 באפריל 1921 בא למשרד הגמינה עם שני עדים, איצק ניקלסברג וברק פפר, ורשם שבתו גולדה, מאשתו חיה לבית שטמר, נולדה ביוזפוב ב-1909. ההורים לא ידעו לכתוב. ב-1931 נכתב שמו גם בתעודת ההכרזות לנישואי גולדה עם שמואל גורטלר. על מצבת גולדה בחיפה הוא «דוד», וברישום הקבורה שלה ההורים הם דוד וחיה. לפי המשפחה (נמרוד, 2026) הוא נפטר צעיר ממחלה, בפולין, לפני מלחמת העולם השנייה. ב-1921 עוד היה בחיים, ובהכרזות של 1931 הוא לא מסומן כנפטר (אבל זו לא הוכחה), כך שכנראה נפטר בשנות ה-30. חיה נשארה אלמנה, ואחרי המלחמה עלתה לישראל. תעודת הנישואין שלו עם חיה שטמר (יוזפוב, 20 במאי 1898, #4): דוד שלמה לייטר, אלמן, בן 31, נולד וגר ביוזפוב, «בן יאנקל וברנה לבית כגן, בני הזוג לייטר». כלומר נולד בערך ב-1867, וחיה הייתה אשתו השנייה; שם אשתו הראשונה לא ידוע. שני בני הזוג לא ידעו לכתוב. ב-8 באוקטובר 1922 הופיע אישית ביוזפוב לרשום את לידת בנו יצחק (מעשה 11, בגיל 53), אך בתעודת הנישואין של בנו מרדכי ב-23 ביולי 1929 (מעשה 11) הוא כבר נזכר כמנוח (nieżyjącego Szlomy) - כלומר נפטר בין אוקטובר 1922 ליולי 1929. בבית העלמין היהודי ביוזפוב שרדה מצבה (אבן #1425, פרויקט גידונים של בית הספר רעות בירושלים) שעליה חרוט: «נפ' כ\"ה תמוז תרפ\"ו ... איש תם וישר עסק במו\"מ באמונה, מו' דוד שלמה ב\"ר מוה' יעקב תנצב\"ה» (7 ביולי 1926). זהו ה«דוד שלמה» היחיד מבין 609 מצבות שמופתו ביוזפוב, ושם האב (יעקב/יאנקל) וטווח השנים מתאימים; בכל ספרי הפטירות השורדים אונליין מיוזפוב (1922-1924, 1927-1929) הוא אינו מופיע, בעוד שנת 1926 חסרה אונליין. מכיוון שאין שם משפחה על האבן, הזיהוי מסומן כסביר מאוד אך טרם הוכח סופית עד לאיתור ספר הפטירות של יוזפוב מ-1926.",
       "vitals": [
         {
           "field": "שם מלא",
@@ -780,8 +799,12 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [
         "doc_1898_marriage_dawid_lajter_chaja_sztemer",
+        "doc_1922_birth_izaak_lajter",
+        "doc_1929_marriage_mordchaj_lajter",
+        "doc_1929_death_izaak_lajter",
         "doc_1921_birth_testimony_golda",
         "doc_1931_banns_shmuel_golda",
+        "doc_1934_marriage_abram_lajter",
         "doc_headstone_golda",
         "doc_kdh_record_golda",
         "doc_kdh_list_golda_mother"
@@ -1226,7 +1249,8 @@ window.GENEALOGY_DATA = {
       "children": [
         "Shmuel_Gurtler",
         "Zeev_Welwel_Gurtler",
-        "Yocheved_Gurtler_Nus"
+        "Yocheved_Gurtler_Nus",
+        "Col_Sara_Gortler_Tauman"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -1273,7 +1297,8 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [
         "doc_1917_birth_jochweta",
-        "doc_1936_death_wolf_gortler"
+        "doc_1936_death_wolf_gortler",
+        "doc_1938_marriage_chaim_szyja_glater"
       ],
       "sex": "F",
       "photos": []
@@ -1313,7 +1338,9 @@ window.GENEALOGY_DATA = {
         "Col_Baruch_Lajter",
         "Col_Avraham_Lajter",
         "Col_Rachela_Lajter",
-        "Col_Pesia_Lajter"
+        "Col_Pesia_Lajter",
+        "Col_Mordchaj_Lajter",
+        "Col_Izaak_Lajter"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -3155,7 +3182,9 @@ window.GENEALOGY_DATA = {
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
-      "siblings": [],
+      "siblings": [
+        "Col_Wolf_Wajsman"
+      ],
       "hypothesisLinks": [],
       "locations": [
         "tomaszow_tarnogrod"
@@ -3329,7 +3358,8 @@ window.GENEALOGY_DATA = {
         "Yocheved_Gurtler_Nus",
         "Col_Sucha_Gortler",
         "Col_Hena_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -3413,6 +3443,10 @@ window.GENEALOGY_DATA = {
         {
           "title": "עד נאמן לאחיו ביד ושם",
           "text": "הגיש ביד ושם דפי עד (#629131 ו-#440975) לזכר אחיו למחצה משה, הבכור, (שנרצח בלבון) ואחותו פרלה קם (שנרצחה באיזביצה)."
+        },
+        {
+          "title": "השם ממשיך לדור הנינים",
+          "text": "נינו נמרוד (שמואל) בר נקרא בשמו השני על שמו."
         }
       ],
       "discrepancies": [
@@ -4531,7 +4565,8 @@ window.GENEALOGY_DATA = {
         "Yocheved_Gurtler_Nus",
         "Col_Sucha_Gortler",
         "Col_Hena_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -4646,7 +4681,7 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "1933, בוקרשט",
+      "bornShort": "8 בינואר 1933, בוקרשט",
       "aliyahShort": "1947 (עליית הנוער · קפריסין)",
       "diedShort": "15 במרץ 1971, החרמון",
       "originShort": "בוקרשט ← קפריסין ← טבריה",
@@ -4672,7 +4707,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "אחיה של פאולה (פנינה). נולד בבוקרשט ב-1933, עלה ב-1947 בעליית הנוער דרך קפריסין, השתקע בטבריה עם הוריו ועבד בלשכת המס וכמזכיר «הפועל» בגליל. נפל בשירות מילואים פעיל בחיל המודיעין על החרמון ב-15 במרץ 1971.",
-      "biography": "סמל יצחק מרקו ז\"ל נולד בבוקרשט בשנת 1933 לאברהם וקלרה מרקו. בשנת 1947 עלה במסגרת עליית הנוער דרך מחנות המעצר בקפריסין, שהה זמנית בתל מונד, התאחד עם הוריו שעלו ב-1949 והתיישב בטבריה, שהציע להם לגור בה כי התאהב בכנרת. למד בבית הספר «כל ישראל חברים» ובתיכון «הגליל» בטבריה, ובדצמבר 1951 התגייס לצה\"ל. בטבריה התחתן, ונולדו לו שני בנים ובת. עבד בלשכת המס בטבריה, נבחר לוועד העובדים במחוז וניהל את מזכירות «הפועל» בגליל. נפל בעת מילוי תפקידו בשירות מילואים בחיל המודיעין בחרמון ב-י\"ח באדר תשל\"א (15 במרץ 1971), בן 38, ונטמן בבית העלמין הצבאי בטבריה (חלקה 2, שורה 3, קבר 5).",
+      "biography": "סמל יצחק מרקו ז\"ל נולד בבוקרשט בשנת 1933 לאברהם וקלרה מרקו. בשנת 1947 עלה במסגרת עליית הנוער דרך מחנות המעצר בקפריסין, שהה זמנית בתל מונד, התאחד עם הוריו שעלו ב-1949 והתיישב בטבריה, שהציע להם לגור בה כי התאהב בכנרת. למד בבית הספר «כל ישראל חברים» ובתיכון «הגליל» בטבריה, ובדצמבר 1951 התגייס לצה\"ל. בטבריה התחתן, ונולדו לו שני בנים ובת. עבד בלשכת המס בטבריה, נבחר לוועד העובדים במחוז וניהל את מזכירות «הפועל» בגליל. נפל בעת מילוי תפקידו בשירות מילואים בחיל המודיעין בחרמון ב-י\"ח באדר תשל\"א (15 במרץ 1971), בן 38, ונטמן בבית העלמין הצבאי בטבריה (חלקה 2, שורה 3, קבר 5). בכרטיס ארכיון ארולסן (Arolsen Red Line Card #87024287, דרך JewishGen) מופיע תאריך לידתו המדויק: 8 בינואר 1933 בבוקרשט, בן אברהם וקלרה מרקו.",
       "vitals": [
         {
           "field": "שם מלא",
@@ -4786,7 +4821,8 @@ window.GENEALOGY_DATA = {
         "Col_Ruvin_Gortler",
         "Col_Sucha_Gortler",
         "Col_Hena_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -4886,7 +4922,8 @@ window.GENEALOGY_DATA = {
         "Col_Ruvin_Gortler",
         "Col_Sucha_Gortler",
         "Col_Hena_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -4947,8 +4984,8 @@ window.GENEALOGY_DATA = {
     },
     "Nimrod_Bar": {
       "id": "Nimrod_Bar",
-      "nameHe": "נמרוד בר",
-      "nameOrig": "Nimrod Bar",
+      "nameHe": "נמרוד (שמואל) בר",
+      "nameOrig": "Nimrod (Shmuel) Bar",
       "initials": "נב",
       "generation": 1,
       "line": "barenblat",
@@ -4987,7 +5024,7 @@ window.GENEALOGY_DATA = {
         "haifa"
       ],
       "primaryDoc": "",
-      "summaryHe": "נמרוד בר, בנם של מרדכי יוסף (מוטי) בר ורחל בר לבית כהן. נשוי לתמי קליימן בר, ואב ליואב ולגלי. מכאן מתחיל העץ, המשתרע על פני 9 דורות, משנות ה-1760 בקרסנוברוד ובטישובצה שבפולין, דרך בוקרשט ומחנות המעצר בקפריסין, ועד חיפה, טבריה ומגדל העמק. לחצו למעלה (↑) כדי לטפס במעלה הדורות.",
+      "summaryHe": "נמרוד (שמואל) בר, בנם של מרדכי יוסף (מוטי) בר ורחל בר לבית כהן. שמו השני, שמואל, ניתן על שם סבא-רבא שלו שמואל גורטלר. נשוי לתמי קליימן בר, ואב ליואב ולגלי. מכאן מתחיל העץ, המשתרע על פני 9 דורות, משנות ה-1760 בקרסנוברוד ובטישובצה שבפולין, דרך בוקרשט ומחנות המעצר בקפריסין, ועד חיפה, טבריה ומגדל העמק. לחצו למעלה (↑) כדי לטפס במעלה הדורות.",
       "biography": "מצד אביו הוא נכדם של יעקב ברנבלט וצפורה לבית גורטלר מקרסנוברוד, ומצד אמו נכדם של רפאל ופאולה (פנינה) כהן לבית מרקו מבוקרשט. נשוי לתמי קליימן בר, ולהם שני ילדים: יואב וגלי.",
       "vitals": [
         {
@@ -5219,8 +5256,8 @@ window.GENEALOGY_DATA = {
     },
     "Arnon_Bar": {
       "id": "Arnon_Bar",
-      "nameHe": "ארנון בר",
-      "nameOrig": "Arnon Bar",
+      "nameHe": "ארנון (חיים) בר",
+      "nameOrig": "Arnon (Chaim) Bar",
       "initials": "אב",
       "generation": 1,
       "line": "barenblat",
@@ -5238,8 +5275,12 @@ window.GENEALOGY_DATA = {
       "mother": "Rachel_Bar",
       "hypothesisFather": null,
       "hypothesisMother": null,
-      "spouses": [],
-      "marriageInfo": {},
+      "spouses": [
+        "Mor_Bar"
+      ],
+      "marriageInfo": {
+        "Mor_Bar": "נשואים"
+      },
       "children": [],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -5250,8 +5291,8 @@ window.GENEALOGY_DATA = {
       "hypothesisLinks": [],
       "locations": [],
       "primaryDoc": "",
-      "summaryHe": "ארנון בר, אחיו של נמרוד בר, בנם של מרדכי יוסף (מוטי) בר ורחל בר לבית כהן.",
-      "biography": "ארנון בר, אחיו של נמרוד בר, בנם של מרדכי יוסף (מוטי) בר ורחל בר לבית כהן.",
+      "summaryHe": "ארנון (חיים) בר, אחיו של נמרוד בר, בנם של מרדכי יוסף (מוטי) בר ורחל בר לבית כהן. שמו השני, חיים, ניתן על שם סבא-רבא שלו חיים פלטיאל ברנבלט. נשוי למור בר (לבית גלעד).",
+      "biography": "ארנון (חיים) בר, אחיו של נמרוד בר, בנם של מרדכי יוסף (מוטי) בר ורחל בר לבית כהן. שמו השני, חיים, ניתן על שם סבא-רבא שלו חיים פלטיאל ברנבלט. נשוי למור בר (לבית גלעד).",
       "vitals": [
         {
           "field": "דור",
@@ -5272,13 +5313,13 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [],
-      "sex": "M",
+      "sex": "",
       "photos": []
     },
     "Hadar_Bar": {
       "id": "Hadar_Bar",
-      "nameHe": "הדר בר",
-      "nameOrig": "Hadar Bar",
+      "nameHe": "הדר (קלרה) בר",
+      "nameOrig": "Hadar (Clara) Bar",
       "initials": "הב",
       "generation": 1,
       "line": "barenblat",
@@ -5310,8 +5351,8 @@ window.GENEALOGY_DATA = {
       "hypothesisLinks": [],
       "locations": [],
       "primaryDoc": "",
-      "summaryHe": "הדר בר, אחותו של נמרוד בר, בתם של מרדכי יוסף (מוטי) בר ורחל בר לבית כהן.",
-      "biography": "הדר בר, אחותו של נמרוד בר, בתם של מרדכי יוסף (מוטי) בר ורחל בר לבית כהן.",
+      "summaryHe": "הדר (קלרה) בר, אחותו של נמרוד בר, בתם של מרדכי יוסף (מוטי) בר ורחל בר לבית כהן. שמה השני בלידתה, קלרה, ניתן על שם סבתא-רבתא שלה קלרה מרקו; בהמשך הסירה באופן רשמי את השם השני מתעודת הזהות שלה.",
+      "biography": "הדר (קלרה) בר, אחותו של נמרוד בר, בתם של מרדכי יוסף (מוטי) בר ורחל בר לבית כהן. שמה השני בלידתה, קלרה, ניתן על שם סבתא-רבתא שלה קלרה מרקו; בהמשך הסירה באופן רשמי את השם השני מתעודת הזהות שלה.",
       "vitals": [
         {
           "field": "דור",
@@ -6274,7 +6315,8 @@ window.GENEALOGY_DATA = {
         "Yocheved_Gurtler_Nus",
         "Col_Sucha_Gortler",
         "Col_Hena_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -6364,7 +6406,8 @@ window.GENEALOGY_DATA = {
         "Yocheved_Gurtler_Nus",
         "Col_Sucha_Gortler",
         "Col_Hena_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -6448,7 +6491,8 @@ window.GENEALOGY_DATA = {
         "Col_Ruvin_Gortler",
         "Col_Sucha_Gortler",
         "Col_Hena_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -6535,7 +6579,8 @@ window.GENEALOGY_DATA = {
         "Col_Perla_Kam",
         "Col_Sucha_Gortler",
         "Col_Hena_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -7252,7 +7297,7 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "לא ידוע",
+      "bornShort": "15 בינואר 1921, יוזפוב",
       "aliyahShort": "",
       "diedShort": "21 במרץ 1992, גן חיים",
       "originShort": "יוזפוב ← ישראל",
@@ -7271,13 +7316,15 @@ window.GENEALOGY_DATA = {
         "Col_Baruch_Lajter",
         "Col_Avraham_Lajter",
         "Col_Rachela_Lajter",
-        "Col_Pesia_Lajter"
+        "Col_Pesia_Lajter",
+        "Col_Mordchaj_Lajter",
+        "Col_Izaak_Lajter"
       ],
       "hypothesisLinks": [],
       "locations": [],
       "primaryDoc": "",
       "summaryHe": "אחותה של גולדה גורטלר (לבית לייטר), אחות סבתו של מוטי. בת דוד שלמה וחיה, כמו גולדה. נפטרה בט\"ז באדר ב' תשנ\"ב (21 במרץ 1992) ונקברה בגן חיים.",
-      "biography": "צפורה הייתה אחותה של גולדה, כפי שנמרוד יודע מהמשפחה. ברשומת הקבר שלה ב-BillionGraves (בית העלמין גן חיים) היא «צפורה שרף, בת דוד שלמה», אותו שם אב כמו של גולדה (דוד-שלמה לייטר). שם האם לא רשום שם, אבל שרה, הבת של צפורה, אישרה (2026) שחיה הייתה סבתה, כלומר צפורה היא בת של דוד וחיה. היא נפטרה בט\"ז באדר ב' תשנ\"ב (21 במרץ 1992). לידה קבור משה שרף (בן אברהם ושרה, נפטר ב-2009), כנראה בעלה. בזמן המלחמה היו בני משפחת שרף, כמו משפחת גורטלר, בביסק שבסיביר. בבית קראו לה גם פייגה (השם ביידיש, «ציפור»): «פייגה» שברשימת האחים של גולדה היא צפורה עצמה (נמרוד, 2026). גם בתה של גולדה נקראה צפורה פייגה. לפי המשפחה, שתיהן נקראו כנראה על שם אישה מבוגרת יותר במשפחה שכבר נפטרה (כמנהג אשכנז), אולי סבתא מצד לייטר או שטמר. מי היא, עוד לא ידוע.",
+      "biography": "צפורה הייתה אחותה של גולדה, כפי שנמרוד יודע מהמשפחה. ברשומת הקבר שלה ב-BillionGraves (בית העלמין גן חיים) היא «צפורה שרף, בת דוד שלמה», אותו שם אב כמו של גולדה (דוד-שלמה לייטר). שם האם לא רשום שם, אבל שרה, הבת של צפורה, אישרה (2026) שחיה הייתה סבתה, כלומר צפורה היא בת של דוד וחיה. היא נפטרה בט\"ז באדר ב' תשנ\"ב (21 במרץ 1992). לידה קבור משה שרף (בן אברהם ושרה, נפטר ב-2009), כנראה בעלה. בזמן המלחמה היו בני משפחת שרף, כמו משפחת גורטלר, בביסק שבסיביר. בבית קראו לה גם פייגה (השם ביידיש, «ציפור»): «פייגה» שברשימת האחים של גולדה היא צפורה עצמה (נמרוד, 2026). גם בתה של גולדה נקראה צפורה פייגה. לפי המשפחה, שתיהן נקראו כנראה על שם אישה מבוגרת יותר במשפחה שכבר נפטרה (כמנהג אשכנז), אולי סבתא מצד לייטר או שטמר. מי היא, עוד לא ידוע. בכרטיסי הצלב האדום של ארכיון ארולסן (Arolsen Red Line Cards #103379590-103379594, דרך JewishGen) מופיע תאריך לידתה המדויק: 15 בינואר 1921 ביוזפוב, בת דוד/שלמה וחיה לבית שטמר.",
       "vitals": [
         {
           "field": "דור",
@@ -7286,7 +7333,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "לידה",
-          "value": "לא ידוע",
+          "value": "15 בינואר 1921, יוזפוב",
           "source": "ארכיון משפחתי"
         },
         {
@@ -7710,13 +7757,13 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "",
+      "bornShort": "12 במאי 1913, יוזפוב",
       "aliyahShort": "",
-      "diedShort": "",
+      "diedShort": "לא ידוע",
       "originShort": "יוזפוב ← כפר סבא ← ברזיל",
       "occupationShort": "",
       "father": "David_Unknown_Surname_Krasnobrod",
-      "mother": null,
+      "mother": "Chaya_Unknown_Surname_Krasnobrod",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [],
@@ -7729,13 +7776,15 @@ window.GENEALOGY_DATA = {
         "Col_Tzipora_Sharf",
         "Col_Avraham_Lajter",
         "Col_Rachela_Lajter",
-        "Col_Pesia_Lajter"
+        "Col_Pesia_Lajter",
+        "Col_Mordchaj_Lajter",
+        "Col_Izaak_Lajter"
       ],
       "hypothesisLinks": [],
       "locations": [],
       "primaryDoc": "",
       "summaryHe": "אחיה של גולדה גורטלר (לבית לייטר). לפי המשפחה גר בכפר סבא ומשם עבר לברזיל.",
-      "biography": "אחיה של גולדה גורטלר (לבית לייטר). לפי המשפחה גר בכפר סבא ומשם עבר לברזיל.",
+      "biography": "אחיה של גולדה גורטלר (לבית לייטר). לפי כרטיס הצלב האדום בארכיון ארולסן (Arolsen Red Line Card #100588416, דרך JewishGen) נולד ביוזפוב ב-12 במאי 1913 לדוד וחיה לבית שטמר. לפי המשפחה גר בכפר סבא ומשם היגר לברזיל.",
       "vitals": [
         {
           "field": "דור",
@@ -7743,8 +7792,18 @@ window.GENEALOGY_DATA = {
           "source": "עץ המשפחה"
         },
         {
+          "field": "לידה",
+          "value": "12 במאי 1913, יוזפוב",
+          "source": "ארכיון משפחתי"
+        },
+        {
           "field": "מוצא ומגורים",
           "value": "יוזפוב ← כפר סבא ← ברזיל",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -7771,9 +7830,9 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "",
+      "bornShort": "בערך 1908, יוזפוב",
       "aliyahShort": "",
-      "diedShort": "",
+      "diedShort": "לא ידוע",
       "originShort": "יוזפוב ← ברזיל",
       "occupationShort": "",
       "father": "David_Unknown_Surname_Krasnobrod",
@@ -7782,7 +7841,9 @@ window.GENEALOGY_DATA = {
       "hypothesisMother": null,
       "spouses": [],
       "marriageInfo": {},
-      "children": [],
+      "children": [
+        "Col_Dawid_Saloma_Lajter_Jr"
+      ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
       "siblings": [
@@ -7790,13 +7851,15 @@ window.GENEALOGY_DATA = {
         "Col_Tzipora_Sharf",
         "Col_Baruch_Lajter",
         "Col_Rachela_Lajter",
-        "Col_Pesia_Lajter"
+        "Col_Pesia_Lajter",
+        "Col_Mordchaj_Lajter",
+        "Col_Izaak_Lajter"
       ],
       "hypothesisLinks": [],
       "locations": [],
       "primaryDoc": "",
       "summaryHe": "אחיה של גולדה גורטלר (לבית לייטר). לפי המשפחה עבר לברזיל, כנראה ישירות, ואולי לא גר בארץ. כנראה הוא אברם לייטר, בן דוד-שלמה וחיה, שנישא ביוזפוב ב-1934 לחנה בסיה לנדאו.",
-      "biography": "אחיה של גולדה גורטלר (לבית לייטר). לפי המשפחה עבר לברזיל, כנראה ישירות, ואולי לא גר בארץ. כנראה הוא אברם לייטר, בן דוד-שלמה וחיה, שנישא ביוזפוב ב-1934 לחנה בסיה לנדאו.",
+      "biography": "לפי תעודת הנישואין שלו ביוזפוב (מעשה 12, 27 בדצמבר 1934, סריקת fotolubgens) היה סוחר רווק בן 26 (יליד בערך 1908), בן דוד שלמה וחיה לבית שטמר, שנישא לחנה בסיה לנדאו (בת 28, בת יוסף חיים ואלטה חיה לבית רוזנמן) בטקס דתי ב-23 בדצמבר 1934. לפי כרטיס בארכיון ארולסן (#86907067, דרך JewishGen) נולד להם ביוזפוב בן בשם דוד-שלמה (על שם הסב), ששרד את השואה והגיע לברזיל.",
       "vitals": [
         {
           "field": "דור",
@@ -7804,8 +7867,18 @@ window.GENEALOGY_DATA = {
           "source": "עץ המשפחה"
         },
         {
+          "field": "לידה",
+          "value": "בערך 1908, יוזפוב",
+          "source": "ארכיון משפחתי"
+        },
+        {
           "field": "מוצא ומגורים",
           "value": "יוזפוב ← ברזיל",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -7816,14 +7889,16 @@ window.GENEALOGY_DATA = {
       "externalUrls": [],
       "vaultFile": "",
       "vaultUrl": "",
-      "documents": [],
+      "documents": [
+        "doc_1934_marriage_abram_lajter"
+      ],
       "sex": "M",
       "photos": []
     },
     "Col_Rachela_Lajter": {
       "id": "Col_Rachela_Lajter",
-      "nameHe": "רחלה (לבית לייטר)",
-      "nameOrig": "Rachela Lajter",
+      "nameHe": "רחלה רפפורט (לבית לייטר)",
+      "nameOrig": "Rachela Rapaport née Lajter",
       "initials": "רל",
       "generation": 4,
       "line": "gurtler",
@@ -7832,13 +7907,13 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "",
+      "bornShort": "1916, יוזפוב",
       "aliyahShort": "",
-      "diedShort": "",
+      "diedShort": "לא ידוע",
       "originShort": "יוזפוב",
       "occupationShort": "",
       "father": "David_Unknown_Surname_Krasnobrod",
-      "mother": null,
+      "mother": "Chaya_Unknown_Surname_Krasnobrod",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [],
@@ -7855,13 +7930,15 @@ window.GENEALOGY_DATA = {
         "Col_Tzipora_Sharf",
         "Col_Baruch_Lajter",
         "Col_Avraham_Lajter",
-        "Col_Pesia_Lajter"
+        "Col_Pesia_Lajter",
+        "Col_Mordchaj_Lajter",
+        "Col_Izaak_Lajter"
       ],
       "hypothesisLinks": [],
       "locations": [],
       "primaryDoc": "",
-      "summaryHe": "אחותה של גולדה גורטלר (לבית לייטר), לפי המשפחה. היו לה שלושה ילדים: יהודית, ברוך ומרים (מרים נפטרה).",
-      "biography": "אחותה של גולדה גורטלר (לבית לייטר), לפי המשפחה. היו לה שלושה ילדים: יהודית, ברוך ומרים (מרים נפטרה).",
+      "summaryHe": "אחותה של גולדה גורטלר (לבית לייטר), נולדה ביוזפוב ב-1916 ונשאה את שם המשפחה רפפורט. לפי המשפחה היו לה שלושה ילדים: יהודית, ברוך ומרים (מרים נפטרה).",
+      "biography": "אחותה של גולדה גורטלר (לבית לייטר). לפי כרטיס הצלב האדום בארכיון ארולסן (Arolsen Red Line Card #103185396, דרך JewishGen) נולדה ביוזפוב ב-1916 לדוד וחיה לבית שטמר, ושם נישואיה היה רפפורט (Rapaport). לפי המשפחה היו לה שלושה ילדים: יהודית, ברוך ומרים (מרים נפטרה).",
       "vitals": [
         {
           "field": "דור",
@@ -7869,8 +7946,18 @@ window.GENEALOGY_DATA = {
           "source": "עץ המשפחה"
         },
         {
+          "field": "לידה",
+          "value": "1916, יוזפוב",
+          "source": "ארכיון משפחתי"
+        },
+        {
           "field": "מוצא ומגורים",
           "value": "יוזפוב",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -7887,8 +7974,8 @@ window.GENEALOGY_DATA = {
     },
     "Col_Pesia_Lajter": {
       "id": "Col_Pesia_Lajter",
-      "nameHe": "פסיה (פשה) (לבית לייטר)",
-      "nameOrig": "Pesia (Pesha) Lajter",
+      "nameHe": "פסיה (פשה) גרינבאום (לבית לייטר)",
+      "nameOrig": "Pesia (Pesha) Grinbaum née Lajter",
       "initials": "פל",
       "generation": 4,
       "line": "gurtler",
@@ -7897,13 +7984,13 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "",
+      "bornShort": "15 באוקטובר 1918, יוזפוב",
       "aliyahShort": "",
-      "diedShort": "",
+      "diedShort": "לא ידוע",
       "originShort": "יוזפוב ← כפר סבא ← ברזיל",
       "occupationShort": "",
       "father": "David_Unknown_Surname_Krasnobrod",
-      "mother": null,
+      "mother": "Chaya_Unknown_Surname_Krasnobrod",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [],
@@ -7916,13 +8003,15 @@ window.GENEALOGY_DATA = {
         "Col_Tzipora_Sharf",
         "Col_Baruch_Lajter",
         "Col_Avraham_Lajter",
-        "Col_Rachela_Lajter"
+        "Col_Rachela_Lajter",
+        "Col_Mordchaj_Lajter",
+        "Col_Izaak_Lajter"
       ],
       "hypothesisLinks": [],
       "locations": [],
       "primaryDoc": "",
-      "summaryHe": "אחותה של גולדה גורטלר (לבית לייטר). לפי המשפחה גרה בכפר סבא ומשם עברה לברזיל.",
-      "biography": "אחותה של גולדה גורטלר (לבית לייטר). לפי המשפחה גרה בכפר סבא ומשם עברה לברזיל.",
+      "summaryHe": "אחותה של גולדה גורטלר (לבית לייטר). נולדה ביוזפוב ב-15 באוקטובר 1918 ונשאה את שם המשפחה גרינבאום. לפי המשפחה גרה בכפר סבא ומשם עברה לברזיל.",
+      "biography": "אחותה של גולדה גורטלר (לבית לייטר). לפי כרטיסי הצלב האדום בארכיון ארולסן (Arolsen Red Line Cards #99273812-99273813, דרך JewishGen) נולדה ביוזפוב ב-15 באוקטובר 1918 לדוד וחיה לבית שטמר, ושם נישואיה היה גרינבאום (Grinbaum). לפי המשפחה גרה בכפר סבא ומשם היגרה לברזיל.",
       "vitals": [
         {
           "field": "דור",
@@ -7930,8 +8019,18 @@ window.GENEALOGY_DATA = {
           "source": "עץ המשפחה"
         },
         {
+          "field": "לידה",
+          "value": "15 באוקטובר 1918, יוזפוב",
+          "source": "ארכיון משפחתי"
+        },
+        {
           "field": "מוצא ומגורים",
           "value": "יוזפוב ← כפר סבא ← ברזיל",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -8124,7 +8223,7 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "",
       "aliyahShort": "",
-      "diedShort": "",
+      "diedShort": "לא ידוע",
       "originShort": "קרסנוברוד",
       "occupationShort": "",
       "father": "Yaakov_Gurtler",
@@ -8145,7 +8244,8 @@ window.GENEALOGY_DATA = {
         "Zeev_Welwel_Gurtler",
         "Yocheved_Gurtler_Nus",
         "Col_Hena_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "hypothesisLinks": [],
       "locations": [],
@@ -8161,6 +8261,11 @@ window.GENEALOGY_DATA = {
         {
           "field": "מוצא ומגורים",
           "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -8189,7 +8294,7 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "",
       "aliyahShort": "",
-      "diedShort": "",
+      "diedShort": "לא ידוע",
       "originShort": "קרסנוברוד",
       "occupationShort": "",
       "father": "Yaakov_Gurtler",
@@ -8210,7 +8315,8 @@ window.GENEALOGY_DATA = {
         "Zeev_Welwel_Gurtler",
         "Yocheved_Gurtler_Nus",
         "Col_Sucha_Gortler",
-        "Col_Itel_Gortler"
+        "Col_Itel_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "hypothesisLinks": [],
       "locations": [],
@@ -8226,6 +8332,11 @@ window.GENEALOGY_DATA = {
         {
           "field": "מוצא ומגורים",
           "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -8254,7 +8365,7 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "",
       "aliyahShort": "",
-      "diedShort": "",
+      "diedShort": "לא ידוע",
       "originShort": "קרסנוברוד",
       "occupationShort": "",
       "father": "Yaakov_Gurtler",
@@ -8275,7 +8386,8 @@ window.GENEALOGY_DATA = {
         "Zeev_Welwel_Gurtler",
         "Yocheved_Gurtler_Nus",
         "Col_Sucha_Gortler",
-        "Col_Hena_Gortler"
+        "Col_Hena_Gortler",
+        "Col_Sara_Gortler_Tauman"
       ],
       "hypothesisLinks": [],
       "locations": [],
@@ -8291,6 +8403,11 @@ window.GENEALOGY_DATA = {
         {
           "field": "מוצא ומגורים",
           "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -8340,7 +8457,9 @@ window.GENEALOGY_DATA = {
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
-      "siblings": [],
+      "siblings": [
+        "Col_Merla_Berenblat_Bronsztajn"
+      ],
       "hypothesisLinks": [],
       "locations": [
         "tomaszow_tarnogrod",
@@ -8383,6 +8502,7 @@ window.GENEALOGY_DATA = {
         "doc_1892_marriage_szmul_berenblat_bajla_frajman",
         "doc_1926_marriage_berenblat_wajsman",
         "doc_1936_marriage_gros_berenblat",
+        "doc_1936_marriage_itche_meir_dvora",
         "doc_yizkor_pinat_yikrat_p179_shmuel",
         "doc_yizkor_pinat_yikrat_p313_yosef_hirsch",
         "doc_headstone_shmuel_barenblat",
@@ -8435,7 +8555,9 @@ window.GENEALOGY_DATA = {
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
-      "siblings": [],
+      "siblings": [
+        "Col_Henia_Frajman"
+      ],
       "hypothesisLinks": [],
       "locations": [
         "tomaszow_tarnogrod"
@@ -8477,6 +8599,7 @@ window.GENEALOGY_DATA = {
         "doc_1892_marriage_szmul_berenblat_bajla_frajman",
         "doc_1926_marriage_berenblat_wajsman",
         "doc_1936_marriage_gros_berenblat",
+        "doc_1936_marriage_itche_meir_dvora",
         "doc_headstone_shmuel_barenblat",
         "doc_headstone_dvora_goldstein",
         "doc_yv_pot_josef_hersz_berenblat_1657223",
@@ -8501,7 +8624,7 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "שנות ה-1870",
       "aliyahShort": "",
-      "diedShort": "",
+      "diedShort": "לא ידוע",
       "originShort": "טרנוגרוד",
       "occupationShort": "",
       "father": null,
@@ -8513,7 +8636,8 @@ window.GENEALOGY_DATA = {
       ],
       "marriageInfo": {},
       "children": [
-        "Sarah_Barenblat"
+        "Sarah_Barenblat",
+        "Col_Wolf_Wajsman"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -8539,6 +8663,11 @@ window.GENEALOGY_DATA = {
         {
           "field": "מוצא ומגורים",
           "value": "טרנוגרוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -8570,7 +8699,7 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "שנות ה-1870",
       "aliyahShort": "",
-      "diedShort": "",
+      "diedShort": "לא ידוע",
       "originShort": "טרנוגרוד",
       "occupationShort": "",
       "father": null,
@@ -8582,7 +8711,8 @@ window.GENEALOGY_DATA = {
       ],
       "marriageInfo": {},
       "children": [
-        "Sarah_Barenblat"
+        "Sarah_Barenblat",
+        "Col_Wolf_Wajsman"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -8608,6 +8738,11 @@ window.GENEALOGY_DATA = {
         {
           "field": "מוצא ומגורים",
           "value": "טרנוגרוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -8785,7 +8920,7 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "בערך 1905-1911, טומשוב לובלסקי",
+      "bornShort": "בערך 1904-1905, טומשוב לובלסקי",
       "aliyahShort": "",
       "diedShort": "17 בפברואר 1978, חיפה",
       "originShort": "טומשוב לובלסקי ← חיפה",
@@ -8798,7 +8933,7 @@ window.GENEALOGY_DATA = {
         "Col_Itche_Meir_Goldstein"
       ],
       "marriageInfo": {
-        "Col_Itche_Meir_Goldstein": "נישואין: 1936, טומשוב לובלסקי (#14, אינדקס)"
+        "Col_Itche_Meir_Goldstein": "6 במאי 1936, טומשוב לובלסקי (#14)"
       },
       "children": [
         "Living_Yaakov_Goldstein",
@@ -8826,7 +8961,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "לידה",
-          "value": "בערך 1905-1911, טומשוב לובלסקי",
+          "value": "בערך 1904-1905, טומשוב לובלסקי",
           "source": "ארכיון משפחתי"
         },
         {
@@ -8848,6 +8983,7 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1936_marriage_itche_meir_dvora",
         "doc_headstone_dvora_goldstein",
         "doc_photo_brit_natan",
         "doc_photo_brit_natan_group"
@@ -8892,7 +9028,9 @@ window.GENEALOGY_DATA = {
       "spouses": [
         "Col_Dvora_Barenblat"
       ],
-      "marriageInfo": {},
+      "marriageInfo": {
+        "Col_Dvora_Barenblat": "6 במאי 1936, טומשוב לובלסקי (#14)"
+      },
       "children": [
         "Living_Yaakov_Goldstein",
         "Living_Yehoshua_Goldstein"
@@ -8906,7 +9044,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "בעלה של דבורה, אחותו של חיים פלטיאל ברנבלט; במשפחה קראו לו איצה מאיר, והמשפחה זוכרת אותו. בן יהושע ורחל, מטומשוב לובלסקי. נישאו ב-1936, עלה לארץ ב-1948, גרו בחיפה, ונולדו להם (לפחות) שני בנים, יעקב ויהושע. נפטר בחיפה ב-8 בדצמבר 1992 בגיל 92.",
-      "biography": "יצחק מאיר גולדשטיין (Icko Majer Goldsztajn), בן יהושע ורחל, נולד בפולין (כנראה בטומשוב לובלסקי) ב-15 במרץ 1901. ב-1936 נשא שם לאישה את דבורה שמחה ברנבלט (תעודת נישואין #14, אינדקס). הוא עלה לארץ ב-1948 (רישום חברה קדישא חיפה), והם גרו בחיפה; לבנם יהושע ניתן כנראה שמו של אביו. במשפחה קראו לו איצה מאיר, והמשפחה זוכרת אותו. נפטר בי\"ג בכסלו תשנ\"ג (8 בדצמבר 1992) בגיל 92. על מצבתו בחוף הכרמל (חלקה ג, שורה 55, מקום 20א), ליד אשתו: «איש צנוע וישר דרך, נדיב לב ועדין נפש, יצחק מאיר גולדשטיין, ב\"ר יהושע ורחל ז\"ל, מטומשוב לוב-פולין».",
+      "biography": "יצחק מאיר גולדשטיין (Icko Majer Goldsztajn), בן יהושע ורחל, נולד בפולין (כנראה בטומשוב לובלסקי) ב-15 במרץ 1901. ב-1936 נשא שם לאישה את דבורה שמחה ברנבלט (תעודת נישואין #14, אינדקס). הוא עלה לארץ ב-1948 (רישום חברה קדישא חיפה), והם גרו בחיפה; לבנם יהושע ניתן כנראה שמו של אביו. במשפחה קראו לו איצה מאיר, והמשפחה זוכרת אותו. נפטר בי\"ג בכסלו תשנ\"ג (8 בדצמבר 1992) בגיל 92. על מצבתו בחוף הכרמל (חלקה ג, שורה 55, מקום 20א), ליד אשתו: «איש צנוע וישר דרך, נדיב לב ועדין נפש, יצחק מאיר גולדשטיין, ב\"ר יהושע ורחל ז\"ל, מטומשוב לוב-פולין». לפי תעודת הנישואין שלו בטומשוב לובלסקי (6 במאי 1936, מעשה 14, סריקת fotolubgens) היה בן 35, בן שייע (Szyja) ורחלה לבית פרשט (Ferszt) גולדשטיין.",
       "vitals": [
         {
           "field": "דור",
@@ -8937,6 +9075,7 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1936_marriage_itche_meir_dvora",
         "doc_headstone_yitzhak_meir_goldstein",
         "doc_photo_brit_natan",
         "doc_photo_brit_natan_group"
@@ -9075,21 +9214,22 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "בערך 1850",
       "aliyahShort": "",
-      "diedShort": "",
+      "diedShort": "אחרי אפריל 1887",
       "originShort": "מיונצ'ין (ליד גרבובייץ) ← טומשוב לובלסקי",
       "occupationShort": "",
-      "father": null,
-      "mother": null,
+      "father": "Shaul_Berenblat",
+      "mother": "Dwojra_Berenblat",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [
         "Rajza_Brucha_Gajperman"
       ],
       "marriageInfo": {
-        "Rajza_Brucha_Gajperman": "נישואין דתיים לפני 1869; רישום בטומשוב לובלסקי 1887 (#5, כנראה)"
+        "Rajza_Brucha_Gajperman": "נישואין אזרחיים 22 באפריל 1887 (יוליאני; 4 במאי גרגוריאני), טומשוב לובלסקי (#5)"
       },
       "children": [
-        "Szmul_Barenblat"
+        "Szmul_Barenblat",
+        "Col_Merla_Berenblat_Bronsztajn"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -9100,7 +9240,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "אביו של שמואל ברנבלט, סבו של חיים פלטיאל. נקרא בתעודות סרול יאנקל (Srul Jankiel). ב-1869 גר בכפר מיונצ'ין ליד גרבובייץ, היה בן 19 ועסק במסחר. אשתו רייזלה ברכה. שמו מופיע גם על מצבת שמואל בחיפה.",
-      "biography": "ישראל יעקב ברנבלט ידוע לנו ממצבת בנו שמואל בבית העלמין חוף הכרמל בחיפה (kdh, 1950): «שמואל בן ישראל [יעקב] ברנבלט מטומשוב-לוב'». תעודת הלידה של שמואל (גרבובייץ, 18 באפריל 1869, #14) מאשרת: «סרול יאנקל ברנבלט, סוחר (promyshlennik), גר בכפר מיונצ'ין, בן 19» הצהיר על לידת בנו שמואל מאשתו החוקית רייזלה ברכה לבית גייפרמן, בת 20. גם בתעודת הנישואין של שמואל (טומשוב לובלסקי 1892, #35) שמואל הוא «בן ישראל יעקב ורייזלה ברכה». ישראל יעקב נולד אם כן בערך ב-1850. הנישואין של ישראל יעקב ורייזלה רטרמן בטומשוב ב-1887 (#5) הם כנראה רישום אזרחי מאוחר של אותו זוג.",
+      "biography": "ישראל יעקב ברנבלט ידוע לנו ממצבת בנו שמואל בבית העלמין חוף הכרמל בחיפה (kdh, 1950): «שמואל בן ישראל [יעקב] ברנבלט מטומשוב-לוב'». תעודת הלידה של שמואל (גרבובייץ, 18 באפריל 1869, #14) מאשרת: «סרול יאנקל ברנבלט, סוחר (promyshlennik), גר בכפר מיונצ'ין, בן 19» הצהיר על לידת בנו שמואל מאשתו החוקית רייזלה ברכה לבית גייפרמן, בת 20. גם בתעודת הנישואין של שמואל (טומשוב לובלסקי 1892, #35) שמואל הוא «בן ישראל יעקב ורייזלה ברכה». ישראל יעקב נולד אם כן בערך ב-1850. הנישואין של ישראל יעקב ורייזלה רטרמן בטומשוב ב-1887 (#5) הם כנראה רישום אזרחי מאוחר של אותו זוג. בתעודת הנישואין האזרחית בטומשוב לובלסקי מ-22 באפריל 1887 (מעשה 5, רישום אזרחי מאוחר של נישואין דתיים ותיקים) הוא בן 37, בן שאול ודבורה ברנבלט, שנכחו בחתונה ונתנו את הסכמתם בעל פה.",
       "vitals": [
         {
           "field": "דור",
@@ -9116,6 +9256,11 @@ window.GENEALOGY_DATA = {
           "field": "מוצא ומגורים",
           "value": "מיונצ'ין (ליד גרבובייץ) ← טומשוב לובלסקי",
           "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "אחרי אפריל 1887",
+          "source": "ארכיון משפחתי"
         }
       ],
       "anecdotes": [],
@@ -9127,6 +9272,7 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [
         "doc_1869_birth_szmul_berenblat",
+        "doc_1887_marriage_izrael_jakow_rajzla",
         "doc_1892_marriage_szmul_berenblat_bajla_frajman",
         "doc_headstone_shmuel_barenblat"
       ],
@@ -9147,11 +9293,11 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "בערך 1836, איזביצה",
       "aliyahShort": "",
-      "diedShort": "",
+      "diedShort": "בין דצמבר 1887 ל-1901",
       "originShort": "איזביצה ← טומשוב לובלסקי",
       "occupationShort": "חייט",
-      "father": null,
-      "mother": null,
+      "father": "Herszek_Frajman",
+      "mother": "Bajla_Frajman_Elder",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [
@@ -9161,11 +9307,15 @@ window.GENEALOGY_DATA = {
         "Ita_Frajman": "נישואין: 8 במאי 1855, טומשוב לובלסקי (#9)"
       },
       "children": [
-        "Bajla_Frajman"
+        "Bajla_Frajman",
+        "Col_Henia_Frajman"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
-      "siblings": [],
+      "siblings": [
+        "Col_Chana_Blima_Frajman",
+        "Col_Icek_Jankiel_Frajman"
+      ],
       "hypothesisLinks": [],
       "locations": [
         "tomaszow_tarnogrod"
@@ -9190,6 +9340,11 @@ window.GENEALOGY_DATA = {
           "source": "ארכיון משפחתי"
         },
         {
+          "field": "פטירה",
+          "value": "בין דצמבר 1887 ל-1901",
+          "source": "ארכיון משפחתי"
+        },
+        {
           "field": "עיסוק",
           "value": "חייט",
           "source": "ארכיון משפחתי"
@@ -9203,8 +9358,10 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1854_death_herszek_frajman",
         "doc_1855_marriage_chaim_paltiel_frajman_ita_rajzla_cobel",
         "doc_1874_birth_bajla_frajman",
+        "doc_1887_marriage_mendel_kac_henia_frajman",
         "doc_1892_marriage_szmul_berenblat_bajla_frajman",
         "doc_headstone_shmuel_barenblat"
       ],
@@ -9214,7 +9371,7 @@ window.GENEALOGY_DATA = {
     "Rajza_Brucha_Gajperman": {
       "id": "Rajza_Brucha_Gajperman",
       "nameHe": "רייזלה ברכה ברנבלט (לבית גייפרמן)",
-      "nameOrig": "Rajzla Brucha Berenblat née Gajperman (Rapperman / Raterman)",
+      "nameOrig": "Rajzla Brucha Berenblat née Gajperman",
       "initials": "רב",
       "generation": 6,
       "line": "barenblat",
@@ -9225,19 +9382,22 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "בערך 1849",
       "aliyahShort": "",
-      "diedShort": "",
+      "diedShort": "אחרי אפריל 1887",
       "originShort": "מיונצ'ין, ליד גרבובייץ",
       "occupationShort": "",
-      "father": null,
-      "mother": null,
+      "father": "Majer_Gajperman",
+      "mother": "Symka_Gajperman",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [
         "Israel_Yaakov_Barenblat"
       ],
-      "marriageInfo": {},
+      "marriageInfo": {
+        "Israel_Yaakov_Barenblat": "נישואין אזרחיים 22 באפריל 1887 (יוליאני), טומשוב לובלסקי (#5)"
+      },
       "children": [
-        "Szmul_Barenblat"
+        "Szmul_Barenblat",
+        "Col_Merla_Berenblat_Bronsztajn"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -9246,7 +9406,7 @@ window.GENEALOGY_DATA = {
       "locations": [],
       "primaryDoc": "",
       "summaryHe": "אמו של שמואל ברנבלט, אשתו של ישראל יעקב. שמה כתוב בתעודת הלידה של שמואל (גרבובייץ 1869, #14) ובתעודת הנישואין שלו (טומשוב לובלסקי 1892, #35).",
-      "biography": "רייזלה ברכה ידועה לנו משתי תעודות. בתעודת הלידה של בנה שמואל (גרבובייץ, 1869, #14) היא «אשתו החוקית רייזלה ברכה, לבית גייפרמן, בת 20», ולכן נולדה בערך ב-1849. בתעודת הנישואין של שמואל (טומשוב לובלסקי, 1892, #35) היא «רייזלה ברכה לבית רפרמן». שם הנעורים נכתב אחרת בכל תעודה (גייפרמן, רפרמן, ובאינדקס הנישואין מ-1887 רטרמן), כנראה אותו שם. הנישואין של ישראל יעקב ורייזלה בטומשוב ב-1887 (#5) הם כנראה רישום אזרחי מאוחר של אותו זוג, ולא נישואין שניים.",
+      "biography": "רייזלה ברכה ידועה לנו משתי תעודות. בתעודת הלידה של בנה שמואל (גרבובייץ, 1869, #14) היא «אשתו החוקית רייזלה ברכה, לבית גייפרמן, בת 20», ולכן נולדה בערך ב-1849. בתעודת הנישואין של שמואל (טומשוב לובלסקי, 1892, #35) היא «רייזלה ברכה לבית רפרמן». שם הנעורים נכתב אחרת בכל תעודה (גייפרמן, רפרמן, ובאינדקס הנישואין מ-1887 רטרמן), כנראה אותו שם. הנישואין של ישראל יעקב ורייזלה בטומשוב ב-1887 (#5) הם כנראה רישום אזרחי מאוחר של אותו זוג, ולא נישואין שניים. בתעודת הנישואין האזרחית בטומשוב מ-22 באפריל 1887 (מעשה 5, אומתה בשתי קריאות) שמה נכתב בבירור גייפרמן (Гайперманъ), בת 36, בת המנוחים מאיר וסיקה/סימקה גייפרמן.",
       "vitals": [
         {
           "field": "דור",
@@ -9262,6 +9422,11 @@ window.GENEALOGY_DATA = {
           "field": "מוצא ומגורים",
           "value": "מיונצ'ין, ליד גרבובייץ",
           "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "אחרי אפריל 1887",
+          "source": "ארכיון משפחתי"
         }
       ],
       "anecdotes": [],
@@ -9273,6 +9438,7 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [
         "doc_1869_birth_szmul_berenblat",
+        "doc_1887_marriage_izrael_jakow_rajzla",
         "doc_1892_marriage_szmul_berenblat_bajla_frajman"
       ],
       "sex": "F",
@@ -9290,13 +9456,13 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "בערך 1836, טומשוב לובלסקי",
+      "bornShort": "31 במאי 1836, טומשוב לובלסקי",
       "aliyahShort": "",
-      "diedShort": "",
+      "diedShort": "אחרי 1892",
       "originShort": "טומשוב לובלסקי",
       "occupationShort": "",
-      "father": null,
-      "mother": null,
+      "father": "Boruch_Cobel",
+      "mother": "Ita_Mala_Blajser_Cobel",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [
@@ -9306,7 +9472,8 @@ window.GENEALOGY_DATA = {
         "Chaim_Paltiel_Frajman": "נישואין: 8 במאי 1855, טומשוב לובלסקי (#9)"
       },
       "children": [
-        "Bajla_Frajman"
+        "Bajla_Frajman",
+        "Col_Henia_Frajman"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -9315,9 +9482,9 @@ window.GENEALOGY_DATA = {
       "locations": [
         "tomaszow_tarnogrod"
       ],
-      "primaryDoc": "",
+      "primaryDoc": "doc_1836_birth_ita_rayzla_cobel",
       "summaryHe": "אמה של ביילה סעריל ברנבלט (לבית פריימן), אשתו של חיים פלטיאל פריימן. נולדה בטומשוב לובלסקי בערך ב-1836, בת ברוך ואיטה מאלי צובל, אופים בטומשוב, ונישאה ב-1855 (#9). שמה כתוב גם בתעודת הלידה של ביילה (1874, #38) ובתעודת הנישואין שלה (1892, #35).",
-      "biography": "איטה רייזלה צובל נולדה בטומשוב לובלסקי בערך ב-1836. בתעודת הנישואין שלה (טומשוב לובלסקי, 8 במאי 1855, #9) היא «עלמה בת 18, הגרה אצל הוריה, ילידת ותושבת טומשוב, בת ברוך ואיטה מאלי לבית בלייזר (Blajser), בני הזוג צובל, אופים בטומשוב». החתן היה חיים פלטיאל פריימן מאיזביצה. בתעודת הלידה של בתה ביילה (טומשוב לובלסקי, 16 במאי 1874, #38) היא «אשתו החוקית רייזלה לבית צובל (Цобелевой), בת 39». בתעודת הנישואין של ביילה (טומשוב לובלסקי, 1892, #35) היא «איטה רייזלה ... לבית צ...בל», ובתעודת הנישואין של בת אחרת (טומשוב 1887, #26) «רייזלה לבית צובל». שם המשפחה צובל (Cobel) מופיע בטומשוב גם בתעודות לידה מ-1875.",
+      "biography": "איטה רייזלה צובל (נרשמה בלידתה Sobel) נולדה בטומשוב לובלסקי ב-31 במאי 1836 בשעה תשע בבוקר (תעודת לידה #47, 5 ביוני 1836), בתם של ברוך סובל/צובל (בן 24) ואיטה מאלי (בת 20). איטה רייזלה צובל נולדה בטומשוב לובלסקי בערך ב-1836. בתעודת הנישואין שלה (טומשוב לובלסקי, 8 במאי 1855, #9) היא «עלמה בת 18, הגרה אצל הוריה, ילידת ותושבת טומשוב, בת ברוך ואיטה מאלי לבית בלייזר (Blajser), בני הזוג צובל, אופים בטומשוב». החתן היה חיים פלטיאל פריימן מאיזביצה. בתעודת הלידה של בתה ביילה (טומשוב לובלסקי, 16 במאי 1874, #38) היא «אשתו החוקית רייזלה לבית צובל (Цобелевой), בת 39». בתעודת הנישואין של ביילה (טומשוב לובלסקי, 1892, #35) היא «איטה רייזלה ... לבית צ...בל», ובתעודת הנישואין של בת אחרת (טומשוב 1887, #26) «רייזלה לבית צובל». שם המשפחה צובל (Cobel) מופיע בטומשוב גם בתעודות לידה מ-1875.",
       "vitals": [
         {
           "field": "דור",
@@ -9326,12 +9493,17 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "לידה",
-          "value": "בערך 1836, טומשוב לובלסקי",
+          "value": "31 במאי 1836, טומשוב לובלסקי",
           "source": "ארכיון משפחתי"
         },
         {
           "field": "מוצא ומגורים",
           "value": "טומשוב לובלסקי",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "אחרי 1892",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -9343,8 +9515,10 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1836_birth_ita_rayzla_cobel",
         "doc_1855_marriage_chaim_paltiel_frajman_ita_rajzla_cobel",
         "doc_1874_birth_bajla_frajman",
+        "doc_1887_marriage_mendel_kac_henia_frajman",
         "doc_1892_marriage_szmul_berenblat_bajla_frajman"
       ],
       "sex": "F",
@@ -9434,7 +9608,7 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "",
       "aliyahShort": "",
-      "diedShort": "",
+      "diedShort": "לא ידוע",
       "originShort": "יוזפוב (מחוז בילגוראי)",
       "occupationShort": "",
       "father": null,
@@ -9470,6 +9644,11 @@ window.GENEALOGY_DATA = {
           "field": "מוצא ומגורים",
           "value": "יוזפוב (מחוז בילגוראי)",
           "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
         }
       ],
       "anecdotes": [],
@@ -9502,15 +9681,15 @@ window.GENEALOGY_DATA = {
       "diedShort": "לפני מאי 1898",
       "originShort": "יוזפוב",
       "occupationShort": "",
-      "father": null,
-      "mother": null,
+      "father": "Ankiel_Sztemer",
+      "mother": "Tajba_Sztemer",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [
         "Ruchla_Gajst"
       ],
       "marriageInfo": {
-        "Ruchla_Gajst": "נישואין: 1858, יוזפוב (#11)"
+        "Ruchla_Gajst": "28 באוקטובר 1858, יוזפוב אורדינצקי (#11)"
       },
       "children": [
         "Chaya_Unknown_Surname_Krasnobrod"
@@ -9578,15 +9757,15 @@ window.GENEALOGY_DATA = {
       "diedShort": "אחרי 1898",
       "originShort": "טרנוגרוד ← יוזפוב",
       "occupationShort": "",
-      "father": null,
-      "mother": null,
+      "father": "Szloma_Gajst",
+      "mother": "Dwojra_Krejtner_Gajst",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [
         "Lejzor_Sztemer"
       ],
       "marriageInfo": {
-        "Lejzor_Sztemer": "נישואין: 1858, יוזפוב (#11)"
+        "Lejzor_Sztemer": "28 באוקטובר 1858, יוזפוב אורדינצקי (#11)"
       },
       "children": [
         "Chaya_Unknown_Surname_Krasnobrod"
@@ -10279,8 +10458,8 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "בערך 1897–1900",
       "aliyahShort": "",
-      "diedShort": "1942, נרצח (רפאלובקה)",
-      "originShort": "רפאלובקה",
+      "diedShort": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
+      "originShort": "אוסובה ורפאלובקה, פולין",
       "occupationShort": "סוחר עצים (קודם בעל מכולת)",
       "father": "Moshe_Bard",
       "mother": "Lea_Bard",
@@ -10302,14 +10481,19 @@ window.GENEALOGY_DATA = {
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
-      "siblings": [],
+      "siblings": [
+        "Col_Sima_Bard",
+        "Col_Yehoshua_Avigdor_Bard",
+        "Col_Glika_Bard"
+      ],
       "hypothesisLinks": [],
       "locations": [
-        "rafalowka"
+        "rafalowka",
+        "osowa"
       ],
       "primaryDoc": "",
       "summaryHe": "צבי (הירש) ברד, אביה של רעייה קליימן, בן משה ולאה. נולד בערך ב-1897–1900, גר ברפאלובקה שבווהלין, והיה סוחר עצים. נרצח ב-1942 עם אשתו רוזה וארבעה מילדיהם. כנראה נכדתו צבייה נקראה על שמו (דפי עד ביד ושם; ספר יזכור רפאלובקה).",
-      "biography": "צבי (הירש) ברד, בן משה ולאה, נולד בערך ב-1897–1900: בדפי העד ביד ושם שנות הלידה ומקום הלידה שונים (1897 ושם עיירה לא קריא, לפי בתו רחל קליימן; רובנה, 1900, ואוסובה, 1898, בשני דפים של בתו גניה אברמובסקי; אוסובה, 1900, לפי אחותו סוני אבל). גר ברפאלובקה (מחוז סרני, ווהלין). לפי דף ההנצחה של רעייה באפיקים היה בעל חנות מכולת ועבר למסחר בעצים; בדפי העד הוא «מומחה לעץ» ו«סוחר». משפחה דתית עם שישה ילדים, ארבע בנות ושני בנים. נרצח ב-1942: ברוב הדפים ברפאלובקה, ובדף של רעייה כנראה «רוסיה הלבנה». לפי רעייה, כתובתו האחרונה הייתה ברחוב פילסודסקי ברפאלובקה, ובמלחמה היה בגטו רפאלובקה. ספר היזכור של רפאלובקה מונה בין הנרצחים את «BARD: Roza, Herschel-Cwi, Icchak-Eljahu, Jehszua, Bela and Yokheved». מקורות: יד ושם, דפי עד #591116, #582794, #8205745, #674306.",
+      "biography": "צבי (הירש) ברד, בן משה ולאה, נולד בערך ב-1897–1900: בדפי העד ביד ושם שנות הלידה ומקום הלידה שונים (1897 ושם עיירה לא קריא, לפי בתו רחל קליימן; רובנה, 1900, ואוסובה, 1898, בשני דפים של בתו גניה אברמובסקי; אוסובה, 1900, לפי אחותו סוני אבל). גר ברפאלובקה (מחוז סרני, ווהלין). לפי דף ההנצחה של רעייה באפיקים היה בעל חנות מכולת ועבר למסחר בעצים; בדפי העד הוא «מומחה לעץ» ו«סוחר». משפחה דתית עם שישה ילדים, ארבע בנות ושני בנים. נרצח ב-1942: ברוב הדפים ברפאלובקה, ובדף של רעייה כנראה «רוסיה הלבנה». לפי רעייה, כתובתו האחרונה הייתה ברחוב פילסודסקי ברפאלובקה, ובמלחמה היה בגטו רפאלובקה. ספר היזכור של רפאלובקה מונה בין הנרצחים את «BARD: Roza, Herschel-Cwi, Icchak-Eljahu, Jehszua, Bela and Yokheved». מקורות: יד ושם, דפי עד #591116, #582794, #8205745, #674306. דף העד המאוחר שמילאה בתו גניה (הניה) אברמובסקי ב-24 בנובמבר 1999 (סריקה 97) מאשר שנולד באוסובה (מחוז קוסטופול), היה חבר תנועת המזרחי, שם נעורי אמו היה פוסטרמן, וכי נרצח בט\"ז באלול תש\"ב (29 באוגוסט 1942) ליד בורות המוות ברפאלובקה.",
       "vitals": [
         {
           "field": "דור",
@@ -10323,12 +10507,12 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "מוצא ומגורים",
-          "value": "רפאלובקה",
+          "value": "אוסובה ורפאלובקה, פולין",
           "source": "ארכיון משפחתי"
         },
         {
           "field": "פטירה",
-          "value": "1942, נרצח (רפאלובקה)",
+          "value": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
           "source": "ארכיון משפחתי"
         },
         {
@@ -10350,7 +10534,9 @@ window.GENEALOGY_DATA = {
         "doc_yv_pot_bard_family_8205745",
         "doc_yv_pot_tzvi_bard_674306",
         "doc_yv_pot_tzvi_bard_582794",
-        "doc_yv_pot_roza_bard_1353145"
+        "doc_yv_pot_roza_bard_1353145",
+        "doc_1999_pot_tzvi_bard",
+        "doc_1999_pot_roza_bard"
       ],
       "sex": "M",
       "photos": []
@@ -10369,7 +10555,7 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "בערך 1899–1902",
       "aliyahShort": "",
-      "diedShort": "1942, נרצחה (רפאלובקה)",
+      "diedShort": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
       "originShort": "רפאלובקה",
       "occupationShort": "",
       "father": "Yehoshua_Bart",
@@ -10392,14 +10578,16 @@ window.GENEALOGY_DATA = {
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
-      "siblings": [],
+      "siblings": [
+        "Col_Mina_Bart"
+      ],
       "hypothesisLinks": [],
       "locations": [
         "rafalowka"
       ],
       "primaryDoc": "",
       "summaryHe": "רוזה ברד, לבית ברט, אמה של רעייה קליימן, בת יהושע וטובה. עקרת בית ברפאלובקה. נרצחה ב-1942 עם בעלה צבי וארבעה מילדיהם (דפי עד ביד ושם; ספר יזכור רפאלובקה).",
-      "biography": "רוזה ברד, לבית ברט, בת יהושע וטובה (בדף אחד: רייזל), נולדה בערך ב-1899–1902 (לפי גניה: ברפאלובקה). עקרת בית. נרצחה ברפאלובקה ב-1942 עם בעלה צבי ועם ארבעת ילדיהם הצעירים: בלה, יצחק, יהושע ויוכבד. רק שתי בנותיה הגדולות, גניה ורעייה, שברחו לרוסיה, שרדו. מקורות: יד ושם, דפי עד #340210, #1353145, #1097540.",
+      "biography": "רוזה ברד, לבית ברט, בת יהושע וטובה (בדף אחד: רייזל), נולדה בערך ב-1899–1902 (לפי גניה: ברפאלובקה). עקרת בית. נרצחה ברפאלובקה ב-1942 עם בעלה צבי ועם ארבעת ילדיהם הצעירים: בלה, יצחק, יהושע ויוכבד. רק שתי בנותיה הגדולות, גניה ורעייה, שברחו לרוסיה, שרדו. מקורות: יד ושם, דפי עד #340210, #1353145, #1097540. בדף העד מ-24 בנובמבר 1999 שמילאה בתה גניה אברמובסקי (סריקה 105) מופיע שמה כראסיה ברד לבית ברט, ילידת 1898 בכפר ליד רפאלובקה, בת יהושע וטובה רייזל ברט, שנרצחה בט\"ז באלול תש\"ב (29 באוגוסט 1942). דף זה מוכיח שהזוג \"צבי הרשל וראסיה ברד\" ביד ושם הוא בדיוק אותה משפחה.",
       "vitals": [
         {
           "field": "דור",
@@ -10418,7 +10606,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "פטירה",
-          "value": "1942, נרצחה (רפאלובקה)",
+          "value": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -10435,7 +10623,9 @@ window.GENEALOGY_DATA = {
         "doc_yv_pot_bard_family_8205745",
         "doc_yv_pot_tzvi_bard_674306",
         "doc_yv_pot_tzvi_bard_582794",
-        "doc_yv_pot_roza_bard_1353145"
+        "doc_yv_pot_roza_bard_1353145",
+        "doc_1999_pot_tzvi_bard",
+        "doc_1999_pot_roza_bard"
       ],
       "sex": "F",
       "photos": []
@@ -10584,13 +10774,13 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "",
+      "bornShort": "1877",
       "aliyahShort": "",
-      "diedShort": "לא ידוע",
-      "originShort": "",
-      "occupationShort": "",
-      "father": null,
-      "mother": null,
+      "diedShort": "יולי 1942 (אב תש\"ב), אוסובה",
+      "originShort": "אוסובה (קוסטופול), פולין",
+      "occupationShort": "צבע",
+      "father": "Zissel_Bard",
+      "mother": "Henia_Bard",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [
@@ -10600,16 +10790,21 @@ window.GENEALOGY_DATA = {
         "Lea_Bard": "נשואים"
       },
       "children": [
-        "Tzvi_Bard"
+        "Tzvi_Bard",
+        "Col_Sima_Bard",
+        "Col_Yehoshua_Avigdor_Bard",
+        "Col_Glika_Bard"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
       "siblings": [],
       "hypothesisLinks": [],
-      "locations": [],
+      "locations": [
+        "osowa"
+      ],
       "primaryDoc": "",
-      "summaryHe": "אביו של צבי (הירש) ברד, סבה של רעייה קליימן. שמו מופיע בשלושה דפי עד של בנו צבי ביד ושם (מאת רחל קליימן, גניה אברמובסקי וסוני אבל).",
-      "biography": "אביו של צבי (הירש) ברד, סבה של רעייה קליימן. שמו מופיע בשלושה דפי עד של בנו צבי ביד ושם (מאת רחל קליימן, גניה אברמובסקי וסוני אבל).",
+      "summaryHe": "אביו של צבי ברד וסבה של רעייה קליימן. נולד ב-1877 לזיסל והניה ברד, צבע וחבר תנועת המזרחי באוסובה שבווהלין, ונרצח שם ביולי 1942 (אב תש\"ב).",
+      "biography": "משה ברד נולד ב-1877, בנם של זיסל והניה ברד, וחי עם אשתו לאה (לבית פוסטרמן) באוסובה שבמחוז קוסטופול (ווהלין, פולין). עבד כצבע והיה חבר תנועת המזרחי. נרצח בידי הגרמנים ליד בורות המוות באוסובה באב תש\"ב (יולי 1942), בגיל 65. פרטיו ופרטי הוריו נחשפו בדף העד שמילאה נכדתו גניה אברמובסקי ביד ושם ב-24 בנובמבר 1999 (סריקה 106). ילדיהם המתועדים בדפי העד: צבי (הירש), סימה, יהושע (אביגדור) וגליקה (כולם נספו בשואה), ואחותו של צבי סוני אבל (ששרדה וחיה בחולון).",
       "vitals": [
         {
           "field": "דור",
@@ -10617,8 +10812,23 @@ window.GENEALOGY_DATA = {
           "source": "עץ המשפחה"
         },
         {
+          "field": "לידה",
+          "value": "1877",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "אוסובה (קוסטופול), פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
           "field": "פטירה",
-          "value": "לא ידוע",
+          "value": "יולי 1942 (אב תש\"ב), אוסובה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "עיסוק",
+          "value": "צבע",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -10631,17 +10841,23 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [
         "doc_yv_pot_tzvi_bard_591116",
+        "doc_1957_pot_syma_bard",
         "doc_yv_pot_bard_family_8205745",
         "doc_yv_pot_tzvi_bard_674306",
-        "doc_yv_pot_tzvi_bard_582794"
+        "doc_yv_pot_tzvi_bard_582794",
+        "doc_1999_pot_glika_bard",
+        "doc_1999_pot_yehoshua_bard",
+        "doc_1999_pot_lea_bard",
+        "doc_1999_pot_moshe_bard",
+        "doc_1999_pot_tzvi_bard"
       ],
       "sex": "M",
       "photos": []
     },
     "Lea_Bard": {
       "id": "Lea_Bard",
-      "nameHe": "לאה (או חוה) ברד",
-      "nameOrig": "Lea (or Chava) Bard",
+      "nameHe": "לאה ברד (לבית פוסטרמן)",
+      "nameOrig": "Lea Bard née Fosterman",
       "initials": "לב",
       "generation": 5,
       "line": "kleiman",
@@ -10649,13 +10865,13 @@ window.GENEALOGY_DATA = {
       "isLiving": false,
       "isHypothesis": false,
       "hypothesisOf": null,
-      "evidenceTier": "moderate_signal",
-      "bornShort": "",
+      "evidenceTier": "strong_signal",
+      "bornShort": "1877",
       "aliyahShort": "",
-      "diedShort": "לא ידוע",
-      "originShort": "",
+      "diedShort": "יולי 1942 (אב תש\"ב), אוסובה",
+      "originShort": "אוסובה (קוסטופול), פולין",
       "occupationShort": "",
-      "father": null,
+      "father": "Yitzhak_Eliyahu_Fosterman",
       "mother": null,
       "hypothesisFather": null,
       "hypothesisMother": null,
@@ -10666,16 +10882,21 @@ window.GENEALOGY_DATA = {
         "Moshe_Bard": "נשואים"
       },
       "children": [
-        "Tzvi_Bard"
+        "Tzvi_Bard",
+        "Col_Sima_Bard",
+        "Col_Yehoshua_Avigdor_Bard",
+        "Col_Glika_Bard"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
       "siblings": [],
       "hypothesisLinks": [],
-      "locations": [],
+      "locations": [
+        "osowa"
+      ],
       "primaryDoc": "",
-      "summaryHe": "אמו של צבי (הירש) ברד. בדף של נכדתה רחל (רעייה) קליימן ובדף אחד של נכדתה גניה אברמובסקי שמה לאה; בדף של בתה סוני אבל, אחות צבי, ובדף השני של גניה שמה חוה. אולי שם כפול.",
-      "biography": "אמו של צבי (הירש) ברד. בדף של נכדתה רחל (רעייה) קליימן ובדף אחד של נכדתה גניה אברמובסקי שמה לאה; בדף של בתה סוני אבל, אחות צבי, ובדף השני של גניה שמה חוה. אולי שם כפול.",
+      "summaryHe": "אמו של צבי ברד וסבתה של רעייה קליימן, בת יצחק אליהו פוסטרמן. נולדה ב-1877, גרה באוסובה שבווהלין, ונרצחה שם ביולי 1942 (אב תש\"ב).",
+      "biography": "לאה ברד לבית פוסטרמן נולדה ב-1877, בתו של יצחק אליהו פוסטרמן, ואשתו של משה ברד באוסובה שבמחוז קוסטופול (ווהלין). נרצחה בידי הגרמנים ליד בורות המוות באוסובה באב תש\"ב (יולי 1942), בגיל 65 (דף עד ביד ושם מאת נכדתה גניה אברמובסקי, 1999, סריקה 108). דפי העד מ-1999 פותרים את הסתירה הקודמת בין \"לאה\" ל\"חוה\": בדף של צבי (סריקה 97) מחקה גניה את \"חוה\" ותיקנה ל\"לאה\", ושם נעוריה פוסטרמן מופיע בחמישה דפי עד שונים.",
       "vitals": [
         {
           "field": "דור",
@@ -10683,8 +10904,18 @@ window.GENEALOGY_DATA = {
           "source": "עץ המשפחה"
         },
         {
+          "field": "לידה",
+          "value": "1877",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "אוסובה (קוסטופול), פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
           "field": "פטירה",
-          "value": "לא ידוע",
+          "value": "יולי 1942 (אב תש\"ב), אוסובה",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -10697,9 +10928,14 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [
         "doc_yv_pot_tzvi_bard_591116",
+        "doc_1957_pot_syma_bard",
         "doc_yv_pot_bard_family_8205745",
         "doc_yv_pot_tzvi_bard_674306",
-        "doc_yv_pot_tzvi_bard_582794"
+        "doc_yv_pot_tzvi_bard_582794",
+        "doc_1999_pot_glika_bard",
+        "doc_1999_pot_yehoshua_bard",
+        "doc_1999_pot_lea_bard",
+        "doc_1999_pot_tzvi_bard"
       ],
       "sex": "F",
       "photos": []
@@ -10732,7 +10968,8 @@ window.GENEALOGY_DATA = {
         "Tova_Bart": "נשואים"
       },
       "children": [
-        "Rosa_Bard"
+        "Rosa_Bard",
+        "Col_Mina_Bart"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -10763,15 +11000,17 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [
         "doc_yv_pot_roza_bard_340210",
-        "doc_yv_pot_roza_bard_1353145"
+        "doc_yv_pot_roza_bard_1353145",
+        "doc_1999_pot_mina_bart",
+        "doc_1999_pot_roza_bard"
       ],
       "sex": "M",
       "photos": []
     },
     "Tova_Bart": {
       "id": "Tova_Bart",
-      "nameHe": "טובה (או רייזל) ברט",
-      "nameOrig": "Tova (or Reizl) Bart",
+      "nameHe": "טובה רייזל ברט",
+      "nameOrig": "Tova Reizl Bart",
       "initials": "טב",
       "generation": 5,
       "line": "kleiman",
@@ -10779,11 +11018,11 @@ window.GENEALOGY_DATA = {
       "isLiving": false,
       "isHypothesis": false,
       "hypothesisOf": null,
-      "evidenceTier": "moderate_signal",
-      "bornShort": "",
+      "evidenceTier": "strong_signal",
+      "bornShort": "בערך 1862",
       "aliyahShort": "",
-      "diedShort": "לא ידוע",
-      "originShort": "",
+      "diedShort": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
+      "originShort": "רפאלובקה, פולין",
       "occupationShort": "",
       "father": null,
       "mother": null,
@@ -10796,16 +11035,19 @@ window.GENEALOGY_DATA = {
         "Yehoshua_Bart": "נשואים"
       },
       "children": [
-        "Rosa_Bard"
+        "Rosa_Bard",
+        "Col_Mina_Bart"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
       "siblings": [],
       "hypothesisLinks": [],
-      "locations": [],
+      "locations": [
+        "rafalowka"
+      ],
       "primaryDoc": "",
-      "summaryHe": "אמה של רוזה ברד (לבית ברט). בשני דפי עד של גניה אברמובסקי שמה טובה; בדף של רחל קליימן שמה רייזל.",
-      "biography": "אמה של רוזה ברד (לבית ברט). בשני דפי עד של גניה אברמובסקי שמה טובה; בדף של רחל קליימן שמה רייזל.",
+      "summaryHe": "אמה של רוזה ברד (לבית ברט) וסבתה של רעייה קליימן. שמה המלא היה טובה רייזל (פותרת את הסתירה בין דפי 1955 ו-1957). נולדה בערך ב-1862 ונרצחה ברפאלובקה ב-29 באוגוסט 1942, בגיל 80.",
+      "biography": "טובה רייזל ברט הייתה אשתו של יהושע ברט ואמן של רוזה ומינה ברט מרפאלובקה. בדפי העד משנות ה-50 רשמה רעייה את שמה \"רייזל\" וגניה רשמה \"טובה\", אך בדפי העד מ-1999 שמילאה גניה אברמובסקי (סריקות 100, 105 ו-109) מתברר ששמה המלא היה טובה רייזל. היא גרה ברחוב פילסודסקי ברפאלובקה ונרצחה בידי הגרמנים בבורות המוות בט\"ז באלול תש\"ב (29 באוגוסט 1942), בגיל 80.",
       "vitals": [
         {
           "field": "דור",
@@ -10813,8 +11055,18 @@ window.GENEALOGY_DATA = {
           "source": "עץ המשפחה"
         },
         {
+          "field": "לידה",
+          "value": "בערך 1862",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "רפאלובקה, פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
           "field": "פטירה",
-          "value": "לא ידוע",
+          "value": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -10827,7 +11079,10 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [
         "doc_yv_pot_roza_bard_340210",
-        "doc_yv_pot_roza_bard_1353145"
+        "doc_yv_pot_roza_bard_1353145",
+        "doc_1999_pot_tova_reizl_bart",
+        "doc_1999_pot_mina_bart",
+        "doc_1999_pot_roza_bard"
       ],
       "sex": "F",
       "photos": []
@@ -10846,7 +11101,7 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "1927",
       "aliyahShort": "",
-      "diedShort": "1942, נרצחה (רפאלובקה)",
+      "diedShort": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
       "originShort": "רפאלובקה",
       "occupationShort": "",
       "father": "Tzvi_Bard",
@@ -10890,7 +11145,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "פטירה",
-          "value": "1942, נרצחה (רפאלובקה)",
+          "value": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -10923,7 +11178,7 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "1929",
       "aliyahShort": "",
-      "diedShort": "1942, נרצח (רפאלובקה)",
+      "diedShort": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
       "originShort": "רפאלובקה",
       "occupationShort": "",
       "father": "Tzvi_Bard",
@@ -10967,7 +11222,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "פטירה",
-          "value": "1942, נרצח (רפאלובקה)",
+          "value": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -11000,7 +11255,7 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "1931",
       "aliyahShort": "",
-      "diedShort": "1942, נרצח (רפאלובקה)",
+      "diedShort": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
       "originShort": "רפאלובקה",
       "occupationShort": "",
       "father": "Tzvi_Bard",
@@ -11044,7 +11299,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "פטירה",
-          "value": "1942, נרצח (רפאלובקה)",
+          "value": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -11077,7 +11332,7 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "1934",
       "aliyahShort": "",
-      "diedShort": "1942, נרצחה (רפאלובקה)",
+      "diedShort": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
       "originShort": "רפאלובקה",
       "occupationShort": "",
       "father": "Tzvi_Bard",
@@ -11121,7 +11376,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "פטירה",
-          "value": "1942, נרצחה (רפאלובקה)",
+          "value": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -11179,7 +11434,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "גניה, הבכורה מילדי צבי ורוזה ברד ואחותה הגדולה של רעייה קליימן. ברחה עם רעייה לרוסיה ושרדה. אחרי המלחמה (בשם אברמובסקי) הגישה דפי עד ביד ושם על הוריה ואחיה; ב-1957 גרה ברמת גן (#582794, #1353145). דף נוסף שלה רשום ביד ושם בטעות בשם «מניה אברמובסקי» (#8205745). לא ידוע אם היא בחיים, ולכן מוסתרת.",
-      "biography": "גניה, הבכורה מילדי צבי ורוזה ברד ואחותה הגדולה של רעייה קליימן. ברחה עם רעייה לרוסיה ושרדה. אחרי המלחמה (בשם אברמובסקי) הגישה דפי עד ביד ושם על הוריה ואחיה; ב-1957 גרה ברמת גן (#582794, #1353145). דף נוסף שלה רשום ביד ושם בטעות בשם «מניה אברמובסקי» (#8205745). לא ידוע אם היא בחיים, ולכן מוסתרת.",
+      "biography": "בשנים 1999-2000 מילאה מאזור שבישראל סדרה שלמה של דפי עד ביד ושם (תחת השמות גניה/הניה אברמובסקי, שם קודם וינברנד) לזכר הוריה, אחיה, סביה משה ולאה ברד וטובה רייזל ברט, דודיה ובני משפחת אברמובסקי מסלונים.",
       "vitals": [
         {
           "field": "דור",
@@ -11200,9 +11455,18 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1957_pot_syma_bard",
         "doc_yv_pot_bard_family_8205745",
         "doc_yv_pot_tzvi_bard_582794",
-        "doc_yv_pot_roza_bard_1353145"
+        "doc_yv_pot_roza_bard_1353145",
+        "doc_1999_pot_glika_bard",
+        "doc_1999_pot_tova_reizl_bart",
+        "doc_1999_pot_yehoshua_bard",
+        "doc_1999_pot_lea_bard",
+        "doc_1999_pot_mina_bart",
+        "doc_1999_pot_moshe_bard",
+        "doc_1999_pot_tzvi_bard",
+        "doc_1999_pot_roza_bard"
       ],
       "sex": "F",
       "photos": []
@@ -11544,9 +11808,2434 @@ window.GENEALOGY_DATA = {
       "documents": [],
       "sex": "F",
       "photos": []
+    },
+    "Shaul_Berenblat": {
+      "id": "Shaul_Berenblat",
+      "nameHe": "שאול ברנבלט",
+      "nameOrig": "Szaul (Shaul / Шауль) Berenblat",
+      "initials": "שב",
+      "generation": 7,
+      "line": "barenblat",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לפני 1835",
+      "aliyahShort": "",
+      "diedShort": "אחרי אפריל 1887",
+      "originShort": "טומשוב לובלסקי",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Dwojra_Berenblat"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Israel_Yaakov_Barenblat"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אביו של ישראל יעקב ברנבלט ובעלה של דבורה, דור 7. שמו נחשף בתעודת הנישואין של בנו בטומשוב לובלסקי (1887, מעשה 5); בני הזוג נכחו בחתונה ונתנו את הסכמתם בעל פה.",
+      "biography": "שאול ברנבלט הוא האב הקדום ביותר הידוע כיום בענף ברנבלט (דור 7). בתעודת הנישואין האזרחית של בנו ישראל יעקב בטומשוב לובלסקי (22 באפריל 1887 לפי הלוח היוליאני / 4 במאי 1887 לפי הלוח הגרגוריאני, מעשה 5) נקרא החתן \"בן שאול ודבורה, בני הזוג ברנבלט\" (\"сыномъ Шауля и Двойры супруговъ Беренблатъ\"). בקריאה הראשונה שוער בטעות \"שמול\", אך בדיקה שנייה עיוורת ובחינת קווי הקולמוס בהגדלה הראו בבירור \"שאול\" (Шауля), מה שגם מתיישב עם המנהג האשכנזי שנכדו שנולד ב-1869 נקרא שמואל בעוד סבו שאול חי ב-1887. בהמשך התעודה נרשם כי ההורים שנכחו בטקס נתנו את הסכמתם בעל פה.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 7",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לפני 1835",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "טומשוב לובלסקי",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "אחרי אפריל 1887",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1887_marriage_izrael_jakow_rajzla"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Dwojra_Berenblat": {
+      "id": "Dwojra_Berenblat",
+      "nameHe": "דבורה ברנבלט",
+      "nameOrig": "Dwojra (Dvora / Двойра) Berenblat",
+      "initials": "דב",
+      "generation": 7,
+      "line": "barenblat",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לפני 1835",
+      "aliyahShort": "",
+      "diedShort": "אחרי אפריל 1887",
+      "originShort": "טומשוב לובלסקי",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Shaul_Berenblat"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Israel_Yaakov_Barenblat"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אמו של ישראל יעקב ברנבלט ואשתו של שאול, דור 7. נזכרת בחיים בתעודת הנישואין של בנה בטומשוב לובלסקי (1887, מעשה 5). נינתה דבורה גולדשטיין (לבית ברנבלט) נקראה כנראה על שמה.",
+      "biography": "דבורה ברנבלט הייתה אשתו של שאול ואמו של ישראל יעקב ברנבלט (דור 7). שמה מופיע בבירור בתעודת הנישואין של בנה בטומשוב לובלסקי מ-22 באפריל 1887 (מעשה 5: \"Двойры супруговъ Беренблатъ\"), ללא ציון פטירה ועם ציון שהורי החתן נכחו בטקס. שם הנעורים שלה לא נכתב בתעודה. בתו של נכדה שמואל, שמחה דבורה ברנבלט (ילידת 1904-1905), נשאה כנראה את שמה.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 7",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לפני 1835",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "טומשוב לובלסקי",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "אחרי אפריל 1887",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1887_marriage_izrael_jakow_rajzla"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Majer_Gajperman": {
+      "id": "Majer_Gajperman",
+      "nameHe": "מאיר גייפרמן",
+      "nameOrig": "Majer (Маеръ) Gajperman",
+      "initials": "מג",
+      "generation": 7,
+      "line": "barenblat",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לפני 1835",
+      "aliyahShort": "",
+      "diedShort": "לפני אפריל 1887",
+      "originShort": "טומשוב לובלסקי",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Symka_Gajperman"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Rajza_Brucha_Gajperman"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אביה של רייזלה ברכה גייפרמן (אשת ישראל יעקב ברנבלט), דור 7. נזכר כמנוח בתעודת הנישואין של בתו בטומשוב לובלסקי (1887, מעשה 5).",
+      "biography": "מאיר גייפרמן הוא אביה של רייזלה (רייצה) ברכה לבית גייפרמן, סבתו של חיים פלטיאל ברנבלט. בתעודת הנישואין של בתו בטומשוב לובלסקי (22 באפריל 1887, מעשה 5) היא נרשמת כ\"בת המנוחים מאיר וסיקה/סימקה, בני הזוג גייפרמן\" (\"дочь умершихъ Маера и ... супруговъ Гайперманъ\"). מאיר נפטר לפני אפריל 1887. אחד מבניו של נכדו שמואל ברנבלט, מאיר ברנבלט (נולד 1909), נקרא אולי על שמו.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 7",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לפני 1835",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "טומשוב לובלסקי",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לפני אפריל 1887",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1887_marriage_izrael_jakow_rajzla"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Symka_Gajperman": {
+      "id": "Symka_Gajperman",
+      "nameHe": "סיקה / סימקה גייפרמן",
+      "nameOrig": "Syka / Symka / Sylka [?] (Сыки / Сымки / Сылки) Gajperman",
+      "initials": "סג",
+      "generation": 7,
+      "line": "barenblat",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "moderate_signal",
+      "bornShort": "לפני 1835",
+      "aliyahShort": "",
+      "diedShort": "לפני אפריל 1887",
+      "originShort": "טומשוב לובלסקי",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Majer_Gajperman"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Rajza_Brucha_Gajperman"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אמה של רייזלה ברכה גייפרמן ואשתו של מאיר, דור 7. נפטרה לפני אפריל 1887. קריאת השם הפרטי בכתב היד הרוסי שנויה קלות במחלוקת (סיקה, סימקה או סילקה).",
+      "biography": "אשתו של מאיר גייפרמן ואמה של רייזלה ברכה ברנבלט (דור 7). בתעודת הנישואין של בתה בטומשוב לובלסקי (22 באפריל 1887, מעשה 5) נזכרים שני הורי הכלה כמנוחים. שם האם בכתב היד הרוסי מתחיל בבירור ב-\"Сы\" ומסתיים ב-\"ки\", אך הקווים האמצעיים ניתנים לקריאה כ\"סיקה\" (Сыки), \"סימקה\" (Сымки) או \"סילקה\" (Сылки). לנינותיה של משפחת ברנבלט היו שמות קרובים (שמחה דבורה וסילקה), אך קביעת האיות המדויק של שמה ממתינה לתעודה נוספת.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 7",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לפני 1835",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "טומשוב לובלסקי",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לפני אפריל 1887",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1887_marriage_izrael_jakow_rajzla"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Herszek_Frajman": {
+      "id": "Herszek_Frajman",
+      "nameHe": "הרשק פריימן",
+      "nameOrig": "Herszek Frajman",
+      "initials": "הפ",
+      "generation": 7,
+      "line": "barenblat",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "בערך 1787, איזביצה",
+      "aliyahShort": "",
+      "diedShort": "26 בדצמבר 1854, איזביצה",
+      "originShort": "איזביצה, פולין",
+      "occupationShort": "רוכל",
+      "father": "Lejba_Frajman",
+      "mother": "Chana_Frajman",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Bajla_Frajman_Elder"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Col_Chana_Blima_Frajman",
+        "Chaim_Paltiel_Frajman",
+        "Col_Icek_Jankiel_Frajman"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Col_Berek_Frajman"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "doc_1854_death_herszek_frajman",
+      "summaryHe": "אביו של חיים פלטיאל פריימן, רוכל באיזביצה, דור 7. נולד בערך ב-1787, בנם של לייבה וחנה פריימן, ונפטר ב-26 בדצמבר 1854 בגיל 67 - ארבעה חודשים לפני חתונת בנו בטומשוב.",
+      "biography": "הרשק פריימן (נולד בערך ב-1787) ואשתו ביילה (נולדה בערך ב-1809) היו רוכלים (przekupników) בעיירה איזביצה שבחבל לובלין. תעודת הפטירה שלו באיזביצה (מעשה 67, 26 בדצמבר 1854, אומתה בקריאה עיוורת בלתי תלויה) רושמת אותו כרוכל בן 67, בנם של המנוחים לייבה וחנה פריימן, ומפרטת את אלמנתו ביילה בת 45 ואת ארבעת ילדיהם: חנה בלימה (21), חיים פלטיאל (18), איצק ינקיל (8) ובת בת 7 (מלכה). הוא נפטר ארבעה חודשים לפני חתונת בנו חיים פלטיאל בטומשוב לובלסקי (8 במאי 1855, מעשה 9), שבה כבר נרשם כמנוח. אחיו הצעיר ברק פריימן, אופה מאיזביצה (נולד ~1798), נפטר באפריל 1850 (מעשה 11).",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 7",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "בערך 1787, איזביצה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "איזביצה, פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "26 בדצמבר 1854, איזביצה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "עיסוק",
+          "value": "רוכל",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1854_death_herszek_frajman",
+        "doc_1855_marriage_chaim_paltiel_frajman_ita_rajzla_cobel",
+        "doc_1855_death_icek_jankiel_frajman"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Bajla_Frajman_Elder": {
+      "id": "Bajla_Frajman_Elder",
+      "nameHe": "ביילה פריימן",
+      "nameOrig": "Bajla Frajman",
+      "initials": "בפ",
+      "generation": 7,
+      "line": "barenblat",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "בערך 1809",
+      "aliyahShort": "",
+      "diedShort": "אחרי מאי 1855",
+      "originShort": "איזביצה, פולין",
+      "occupationShort": "רוכלת",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Herszek_Frajman"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Col_Chana_Blima_Frajman",
+        "Chaim_Paltiel_Frajman",
+        "Col_Icek_Jankiel_Frajman"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אמו של חיים פלטיאל פריימן ואשתו של הרשק מאיזביצה, דור 7. נולדה בערך ב-1809 (בת 45 בעת פטירת בעלה בדצמבר 1854), והייתה בחיים במאי 1855. נכדתה ביילה (1874) נקראה כנראה על שמה.",
+      "biography": "ביילה פריימן נולדה בערך ב-1809 והייתה אשתו של הרשק פריימן (רוכל מאיזביצה) ואמו של חיים פלטיאל פריימן. בתעודת הפטירה של בעלה באיזביצה (26 בדצמבר 1854, מעשה 67) היא רשומה כאלמנה בת 45 עם ארבעה ילדים (חנה בלימה 21, חיים פלטיאל 18, איצק ינקיל 8 ובת בת 7 מלכה). גם בתעודת הנישואין של בנה בטומשוב לובלסקי (8 במאי 1855, מעשה 9) היא הייתה בחיים. שם הנעורים שלה טרם נמצא. נכדתה ביילה (נולדה 9 במאי 1874 בטומשוב) נקראה כנראה על שמה, מה שרומז שביילה הזקנה נפטרה בין 1855 ל-1874.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 7",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "בערך 1809",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "איזביצה, פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "אחרי מאי 1855",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "עיסוק",
+          "value": "רוכלת",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1854_death_herszek_frajman",
+        "doc_1855_marriage_chaim_paltiel_frajman_ita_rajzla_cobel",
+        "doc_1855_death_icek_jankiel_frajman"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Boruch_Cobel": {
+      "id": "Boruch_Cobel",
+      "nameHe": "ברוך צובל",
+      "nameOrig": "Boruch Cobel / Sobel",
+      "initials": "בצ",
+      "generation": 7,
+      "line": "barenblat",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "בערך 1812",
+      "aliyahShort": "",
+      "diedShort": "אחרי מאי 1855",
+      "originShort": "טומשוב לובלסקי",
+      "occupationShort": "אופה",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Ita_Mala_Blajser_Cobel"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Ita_Frajman"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "doc_1836_birth_ita_rayzla_cobel",
+      "summaryHe": "אביה של איטה רייזלה צובל (אשת חיים פלטיאל פריימן), דור 7. נולד בערך ב-1812, פועל יום ואופה בטומשוב לובלסקי; חתם בעברית «ברוך סאביל» בתעודת הלידה של בתו (1836) והיה בחיים במאי 1855.",
+      "biography": "ברוך צובל (נכתב בשנות ה-1830 Sobel) נולד בערך ב-1812. בתעודת הלידה של בתו איטה רייזלה בטומשוב לובלסקי (31 במאי 1836, מעשה 47) הוא רשום כפועל יום (wyrobnik) בן 24, נשוי לאיטה מאלי בת 20, וחתם בכתב ידו בעברית «ברוך סאביל». בתעודת הנישואין של בתו ב-8 במאי 1855 (מעשה 9) כבר היו הוא ואשתו איטה מאלי לבית בלייזר אופים (piekarzy) בטומשוב לובלסקי ונכחו בחתונת בתם. רישום נישואין מ-5 בינואר 1835 בטומשוב (מעשה 2) של ברוך סובל בן 21 (בן זליג ורחלה) עם מאלי שכטר מיוזפוב הוא מועמד בלבד ואינו מקושר לעץ בגלל הפער בשם הנעורים (שכטר מול בלייזר).",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 7",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "בערך 1812",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "טומשוב לובלסקי",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "אחרי מאי 1855",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "עיסוק",
+          "value": "אופה",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1836_birth_ita_rayzla_cobel",
+        "doc_1855_marriage_chaim_paltiel_frajman_ita_rajzla_cobel"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Ita_Mala_Blajser_Cobel": {
+      "id": "Ita_Mala_Blajser_Cobel",
+      "nameHe": "איטה מאלי צובל (לבית בלייזר)",
+      "nameOrig": "Ita Mala Cobel née Blajser",
+      "initials": "אצ",
+      "generation": 7,
+      "line": "barenblat",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "בערך 1816",
+      "aliyahShort": "",
+      "diedShort": "אחרי מאי 1855",
+      "originShort": "טומשוב לובלסקי",
+      "occupationShort": "אופה",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Boruch_Cobel"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Ita_Frajman"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אמה של איטה רייזלה צובל ואשתו של ברוך צובל/סובל מטומשוב לובלסקי, דור 7. נולדה לבית בלייזר בערך ב-1816 (בת 20 בלידת בתה ב-1836) והייתה בחיים במאי 1855.",
+      "biography": "איטה מאלי לבית בלייזר (z Blajserów) נולדה בערך ב-1816. בתעודת הלידה של בתה איטה רייזלה בטומשוב לובלסקי (31 במאי 1836, מעשה 47) היא רשומה כאיטה מאלי סובל בת 20, ובתעודת הנישואין של בתה ב-8 במאי 1855 (מעשה 9) היא ואישׁה ברוך רשומים כאופים בטומשוב, שניהם בחיים ונוכחים בטקס.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 7",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "בערך 1816",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "טומשוב לובלסקי",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "אחרי מאי 1855",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "עיסוק",
+          "value": "אופה",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1836_birth_ita_rayzla_cobel",
+        "doc_1855_marriage_chaim_paltiel_frajman_ita_rajzla_cobel"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Ankiel_Sztemer": {
+      "id": "Ankiel_Sztemer",
+      "nameHe": "אנקל (יענקל) שטמר",
+      "nameOrig": "Ankiel (Jankiel) Sztemer",
+      "initials": "אש",
+      "generation": 7,
+      "line": "gurtler",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לפני 1820",
+      "aliyahShort": "",
+      "diedShort": "לפני אוקטובר 1858, יוזפוב",
+      "originShort": "יוזפוב, פולין",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Tajba_Sztemer"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Lejzor_Sztemer"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "bilgoraj"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אביו של אליעזר (לייזר) שטמר מיוזפוב, דור 7. נפטר לפני אוקטובר 1858, לפי תעודת הנישואין של בנו (1858, מעשה 11) ואינדקס JRI.",
+      "biography": "אנקל (יענקל) שטמר ואשתו טייבה (טאובה) היו הוריו של לייזר שטמר (נולד בערך ב-1839), סבה של גולדה גורטלר מצד אמה. בתעודת הנישואין של לייזר ביוזפוב אורדינצקי ב-28 באוקטובר 1858 (מעשה 11) נזכרים שני הוריו כמנוחים (zmarłych rodziców). אינדקס JRI-Poland מאשר את השמות יענקל (אנקל) וטאובה, ולייזר עצמו קרא לשניים מילדיו יאנקל (1863) וטאובה (1866) על שמם.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 7",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לפני 1820",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "יוזפוב, פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לפני אוקטובר 1858, יוזפוב",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1858_marriage_lejzor_sztemer_ruchla_gajst"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Tajba_Sztemer": {
+      "id": "Tajba_Sztemer",
+      "nameHe": "טייבה (טאובה) שטמר",
+      "nameOrig": "Tajba (Tauba) Sztemer",
+      "initials": "טש",
+      "generation": 7,
+      "line": "gurtler",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לפני 1820",
+      "aliyahShort": "",
+      "diedShort": "לפני אוקטובר 1858, יוזפוב",
+      "originShort": "יוזפוב, פולין",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Ankiel_Sztemer"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Lejzor_Sztemer"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "bilgoraj"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אמו של אליעזר (לייזר) שטמר ואשתו של אנקל שטמר מיוזפוב, דור 7. נפטרה לפני אוקטובר 1858. נכדתה טאובה (נולדה 1866) נקראה על שמה.",
+      "biography": "טייבה (טאובה) שטמר הייתה אשתו של אנקל (יענקל) שטמר ואמו של לייזר שטמר מיוזפוב. בתעודת הנישואין של בנה מ-28 באוקטובר 1858 (מעשה 11) נרשמו שני ההורים כמנוחים. שתי קריאות של הסריקה אישרו את השם Tajba (ושללו קריאות אחרות כגון Fajga), בהתאמה לאינדקס JRI ולשם בתו של לייזר, טאובה (1866).",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 7",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לפני 1820",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "יוזפוב, פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לפני אוקטובר 1858, יוזפוב",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1858_marriage_lejzor_sztemer_ruchla_gajst"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Szloma_Gajst": {
+      "id": "Szloma_Gajst",
+      "nameHe": "שלמה גייסט",
+      "nameOrig": "Szloma Gajst (Geist)",
+      "initials": "שג",
+      "generation": 7,
+      "line": "gurtler",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לפני 1800",
+      "aliyahShort": "",
+      "diedShort": "לפני אוקטובר 1858, טרנוגרוד",
+      "originShort": "טרנוגרוד, פולין",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Dwojra_Krejtner_Gajst"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Ruchla_Gajst"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אביה של רוחלה גייסט מטרנוגרוד, דור 7. מתועד בשלושה מקורות נפרדים: תעודת הנישואין של בתו ביוזפוב (1858), לידת בנו מאיר (1819) ופטירת בנו אברם (1822) בטרנוגרוד.",
+      "biography": "שלמה גייסט (Geist / Gajst) ואשתו דבורה לבית קרייטנר חיו בעיירה טרנוגרוד כבר בראשית המאה ה-19. הם מתועדים בשלוש תעודות אזרחיות בלתי תלויות: לידת בנם מאיר בטרנוגרוד ב-4 ביוני 1819 (מעשה 115, גנטקה), פטירת בנם הפעוט אברם בגיל שנה וחודש ב-5 בספטמבר 1822 (מעשה 87, נרשם בשם Gajs, גנטקה), ותעודת הנישואין של בתם רוחלה עם לייזר שטמר ביוזפוב ב-28 באוקטובר 1858 (מעשה 11). לפי קריאה שנייה של תעודת 1858 נזכרו הורי הכלה כמנוחים (umarłych) בטרנוגרוד.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 7",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לפני 1800",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "טרנוגרוד, פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לפני אוקטובר 1858, טרנוגרוד",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1858_marriage_lejzor_sztemer_ruchla_gajst"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Dwojra_Krejtner_Gajst": {
+      "id": "Dwojra_Krejtner_Gajst",
+      "nameHe": "דבורה גייסט (לבית קרייטנר)",
+      "nameOrig": "Dwojra (Dwora) Gajst née Krejtner (Krajtner)",
+      "initials": "דג",
+      "generation": 7,
+      "line": "gurtler",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לפני 1802",
+      "aliyahShort": "",
+      "diedShort": "לפני אוקטובר 1858, טרנוגרוד",
+      "originShort": "טרנוגרוד, פולין",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Szloma_Gajst"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Ruchla_Gajst"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אמה של רוחלה גייסט ואשתו של שלמה גייסט מטרנוגרוד, דור 7. שם נעוריה קרייטנר (Krejtner / Krajtner) מאומת בשתי תעודות מטרנוגרוד (1819, 1822) ובתעודת הנישואין מ-1858.",
+      "biography": "דבורה לבית קרייטנר (Dwora Krejtner / Krajtner) הייתה אשתו של שלמה גייסט בטרנוגרוד ואמה של רוחלה גייסט (שנישאה ללייזר שטמר ב-1858). אף שאינדקס JRI ציין בטעות את שם האם כ\"אסתר\" ב-1858, שתי קריאות בלתי תלויות בסריקת תעודת הנישואין (יוזפוב 1858 מעשה 11) מראות בבירור \"Dwójry z Kraj...\", והדבר תואם לשתי תעודות קודמות של בני הזוג בטרנוגרוד: לידת בנם מאיר (1819 מעשה 115, Dwora Krejtner) ופטירת בנם אברם (1822 מעשה 87, Dwora Krajtner). בטרנוגרוד של שנות ה-1810-1820 מתועדות כמה משפחות קרייטנר נוספות, והיא נפטרה לפני אוקטובר 1858.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 7",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לפני 1802",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "טרנוגרוד, פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לפני אוקטובר 1858, טרנוגרוד",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1858_marriage_lejzor_sztemer_ruchla_gajst"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Zissel_Bard": {
+      "id": "Zissel_Bard",
+      "nameHe": "זיסל ברד",
+      "nameOrig": "Zissel Bard",
+      "initials": "זב",
+      "generation": 6,
+      "line": "kleiman",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "moderate_signal",
+      "bornShort": "לפני 1860",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "ווהלין (אוסובה?), פולין",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Henia_Bard"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Moshe_Bard"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "osowa"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אביו של משה ברד ובעלה של הניה, דור 6 מצד תמי (האב הקדום ביותר בענף קליימן-ברד). שמו נמצא בדף העד שמילאה נינתו גניה אברמובסקי ביד ושם ב-1999 לזכר סבה משה.",
+      "biography": "זיסל ברד (זיסל הוא שם יידי מסורתי) היה אביו של משה ברד (יליד 1877) וסבו של צבי ברד מרפאלובקה. שמו ושם אשתו הניה נחשפו בדף העד שמילאה נינתו גניה (הניה) אברמובסקי מאזור ב-24 בנובמבר 1999 ביד ושם (קובץ 200005071447_229_7510, סריקה 106), לזכר סבה משה ברד מאוסובה. מכיוון שמדובר בעדות יחידה (דף עד מאוחר של נינה), הדרגה מסומנת moderate_signal.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לפני 1860",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "ווהלין (אוסובה?), פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1999_pot_moshe_bard"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Henia_Bard": {
+      "id": "Henia_Bard",
+      "nameHe": "הניה ברד",
+      "nameOrig": "Henia Bard",
+      "initials": "הב",
+      "generation": 6,
+      "line": "kleiman",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "moderate_signal",
+      "bornShort": "לפני 1860",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "ווהלין (אוסובה?), פולין",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Zissel_Bard"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Moshe_Bard"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "osowa"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אמו של משה ברד ואשתו של זיסל ברד, דור 6 מצד תמי. שמה מופיע בדף העד מ-1999 שמילאה נינתה גניה (הניה) אברמובסקי, שכנראה נקראה על שמה.",
+      "biography": "הניה ברד הייתה אשתו של זיסל ברד ואמו של משה ברד מאוסובה (נולד 1877). שמה מתועד בדף העד שמילאה נינתה גניה אברמובסקי ב-24 בנובמבר 1999 ביד ושם לזכר סבה משה ברד (סריקה 106). מעניין שנינתה חתמה על חלק מדפי העד שלה מ-1999 בשם \"הניה אברמובסקי\" - ייתכן שנקראה על שם סבתה-רבתא הניה ברד.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לפני 1860",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "ווהלין (אוסובה?), פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1999_pot_moshe_bard"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Yitzhak_Eliyahu_Fosterman": {
+      "id": "Yitzhak_Eliyahu_Fosterman",
+      "nameHe": "יצחק אליהו פוסטרמן",
+      "nameOrig": "Yitzhak Eliyahu Fosterman",
+      "initials": "יפ",
+      "generation": 6,
+      "line": "kleiman",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "moderate_signal",
+      "bornShort": "לפני 1860",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "ווהלין (אוסובה?), פולין",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [
+        "Lea_Bard"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "osowa"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אביה של לאה ברד (לבית פוסטרמן), דור 6 מצד תמי. שמו מופיע בדף העד מ-1999 שמילאה נינתו גניה אברמובסקי לזכר סבתה לאה. נינו יצחק אליהו ברד (1929-1942) נקרא כנראה על שמו.",
+      "biography": "יצחק אליהו פוסטרמן הוא אביה של לאה ברד לבית פוסטרמן (ילידת 1877, מאוסובה שבמחוז קוסטופול), סבתה של רעייה קליימן. שמו נחשף בדף העד שמילאה נינתו גניה אברמובסקי ב-1999 ביד ושם לזכר סבתה לאה ברד (סריקה 108). שם המשפחה פוסטרמן חוזר בדפי העד של ארבעה מילדיה של לאה (צבי, יהושע, גליקה וסימה), ואחיה של רעייה, יצחק אליהו ברד (נולד 1929 ונספה בשואה), נשא כנראה את שני שמותיו.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לפני 1860",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "ווהלין (אוסובה?), פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1999_pot_lea_bard"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Col_Izaak_Lajter": {
+      "id": "Col_Izaak_Lajter",
+      "nameHe": "יצחק לייטר",
+      "nameOrig": "Izaak Lajter",
+      "initials": "יל",
+      "generation": 4,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "1 באוקטובר 1922, יוזפוב",
+      "aliyahShort": "",
+      "diedShort": "12 ביוני 1929, יוזפוב",
+      "originShort": "יוזפוב, פולין",
+      "occupationShort": "",
+      "father": "David_Unknown_Surname_Krasnobrod",
+      "mother": "Chaya_Unknown_Surname_Krasnobrod",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Golda_Gurtler",
+        "Col_Mordchaj_Lajter",
+        "Col_Avraham_Lajter",
+        "Col_Baruch_Lajter",
+        "Col_Rachela_Lajter",
+        "Col_Pesia_Lajter",
+        "Col_Tzipora_Sharf"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "bilgoraj"
+      ],
+      "primaryDoc": "doc_1929_death_izaak_lajter",
+      "summaryHe": "אחיה הצעיר ביותר של גולדה גורטלר (לבית לייטר), נולד ביוזפוב ב-1 באוקטובר 1922 לדוד-שלמה וחיה לבית שטמר (תעודת לידה #11) ונפטר בילדותו ביוזפוב ב-12 ביוני 1929 בגיל 6 ו-8 חודשים (תעודת פטירה #5).",
+      "biography": "יצחק לייטר נולד ביוזפוב ב-1 באוקטובר 1922 בשעה 11 בבוקר ונרשם ב-8 באוקטובר (ספר לידות יהודי יוזפוב 1922, מעשה 11, סריקת fotolubgens). אביו דוד-שלמה לייטר, סוחר בן 53 (לא יודע קרוא וכתוב), הופיע אישית לרשום אותו; אמו חיה לבית שטמר נרשמה כבת 45. לפי תעודת הפטירה #5 ביוזפוב (1929, עמוד 78, fotolubgens #159930) נפטר ביוזפוב ב-12 ביוני 1929 בשעה 20:00 בערב, בגיל שש שנים ושמונה חודשים.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 4",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "1 באוקטובר 1922, יוזפוב",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "יוזפוב, פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "12 ביוני 1929, יוזפוב",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1922_birth_izaak_lajter",
+        "doc_1929_death_izaak_lajter"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Col_Mordchaj_Lajter": {
+      "id": "Col_Mordchaj_Lajter",
+      "nameHe": "מרדכי לייטר",
+      "nameOrig": "Mordchaj Lajterer vel Lajter",
+      "initials": "מל",
+      "generation": 4,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "3 בספטמבר 1901, יוזפוב",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "יוזפוב, פולין",
+      "occupationShort": "",
+      "father": "David_Unknown_Surname_Krasnobrod",
+      "mother": "Chaya_Unknown_Surname_Krasnobrod",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Golda_Gurtler",
+        "Col_Izaak_Lajter",
+        "Col_Avraham_Lajter",
+        "Col_Baruch_Lajter",
+        "Col_Rachela_Lajter",
+        "Col_Pesia_Lajter"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "bilgoraj"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחיה הבכור של גולדה גורטלר (לבית לייטר), נולד ביוזפוב ב-3 בספטמבר 1901 ונישא לרוחלה אולריך ב-23 ביולי 1929 (מעשה 11). תעודת נישואיו מוכיחה שאביו דוד שלמה כבר נפטר לפני יולי 1929.",
+      "biography": "מרדכי לייטר (רשום Lajterer vel Lajter, חתם Mordku Lajter) נולד ביוזפוב ב-3 בספטמבר 1901 לדוד שלמה לייטר וחיה לבית שטמר. ב-23 ביולי 1929 נישא ביוזפוב לרוחלה אולריך (ילידת 3 ביוני 1901 בטומשוב, בת המנוח חיים ופרימטה לבית שץ; ספר נישואין יוזפוב 1929, מעשה 11, סריקת fotolubgens). התעודה מציינת שאביו שלמה כבר אינו בחיים (nieżyjącego Szlomy), ובכך מצמצמת את מועד פטירתו של דוד שלמה לייטר לטווח שבין אוקטובר 1922 ליולי 1929.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 4",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "3 בספטמבר 1901, יוזפוב",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "יוזפוב, פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1929_marriage_mordchaj_lajter"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Col_Henia_Frajman": {
+      "id": "Col_Henia_Frajman",
+      "nameHe": "הניה קץ (לבית פריימן)",
+      "nameOrig": "Henia Kac née Frajman",
+      "initials": "הק",
+      "generation": 5,
+      "line": "barenblat",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "בערך 1870, טומשוב לובלסקי",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "טומשוב לובלסקי",
+      "occupationShort": "",
+      "father": "Chaim_Paltiel_Frajman",
+      "mother": "Ita_Frajman",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Bajla_Frajman"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחותה הבכורה של ביילה פריימן (אשת שמואל ברנבלט), בת חיים פלטיאל ואיטה רייזלה לבית צובל. נישאה למנדל קץ בטומשוב ב-18 בדצמבר 1887 (מעשה 26).",
+      "biography": "הניה פריימן נולדה בערך ב-1870 בטומשוב לובלסקי לחיים פלטיאל ואיטה רייזלה (לבית צובל) פריימן. ב-18 בדצמבר 1887 (מעשה 26, טומשוב), בגיל 17, נישאה למנדל קץ בן 23 (בן המנוחים ברקו ופסיה לבית שטרן). אף שבתעודת 1887 שמה הפרטי נקרא תחילה \"חייצה?\", שתי תעודות נישואין של בנותיה בטומשוב (מלכה ליבשה קץ ב-1930 מעשה 18, ולאה קץ ב-1933 מעשה 5, סריקות fotolubgens) רושמות את הוריהן בבירור: Mendel i Henia z Frajmanów Kac.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 5",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "בערך 1870, טומשוב לובלסקי",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "טומשוב לובלסקי",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1887_marriage_mendel_kac_henia_frajman"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Sima_Bard": {
+      "id": "Col_Sima_Bard",
+      "nameHe": "סימה ברד",
+      "nameOrig": "Sima (Syma) Bard",
+      "initials": "סב",
+      "generation": 4,
+      "line": "kleiman",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "בערך 1893 או 1910, אוסובה",
+      "aliyahShort": "",
+      "diedShort": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
+      "originShort": "אוסובה ורפאלובקה, פולין",
+      "occupationShort": "",
+      "father": "Moshe_Bard",
+      "mother": "Lea_Bard",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Tzvi_Bard",
+        "Col_Yehoshua_Avigdor_Bard",
+        "Col_Glika_Bard"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "osowa",
+        "rafalowka"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחותו של צבי ברד (דודתה של רעייה קליימן), בת משה ולאה לבית פוסטרמן. נישאה לפסח, אם לשלושה ילדים, גרה ברפאלובקה ונרצחה שם בשואה ב-29 באוגוסט 1942.",
+      "biography": "סימה ברד נולדה באוסובה למשה ברד ולאה לבית פוסטרמן (דפי עד מאת אחייניתה גניה אברמובסקי ב-1957, יד ושם #1353143, וב-1999, סריקה 104). דף 1957 רושם שנת לידה 1893 ודף 1999 רושם 1910. הייתה נשואה לפסח (#450078), אם לשלושה ילדים, חברת תנועת המזרחי, וגרה ברפאלובקה. נרצחה עם בעלה וילדיה בט\"ז באלול תש\"ב (29 באוגוסט 1942) ברפאלובקה.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 4",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "בערך 1893 או 1910, אוסובה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "אוסובה ורפאלובקה, פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1957_pot_syma_bard"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Yehoshua_Avigdor_Bard": {
+      "id": "Col_Yehoshua_Avigdor_Bard",
+      "nameHe": "יהושע (אביגדור) ברד",
+      "nameOrig": "Yehoshua (Avigdor) Bard",
+      "initials": "יב",
+      "generation": 4,
+      "line": "kleiman",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "moderate_signal",
+      "bornShort": "1902, אוסובה",
+      "aliyahShort": "",
+      "diedShort": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), אוסובה / קוסטופול",
+      "originShort": "אוסובה (קוסטופול), פולין",
+      "occupationShort": "סוחר",
+      "father": "Moshe_Bard",
+      "mother": "Lea_Bard",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Tzvi_Bard",
+        "Col_Sima_Bard",
+        "Col_Glika_Bard"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "osowa"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחיו של צבי ברד (דודה של רעייה קליימן), בן משה ולאה לבית פוסטרמן. נולד באוסובה ב-1902, סוחר וחבר תנועת המזרחי, נרצח בגטו ב-29 באוגוסט 1942.",
+      "biography": "יהושע (אביגדור) ברד נולד באוסובה שבמחוז קוסטופול ב-1902, בנם של משה ברד ולאה לבית פוסטרמן. היה סוחר וחבר תנועת המזרחי. נרצח בגטו בט\"ז באלול תש\"ב (29 באוגוסט 1942), בגיל 40. מתועד בדף עד שמילאה אחייניתו גניה (הניה) אברמובסקי ב-28 בדצמבר 1999 (יד ושם, סריקה 98).",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 4",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "1902, אוסובה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "אוסובה (קוסטופול), פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), אוסובה / קוסטופול",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "עיסוק",
+          "value": "סוחר",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1999_pot_yehoshua_bard"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Col_Glika_Bard": {
+      "id": "Col_Glika_Bard",
+      "nameHe": "גליקה ברד",
+      "nameOrig": "Glika Bard",
+      "initials": "גב",
+      "generation": 4,
+      "line": "kleiman",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "moderate_signal",
+      "bornShort": "1906, אוסובה",
+      "aliyahShort": "",
+      "diedShort": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), אוסובה",
+      "originShort": "אוסובה (קוסטופול), פולין",
+      "occupationShort": "חנות / מסחר",
+      "father": "Moshe_Bard",
+      "mother": "Lea_Bard",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Tzvi_Bard",
+        "Col_Sima_Bard",
+        "Col_Yehoshua_Avigdor_Bard"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "osowa"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחותו של צבי ברד (דודתה של רעייה קליימן), בת משה ולאה לבית פוסטרמן. נולדה באוסובה ב-1906, נשואה ואם לארבעה ילדים, נרצחה באוסובה ב-29 באוגוסט 1942.",
+      "biography": "גליקה לבית ברד נולדה באוסובה שבמחוז קוסטופול ב-1906 למשה ברד ולאה לבית פוסטרמן. הייתה נשואה, אם לארבעה ילדים, עסקה במסחר והייתה חברת המזרחי. נרצחה בגטו אוסובה בט\"ז באלול תש\"ב (29 באוגוסט 1942), בגיל 36. מתועדת בדף עד שמילאה אחייניתה גניה (הניה) אברמובסקי ב-28 בדצמבר 1999 (יד ושם, סריקה 103).",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 4",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "1906, אוסובה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "אוסובה (קוסטופול), פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), אוסובה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "עיסוק",
+          "value": "חנות / מסחר",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1999_pot_glika_bard"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Mina_Bart": {
+      "id": "Col_Mina_Bart",
+      "nameHe": "מינה ברט",
+      "nameOrig": "Mina Bart",
+      "initials": "מב",
+      "generation": 4,
+      "line": "kleiman",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "moderate_signal",
+      "bornShort": "1888, רפאלובקה",
+      "aliyahShort": "",
+      "diedShort": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
+      "originShort": "רפאלובקה, פולין",
+      "occupationShort": "סוחרת",
+      "father": "Yehoshua_Bart",
+      "mother": "Tova_Bart",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Rosa_Bard"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "rafalowka"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחותה של רוזה ברד (לבית ברט), בת יהושע וטובה רייזל ברט מרפאלובקה. נולדה ב-1888, נשואה ואם לארבעה, גרה ברחוב פילסודסקי ונרצחה ברפאלובקה ב-29 באוגוסט 1942.",
+      "biography": "מינה ברט נולדה ברפאלובקה ב-1888 ליהושע וטובה רייזל ברט. הייתה נשואה, אם לארבעה ילדים, עסקה במסחר והייתה חברת המזרחי, וגרה ברחוב פילסודסקי ברפאלובקה. נרצחה בבורות המוות ליד רפאלובקה בט\"ז באלול תש\"ב (29 באוגוסט 1942), בגיל 54. מתועדת בדף עד שמילאה אחייניתה גניה (הניה) אברמובסקי ב-28 בדצמבר 1999 (יד ושם, סריקה 109).",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 4",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "1888, רפאלובקה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "רפאלובקה, פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "עיסוק",
+          "value": "סוחרת",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1999_pot_mina_bart"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Lejba_Frajman": {
+      "id": "Lejba_Frajman",
+      "nameHe": "לייבה פריימן",
+      "nameOrig": "Lejba Frajman",
+      "initials": "לפ",
+      "generation": 8,
+      "line": "barenblat",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לפני 1770",
+      "aliyahShort": "",
+      "diedShort": "לפני אפריל 1850, איזביצה",
+      "originShort": "איזביצה, פולין",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Chana_Frajman"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Herszek_Frajman",
+        "Col_Berek_Frajman"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "doc_1854_death_herszek_frajman",
+      "summaryHe": "אבי ענף פריימן באיזביצה, דור 8 (נולד במאה ה-18). אביהם של הרשק פריימן (נולד ~1787) ושל ברק פריימן (נולד ~1798), לפי שתי תעודות פטירה בלתי תלויות מאיזביצה (1850 ו-1854).",
+      "biography": "לייבה פריימן ואשתו חנה הם הדור הקדום ביותר המתועד בענף פריימן (ברנבלט), דור 8, ילידי המאה ה-18 (לפני 1770, שכן בנם הרשק נולד בערך ב-1787). שמותיהם מופיעים בנפרד ובאופן בלתי תלוי בשתי תעודות פטירה מארכיון זמושץ' לאיזביצה, ששתיהן אומתו בקריאה עיוורת: תעודת הפטירה של בנם הרשק פריימן (26 בדצמבר 1854, מעשה 67: \"syn Lejby i Hany małżonków Frajmanów już nieżyjących\") ותעודת הפטירה של בנם ברק פריימן (3 באפריל 1850, מעשה 11: \"Syn Lejby, Chany małżonków Frajmanów już nieżyjących\"). כבר באפריל 1850 שניהם אינם בחיים.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 8",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לפני 1770",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "איזביצה, פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לפני אפריל 1850, איזביצה",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1850_death_berek_frajman",
+        "doc_1854_death_herszek_frajman"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Chana_Frajman": {
+      "id": "Chana_Frajman",
+      "nameHe": "חנה פריימן",
+      "nameOrig": "Chana (Hana) Frajman",
+      "initials": "חפ",
+      "generation": 8,
+      "line": "barenblat",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לפני 1770",
+      "aliyahShort": "",
+      "diedShort": "לפני אפריל 1850, איזביצה",
+      "originShort": "איזביצה, פולין",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Lejba_Frajman"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Herszek_Frajman",
+        "Col_Berek_Frajman"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "doc_1854_death_herszek_frajman",
+      "summaryHe": "אם ענף פריימן באיזביצה, דור 8 (נולדה במאה ה-18). אשתו של לייבה ואמם של הרשק (נולד ~1787) וברק (נולד ~1798), לפי שתי תעודות פטירה מאיזביצה (1850 ו-1854).",
+      "biography": "חנה (Hana / Chana) פריימן, אשתו של לייבה פריימן, נולדה לפני 1770. היא מתועדת כאמם של הרשק פריימן (איזביצה 1854, מעשה 67) ושל ברק פריימן (איזביצה 1850, מעשה 11), שתי תעודות שאומתו בקריאה עיוורת בלתי תלויה. כבר באפריל 1850 אינה בחיים. נכדתה הבכורה של הרשק, חנה בלימה (נולדה ~1833), נקראה כנראה על שמה.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 8",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לפני 1770",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "איזביצה, פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לפני אפריל 1850, איזביצה",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1850_death_berek_frajman",
+        "doc_1854_death_herszek_frajman"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Berek_Frajman": {
+      "id": "Col_Berek_Frajman",
+      "nameHe": "ברק פריימן",
+      "nameOrig": "Berek Frajman",
+      "initials": "בפ",
+      "generation": 7,
+      "line": "barenblat",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "בערך 1798, איזביצה",
+      "aliyahShort": "",
+      "diedShort": "3 באפריל 1850, איזביצה",
+      "originShort": "איזביצה, פולין",
+      "occupationShort": "אופה",
+      "father": "Lejba_Frajman",
+      "mother": "Chana_Frajman",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Herszek_Frajman"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "doc_1850_death_berek_frajman",
+      "summaryHe": "אחיו הצעיר של הרשק פריימן, אופה באיזביצה, בן לייבה וחנה פריימן. נפטר ב-3 באפריל 1850 בגיל 52 והותיר אלמנה ושלושה בנים.",
+      "biography": "ברק פריימן (נולד בערך ב-1798) היה אופה (piekarz) באיזביצה ובנם של לייבה וחנה פריימן - כלומר אחיו הצעיר של הרשק פריימן (נולד ~1787). לפי תעודת הפטירה שלו באיזביצה (3 באפריל 1850, מעשה 11, אומתה בקריאה עיוורת) נפטר בגיל 52 והותיר אחריו אלמנה (דובייה לבית וולץ(?), בת 50) ושלושה בנים בני 30(?), 25 ו-17.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 7",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "בערך 1798, איזביצה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "איזביצה, פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "3 באפריל 1850, איזביצה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "עיסוק",
+          "value": "אופה",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1850_death_berek_frajman"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Col_Chana_Blima_Frajman": {
+      "id": "Col_Chana_Blima_Frajman",
+      "nameHe": "חנה בלימה פריימן",
+      "nameOrig": "Chana Blima Frajman",
+      "initials": "חב",
+      "generation": 6,
+      "line": "barenblat",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "בערך 1833, איזביצה",
+      "aliyahShort": "",
+      "diedShort": "אחרי דצמבר 1854",
+      "originShort": "איזביצה, פולין",
+      "occupationShort": "",
+      "father": "Herszek_Frajman",
+      "mother": "Bajla_Frajman_Elder",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Chaim_Paltiel_Frajman",
+        "Col_Icek_Jankiel_Frajman"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "doc_1854_death_herszek_frajman",
+      "summaryHe": "אחותו הגדולה של חיים פלטיאל פריימן, בת הרשק וביילה מאיזביצה. נולדה בערך ב-1833 (בת 21 בעת פטירת אביה בדצמבר 1854), וכנראה נקראה על שם סבתה חנה פריימן.",
+      "biography": "חנה בלימה פריימן רשומה ראשונה מבין ארבעת ילדיו של הרשק פריימן בתעודת הפטירה שלו באיזביצה (26 בדצמבר 1854, מעשה 67): בת 21, כלומר נולדה בערך ב-1833. שמה הראשון משמר כנראה את שם סבתה המנוחה חנה פריימן.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "בערך 1833, איזביצה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "איזביצה, פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "אחרי דצמבר 1854",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1854_death_herszek_frajman"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Icek_Jankiel_Frajman": {
+      "id": "Col_Icek_Jankiel_Frajman",
+      "nameHe": "איצק ינקיל פריימן",
+      "nameOrig": "Icek Jankiel Frajman",
+      "initials": "אי",
+      "generation": 6,
+      "line": "barenblat",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "בערך 1846, איזביצה",
+      "aliyahShort": "",
+      "diedShort": "25 באפריל 1855, איזביצה",
+      "originShort": "איזביצה, פולין",
+      "occupationShort": "",
+      "father": "Herszek_Frajman",
+      "mother": "Bajla_Frajman_Elder",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Col_Chana_Blima_Frajman",
+        "Chaim_Paltiel_Frajman"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "doc_1855_death_icek_jankiel_frajman",
+      "summaryHe": "אחיו הצעיר של חיים פלטיאל פריימן, בן הרשק וביילה מאיזביצה. נולד בערך ב-1845-1846 ונפטר בילדותו ב-25 באפריל 1855 - שנים-עשר ימים לפני חתונת אחיו בטומשוב.",
+      "biography": "איצק ינקיל פריימן רשום כבנו הצעיר של הרשק פריימן בתעודת הפטירה של אביו באיזביצה (26 בדצמבר 1854, מעשה 67), בן 8. ארבעה חודשים בלבד לאחר מכן, ב-25 באפריל 1855, נפטר בעצמו באיזביצה (מעשה 47, אומת בקריאה עיוורת: בן 9 בטקסט ו-10 באינדקס, בן הרשק המנוח וביילה החיה) - שנים-עשר ימים לפני חתונת אחיו חיים פלטיאל עם איטה רייזלה צובל בטומשוב לובלסקי (7 במאי 1855).",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "בערך 1846, איזביצה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "איזביצה, פולין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "25 באפריל 1855, איזביצה",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1854_death_herszek_frajman",
+        "doc_1855_death_icek_jankiel_frajman"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Mor_Bar": {
+      "id": "Mor_Bar",
+      "nameHe": "מור בר (לבית גלעד)",
+      "nameOrig": "Mor Bar née Gilad",
+      "initials": "מב",
+      "generation": 1,
+      "line": "barenblat",
+      "category": "collateral",
+      "isLiving": true,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "",
+      "aliyahShort": "",
+      "diedShort": "",
+      "originShort": "ישראל",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Arnon_Bar"
+      ],
+      "marriageInfo": {
+        "Arnon_Bar": "נשואים"
+      },
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [],
+      "primaryDoc": "",
+      "summaryHe": "מור בר (לבית גלעד), אשתו של ארנון (חיים) בר (עדות המשפחה).",
+      "biography": "מור בר (לבית גלעד), אשתו של ארנון (חיים) בר (עדות המשפחה).",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 1",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "ישראל",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Sara_Gortler_Tauman": {
+      "id": "Col_Sara_Gortler_Tauman",
+      "nameHe": "שרה טאומן (לבית גורטלר)",
+      "nameOrig": "Sara Tauman née Gortler",
+      "initials": "שט",
+      "generation": 4,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "15 במאי 1910, קרסנוברוד",
+      "aliyahShort": "",
+      "diedShort": "אחרי השואה (ישראל)",
+      "originShort": "קרסנוברוד ← ישראל",
+      "occupationShort": "",
+      "father": "Yaakov_Gurtler",
+      "mother": "Etla_Libel_Gortler",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Shmuel_Gurtler",
+        "Col_Mojsze_Mordko_Gortler",
+        "Col_Szlema_Gortler",
+        "Col_Perla_Kam",
+        "Col_Ruvin_Gortler",
+        "Zeev_Welwel_Gurtler",
+        "Yocheved_Gurtler_Nus",
+        "Col_Sucha_Gortler",
+        "Col_Hena_Gortler",
+        "Col_Itel_Gortler"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחותו של שמואל גורטלר, בת יעקב (ינקל) ואתלה לבית ליבל. נולדה בקרסנוברוד ב-15 במאי 1910, נישאה לבית טאומן ושרדה לישראל (כרטיסי ארולסן).",
+      "biography": "שרה טאומן (לבית גורטלר) נולדה בקרסנוברוד ב-15 במאי 1910 ליעקב גורטלר ואתלה לבית ליבל (Arolsen Red Line Cards #104094964-104094968, דרך JewishGen). שרדה את השואה ועלתה לישראל. כיוון עתידי לבדיקה (טרם אומת): במאגר JOWBR קיימת קבורת «Sarah Tauman» (ילידת 1910, נפטרה 30 באוקטובר 1993) בבית העלמין ירקון.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 4",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "15 במאי 1910, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד ← ישראל",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "אחרי השואה (ישראל)",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Wolf_Wajsman": {
+      "id": "Col_Wolf_Wajsman",
+      "nameHe": "וולף (זאב) וייסמן",
+      "nameOrig": "Wolf Wajsman",
+      "initials": "וו",
+      "generation": 4,
+      "line": "barenblat",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "15 בינואר 1895, טרנוגרוד",
+      "aliyahShort": "",
+      "diedShort": "אחרי השואה (ישראל)",
+      "originShort": "טרנוגרוד ← ישראל",
+      "occupationShort": "",
+      "father": "Zelman_Wajsman",
+      "mother": "Sura_Fajga_Braunsztajn",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Sarah_Barenblat"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחיה של שרה (סרקה) ברנבלט (לבית וייסמן), בן זלמן פינחס ושרה פייגה לבית בראונשטיין. נולד בטרנוגרוד ב-15 בינואר 1895 ושרד לישראל (כרטיס ארולסן).",
+      "biography": "וולף וייסמן נולד בטרנוגרוד ב-15 בינואר 1895 לזלמן פינחס וייסמן ושרה פייגה לבית בראונשטיין (Arolsen Red Line Card #103943150, דרך JewishGen). שרד את השואה והגיע לישראל.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 4",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "15 בינואר 1895, טרנוגרוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "טרנוגרוד ← ישראל",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "אחרי השואה (ישראל)",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "M",
+      "photos": []
+    },
+    "Col_Merla_Berenblat_Bronsztajn": {
+      "id": "Col_Merla_Berenblat_Bronsztajn",
+      "nameHe": "מרלה ברונשטיין (לבית ברנבלט)",
+      "nameOrig": "Merla Bronsztajn née Berenblat",
+      "initials": "מב",
+      "generation": 5,
+      "line": "barenblat",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "20 בספטמבר 1892, טומשוב לובלסקי",
+      "aliyahShort": "",
+      "diedShort": "אחרי השואה (צרפת / ישראל)",
+      "originShort": "טומשוב לובלסקי ← צרפת / ישראל",
+      "occupationShort": "",
+      "father": "Israel_Yaakov_Barenblat",
+      "mother": "Rajza_Brucha_Gajperman",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Szmul_Barenblat"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחותו הצעירה של שמואל ברנבלט, בת ישראל יעקב ורייזלה ברכה לבית גייפרמן. נולדה בטומשוב לובלסקי ב-20 בספטמבר 1892, נישאה לעזריאל ברונשטיין ושרדה את השואה (צרפת / ישראל).",
+      "biography": "מרלה ברונשטיין (לבית ברנבלט) נולדה בטומשוב לובלסקי ב-20 בספטמבר 1892 לישראל יעקב ברנבלט ורייזלה ברכה לבית גייפרמן (Arolsen Red Line Cards #93898236-93898237, דרך JewishGen). הייתה אחותו הצעירה של שמואל ברנבלט (דודתו של חיים פלטיאל). נישאה לעזריאל ברונשטיין (יליד 1879); בנם סנדר נולד בטומשוב לובלסקי ב-18 ביוני 1922. כרטיסי ארולסן מתעדים אותה בצרפת ובישראל לאחר המלחמה.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 5",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "20 בספטמבר 1892, טומשוב לובלסקי",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "טומשוב לובלסקי ← צרפת / ישראל",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "אחרי השואה (צרפת / ישראל)",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Dawid_Saloma_Lajter_Jr": {
+      "id": "Col_Dawid_Saloma_Lajter_Jr",
+      "nameHe": "דוד-שלמה לייטר (בן אברהם)",
+      "nameOrig": "Dawid Saloma Lajter",
+      "initials": "דל",
+      "generation": 3,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": true,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "",
+      "aliyahShort": "",
+      "diedShort": "",
+      "originShort": "יוזפוב ← ברזיל",
+      "occupationShort": "",
+      "father": "Col_Avraham_Lajter",
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "bilgoraj"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "בנו של אברהם לייטר (אחיינה של גולדה גורטלר ונכדו של דוד-שלמה לייטר). נולד ביוזפוב לחנה (חווה) לבית לנדאו, שרד את השואה והיגר לברזיל (כרטיס ארולסן).",
+      "biography": "דוד-שלמה לייטר, בנו של אברהם לייטר וחנה (חווה) לבית לנדאו, נקרא על שם סבו דוד-שלמה לייטר מיוזפוב. לפי כרטיס הצלב האדום בארכיון ארולסן (Arolsen Red Line Card #86907067, דרך JewishGen) נולד ביוזפוב, שרד את השואה והיגר לברזיל; אשתו פאני לבית וייצקין (Fany Wajckin).",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 3",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "יוזפוב ← ברזיל",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "M",
+      "photos": []
     }
   },
   "documents": [
+    {
+      "id": "doc_1836_birth_ita_rayzla_cobel",
+      "title": "תעודת לידה #47 בטומשוב לובלסקי (1836) - איטה רייזלה סובל (צובל)",
+      "category": "civil_scan",
+      "date": "31 במאי 1836",
+      "year": 1836,
+      "location": "tomaszow_tarnogrod",
+      "locationLabel": "טומשוב לובלסקי, מחוז לובלין, פולין",
+      "archive": "ארכיון המדינה בלובלין (AP Lublin), ספר טומשוב לובלסקי 1836, יחידה 32684458, סריקה 15, עמוד 25",
+      "language": "פולנית בכתב יד + חתימה עברית מקורית של האב",
+      "summary": "תעודת הלידה של איטה רייזלה צובל/סובל (31 במאי 1836, טומשוב לובלסקי). מתאימה בדיוק לגילה בחתונתה ב-8 במאי 1855 (18 שנים ו-11 חודשים), נותנת את שנות הלידה של הוריה בדור 7 (ברוך בן 24, נולד ~1812; איטה מאלי בת 20, נולדה ~1816), מוכיחה את כתיב השם Sobel בשנות ה-1830 ומשמרת את חתימתו העברית של האב: «ברוך סאביל».",
+      "image": "assets/evidence/tomaszow_1836_birth_47_ita_rayzla_sobel_cobel.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Ita_Frajman",
+        "Boruch_Cobel",
+        "Ita_Mala_Blajser_Cobel"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/32684458?p_p_id=Jednostka&_Jednostka_delta=1&_Jednostka_cur=15",
+      "externalLabel": "הארכיון הלאומי הפולני (Szukaj w Archiwach, סריקה 15)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "47. Działo w Tomaszowie dnia piątego Czerwca Tysiąc\nOsmset Trzydziestego szostego Roku, o godzinie ośmey ra-\nno. Stawił się Starozakonny Boruch Sobel wyrobnik\nlat dwadzieścia cztery liczący, w Obecności Swiadków\nStarozakonnych Jankla Wider lat piędziesiąt pięć\ni Abrahama Stępel lat piędziesiąt cztery liczących\nszkolników w Tomaszowie zamieszkałych. Okazał nam\nDziecię płci żeńskiéy urodzone tu w Tomaszowie na dniu\nTrzydziestym pierwszym Maia roku bieżącego, o godzi-\nnie dziewiątéy rano - z Małżonki jego Jty Mali Sobo-\nlowéy lat dwadzieścia maiącéy. Ktoremu nadane zostały\nJmiona Ita Rayzla Sobel, - Akt ten stawaiącemu i\nSwiadkom przeczytany, i przez tychże podpisany został.\n\nOyciec Boruch Sobel [Hebrew signature: ברוך סאביל]\nSwiadkowie: Jankiel Wider [Hebrew signature: יעקב ווידיר],\nAbraham Stępel [Hebrew signature: אברהם ...]\nUtrzymuiący Akta Stanu Cywilnego Burmistrz\nKaietan Skrzeciński [?]",
+          "dir": "rtl"
+        }
+      ],
+      "translations": [
+        "נעשה בטומשוב ביום 5 ביוני 1836 בשעה שמונה בבוקר. התייצב היהודי ברוך סובל (צובל), פועל יום בן 24, בנוכחות העדים היהודים ינקיל וידר בן 55 ואברהם שטמפל בן 54, שמשים תושבי טומשוב. הוא הציג בפנינו ילדה ממין נקבה שנולדה כאן בטומשוב ביום 31 במאי השנה בשעה תשע בבוקר מאשתו איטה מאלי סובל בת 20. לילדה ניתנו השמות איטה רייזלה סובל. רישום זה הוקרא למתייצב ולעדים ונחתם על ידם. האב חתם בכתב ידו בעברית: «ברוך סאביל». ראש העיר ופקיד המרשם האזרחי קייאטן סקשצינסקי(?)."
+      ],
+      "facts": [
+        {
+          "field": "תאריך הלידה",
+          "value": "31 במאי 1836, שעה 09:00 בבוקר, טומשוב לובלסקי"
+        },
+        {
+          "field": "תאריך הרישום",
+          "value": "5 ביוני 1836, מעשה מס' 47 (עמוד 25)"
+        },
+        {
+          "field": "היילודה (דור 6)",
+          "value": "איטה רייזלה סובל / צובל (Ita Rayzla Sobel / Cobel) - בדיוק בת 18 שנים ו-11 חודשים בעת חתונתה ב-7 במאי 1855 (\"lat osiemnaście skończonych\")"
+        },
+        {
+          "field": "האב (דור 7)",
+          "value": "ברוך סובל / צובל (Boruch Sobel / Cobel), בן 24 (נולד בערך ב-1812), פועל יום ב-1836 (אופה ב-1855); חתם בעברית «ברוך סאביל»"
+        },
+        {
+          "field": "האם (דור 7)",
+          "value": "איטה מאלי סובל / צובל (לבית בלייזר לפי תעודת הנישואין של בתה מ-1855), בת 20 (נולדה בערך ב-1816)"
+        },
+        {
+          "field": "עדים",
+          "value": "ינקיל וידר (55) ואברהם שטמפל (54), שמשי בית הכנסת בטומשוב"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Lublin (טומשוב לובלסקי, ספר 1836), יחידה 32684458, סריקה 15, עמוד 25"
+        }
+      ],
+      "notes": [
+        "Significance\nתעודת הלידה המדויקת של איטה רייזלה צובל (אשת חיים פלטיאל פריימן ואמה של ביילה סעריל ברנבלט): היא מאמתת ליום אחד את גילה בחתונתה (31 במאי 1836 עד 8 במאי 1855 = 18 שנים ו-11 חודשים, «18 שנה שלמות»), חושפת את שנות הלידה של הוריה בדור 7 (ברוך ~1812, איטה מאלי ~1816), משמרת את חתימת היד העברית המקורית של ברוך («ברוך סאביל»), ומוכיחה כי בשנות ה-1830 נרשם שם המשפחה בטומשוב כ-Sobel לפני שהתייצב כ-Cobel ב-1855."
+      ]
+    },
     {
       "id": "doc_1842_tyszowce_marriages_scan22",
       "title": "דף מספר הנישואין של טישובצה (1842) - נישואין 6-7 (משפחת אדלר לבית בורג)",
@@ -11811,6 +14500,68 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_1850_death_berek_frajman",
+      "title": "תעודת פטירה #11 באיזביצה (1850) - ברק פריימן",
+      "category": "civil_scan",
+      "date": "3 באפריל 1850",
+      "year": 1850,
+      "location": "tomaszow_tarnogrod",
+      "locationLabel": "איזביצה, מחוז קרסניסטב, חבל לובלין, פולין",
+      "archive": "ארכיון זמושץ' (AP Zamość), חטיבה 88/773/0 (איזביצה 1850), יחידה 32683577, סריקה 48, עמוד 90",
+      "language": "פולנית בכתב יד + חתימות עבריות",
+      "summary": "תעודת הפטירה של ברק פריימן, אופה מאיזביצה (בן 52, נולד ~1798), אחיו הצעיר של הרשק פריימן. מאשרת במקור ראשוני שני בלתי תלוי את שמות הורי דור 8 המנוחים, לייבה וחנה פריימן, ומקדימה את פטירתם ללפני אפריל 1850. אומתה בקריאה עיוורת בלתי תלויה.",
+      "image": "assets/evidence/izbica_1850_death_11_berek_frajman.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Berek_Frajman",
+        "Lejba_Frajman",
+        "Chana_Frajman"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/32683577?p_p_id=Jednostka&_Jednostka_delta=1&_Jednostka_cur=48",
+      "externalLabel": "הארכיון הלאומי הפולני (Szukaj w Archiwach, סריקה 48)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "11. Działo się w mieście Izbicy dnia piątego Kwietnia\nTysiąc ośmset pięćdziesiątego roku o godzinie dziesiątej rano.\nStawili się Starozakonni: Józef Hochman lat czterdzieści\ndziewięć i Hemea [?] Nudel lat czterdzieści dwa liczący\nSzkolnicy w mieście Izbicy zamieszkali i oświadczyli\nże w dniu trzecim Kwietnia roku bieżącego o godzinie\ntrzeciej popołudniu zmarł Starozakonny Berek\nFrajman Piekarz lat pięćdziesiąt dwa liczący\nw mieście Izbicy zamieszkały, Syn Lejby, Chany\nmałżonków Frajmanów już nieżyjących pozostawił\npo sobie owdowiałą Żonę imieniem Dobiję [?] z Wol-\nców [?] Frajmanową lat pięćdziesiąt mającą i dzieci\ntroje monka [?] lojb [?] lat trzydzieści [?]; Mirdkę [?] Herszka\nlat dwadzieścia pięć; i Kiesla lat siedmnaście mających.\nPo przekonaniu się naocznem o zejściu Starozakonnego\nBerka Frajman. Akt ten Stawającym Świadkom\nprzeczytany i przez tychże podpisany został.\nUrzędnik Stanu Cywilnego Łagiewnicki [?]\nJózef Hochman [Hebrew signature]\nHemea [?] Nudel [Hebrew signature]",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "נעשה בעיר איזביצה ביום 5 באפריל 1850 בשעה עשר בבוקר. התייצבו היהודים יוסף הוכמן בן 49 וחמיא(?) נודל בן 42, שמשים תושבי העיר איזביצה, והצהירו שביום 3 באפריל השנה בשעה שלוש אחרי הצהריים נפטר היהודי ברק פריימן, אופה בן 52, תושב העיר איזביצה, בנם של לייבה וחנה בני הזוג פריימן שאינם עוד בחיים. הוא הותיר אחריו את אשתו האלמנה בשם דובייה(?) לבית וולץ(?) פריימן, בת 50, ושלושה ילדים: משקה/מונקה לייב(?) בן 30(?), מרדקה/מירדקה(?) הרשק בן 25, וקיסל בן 17. לאחר וידוא מראית עין של פטירת היהודי ברק פריימן הוקרא הרישום לעדים המתייצבים ונחתם על ידם. פקיד המרשם האזרחי לייגייבניצקי(?)."
+      ],
+      "facts": [
+        {
+          "field": "תאריך הפטירה",
+          "value": "3 באפריל 1850, שעה 15:00"
+        },
+        {
+          "field": "תאריך הרישום",
+          "value": "5 באפריל 1850, מעשה מס' 11 (עמוד 90)"
+        },
+        {
+          "field": "הנפטר (דור 7, ענף צדדי)",
+          "value": "ברק פריימן (Berek Frajman), אופה (piekarz), בן 52 (נולד בערך ב-1798), תושב איזביצה"
+        },
+        {
+          "field": "הורי הנפטר (דור 8)",
+          "value": "המנוחים לייבה פריימן (Lejba) וחנה פריימן (Chana), שניהם כבר אינם בחיים באפריל 1850"
+        },
+        {
+          "field": "אלמנתו וילדיו",
+          "value": "דובייה(?) לבית וולץ(?) (50), ושלושה בנים בני 30(?), 25 (מרדקה/מירדקה הרשק) ו-17 (קיסל)"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość 88/773/0 (איזביצה, ספר 1850), יחידה 32683577, סריקה 48, עמוד 90"
+        }
+      ],
+      "notes": [
+        "Significance\nאישוש ראשוני בלתי תלוי שני להורי דור 8 לייבה וחנה פריימן מאיזביצה: ברק פריימן (נולד ~1798, אופה) היה אחיו הצעיר של הרשק פריימן (נולד ~1787, נפטר 1854, מעשה 67). שתי תעודות הפטירה קובעות בנפרד ובבהירות כי שניהם בני המנוחים לייבה וחנה פריימן, ומקדימות את מועד פטירתם של לייבה וחנה ללפני אפריל 1850."
+      ]
+    },
+    {
       "id": "doc_1854_krasnobrod_death23_index_scan23",
       "title": "דף מספר הפטירות של קרסנוברוד (1854) - פטירת רבקה גורטלר ומפתח השנה",
       "category": "civil_scan",
@@ -11939,6 +14690,80 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_1854_death_herszek_frajman",
+      "title": "תעודת פטירה #67 באיזביצה (1854) - הרשק פריימן",
+      "category": "civil_scan",
+      "date": "26 בדצמבר 1854 (14 בדצמבר יוליאני)",
+      "year": 1854,
+      "location": "tomaszow_tarnogrod",
+      "locationLabel": "איזביצה, מחוז קרסניסטב, חבל לובלין, פולין",
+      "archive": "ארכיון זמושץ' (AP Zamość), חטיבה 88/773/0 (איזביצה 1854), יחידה 32683581, סריקה 42, עמוד 138",
+      "language": "פולנית בכתב יד + חתימות עבריות",
+      "summary": "תעודת הפטירה של הרשק פריימן, רוכל מאיזביצה (דור 7), שנפטר ב-26 בדצמבר 1854 בגיל 67 (נולד ~1787) - ארבעה חודשים לפני חתונת בנו חיים פלטיאל בטומשוב. חושפת את הורי דור 8 מן המאה ה-18, המנוחים לייבה וחנה פריימן, את גיל אלמנתו ביילה (45, נולדה ~1809) ואת ארבעת ילדיהם (חנה בלימה 21, חיים פלטיאל 18, איצק ינקיל 8 ובת בת 7 מלכה). אומתה בקריאה עיוורת בלתי תלויה.",
+      "image": "assets/evidence/izbica_1854_death_67_herszek_frajman.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Herszek_Frajman",
+        "Lejba_Frajman",
+        "Chana_Frajman",
+        "Bajla_Frajman_Elder",
+        "Chaim_Paltiel_Frajman",
+        "Col_Chana_Blima_Frajman",
+        "Col_Icek_Jankiel_Frajman"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/32683581?p_p_id=Jednostka&_Jednostka_delta=1&_Jednostka_cur=42",
+      "externalLabel": "הארכיון הלאומי הפולני (Szukaj w Archiwach, סריקה 42)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "67. Działo się w mieście Izbicy dnia szesnastego dwudziestego\nósmego Grudnia tysiąc ośmset piędziesiątego czwartego roku\no godzinie ósmej rano. Stawili się Starozakonni Lejzor\nDawid Blat przekupnik lat czterdzieści siedm i Josef\nHochman Szkolnik lat piędziesiąt trzy liczący w mieście\nIzbicy zamieszkali i oświadczyli że w dniu czterna-\nstym dwudziestym szóstym Grudnia roku bieżącego o go-\ndzinie drugiej po południu zmarł Starozakonny Herszek\nFrajman przekupnik lat sześćdziesiąt siedm liczący w\nmieście Izbicy zamieszkały syn Lejby i Hany małżon-\nków Frajmanów już nieżyjących, pozostawił po so-\nbie owdowiałą żonę Bajlę Frajman lat czterdzieści\npięć; i dzieci czworo Hanę Blimę lat dwadzieścia jeden\nHaima Pantyl [Jantyl?] lat ośmnaście Icka Jankla lat ośm, i\nJewę [?] Malkę lat siedm liczących. Po przekonaniu się\nnaocznem o zejściu Starozakonnego Herszka Frajman\nAkt ten Stawającym Świadkom przeczytany i przez\ntychże podpisany został.\nUrzędnik Stanu Cywilnego - Łagiewnicki\nLejzor Dawid Blat [Hebrew signature]\nJosef Hochman [Hebrew signature: יוסף האכמאן]",
+          "dir": "rtl"
+        }
+      ],
+      "translations": [
+        "נעשה בעיר איזביצה ביום 16/28 בדצמבר 1854 (16 בדצמבר יוליאני, 28 בדצמבר גרגוריאני) בשעה שמונה בבוקר. התייצבו היהודים לייזור דוד בלאט, רוכל בן 47, ויוסף הוכמן, שמש בן 53, תושבי העיר איזביצה, והצהירו שביום 14/26 בדצמבר השנה בשעה שתיים אחרי הצהריים נפטר היהודי הרשק פריימן, רוכל בן 67, תושב העיר איזביצה, בנם של לייבה וחנה בני הזוג פריימן שאינם עוד בחיים. הוא הותיר אחריו אלמנה, את אשתו ביילה פריימן בת 45, וארבעה ילדים: חנה בלימה בת 21, חיים פנטיל (פלטיאל) בן 18, איצק ינקיל בן 8, ובת נוספת בת 7 (מלכה; שמה הראשון נקרא כ-Jewa [?]). לאחר וידוא מראית עין של פטירת היהודי הרשק פריימן, הוקרא הרישום לעדים המתייצבים ונחתם על ידם. פקיד המרשם האזרחי לייגייבניצקי."
+      ],
+      "facts": [
+        {
+          "field": "תאריך הפטירה",
+          "value": "26 בדצמבר 1854 גרגוריאני (14 בדצמבר יוליאני), שעה 14:00"
+        },
+        {
+          "field": "תאריך הרישום",
+          "value": "28 בדצמבר 1854 גרגוריאני (16 בדצמבר יוליאני), מעשה מס' 67 (עמוד 138)"
+        },
+        {
+          "field": "הנפטר (דור 7)",
+          "value": "הרשק פריימן (Herszek Frajman), רוכל (przekupnik), בן 67 (נולד בערך ב-1787), תושב איזביצה"
+        },
+        {
+          "field": "הורי הנפטר (דור 8)",
+          "value": "המנוחים לייבה פריימן (Lejba) וחנה פריימן (Hana / Chana), שניהם כבר אינם בחיים ב-1854 (נולדו לפני 1770)"
+        },
+        {
+          "field": "האלמנה (דור 7)",
+          "value": "ביילה פריימן (Bajla Frajman), בת 45 (נולדה בערך ב-1809)"
+        },
+        {
+          "field": "ארבעת הילדים הנותרים",
+          "value": "חנה בלימה (21, נולדה בערך ב-1833), חיים פלטיאל (18, נולד בערך ב-1836 - האב הישיר שלנו), איצק ינקיל (8, נולד בערך ב-1846), ובת בת 7 (מלכה; שמה הראשון אינו ודאי - Jewa [?])"
+        },
+        {
+          "field": "עדים",
+          "value": "לייזור דוד בלאט (47) ויוסף הוכמן (53, שמש)"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość 88/773/0 (איזביצה, ספר 1854), יחידה 32683581, סריקה 42, עמוד 138"
+        }
+      ],
+      "notes": [
+        "Significance\nפריצת דרך לדור 8 בענף פריימן (ברנבלט): תעודת הפטירה של הרשק פריימן נרשמה כארבעה חודשים בלבד לפני חתונת בנו חיים פלטיאל בטומשוב לובלסקי (7 במאי 1855), שבה כבר צוין הרשק כמנוח. התעודה מגלה את הוריו מן המאה ה-18, לייבה וחנה פריימן (המאומתים בנפרד גם בתעודת הפטירה של אחיו ברק פריימן מ-1850, מעשה 11), מדייקת את שנת לידתו של הרשק (~1787) ושל אשתו ביילה (~1809), ומונה את כל ארבעת ילדיהם."
+      ]
+    },
+    {
       "id": "doc_1855_marriage_chaim_paltiel_frajman_ita_rajzla_cobel",
       "title": "תעודת נישואין #9 בטומשוב לובלסקי (1855) - חיים פלטיאל פריימן ואיטה רייזלה צובל",
       "category": "civil_scan",
@@ -11953,7 +14778,11 @@ window.GENEALOGY_DATA = {
       "vaultImageUrl": "",
       "people": [
         "Chaim_Paltiel_Frajman",
-        "Ita_Frajman"
+        "Ita_Frajman",
+        "Herszek_Frajman",
+        "Bajla_Frajman_Elder",
+        "Boruch_Cobel",
+        "Ita_Mala_Blajser_Cobel"
       ],
       "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32684477",
       "externalLabel": "szukajwarchiwach (מקור)",
@@ -12012,10 +14841,72 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_1855_death_icek_jankiel_frajman",
+      "title": "תעודת פטירה #47 באיזביצה (1855) - איצק ינקיל פריימן",
+      "category": "civil_scan",
+      "date": "25 באפריל 1855",
+      "year": 1855,
+      "location": "tomaszow_tarnogrod",
+      "locationLabel": "איזביצה, מחוז קרסניסטב, חבל לובלין, פולין",
+      "archive": "ארכיון זמושץ' (AP Zamość), חטיבה 88/773/0 (איזביצה 1855), יחידה 32683582, סריקה 39, עמוד 122",
+      "language": "פולנית בכתב יד + חתימות עבריות",
+      "summary": "תעודת הפטירה של איצק ינקיל פריימן (בן 9-10), אחיו הצעיר של חיים פלטיאל פריימן. נפטר באיזביצה ב-25 באפריל 1855 - ארבעה חודשים אחרי אביו הרשק ושנים-עשר ימים בלבד לפני חתונת אחיו חיים פלטיאל בטומשוב לובלסקי. אומתה בקריאה עיוורת.",
+      "image": "assets/evidence/izbica_1855_death_47_icek_jankiel_frajman.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Icek_Jankiel_Frajman",
+        "Herszek_Frajman",
+        "Bajla_Frajman_Elder"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/32683582?p_p_id=Jednostka&_Jednostka_delta=1&_Jednostka_cur=39",
+      "externalLabel": "הארכיון הלאומי הפולני (Szukaj w Archiwach, סריקה 39)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "47. Działo się w mieście Izbicy dnia dwudziestego siódmego Kwietnia\ntysiąc ośmset pięćdziesiątego piątego roku o godzinie dziesiątej z rana.\nStawili się Starozakonni Lejzor Dawid Blat przekupnik lat czterdzieści\nośm i Josef Hochman Szkolnik lat pięćdziesiąt cztery liczący\nw mieście Izbicy zamieszkali i oświadczyli że w dniu dwudziestym piątym\nKwietnia roku bieżącego o godzinie czwartej z rana zmarł Starozakonny\nIcek Jankiel Frajman małoletni lat dziewięć [dziesięć?] liczący syn\nHerszka nieżyjącego i Bajli Frajman żyjącej [syn Herszka nieżyjącego\ni Bajli Frajman żyjącej] w mieście Izbicy zamieszkały i tamże z wyrobku\nutrzymujący się. Po przekonaniu się naocznym o zejściu Starozakonnego\nIcka Jankla Frajman Akt ten stawającym świadkom przeczytany i przez\ntychże podpisany został.\nUrzędnik Stanu Cywilnego - Łagiewnicki\nLejzor Dawid Blat [Hebrew signature]\nJosef Hochman [Hebrew signature]",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "נעשה בעיר איזביצה ביום 27 באפריל 1855 בשעה עשר בבוקר. התייצבו היהודים לייזור דוד בלאט, רוכל בן 48, ויוסף הוכמן, שמש בן 54, תושבי העיר איזביצה, והצהירו שביום 25 באפריל השנה בשעה ארבע לפנות בוקר נפטר היהודי איצק ינקיל פריימן, קטין בן 9 (באינדקס נרשם 10), בנם של הרשק המנוח וביילה פריימן החיה (הפקיד רשם את שמות ההורים פעמיים בטעות), תושב העיר איזביצה והמתפרנס שם מעבודת יום. לאחר וידוא מראית עין של פטירת היהודי איצק ינקיל פריימן, הוקרא הרישום לעדים המתייצבים ונחתם על ידם. פקיד המרשם האזרחי לייגייבניצקי."
+      ],
+      "facts": [
+        {
+          "field": "תאריך הפטירה",
+          "value": "25 באפריל 1855, שעה 04:00 לפנות בוקר"
+        },
+        {
+          "field": "תאריך הרישום",
+          "value": "27 באפריל 1855, מעשה מס' 47 (עמוד 122)"
+        },
+        {
+          "field": "הנפטר (דור 6, ענף צדדי)",
+          "value": "איצק ינקיל פריימן (Icek Jankiel Frajman), אחיו הצעיר של חיים פלטיאל פריימן, בן 9-10 (נולד בערך ב-1845-1846)"
+        },
+        {
+          "field": "הורים (דור 7)",
+          "value": "הרשק פריימן המנוח (נפטר ארבעה חודשים קודם לכן, 26 בדצמבר 1854) וביילה פריימן החיה"
+        },
+        {
+          "field": "עדים",
+          "value": "לייזור דוד בלאט (48) ויוסף הוכמן (54) - אותם שני עדים שחתמו על תעודת הפטירה של אביו הרשק ארבעה חודשים קודם לכן"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość 88/773/0 (איזביצה, ספר 1855), יחידה 32683582, סריקה 39, עמוד 122"
+        }
+      ],
+      "notes": [
+        "Significance\nאחיו הצעיר של חיים פלטיאל פריימן נפטר בילדותו ב-25 באפריל 1855, שנים-עשר ימים בלבד לפני חתונת חיים פלטיאל עם איטה רייזלה צובל בטומשוב לובלסקי (7 במאי 1855), ובעיצומה של שנת אבל על אביהם הרשק שנפטר ארבעה חודשים קודם לכן (26 בדצמבר 1854). הרישום מאשר שוב כי הרשק כבר נפטר וביילה עודנה בחיים באפריל 1855."
+      ]
+    },
+    {
       "id": "doc_1858_marriage_lejzor_sztemer_ruchla_gajst",
       "title": "תעודת נישואין #11 ביוזפוב (1858) - לייזר שטמר ורוחלה גייסט",
       "category": "civil_scan",
-      "date": "סוף אוקטובר 1858",
+      "date": "28 באוקטובר 1858",
       "year": 1858,
       "location": "bilgoraj",
       "locationLabel": "יוזפוב, פולין",
@@ -12026,7 +14917,11 @@ window.GENEALOGY_DATA = {
       "vaultImageUrl": "",
       "people": [
         "Lejzor_Sztemer",
-        "Ruchla_Gajst"
+        "Ruchla_Gajst",
+        "Ankiel_Sztemer",
+        "Tajba_Sztemer",
+        "Szloma_Gajst",
+        "Dwojra_Krejtner_Gajst"
       ],
       "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2186214",
       "externalLabel": "szukajwarchiwach (מקור)",
@@ -12049,11 +14944,11 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "תאריך",
-          "value": "סוף אוקטובר 1858 (היום אינו ברור, כנראה ה-28)"
+          "value": "28 באוקטובר 1858, 20:00 (אומת בקריאה עיוורת שנייה; הכרזות ב-9, 16 ו-23 באוקטובר 1858)"
         },
         {
           "field": "החתן",
-          "value": "לייזר שטמר (Lejzor Sztemer), רווק, בן 19 (נולד בערך ב-1839), כנראה פועל"
+          "value": "לייזר שטמר (Lejzor Stemer), רווק, בן 19 (נולד בערך ב-1839), פועל (wyrobnik)"
         },
         {
           "field": "הורי החתן",
@@ -12061,19 +14956,15 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "הכלה",
-          "value": "רוחלה גייסט (Ruchla Gajst), עלמה, בת 21 (נולדה בערך ב-1837), מטרנוגרוד"
+          "value": "רוחלה גייסט (Ruchla Gajst; חתמה בעברית רחל גייסט), עלמה, בת 21 (נולדה בערך ב-1837), מטרנוגרוד"
         },
         {
           "field": "הורי הכלה",
-          "value": "שלמה (Szloma) ודבורה (Dwojra) גייסט; שם הנעורים של האם מתחיל ב-\"Kraj\", ובשוליים כתוב כנראה \"Krajtnerów\", כלומר לבית קרייטנר"
+          "value": "שלמה (Szloma) ודבורה (Dwójra) גייסט לבית קרייטנר (שם הנעורים מפוצל בשורות 7-8; ההערה בשוליים משלימה את המילים \"Małżonków Gajstów\"); שניהם נזכרים כמנוחים (umarłych) בטרנוגרוד"
         },
         {
-          "field": "הכרזות",
-          "value": "בבתי הכנסת של יוזפוב ושל טרנוגרוד"
-        },
-        {
-          "field": "עדים",
-          "value": "משה רום(?), 51; הירש(?) שטב, חוכר השוק, 35; שניהם מיוזפוב"
+          "field": "רב ועדים",
+          "value": "ממלא מקום הרב אנשל פורם (Anszel Forem); העדים מנס רימר (Manes Rimer), 51, והירשקו שטב (Hirszko Stab), חוכר השוק, 35; שניהם מיוזפוב"
         },
         {
           "field": "ארכיון",
@@ -12555,6 +15446,119 @@ window.GENEALOGY_DATA = {
       ],
       "notes": [
         "Significance\nזו תעודת הלידה של ביילה סעריל ברנבלט (לבית פריימן), אמו של חיים פלטיאל ברנבלט. היא נותנת את יום הולדתה המדויק ומאשרת מסריקה את שם הנעורים של אמה, רייזלה לבית צובל, שבתעודת הנישואין של ביילה מ-1892 היא \"איטה רייזלה\"."
+      ]
+    },
+    {
+      "id": "doc_1887_marriage_mendel_kac_henia_frajman",
+      "title": "תעודת נישואין #26 בטומשוב לובלסקי (1887) - מנדל קץ והניה פריימן",
+      "category": "civil_scan",
+      "date": "18 בדצמבר 1887 (יוליאני)",
+      "year": 1887,
+      "location": "tomaszow_tarnogrod",
+      "locationLabel": "טומשוב לובלסקי, פולין",
+      "archive": "ארכיון זמושץ', 88/783/0/-/12, יחידה 10505784, סריקה 60",
+      "language": "רוסית בכתב יד",
+      "summary": "תעודת הנישואין של אחותה הבכורה של ביילה פריימן (הניה, בת 17) עם מנדל קץ בן 23. התעודה מאשרת שחיים פלטיאל ורייזלה לבית צובל היו בחיים בדצמבר 1887.",
+      "image": "assets/evidence/tomaszow_1887_marriage_26_kac_frajman.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Henia_Frajman",
+        "Chaim_Paltiel_Frajman",
+        "Ita_Frajman"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10505784",
+      "externalLabel": "הארכיון הלאומי הפולני (סריקה 60)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [],
+      "translations": [
+        "נעשה בעיר טומשוב ב-18 בדצמבר 1887 (יוליאני) בשעה שלוש אחר הצהריים, בנוכחות העדים פישל פרדברג (64) ויוסף ברגרזון (56). נערכו נישואין דתיים בין מנדל קץ, רווק בן 23, בן המנוחים ברקו ופסיה לבית שטרן, לבין הניה (נקראה קודם חייצה?) פריימן, עלמה בת 17, תושבת טומשוב, בת חיים פלטיאל ורייזלה לבית צובל פריימן, שניהם בחיים."
+      ],
+      "facts": [
+        {
+          "field": "תאריך",
+          "value": "18 בדצמבר 1887 (יוליאני), טומשוב לובלסקי, מעשה 26"
+        },
+        {
+          "field": "החתן",
+          "value": "מנדל קץ, רווק בן 23, בן המנוחים ברקו ופסיה לבית שטרן"
+        },
+        {
+          "field": "הכלה",
+          "value": "הניה (נקראה קודם \"חייצה?\") פריימן, עלמה בת 17 (נולדה בערך ב-1870), בת חיים פלטיאל ורייזלה לבית צובל (Цобель) פריימן, שניהם בחיים"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość 88/783/0/-/12, יחידה 10505784, סריקה 60"
+        }
+      ],
+      "notes": [
+        "Significance\nאחותה הבכורה של ביילה פריימן. שמה הפרטי הניה (Henia) מאושר בשתי תעודות נישואין של בנותיה בטומשוב (1930 מעשה 18, 1933 מעשה 5, סריקות fotolubgens). התעודה גם מאשרת שחיים פלטיאל פריימן היה בחיים בדצמבר 1887."
+      ]
+    },
+    {
+      "id": "doc_1887_marriage_izrael_jakow_rajzla",
+      "title": "תעודת נישואין #5 בטומשוב לובלסקי (1887) - ישראל יעקב ברנבלט ורייזלה גייפרמן",
+      "category": "civil_scan",
+      "date": "22 באפריל 1887 (יוליאני; 4 במאי גרגוריאני)",
+      "year": 1887,
+      "location": "tomaszow_tarnogrod",
+      "locationLabel": "טומשוב לובלסקי, פולין",
+      "archive": "ארכיון זמושץ', 88/783/0/-/12, יחידה 10505784, סריקה 39",
+      "language": "רוסית בכתב יד",
+      "summary": "רישום הנישואין האזרחי של ישראל יעקב ברנבלט (בן 37, בן שאול ודבורה ברנבלט) ורייצה/רייזלה גייפרמן (בת 36, בת המנוחים מאיר וסיקה/סימקה גייפרמן). הורי החתן נכחו בטקס ונתנו הסכמתם בעל פה. קריאה שנייה עיוורת תיקנה את שם אבי החתן מ\"שמול?\" ל\"שאול\" (Шауля).",
+      "image": "assets/evidence/tomaszow_1887_marriage_5_berenblat_gajperman.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Israel_Yaakov_Barenblat",
+        "Rajza_Brucha_Gajperman",
+        "Shaul_Berenblat",
+        "Dwojra_Berenblat",
+        "Majer_Gajperman",
+        "Symka_Gajperman"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10505784",
+      "externalLabel": "הארכיון הלאומי הפולני (סריקה 39)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "5. Состоялось въ городѣ Томашовѣ Двадцать втораго Апрѣля\nтысяча восемьсотъ восемьдесятъ седьмаго года въ двѣнадцать часовъ дня.\nОбъявляемъ что въ присутствіи свидѣтелей Фишеля Фразбергъ [Фрадбергъ?] шестидесяти четырехъ\nи Іосефъ Бергерзонъ пятидесяти пять лѣтъ отъ роду имѣющихъ жительствующихъ въ городѣ Томашовѣ,\nзаключено сего числа религіозный брачный союзъ между\nИзраелемъ Яковымъ Беренблатъ холостымъ тридцати семи лѣтъ отъ роду имѣющимъ\nжительствующимъ въ городѣ Томашовѣ сыномъ Шауля и Двойры супруговъ Беренблатъ,\nа Райцею [Райзлею] Гайперманъ дѣвицею тридцати шести лѣтъ отъ роду имѣющая\nжительствующая въ городѣ Томашовѣ дочь умершихъ Маера и Сыки [Сымки / Сылки?] супруговъ Гайперманъ.\nБраку сему предшествовало три оглашенія публикованныя въ Томашовской Еврейской Синагогѣ\nАпрѣля четвертаго, одинадцатаго и восемнадцатаго дня текущаго года,\nпозволеніе присутствующихъ при брачномъ актѣ родителей заявлено словесно.\n... религіозный обрядъ бракосочетанія совершенъ Духовнымъ Города Томашова Беркомъ Розенсомъ.",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "נעשה בעיר טומשוב ב-22 באפריל 1887 (יוליאני; 4 במאי גרגוריאני) בשעה 12 בצהריים. בנוכחות העדים פישל פרזברג (64) ויוסף ברגרזון (55), תושבי טומשוב, נערכו היום נישואין דתיים בין ישראל יעקב ברנבלט, רווק בן 37, תושב טומשוב, בן שאול ודבורה בני הזוג ברנבלט, לבין רייצה (רייזלה) גייפרמן, עלמה בת 36, תושבת טומשוב, בת המנוחים מאיר וסיקה (סימקה / סילקה?) בני הזוג גייפרמן. קדמו לנישואין שלוש הכרזות בבית הכנסת היהודי בטומשוב ב-4, 11 ו-18 באפריל (יוליאני). ההסכמה של ההורים שנכחו בטקס נמסרה בעל פה. הטקס נערך בידי רב העיר טומשוב ברק רוזנס."
+      ],
+      "facts": [
+        {
+          "field": "תאריך",
+          "value": "22 באפריל 1887 יוליאני (4 במאי 1887 גרגוריאני), מעשה 5"
+        },
+        {
+          "field": "החתן",
+          "value": "ישראל יעקב ברנבלט, בן 37 (נולד בערך ב-1850), רישום אזרחי מאוחר של נישואין דתיים קיימים (בנם שמואל נולד ב-1869)"
+        },
+        {
+          "field": "הורי החתן (דור 7)",
+          "value": "שאול (Шауля) ודבורה (Двойры) ברנבלט, בחיים ונוכחים בטקס"
+        },
+        {
+          "field": "הכלה",
+          "value": "רייצה / רייזלה גייפרמן, בת 36 (נולדה בערך ב-1851)"
+        },
+        {
+          "field": "הורי הכלה (דור 7)",
+          "value": "המנוחים מאיר (Маера) וסיקה / סימקה / סילקה [?] גייפרמן"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość 88/783/0/-/12, יחידה 10505784, סריקה 39"
+        }
+      ],
+      "notes": [
+        "Significance\nהקריאה העיוורת השנייה ובחינת קווי האותיות בהגדלה תיקנו טעות קריאה מהותית בקריאה הראשונה: שם אבי החתן הוא שאול (Ш̲-а-у-л-я, עיגול יחיד של а ולא м בעלת שתי פסגות) ולא \"שמול\". תיקון זה מיישב את הסתירה במנהג האשכנזי (שמואל נולד ב-1869 בעוד סבו שאול היה בחיים ב-1887). כמו כן מאושר שם המשפחה גייפרמן (Гайперманъ)."
       ]
     },
     {
@@ -13077,6 +16081,66 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_1922_birth_izaak_lajter",
+      "title": "תעודת לידה #11 ביוזפוב (1922) - יצחק לייטר",
+      "category": "civil_scan",
+      "date": "1 באוקטובר 1922 (נרשם 8 באוקטובר)",
+      "year": 1922,
+      "location": "bilgoraj",
+      "locationLabel": "יוזפוב, פולין",
+      "archive": "USC Józefów 1919-1922, סריקה 17 (fotolubgens)",
+      "language": "פולנית בכתב יד",
+      "summary": "תעודת הלידה של יצחק לייטר, אחיה הצעיר של גולדה גורטלר, שנולד ביוזפוב ב-1 באוקטובר 1922 לדוד שלמה לייטר (סוחר בן 53, חי באוקטובר 1922) וחיה לבית שטמר (בת 45).",
+      "image": "assets/evidence/jozefow_1922_birth_11_izaak_lajter.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Izaak_Lajter",
+        "David_Unknown_Surname_Krasnobrod",
+        "Chaya_Unknown_Surname_Krasnobrod"
+      ],
+      "externalUrl": "https://fotolubgens.lubgens.eu/USC_Jozefow/USC_Jozefow/Jozefow_mojz_UMZ_1919-1922/017.jpg",
+      "externalLabel": "סריקה ב-fotolubgens (יוזפוב 1922)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [],
+      "translations": [
+        "נעשה בעיר יוזפוב ב-8 באוקטובר 1922 בשעה שמונה בבוקר. התייצב דוד שלמה לייטר, סוחר בן 53 תושב יוזפוב (לא יודע קרוא וכתוב), בנוכחות העדים חולה יוינה הופמן (סוחר בן 60) ויצק לדר (חייט בן 49), והציג תינוק ממין זכר שנולד ביוזפוב ב-1 באוקטובר 1922 בשעה 11 בבוקר מאשתו חיה לבית שטמר בת 45, ונקרא שמו יצחק."
+      ],
+      "facts": [
+        {
+          "field": "תאריך הרישום",
+          "value": "8 באוקטובר 1922, שעה 08:00, יוזפוב, מעשה 11"
+        },
+        {
+          "field": "תאריך הלידה",
+          "value": "1 באוקטובר 1922, שעה 11:00 בבוקר, יוזפוב"
+        },
+        {
+          "field": "הילוד",
+          "value": "יצחק לייטר (Izaak Lajter)"
+        },
+        {
+          "field": "האב (המודיע)",
+          "value": "דוד שלמה לייטר (Dawid Szloma Lajter), סוחר בן 53, תושב יוזפוב (לא יודע קרוא וכתוב)"
+        },
+        {
+          "field": "האם",
+          "value": "חיה לבית שטמר (Chaja z Sztemerów), בת 45"
+        },
+        {
+          "field": "עדים",
+          "value": "חולה יוינה הופמן (60) ויצק לדר (49)"
+        },
+        {
+          "field": "מקור",
+          "value": "USC Józefów 1919-1922, סריקה 17 (fotolubgens.lubgens.eu)"
+        }
+      ],
+      "notes": [
+        "Significance\nמתעדת אח צעיר נוסף של גולדה גורטלר (לבית לייטר), ומוכיחה שדוד שלמה לייטר היה בחיים באוקטובר 1922."
+      ]
+    },
+    {
       "id": "doc_1923_birth_srul_pinkwas_wajsman",
       "title": "תעודת לידה #16 בטרנוגרוד (1923) - ישראל פינחס וייסמן",
       "category": "civil_scan",
@@ -13383,6 +16447,116 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_1929_marriage_mordchaj_lajter",
+      "title": "תעודת נישואין #11 ביוזפוב (1929) - מרדכי לייטר ורוחלה אולריך",
+      "category": "civil_scan",
+      "date": "23 ביולי 1929",
+      "year": 1929,
+      "location": "bilgoraj",
+      "locationLabel": "יוזפוב, פולין",
+      "archive": "USC Józefów 1929, סריקה 8 (fotolubgens)",
+      "language": "פולנית בכתב יד",
+      "summary": "תעודת הנישואין של מרדכי לייטר (יליד 3 בספטמבר 1901 ביוזפוב), אחיה של גולדה גורטלר, עם רוחלה אולריך. התעודה מציינת שאביו שלמה כבר נפטר, ובכך קובעת שדוד שלמה לייטר נפטר בין אוקטובר 1922 ליולי 1929.",
+      "image": "assets/evidence/jozefow_1929_marriage_11_mordchaj_lajter_ruchla_ulrich.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Mordchaj_Lajter",
+        "David_Unknown_Surname_Krasnobrod",
+        "Chaya_Unknown_Surname_Krasnobrod"
+      ],
+      "externalUrl": "https://fotolubgens.lubgens.eu/USC_Jozefow/USC_Jozefow/Jozefow_mojz_MZ_1929/008.jpg",
+      "externalLabel": "סריקה ב-fotolubgens (יוזפוב 1929)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [],
+      "translations": [
+        "נעשה ביישוב יוזפוב, גמינה אלכסנדרוב, מחוז בילגוראי, ב-23 ביולי 1929 בשעה שמונה בערב. בנוכחות העדים ינקל וקס (אופה בן 45) וינקל קלנר (סוחר בן 65) הוצהר כי היום נערכו נישואין דתיים בין מרדכי לייטרר המכונה לייטר, רווק, יליד 3 בספטמבר 1901 ביוזפוב, בן המנוח שלמה והחיה חיה לבית שטמר, לבין רוחלה אולריך, עלמה, ילידת 3 ביוני 1901 בטומשוב, בת המנוח חיים והחיה פרימטה לבית שץ."
+      ],
+      "facts": [
+        {
+          "field": "תאריך",
+          "value": "23 ביולי 1929, יוזפוב (גמינה אלכסנדרוב, מחוז בילגוראי), מעשה 11"
+        },
+        {
+          "field": "החתן",
+          "value": "מרדכי לייטרר המכונה לייטר (Mordchaj Lajterer vel Lajter), רווק, נולד 3 בספטמבר 1901 ביוזפוב, בן המנוח שלמה והחיה חיה לבית שטמר (syn nieżyjącego Szlomy i żyjącej Chaji z Sztemerów). חתם: Mordku Lajter."
+        },
+        {
+          "field": "הכלה",
+          "value": "רוחלה אולריך (Ruchla Ulrich), נולדה 3 ביוני 1901 בטומשוב, בת המנוח חיים והחיה פרימטה לבית שץ אולריך. חתמה: Ruchla Lajter."
+        },
+        {
+          "field": "מקור",
+          "value": "USC Józefów 1929, סריקה 8 (fotolubgens.lubgens.eu)"
+        }
+      ],
+      "notes": [
+        "Significance\nתעודת הנישואין של אחיה הבכור של גולדה גורטלר, מרדכי לייטר. הציון \"בן המנוח שלמה\" מוכיח שדוד שלמה לייטר נפטר לפני 23 ביולי 1929 - וביחד עם תעודת הלידה מאוקטובר 1922 מצמצם את מועד פטירתו ל-1922-1929."
+      ]
+    },
+    {
+      "id": "doc_1929_death_izaak_lajter",
+      "title": "תעודת פטירה #5 ביוזפוב (1929) - יצחק לייטר",
+      "category": "civil_scan",
+      "date": "12 ביוני 1929",
+      "year": 1929,
+      "location": "krasnobrod",
+      "locationLabel": "יוזפוב בילגורייסקי, מחוז לובלין, פולין",
+      "archive": "ספר פטירות יהודי יוזפוב 1929, עמוד 78, מעשה 5 (fotolubgens #159930)",
+      "language": "פולנית בכתב יד",
+      "summary": "תעודת הפטירה של יצחק לייטר, אחיה הצעיר ביותר של גולדה גורטלר (נולד 1 באוקטובר 1922, בן דוד-שלמה וחיה לבית שטמר), שנפטר ביוזפוב ב-12 ביוני 1929 בגיל שש ושמונה חודשים.",
+      "image": "assets/evidence/jozefow_1929_death_5_izaak_lajter.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Izaak_Lajter",
+        "David_Unknown_Surname_Krasnobrod",
+        "Chaya_Unknown_Surname_Krasnobrod"
+      ],
+      "externalUrl": "https://fotolubgens.lubgens.eu/picture.php?/159930",
+      "externalLabel": "Fotolubgens (יוזפוב 1929, מעשה 5)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "5. Izaak Lajter\nDziało się w osadzie Józefów, gminy Aleksandrów, powiatu Biłgorajskiego\ndnia trzynastego czerwca tysiąc dziewięćset dwudziestego dziewiątego roku\no godzinie dziesiątej rano. Stawili się starozakonni Jankiel Waks, piekarz,\nlat czterdzieści pięć i Jankiel Kelner, handlarz, lat sześćdziesiąt pięć,\nobaj w osadzie Józefów zamieszkali, którzy oznajmili, że dnia dwunastego\nczerwca tysiąc dziewięćset dwudziestego dziewiątego roku o godzinie ósmej\nw wieczór zmarł w osadzie Józefów Izaak Lajter, kawaler, urodzony dnia\npierwszego października tysiąc dziewięćset dwudziestego drugiego roku,\nsyn Dawida-Szlomy i Chaji z Sztemerów małżonków Lajterów, zamieszkały\nw osadzie Józefów. Po naocznem przekonaniu się o zejściu wyżej wymienionego,\nakt ten stawającym odczytany, przez nas i przez świadków podpisany został.\nUrzędnik Stanu Cywilnego: [signature]\nŚwiadkowie: J. Kelner, J. Waks",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "נעשה ביישוב יוזפוב, גמינה אלכסנדרוב, מחוז בילגוראי, ביום 13 ביוני 1929 בשעה עשר בבוקר. התייצבו היהודים ינקיל וקס, אופה בן 45, וינקיל קלנר, סוחר בן 65, שניהם תושבי יוזפוב, והודיעו כי ביום 12 ביוני 1929 בשעה שמונה בערב נפטר ביישוב יוזפוב יצחק לייטר, רווק (ילד), יליד 1 באוקטובר 1922, בנם של דוד-שלמה וחיה לבית שטמר בני הזוג לייטר, תושב יוזפוב. לאחר וידוא מראית עין של פטירת המנוח, הוקרא הרישום למתייצבים ונחתם על ידינו ועל ידי העדים."
+      ],
+      "facts": [
+        {
+          "field": "תאריך הפטירה",
+          "value": "12 ביוני 1929, שעה 20:00 בערב, יוזפוב בילגורייסקי"
+        },
+        {
+          "field": "תאריך הרישום",
+          "value": "13 ביוני 1929, מעשה מס' 5 (עמוד 78)"
+        },
+        {
+          "field": "הנפטר (דור 4, ענף צדדי)",
+          "value": "יצחק לייטר (Izaak Lajter), אחיה הקטן של גולדה גורטלר, יליד 1 באוקטובר 1922 (נפטר בגיל 6 שנים ו-8 חודשים)"
+        },
+        {
+          "field": "הורים (דור 5)",
+          "value": "דוד-שלמה לייטר וחיה לבית שטמר"
+        },
+        {
+          "field": "עדים",
+          "value": "ינקיל וקס (45, אופה) וינקיל קלנר (65, סוחר)"
+        },
+        {
+          "field": "מקור",
+          "value": "fotolubgens.lubgens.eu/picture.php?/159930 (ספר פטירות יהודי יוזפוב 1929, עמוד 78, מעשה 5)"
+        }
+      ],
+      "notes": [
+        "Significance\nהתעודה מתעדת את תאריך הפטירה המדויק של אחיה הצעיר ביותר של גולדה גורטלר (12 ביוני 1929, בגיל שש ושמונה חודשים) ומתאימה ליום אחד לתאריך הלידה שלו מתעודת הלידה מ-1922 (1 באוקטובר 1922)."
+      ]
+    },
+    {
       "id": "doc_1921_birth_testimony_golda",
       "title": "אישור לידה של גולדה לייטר (1921, העתק מ-1931)",
       "category": "civil_scan",
@@ -13606,6 +16780,54 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_1934_marriage_abram_lajter",
+      "title": "תעודת נישואין #12 ביוזפוב (1934) - אברם לייטר וחנה בסיה לנדאו",
+      "category": "civil_scan",
+      "date": "23 בדצמבר 1934 (נרשם 27 בדצמבר)",
+      "year": 1934,
+      "location": "bilgoraj",
+      "locationLabel": "יוזפוב, פולין",
+      "archive": "USC Józefów 1934, סריקה 8 (fotolubgens)",
+      "language": "פולנית בכתב יד",
+      "summary": "תעודת הנישואין של אברהם (אברם) לייטר, סוחר בן 26 (יליד בערך 1908), בן דוד שלמה וחיה לבית שטמר, עם חנה בסיה לנדאו בת 28 ביוזפוב.",
+      "image": "assets/evidence/jozefow_1934_marriage_12_abram_lajter_chana_landau.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Avraham_Lajter",
+        "David_Unknown_Surname_Krasnobrod",
+        "Chaya_Unknown_Surname_Krasnobrod"
+      ],
+      "externalUrl": "https://fotolubgens.lubgens.eu/USC_Jozefow/USC_Jozefow/Jozefow_mojz_MZ_1934/008.jpg",
+      "externalLabel": "סריקה ב-fotolubgens (יוזפוב 1934)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [],
+      "translations": [
+        "נעשה ביוזפוב ב-27 בדצמבר 1934 בשעה עשר בבוקר. התייצב הרב שימון פנקבסקי (33) יחד עם אברם לייטרר, סוחר, רווק בן 26, בן דוד שלמה וחיה לבית שטמר, ועם חנה בסיה לנדאו, עלמה בת 28, בת יוסף חיים ואלטה חיה לבית רוזנמן, והצהיר כי ב-23 בדצמבר 1934 בשעה שמונה עשרה נערכו לפניו נישואיהם הדתיים."
+      ],
+      "facts": [
+        {
+          "field": "תאריך הרישום",
+          "value": "27 בדצמבר 1934 (טקס דתי ב-23 בדצמבר 1934), יוזפוב, מעשה 12"
+        },
+        {
+          "field": "החתן",
+          "value": "אברם לייטרר (Abram Lajterer), סוחר, רווק בן 26 (יליד בערך 1908), בן דוד שלמה וחיה לבית שטמר"
+        },
+        {
+          "field": "הכלה",
+          "value": "חנה בסיה לנדאו (Chana Basia Landau), עלמה בת 28, בת יוסף חיים ואלטה חיה לבית רוזנמן לנדאו"
+        },
+        {
+          "field": "מקור",
+          "value": "USC Józefów 1934, סריקה 8 (fotolubgens.lubgens.eu)"
+        }
+      ],
+      "notes": [
+        "Significance\nמתעדת את נישואיו, שנת לידתו המשוערת (~1908) ועיסוקו של אברהם לייטר, אחיה של גולדה גורטלר."
+      ]
+    },
+    {
       "id": "doc_1936_marriage_gros_berenblat",
       "title": "תעודת נישואין #1 בטומשוב לובלסקי (1936) - ברוך גרוס ולאה ברנבלט",
       "category": "civil_scan",
@@ -13683,6 +16905,63 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_1936_marriage_itche_meir_dvora",
+      "title": "תעודת נישואין #14 בטומשוב לובלסקי (1936) - איצקו מאיר גולדשטיין ושמחה דבורה ברנבלט",
+      "category": "civil_scan",
+      "date": "6 במאי 1936",
+      "year": 1936,
+      "location": "tomaszow_tarnogrod",
+      "locationLabel": "טומשוב לובלסקי, פולין",
+      "archive": "USC Tomaszów Lubelski 1936, סריקה 8 (fotolubgens)",
+      "language": "פולנית בכתב יד",
+      "summary": "תעודת הנישואין של אחותו של חיים פלטיאל ברנבלט, שמחה דבורה ברנבלט (בת 31, בת שמואל וביילה לבית פריימן), ואיצקו מאיר גולדשטיין (בן 35, בן שייע ורחלה לבית פרשט), ב-6 במאי 1936 בטומשוב לובלסקי.",
+      "image": "assets/evidence/tomaszow_1936_marriage_14_goldsztajn_berenblat.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Dvora_Barenblat",
+        "Col_Itche_Meir_Goldstein",
+        "Szmul_Barenblat",
+        "Bajla_Frajman"
+      ],
+      "externalUrl": "https://fotolubgens.lubgens.eu/galleries/USC_Tomaszow_Lub/Tomaszow_mojz_UMZ_1936/008.jpg",
+      "externalLabel": "סריקה ב-fotolubgens (טומשוב 1936)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [],
+      "translations": [
+        "נעשה בעיר טומשוב לובלסקי ב-6 במאי 1936 בשעה שלוש אחר הצהריים. התייצב הרב רחמיאל ויינברג (בן 70) יחד עם איצקו מאיר גולדשטיין, רווק בן 35, בן שייע ורחלה לבית פרשט, ועם שמחה דבורה ברנבלט, עלמה בת 31, בת שמואל וביילה לבית פריימן, תושבי טומשוב, והצהיר כי היום נערכו לפניהם נישואין דתיים לאחר שלוש הכרזות בבית הכנסת בטומשוב ב-18 באפריל, 25 באפריל ו-2 במאי 1936."
+      ],
+      "facts": [
+        {
+          "field": "תאריך",
+          "value": "6 במאי 1936, שעה 15:00, טומשוב לובלסקי, מעשה 14"
+        },
+        {
+          "field": "החתן",
+          "value": "איצקו מאיר גולדשטיין (Icko Majer Goldsztajn), רווק בן 35 (יליד 1900-1901), בן שייע (Szyja) ורחלה לבית פרשט (Rechla z Fersztów)"
+        },
+        {
+          "field": "הכלה",
+          "value": "שמחה דבורה ברנבלט (Symcha Dwojra Berenblat), עלמה בת 31 (ילידת 1904-1905), בת שמואל וביילה לבית פריימן ברנבלט, תושבי טומשוב"
+        },
+        {
+          "field": "הרב",
+          "value": "רחמיאל ויינברג (Rachmiel Wajnberg), בן 70"
+        },
+        {
+          "field": "הכרזות",
+          "value": "18 באפריל, 25 באפריל ו-2 במאי 1936 בבית הכנסת בטומשוב"
+        },
+        {
+          "field": "מקור",
+          "value": "USC Tomaszów Lubelski 1936, סריקה 8 (fotolubgens.lubgens.eu)"
+        }
+      ],
+      "notes": [
+        "Significance\nתעודת הנישואין המקורית של דבורה אחותו של חיים פלטיאל ברנבלט ובעלה איצ'ה מאיר גולדשטיין (ששניהם עלו לחיפה ונקברו בה). נותנת תאריך חתונה מדויק, את גילה של דבורה ואת שמות הוריו של איצ'ה מאיר."
+      ]
+    },
+    {
       "id": "doc_1936_death_wolf_gortler",
       "title": "תעודת פטירה #5 בקרסנוברוד (1936) - וולף (זאב) גורטלר",
       "category": "civil_scan",
@@ -13754,6 +17033,52 @@ window.GENEALOGY_DATA = {
       ],
       "notes": [
         "Significance\nוולף גורטלר שבתעודה הוא כנראה זאב (\"וועלוועל\") גורטלר, אחיו של שמואל גורטלר ובנם של יעקב (ינקל) גורטלר ואתלה לבית ליבל: רווק, בן ינקל, גר עם אמו, נפטר לפני המלחמה - כמו שמספר ספר היזכור של קרסנוברוד. אם הזיהוי נכון, התעודה קובעת את יום מותו, 24 ביוני 1936, ומאשרת את שם אמו."
+      ]
+    },
+    {
+      "id": "doc_1938_marriage_chaim_szyja_glater",
+      "title": "תעודת נישואין #10 בטומשוב לובלסקי (1938) - חיים שייע גלטר (בן פנחס ושרה ליבל)",
+      "category": "civil_scan",
+      "date": "21 במרץ 1938",
+      "year": 1938,
+      "location": "tomaszow_tarnogrod",
+      "locationLabel": "טומשוב לובלסקי, פולין",
+      "archive": "USC Tomaszów Lubelski 1938, סריקה 7 (fotolubgens)",
+      "language": "פולנית בכתב יד",
+      "summary": "מסמך קצה-חוט לענף ליבל-גלטר: נישואיו השניים של חיים שייע גלטר מקרסנוברוד (בן פנחס גלטר ושרה לבית ליבל). מתאים ל\"שיקה גלטר\" מזיכרונות יוכבד גורטלר ול\"דוד פנחס גלטר מחיפה\" בטופס 1947.",
+      "image": "assets/evidence/tomaszow_1938_marriage_10_chaim_szyja_glater.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Etla_Libel_Gortler"
+      ],
+      "externalUrl": "https://fotolubgens.lubgens.eu/galleries/USC_Tomaszow_Lub/Tomaszow_mojz_UMZ_1938/007.jpg",
+      "externalLabel": "סריקה ב-fotolubgens (טומשוב 1938)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [],
+      "translations": [
+        "נעשה בעיר טומשוב לובלסקי ב-21 במרץ 1938 בשעה תשע בבוקר. התייצב הרב רחמיאל ויינברג יחד עם חיים שייע גלטר, אלמן בן 35 תושב קרסנוברוד, בן פרוכס (פנחס) ושרה לבית ליבל גלטר, ועם פייגה נחה מלדונג, עלמה בת 28 תושבת טומשוב, בת שמואל וגולדה פרלה לבית מילשטיין, והצהיר כי ב-19 במרץ 1938 נערכו לפניו נישואיהם הדתיים."
+      ],
+      "facts": [
+        {
+          "field": "תאריך",
+          "value": "21 במרץ 1938 (טקס דתי ב-19 במרץ 1938), טומשוב לובלסקי, מעשה 10"
+        },
+        {
+          "field": "החתן",
+          "value": "חיים שייע גלטר (Chaim Szyja Glater), אלמן בן 35, תושב קרסנוברוד, בן פרוכס (פנחס) ושרה לבית ליבל גלטר (synem Pruchesa i Sury z Libelów). חתם: Chaim Szyja Glater."
+        },
+        {
+          "field": "הכלה",
+          "value": "פייגה נחה מלדונג (Fajga Necha Meldung), בת 28, בת שמואל וגולדה פרלה לבית מילשטיין"
+        },
+        {
+          "field": "מקור",
+          "value": "USC Tomaszów Lubelski 1938, סריקה 7 (fotolubgens.lubgens.eu)"
+        }
+      ],
+      "notes": [
+        "Significance\nמחזק את הקשר בין משפחת ליבל מקרסנוברוד למשפחת גלטר: \"שיקה גלטר\" מזיכרונות יוכבד גורטלר הוא חיים שייע גלטר, ואביו פנחס גלטר (נשוי לשרה לבית ליבל) מתאים ל\"פנחס גלטר, דוד, חיפה\" מטופס העקורים מ-1947 (ומרדכי פנחס גלטר ז\"ל בחברה קדישא חיפה). קצה-חוט לקשר משפחתי בין שרה ליבל לאתלה ליבל (טרם הוכח)."
       ]
     },
     {
@@ -13846,7 +17171,7 @@ window.GENEALOGY_DATA = {
         }
       ],
       "translations": [
-        "יד ושם - מאגר שמות קורבנות השואה.\n\nרפאל כהן (Rafael Cohn). [גורל:] לא צוין. רפאל כהן נולד ב-1922. בזמן המלחמה היה בבוקרשט, רומניה.\n\nמידע זה מבוסס על הרשומות והמסמכים שלהלן: שם משפחה: כהן (Cohn); שם פרטי: רפאל; שנת לידה: 1922; מקום מגורים: [ריק]; מקור: רשימת נרדפים.\n\nרשומה 1, פרטי הרשומה: שם משפחה: Cohn; שם פרטי: Rafael.\n\nמפה: בוקרשט (בוקורשט, מחוז אילפוב, ולאכיה, רומניה). שמות המקומות והמחוזות הרשמיים משקפים את החלוקה המנהלית והגבולות שלפני 1 בינואר 1938."
+        "יד ושם - מאגר שמות קורבנות השואה.\n\nרפאל כהן (Rafael Cohn). [גורל:] לא צוין. רפאל כהן נולד ב-1922. בזמן המלחמה היה בבוקרשט, רומניה.\n\nמידע זה מבוסס על הרשומות והמסמכים שלהלן: שם משפחה: כהן (Cohn); שם פרטי: רפאל; שנת לידה: 1922; מקום מגורים: [ריק]; מקור: רשימת נרדפים.\n\nרשומה 1, פרטי הרשומה: שם משפחה: Cohn; שם פרטי: Rafael.\n\nמפה: בוקרשט (בוקורשט, מחוז אילפוב, ולאכיה, רומניה)."
       ],
       "facts": [
         {
@@ -17084,6 +20409,61 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_1957_pot_syma_bard",
+      "title": "דף עד ביד ושם (1957) - סימה ברד (אוסובה / רפאלובקה), מאת אחייניתה גניה אברמובסקי",
+      "category": "yad_vashem",
+      "date": "2 ביולי 1957",
+      "year": 1957,
+      "location": "osowa",
+      "locationLabel": "אוסובה ורפאלובקה, פולין",
+      "archive": "יד ושם #1353143, קובץ 14021919_286_0298, סריקה 262",
+      "language": "עברית בכתב יד",
+      "summary": "דף עד משנת 1957 שמילאה גניה אברמובסקי לזכר דודתה סימה ברד (ילידת 1893 באוסובה, בת משה ולאה, אשת פסח, נספתה ב-1942 ברפאלובקה).",
+      "image": "assets/evidence/yv_1353143_syma_bard_pot_genya.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Sima_Bard",
+        "Moshe_Bard",
+        "Lea_Bard",
+        "Living_Genya_Abramovski"
+      ],
+      "externalUrl": "https://collections.yadvashem.org/en/names/1353143",
+      "externalLabel": "יד ושם #1353143",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [],
+      "translations": [
+        "דף עד ביד ושם (בעברית) שמילאה גניה אברמובסקי מרמת גן ב-2 ביולי 1957 לזכר דודתה סימה ברד, בת משה ולאה, ילידת 1893 באוסובה שבפולין, עקרת בית ואשת פסח, שגרה ברפאלובקה ונרצחה שם ב-1942."
+      ],
+      "facts": [
+        {
+          "field": "הנספית",
+          "value": "סימה ברד (Syma Bard), נולדה 1893 באוסובה, פולין"
+        },
+        {
+          "field": "הורים",
+          "value": "משה ולאה"
+        },
+        {
+          "field": "בעל",
+          "value": "פסח (דף #450078 מציין: \"ברד - משפחת האשה\")"
+        },
+        {
+          "field": "מגורים ומוות",
+          "value": "רפאלובקה, נספתה ב-1942 (בדף 1999 סריקה 104: 3 ילדים, נרצחה 29.8.1942)"
+        },
+        {
+          "field": "ממלאת הדף",
+          "value": "גניה אברמובסקי, רמת גן (רמת עמידר), 2.7.1957"
+        },
+        {
+          "field": "מקור",
+          "value": "יד ושם #1353143, קובץ 14021919_286_0298, סריקה 262"
+        }
+      ],
+      "notes": []
+    },
+    {
       "id": "doc_yv_pot_josef_hersz_berenblat_1657223",
       "title": "דף עד ביד ושם - יוסף צבי (Josef-Hersz) ברנבלט, דף שני ממלא קרוב משפחה",
       "category": "document",
@@ -17916,6 +21296,472 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_1999_pot_glika_bard",
+      "title": "דף עד ביד ושם (1999) - גליקה ברד (אוסובה), מאת אחייניתה הניה אברמובסקי",
+      "category": "yad_vashem",
+      "date": "28 בדצמבר 1999",
+      "year": 1999,
+      "location": "osowa",
+      "locationLabel": "אוסובה (קוסטופול), פולין",
+      "archive": "יד ושם, קובץ 200005071447_229_7510, סריקה 103 (כתובת וטלפון מוסתרים)",
+      "language": "עברית בכתב יד",
+      "summary": "דף עד לגליקה לבית ברד (נולדה 1906 באוסובה, בת משה ברד ולאה לבית פוסטרמן, אם לארבעה, נרצחה באוסובה ב-29.8.1942).",
+      "image": "assets/evidence/yv_1999_glika_bard_pot_genya.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Glika_Bard",
+        "Moshe_Bard",
+        "Lea_Bard",
+        "Living_Genya_Abramovski"
+      ],
+      "externalUrl": "https://collections.yadvashem.org/en/names/17447825",
+      "externalLabel": "מאגר יד ושם (אוסף דפי העד של גניה אברמובסקי)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [],
+      "translations": [
+        "דף עד ביד ושם (בעברית) שמילאה הניה אברמובסקי (שם קודם וינברנד) מאזור שבישראל ב-28 בדצמבר 1999 לזכר דודתה גליקה לבית ברד, בת משה ברד ולאה לבית פוסטרמן, ילידת 1906 באוסובה שבמחוז קוסטופול, נשואה ואם לארבעה, בעלת חנות וחברת המזרחי, שנרצחה בגטו אוסובה בט\"ז באלול תש\"ב (29 באוגוסט 1942) בגיל 36."
+      ],
+      "facts": [
+        {
+          "field": "הנספית",
+          "value": "גליקה לבית ברד, נולדה 1906 באוסובה (קוסטופול), גיל 36"
+        },
+        {
+          "field": "הורים",
+          "value": "משה ברד ולאה לבית פוסטרמן"
+        },
+        {
+          "field": "משפחה ועיסוק",
+          "value": "נשואה, 4 ילדים, מסחר / חנות, מזרחי"
+        },
+        {
+          "field": "מועד ומקום המוות",
+          "value": "ט\"ז אלול תש\"ב (29.08.1942), אוסובה, גטו"
+        },
+        {
+          "field": "ממלאת הדף",
+          "value": "הניה אברמובסקי (שם קודם וינברנד), אזור, ישראל (רחוב וטלפון מוסתרים), קרבה: בת אח (אחיינית), 28.12.1999"
+        },
+        {
+          "field": "מקור",
+          "value": "יד ושם, קובץ 200005071447_229_7510, סריקה 103"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "doc_1999_pot_tova_reizl_bart",
+      "title": "דף עד ביד ושם (1999) - טובה רייזל ברט (רפאלובקה), מאת נכדתה גניה אברמובסקי",
+      "category": "yad_vashem",
+      "date": "נובמבר 1999",
+      "year": 1999,
+      "location": "rafalowka",
+      "locationLabel": "רפאלובקה, פולין",
+      "archive": "יד ושם, קובץ 200005071447_229_7510, סריקה 100 (כתובת וטלפון מוסתרים)",
+      "language": "עברית בכתב יד",
+      "summary": "דף עד שמילאה גניה אברמובסקי לזכר סבתה טובה רייזל ברט (גיל 80, רחוב פילסודסקי רפאלובקה, נרצחה בט\"ז אלול תש\"ב / 29.8.1942). הדף מיישב את הסתירה משנות ה-50 בין \"טובה\" ל\"רייזל\".",
+      "image": "assets/evidence/yv_1999_tova_reizl_bart_pot_genya.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Tova_Bart",
+        "Living_Genya_Abramovski"
+      ],
+      "externalUrl": "https://collections.yadvashem.org/en/names/17447825",
+      "externalLabel": "מאגר יד ושם (אוסף דפי העד של גניה אברמובסקי)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [],
+      "translations": [
+        "דף עד ביד ושם (בעברית) שמילאה גניה אברמובסקי (שם קודם וינברנד) מאזור שבישראל לזכר סבתה טובה רייזל ברט, שגרה ברחוב פילסודסקי ברפאלובקה שבמחוז סרני ונרצחה בידי הגרמנים ליד בורות המוות בט\"ז באלול תש\"ב (29 באוגוסט 1942) בגיל 80."
+      ],
+      "facts": [
+        {
+          "field": "הנספית",
+          "value": "טובה רייזל ברט (Tova Reizl Bart), גיל משוער בעת המוות: 80 (ילידת בערך 1862)"
+        },
+        {
+          "field": "מגורים",
+          "value": "רחוב פילסודסקי, רפאלובקה, מחוז סרני, פולין"
+        },
+        {
+          "field": "מועד ומקום המוות",
+          "value": "ט\"ז אלול תש\"ב (29.8.1942), רפאלובקה; נרצחה על ידי הגרמנים ליד בורות המוות (גטו)"
+        },
+        {
+          "field": "ממלאת הדף",
+          "value": "גניה אברמובסקי (שם קודם וינברנד), אזור, ישראל (רחוב וטלפון מוסתרים), קרבה: נכדה"
+        },
+        {
+          "field": "מקור",
+          "value": "יד ושם, קובץ 200005071447_229_7510, סריקה 100 (סימון שוליים 19592)"
+        }
+      ],
+      "notes": [
+        "Significance\nמיישב סופית את הסתירה משנות ה-50 בין \"טובה\" (גניה, 1957) ל\"רייזל\" (רעייה, 1955): שמה המלא היה טובה רייזל ברט. נותן גיל משוער (80), כתובת ותאריך רצח מדויק."
+      ]
+    },
+    {
+      "id": "doc_1999_pot_yehoshua_bard",
+      "title": "דף עד ביד ושם (1999) - יהושע (אביגדור) ברד (אוסובה), מאת אחייניתו הניה אברמובסקי",
+      "category": "yad_vashem",
+      "date": "28 בדצמבר 1999",
+      "year": 1999,
+      "location": "osowa",
+      "locationLabel": "אוסובה (קוסטופול), פולין",
+      "archive": "יד ושם, קובץ 200005071447_229_7510, סריקה 98 (כתובת וטלפון מוסתרים)",
+      "language": "עברית בכתב יד",
+      "summary": "דף עד ליהושע (אביגדור) ברד (נולד 1902 באוסובה, בן משה ברד ולאה לבית פוסטרמן, סוחר וחבר המזרחי, נרצח בגטו ב-29.8.1942).",
+      "image": "assets/evidence/yv_1999_yehoshua_bard_pot_genya.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Yehoshua_Avigdor_Bard",
+        "Moshe_Bard",
+        "Lea_Bard",
+        "Living_Genya_Abramovski"
+      ],
+      "externalUrl": "https://collections.yadvashem.org/en/names/17447740",
+      "externalLabel": "מאגר יד ושם (אוסף דפי העד של גניה אברמובסקי)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [],
+      "translations": [
+        "דף עד ביד ושם (בעברית) שמילאה הניה אברמובסקי (שם קודם וינברנד) מאזור שבישראל ב-28 בדצמבר 1999 לזכר דודה יהושע (אביגדור) ברד, בן משה ברד ולאה לבית פוסטרמן, יליד 1902 באוסובה שבמחוז קוסטופול, סוחר וחבר תנועת המזרחי, שנרצח בגטו בט\"ז באלול תש\"ב (29 באוגוסט 1942) בגיל 40."
+      ],
+      "facts": [
+        {
+          "field": "הנספה",
+          "value": "יהושע (אביגדור) ברד, נולד 1902 באוסובה (קוסטופול), גיל 40"
+        },
+        {
+          "field": "הורים",
+          "value": "משה ברד ולאה לבית פוסטרמן"
+        },
+        {
+          "field": "עיסוק וארגון",
+          "value": "סוחר, חבר מזרחי"
+        },
+        {
+          "field": "מועד ומקום המוות",
+          "value": "ט\"ז אלול תש\"ב (29.08.1942), נרצח בגטו (קוסטופול / אוסובה)"
+        },
+        {
+          "field": "ממלאת הדף",
+          "value": "הניה אברמובסקי (שם קודם וינברנד), אזור, ישראל (רחוב וטלפון מוסתרים), קרבה: בת אח (אחיינית), 28.12.1999"
+        },
+        {
+          "field": "מקור",
+          "value": "יד ושם, קובץ 200005071447_229_7510, סריקה 98"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "doc_1999_pot_lea_bard",
+      "title": "דף עד ביד ושם (1999) - לאה ברד לבית פוסטרמן (אוסובה), מאת נכדתו גניה אברמובסקי",
+      "category": "yad_vashem",
+      "date": "נובמבר 1999",
+      "year": 1999,
+      "location": "osowa",
+      "locationLabel": "אוסובה (קוסטופול), פולין",
+      "archive": "יד ושם, קובץ 200005071447_229_7510, סריקה 108 (כתובת וטלפון מוסתרים)",
+      "language": "עברית בכתב יד",
+      "summary": "דף עד שמילאה גניה אברמובסקי לזכר סבתה לאה ברד לבית פוסטרמן (נולדה 1877, אשת משה באוסובה, נרצחה באב תש\"ב / יולי 1942 בגיל 65). הדף חושף את שם נעוריה פוסטרמן ואת אביה יצחק אליהו פוסטרמן (דור 6 מצד תמי).",
+      "image": "assets/evidence/yv_1999_lea_bard_fosterman_pot_genya.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Lea_Bard",
+        "Yitzhak_Eliyahu_Fosterman",
+        "Moshe_Bard",
+        "Living_Genya_Abramovski"
+      ],
+      "externalUrl": "https://collections.yadvashem.org/en/names/17447825",
+      "externalLabel": "מאגר יד ושם (אוסף דפי העד של גניה אברמובסקי)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [],
+      "translations": [
+        "דף עד ביד ושם (בעברית) שמילאה גניה אברמובסקי (שם קודם וינברנד) מאזור שבישראל לזכר סבתה לאה ברד לבית פוסטרמן, בת יצחק אליהו פוסטרמן ואשת משה, ילידת 1877, שגרה באוסובה שבמחוז קוסטופול ונרצחה בידי הגרמנים ליד בורות המוות באוסובה באב תש\"ב (יולי 1942) בגיל 65."
+      ],
+      "facts": [
+        {
+          "field": "הנספית",
+          "value": "לאה ברד, שם לפני הנישואין: פוסטרמן (Fosterman), נולדה 1877, גיל משוער 65"
+        },
+        {
+          "field": "אב (דור 6)",
+          "value": "יצחק אליהו פוסטרמן"
+        },
+        {
+          "field": "בעל",
+          "value": "משה"
+        },
+        {
+          "field": "מגורים",
+          "value": "אוסובה, מחוז קוסטופול, פולין"
+        },
+        {
+          "field": "מועד ומקום המוות",
+          "value": "אב תש\"ב (יולי 1942), אוסובה; נרצחה על ידי הגרמנים ליד בורות המוות (גטו)"
+        },
+        {
+          "field": "ממלאת הדף",
+          "value": "גניה אברמובסקי (שם קודם וינברנד), אזור, ישראל (רחוב וטלפון מוסתרים), קרבה: נכדה"
+        },
+        {
+          "field": "מקור",
+          "value": "יד ושם, קובץ 200005071447_229_7510, סריקה 108 (סימון שוליים 19592)"
+        }
+      ],
+      "notes": [
+        "Significance\nחושף את שם נעוריה של סבתה של רעייה קליימן (פוסטרמן), את שנת לידתה (1877), את מועד רציחתה (אב תש\"ב / יולי 1942), ואת שם אביה יצחק אליהו פוסטרמן (דור 6)."
+      ]
+    },
+    {
+      "id": "doc_1999_pot_mina_bart",
+      "title": "דף עד ביד ושם (1999) - מינה ברט (רפאלובקה), מאת אחייניתה הניה אברמובסקי",
+      "category": "yad_vashem",
+      "date": "28 בדצמבר 1999",
+      "year": 1999,
+      "location": "rafalowka",
+      "locationLabel": "רפאלובקה, פולין",
+      "archive": "יד ושם, קובץ 200005071447_229_7510, סריקה 109 (כתובת וטלפון מוסתרים)",
+      "language": "עברית בכתב יד",
+      "summary": "דף עד למינה ברט (נולדה 1888 ברפאלובקה, בת יהושע וטובה רייזל ברט, אחותה של רוזה, אם לארבעה, נרצחה ב-29.8.1942).",
+      "image": "assets/evidence/yv_1999_mina_bart_pot_genya.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Mina_Bart",
+        "Yehoshua_Bart",
+        "Tova_Bart",
+        "Living_Genya_Abramovski"
+      ],
+      "externalUrl": "https://collections.yadvashem.org/en/names/17447825",
+      "externalLabel": "מאגר יד ושם (אוסף דפי העד של גניה אברמובסקי)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [],
+      "translations": [
+        "דף עד ביד ושם (בעברית) שמילאה הניה אברמובסקי (שם קודם וינברנד) מאזור שבישראל ב-28 בדצמבר 1999 לזכר דודתה מינה ברט, בת יהושע ברט וטובה רייזל, ילידת 1888 ברפאלובקה, נשואה ואם לארבעה, סוחרת וחברת המזרחי ברחוב פילסודסקי, שנרצחה בבורות המוות בט\"ז באלול תש\"ב (29 באוגוסט 1942) בגיל 54."
+      ],
+      "facts": [
+        {
+          "field": "הנספית",
+          "value": "מינה ברט, נולדה 1888 ברפאלובקה, גיל 54"
+        },
+        {
+          "field": "הורים",
+          "value": "יהושע ברט וטובה רייזל"
+        },
+        {
+          "field": "משפחה ועיסוק",
+          "value": "נשואה, 4 ילדים, סוחרת, מזרחי, רחוב פילסודסקי רפאלובקה"
+        },
+        {
+          "field": "מועד ומקום המוות",
+          "value": "ט\"ז אלול תש\"ב (29.8.1942), רפאלובקה, בורות המוות"
+        },
+        {
+          "field": "ממלאת הדף",
+          "value": "הניה אברמובסקי (שם קודם וינברנד), אזור, ישראל (רחוב וטלפון מוסתרים), קרבה: בת אחות (אחיינית), 28.12.1999"
+        },
+        {
+          "field": "מקור",
+          "value": "יד ושם, קובץ 200005071447_229_7510, סריקה 109"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "doc_1999_pot_moshe_bard",
+      "title": "דף עד ביד ושם (1999) - משה ברד (אוסובה), מאת נכדתו גניה אברמובסקי",
+      "category": "yad_vashem",
+      "date": "24 בנובמבר 1999",
+      "year": 1999,
+      "location": "osowa",
+      "locationLabel": "אוסובה (קוסטופול), פולין",
+      "archive": "יד ושם, קובץ 200005071447_229_7510, סריקה 106 (כתובת וטלפון מוסתרים)",
+      "language": "עברית בכתב יד",
+      "summary": "דף עד שמילאה גניה אברמובסקי מאזור לזכר סבה משה ברד (נולד 1877, צבע וחבר המזרחי באוסובה, נרצח באב תש\"ב / יולי 1942 בגיל 65). הדף חושף את הוריו - זיסל והניה ברד (דור 6 מצד תמי).",
+      "image": "assets/evidence/yv_1999_moshe_bard_pot_genya.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Moshe_Bard",
+        "Zissel_Bard",
+        "Henia_Bard",
+        "Living_Genya_Abramovski"
+      ],
+      "externalUrl": "https://collections.yadvashem.org/en/names/17447825",
+      "externalLabel": "מאגר יד ושם (אוסף דפי העד של גניה אברמובסקי)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [],
+      "translations": [
+        "דף עד ביד ושם (בעברית) שמילאה גניה אברמובסקי (שם קודם וינברנד) מאזור שבישראל ב-24 בנובמבר 1999 לזכר סבה משה ברד, בן זיסל והניה ברד, יליד 1877, צבע וחבר תנועת המזרחי באוסובה שבמחוז קוסטופול, שנרצח בידי הגרמנים על בורות המוות באוסובה באב תש\"ב (יולי 1942) בגיל 65."
+      ],
+      "facts": [
+        {
+          "field": "הנספה",
+          "value": "משה ברד (Moshe Bard), גבר, נולד 1877, גיל משוער במותו 65"
+        },
+        {
+          "field": "הורים (דור 6)",
+          "value": "אב זיסל ברד, אם הניה"
+        },
+        {
+          "field": "מגורים קבועים ולפני הגירוש",
+          "value": "אוסובה (Osowa), מחוז קוסטופול, פולין"
+        },
+        {
+          "field": "מקצוע",
+          "value": "צבע"
+        },
+        {
+          "field": "ארגון / תנועה",
+          "value": "מזרחי"
+        },
+        {
+          "field": "מועד ומקום המוות",
+          "value": "אב תש\"ב (יולי 1942), אוסובה, קוסטופול; נרצח על ידי הגרמנים על בורות המוות (גטו)"
+        },
+        {
+          "field": "ממלאת הדף",
+          "value": "גניה אברמובסקי (שם קודם וינברנד), אזור, ישראל (רחוב, מספר בית וטלפון מוסתרים בסריקה והושמטו כאן), קרבה: נכדה, תאריך: 24.11.1999"
+        },
+        {
+          "field": "מקור",
+          "value": "יד ושם, קובץ 200005071447_229_7510, סריקה 106 (סימון שוליים 19592)"
+        }
+      ],
+      "notes": [
+        "Significance\nחושף את שנת לידתו (1877), עיסוקו (צבע), חברותו במזרחי, מועד ונסיבות רציחתו של משה ברד, ובעיקר את שמות הוריו - זיסל והניה ברד (דור 6 בענף קליימן-ברד)."
+      ]
+    },
+    {
+      "id": "doc_1999_pot_tzvi_bard",
+      "title": "דף עד ביד ושם (1999) - צבי הרשל ברד (רפאלובקה), מאת בתו הניה/גניה אברמובסקי",
+      "category": "yad_vashem",
+      "date": "24 בנובמבר 1999",
+      "year": 1999,
+      "location": "rafalowka",
+      "locationLabel": "רפאלובקה, פולין",
+      "archive": "יד ושם #17447740, קובץ 200005071447_229_7510, סריקה 97 (כתובת וטלפון מוסתרים)",
+      "language": "עברית בכתב יד",
+      "summary": "דף העד המאוחר של גניה (הניה) אברמובסקי לאביה צבי הרשל ברד (יליד 1898 באוסובה, בן משה ברד ולאה לבית פוסטרמן, נשוי לראסיה לבית ברט, חבר המזרחי, נרצח ב-29.8.1942).",
+      "image": "assets/evidence/yv_1999_tzvi_bard_pot_genya.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Tzvi_Bard",
+        "Moshe_Bard",
+        "Lea_Bard",
+        "Rosa_Bard",
+        "Living_Genya_Abramovski"
+      ],
+      "externalUrl": "https://collections.yadvashem.org/en/names/17447740",
+      "externalLabel": "יד ושם #17447740",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [],
+      "translations": [
+        "דף עד ביד ושם (בעברית) שמילאה הניה אברמובסקי (שם קודם וינברנד) מאזור שבישראל ב-24 בנובמבר 1999 לזכר אביה צבי הרשל ברד, בן משה ברד ולאה לבית פוסטרמן, יליד 1898 באוסובה שבמחוז קוסטופול, סוחר וחבר תנועת המזרחי, בעלה של ראסיה לבית ברט ואב לשישה, שגר ברחוב פילסודסקי ברפאלובקה ונרצח בט\"ז באלול תש\"ב (29 באוגוסט 1942) ליד בורות המוות."
+      ],
+      "facts": [
+        {
+          "field": "הנספה",
+          "value": "צבי הרשל ברד, נולד 1898, גיל 44, מקום לידה: אוסובה, מחוז קוסטופול, פולין"
+        },
+        {
+          "field": "הורים",
+          "value": "אב משה ברד; אם לאה (השם \"חוה\" נמחק ותוקן ל\"לאה\"), שם לפני הנישואין: פוסטרמן"
+        },
+        {
+          "field": "אישה",
+          "value": "ראסיה (רוזה) לבית ברט, 6 ילדים"
+        },
+        {
+          "field": "מגורים",
+          "value": "רחוב פילסודסקי, רפאלובקה, סרני; סוחר, חבר תנועת מזרחי"
+        },
+        {
+          "field": "מועד ומקום המוות",
+          "value": "ט\"ז אלול תש\"ב (29.8.1942), רפאלובקה, נרצח על ידי הגרמנים ליד בורות המוות"
+        },
+        {
+          "field": "ממלאת הדף",
+          "value": "הניה אברמובסקי (שם קודם וינברנד), אזור, ישראל (רחוב וטלפון מוסתרים), קרבה: בת, תאריך: 24.11.1999"
+        },
+        {
+          "field": "מקור",
+          "value": "יד ושם #17447740, קובץ 200005071447_229_7510, סריקה 97"
+        }
+      ],
+      "notes": [
+        "Significance\nמיישב את חילוקי הדעות על שם אמו (גניה מחקה \"חוה\" וכתבה \"לאה פוסטרמן\"), מאשר שנולד באוסובה ומוסר את תאריך הרצח המדויק (29.8.1942)."
+      ]
+    },
+    {
+      "id": "doc_1999_pot_roza_bard",
+      "title": "דף עד ביד ושם (1999) - ראסיה (רוזה) ברד לבית ברט (רפאלובקה), מאת בתה הניה/גניה אברמובסקי",
+      "category": "yad_vashem",
+      "date": "24 בנובמבר 1999",
+      "year": 1999,
+      "location": "rafalowka",
+      "locationLabel": "רפאלובקה, פולין",
+      "archive": "יד ושם, קובץ 200005071447_229_7510, סריקה 105 (כתובת וטלפון מוסתרים)",
+      "language": "עברית בכתב יד",
+      "summary": "דף עד לראסיה (רוזה) ברד לבית ברט (נולדה 1898 בכפר ליד רפאלובקה, בת יהושע וטובה רייזל ברט, נרצחה ב-29.8.1942). מוכיח שהרישום \"ראסיה וצבי הרשל ברד\" הוא אותה משפחה.",
+      "image": "assets/evidence/yv_1999_roza_bard_bart_pot_genya.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Rosa_Bard",
+        "Yehoshua_Bart",
+        "Tova_Bart",
+        "Tzvi_Bard",
+        "Living_Genya_Abramovski"
+      ],
+      "externalUrl": "https://collections.yadvashem.org/en/names/17447825",
+      "externalLabel": "מאגר יד ושם (אוסף דפי העד של גניה אברמובסקי)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [],
+      "translations": [
+        "דף עד ביד ושם (בעברית) שמילאה הניה אברמובסקי (שם קודם וינברנד) מאזור שבישראל ב-24 בנובמבר 1999 לזכר אמה ראסיה (רוזה) ברד לבית ברט, בת יהושע ברט וטובה רייזל, ילידת 1898 בכפר ליד רפאלובקה, אשת צבי הרשל ואם לשישה, שנרצחה בט\"ז באלול תש\"ב (29 באוגוסט 1942) ברפאלובקה."
+      ],
+      "facts": [
+        {
+          "field": "הנספית",
+          "value": "ראסיה (רוזה) ברד, שם לפני הנישואין: ברט, נולדה 1898 בכפר ליד רפאלובקה, גיל 44"
+        },
+        {
+          "field": "הורים",
+          "value": "אב יהושע ברט, אם טובה רייזל"
+        },
+        {
+          "field": "בעל",
+          "value": "צבי הרשל, 6 ילדים"
+        },
+        {
+          "field": "מגורים",
+          "value": "רחוב פילסודסקי, רפאלובקה, סרני"
+        },
+        {
+          "field": "מועד ומקום המוות",
+          "value": "ט\"ז אלול תש\"ב (29.8.1942), רפאלובקה, בורות המוות"
+        },
+        {
+          "field": "ממלאת הדף",
+          "value": "הניה אברמובסקי (שם קודם וינברנד), אזור, ישראל (רחוב וטלפון מוסתרים), קרבה: בת, תאריך: 24.11.1999"
+        },
+        {
+          "field": "מקור",
+          "value": "יד ושם, קובץ 200005071447_229_7510, סריקה 105"
+        }
+      ],
+      "notes": [
+        "Significance\nמוכיח שהזוג \"צבי הרשל וראסיה ברד\" ברישומי יד ושם הוא אותה משפחה (ראסיה = רוזה), ומאשר פעם נוספת את שם אמה של רוזה כטובה רייזל."
+      ]
+    },
+    {
       "id": "doc_photo_tomaszow_barenblat_house_today",
       "title": "טומשוב לובלסקי: הבניין בכתובת של בית משפחת ברנבלט, היום",
       "category": "photo",
@@ -18288,6 +22134,7 @@ window.GENEALOGY_DATA = {
         "Col_Ruvin_Gortler",
         "Col_Szlema_Gortler",
         "Shmuel_Gurtler",
+        "Col_Sara_Gortler_Tauman",
         "Etla_Libel_Gortler",
         "Yaakov_Gurtler",
         "Mindl_Gurtler",
@@ -18314,6 +22161,7 @@ window.GENEALOGY_DATA = {
         "doc_1899_birth",
         "doc_1902_birth_ruvin",
         "doc_1917_birth_jochweta",
+        "doc_1929_death_izaak_lajter",
         "doc_1920_birth_registration_shmuel",
         "doc_1936_death_wolf_gortler",
         "doc_1947_dp_gortler_p2",
@@ -18402,31 +22250,57 @@ window.GENEALOGY_DATA = {
       "people": [
         "Yaakov_Barenblat",
         "Tzvi_Barenblat",
+        "Col_Wolf_Wajsman",
         "Chaim_Barenblat",
         "Col_Meir_Barenblat",
         "Col_Moshe_Barenblat",
         "Sarah_Barenblat",
         "Bajla_Frajman",
+        "Col_Henia_Frajman",
         "Zelman_Wajsman",
+        "Col_Merla_Berenblat_Bronsztajn",
         "Szmul_Barenblat",
         "Sura_Fajga_Braunsztajn",
         "Ita_Frajman",
+        "Col_Icek_Jankiel_Frajman",
         "Chaim_Paltiel_Frajman",
+        "Col_Chana_Blima_Frajman",
         "Israel_Yaakov_Barenblat",
         "Perla_Buterman_Gortler",
         "Ita_Buterman",
-        "Beniamin_Buterman"
+        "Ita_Mala_Blajser_Cobel",
+        "Bajla_Frajman_Elder",
+        "Beniamin_Buterman",
+        "Boruch_Cobel",
+        "Col_Berek_Frajman",
+        "Dwojra_Berenblat",
+        "Dwojra_Krejtner_Gajst",
+        "Herszek_Frajman",
+        "Majer_Gajperman",
+        "Symka_Gajperman",
+        "Shaul_Berenblat",
+        "Szloma_Gajst",
+        "Chana_Frajman",
+        "Lejba_Frajman"
       ],
       "documents": [
+        "doc_1836_birth_ita_rayzla_cobel",
+        "doc_1850_death_berek_frajman",
+        "doc_1854_death_herszek_frajman",
         "doc_1855_marriage_chaim_paltiel_frajman_ita_rajzla_cobel",
+        "doc_1855_death_icek_jankiel_frajman",
         "doc_1869_birth_szmul_berenblat",
         "doc_1874_birth_bajla_frajman",
+        "doc_1887_marriage_mendel_kac_henia_frajman",
+        "doc_1887_marriage_izrael_jakow_rajzla",
         "doc_1892_marriage_szmul_berenblat_bajla_frajman",
         "doc_1923_birth_srul_pinkwas_wajsman",
         "doc_1923_birth_benc_wajsman",
         "doc_1923_death_szmul_wajsman",
         "doc_1926_marriage_berenblat_wajsman",
         "doc_1936_marriage_gros_berenblat",
+        "doc_1936_marriage_itche_meir_dvora",
+        "doc_1938_marriage_chaim_szyja_glater",
         "doc_yizkor_tomashover_1965_p258_beit_yaakov",
         "doc_yizkor_pinat_yikrat_p179_shmuel",
         "doc_yizkor_pinat_yikrat_p313_yosef_hirsch",
@@ -18465,22 +22339,30 @@ window.GENEALOGY_DATA = {
         }
       ],
       "people": [
+        "Col_Dawid_Saloma_Lajter_Jr",
         "Golda_Gurtler",
+        "Col_Izaak_Lajter",
+        "Col_Mordchaj_Lajter",
         "David_Unknown_Surname_Krasnobrod",
         "Chaya_Unknown_Surname_Krasnobrod",
         "Lejzor_Sztemer",
         "Brana_Kagan",
         "Jankiel_Lajter",
         "Ruchla_Gajst",
+        "Ankiel_Sztemer",
         "Chaja_Kornblit_Gortler",
+        "Tajba_Sztemer",
         "Hena_Kornblit",
         "Jakob_Kornblit"
       ],
       "documents": [
         "doc_1858_marriage_lejzor_sztemer_ruchla_gajst",
         "doc_1898_marriage_dawid_lajter_chaja_sztemer",
+        "doc_1922_birth_izaak_lajter",
+        "doc_1929_marriage_mordchaj_lajter",
         "doc_1921_birth_testimony_golda",
         "doc_1931_banns_shmuel_golda",
+        "doc_1934_marriage_abram_lajter",
         "doc_yv_pot_rechil_frost_542534"
       ],
       "firstYear": 1910
@@ -18848,8 +22730,11 @@ window.GENEALOGY_DATA = {
         "Col_Yocheved_Bard",
         "Col_Yitzhak_Bard",
         "Raaya",
+        "Col_Mina_Bart",
+        "Col_Sima_Bard",
         "Tzvi_Bard",
-        "Rosa_Bard"
+        "Rosa_Bard",
+        "Tova_Bart"
       ],
       "documents": [
         "doc_yv_pot_tzvi_bard_591116",
@@ -18857,7 +22742,11 @@ window.GENEALOGY_DATA = {
         "doc_yv_pot_bard_family_8205745",
         "doc_yv_pot_tzvi_bard_674306",
         "doc_yv_pot_tzvi_bard_582794",
-        "doc_yv_pot_roza_bard_1353145"
+        "doc_yv_pot_roza_bard_1353145",
+        "doc_1999_pot_tova_reizl_bart",
+        "doc_1999_pot_mina_bart",
+        "doc_1999_pot_tzvi_bard",
+        "doc_1999_pot_roza_bard"
       ],
       "firstYear": 1925
     },
@@ -18918,6 +22807,49 @@ window.GENEALOGY_DATA = {
       "people": [],
       "documents": [],
       "firstYear": 1947
+    },
+    {
+      "id": "osowa",
+      "name": "אוסובה, פולין (היום אוקראינה)",
+      "nativeName": "Osowa · Осова",
+      "region": "ווהלין, מחוז קוסטופול (פולין שבין המלחמות); היום מחוז ריבנה, אוקראינה",
+      "status": "proven",
+      "statusLabel": "יישוב מוצא של משפחת ברד (דפי עד ביד ושם)",
+      "lat": 51.0875,
+      "lng": 25.9778,
+      "mainMap": {
+        "x": 386,
+        "y": 120
+      },
+      "line": "kleiman",
+      "period": "1877 – 1942",
+      "summary": "היישוב בווהלין שבו חיו משה ולאה ברד (לבית פוסטרמן), סבה וסבתה של רעייה קליימן, ושם נולדו ילדיהם צבי, סימה, יהושע וגליקה. משה ולאה נרצחו באוסובה באב תש\"ב (יולי 1942).",
+      "archivalFond": "דפי עד ביד ושם מאת גניה אברמובסקי (1957, 1999) וסוני אבל (1957).",
+      "links": [
+        {
+          "label": "יד ושם - דף עד למשה ברד (אוסובה)",
+          "url": "https://collections.yadvashem.org/en/names/17447825"
+        }
+      ],
+      "people": [
+        "Col_Glika_Bard",
+        "Col_Yehoshua_Avigdor_Bard",
+        "Col_Sima_Bard",
+        "Tzvi_Bard",
+        "Lea_Bard",
+        "Moshe_Bard",
+        "Henia_Bard",
+        "Zissel_Bard",
+        "Yitzhak_Eliyahu_Fosterman"
+      ],
+      "documents": [
+        "doc_1957_pot_syma_bard",
+        "doc_1999_pot_glika_bard",
+        "doc_1999_pot_yehoshua_bard",
+        "doc_1999_pot_lea_bard",
+        "doc_1999_pot_moshe_bard"
+      ],
+      "firstYear": 1877
     }
   ],
   "mapRoutes": [
