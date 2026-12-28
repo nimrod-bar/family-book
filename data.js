@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 28.12.2026 · 15:01
+// נבנה בתאריך: 28.12.2026 · 16:04
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -16,7 +16,7 @@ window.GENEALOGY_DATA = {
     "yizkorPhotosCount": 9,
     "provenPlaces": 16,
     "timelineEvents": 59,
-    "generatedAt": "28.12.2026 · 15:01"
+    "generatedAt": "28.12.2026 · 16:04"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -5161,7 +5161,16 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [],
       "sex": "F",
-      "photos": []
+      "photos": [
+        {
+          "src": "family/img/tami_amit_tank.jpg",
+          "caption": "התאומים תמי ועמית על טנק, כשהיו ילדים"
+        },
+        {
+          "src": "family/img/raaya_tami_amit.jpg",
+          "caption": "רעייה עם הנכדים התאומים, תמי ועמית"
+        }
+      ]
     },
     "Yoav_Bar": {
       "id": "Yoav_Bar",
@@ -10024,6 +10033,10 @@ window.GENEALOGY_DATA = {
         {
           "src": "assets/evidence/family_album_beach_raaya_moshe_kleiman.png",
           "caption": "רעייה ומשה עם חברים על שפת המים, כנראה בשנות ה-60"
+        },
+        {
+          "src": "family/img/raaya_tami_amit.jpg",
+          "caption": "רעייה עם הנכדים התאומים, תמי ועמית"
         }
       ]
     },
@@ -10280,7 +10293,16 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [],
       "sex": "M",
-      "photos": []
+      "photos": [
+        {
+          "src": "family/img/tami_amit_tank.jpg",
+          "caption": "התאומים תמי ועמית על טנק, כשהיו ילדים"
+        },
+        {
+          "src": "family/img/raaya_tami_amit.jpg",
+          "caption": "רעייה עם הנכדים התאומים, תמי ועמית"
+        }
+      ]
     },
     "Living_Roni_Raaya": {
       "id": "Living_Roni_Raaya",

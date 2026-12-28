@@ -1755,7 +1755,18 @@ window.FAMILY_DATA = {
       "places": [],
       "story": "",
       "photo": "",
-      "pictures": [],
+      "pictures": [
+        {
+          "src": "img/tami_amit_tank.jpg",
+          "kind": "photo",
+          "caption": "התאומים תמי ועמית על טנק, כשהיו ילדים"
+        },
+        {
+          "src": "img/raaya_tami_amit.jpg",
+          "kind": "photo",
+          "caption": "רעייה עם הנכדים התאומים, תמי ועמית"
+        }
+      ],
       "newWord": null,
       "line": "neutral",
       "side": "mother",
@@ -3780,6 +3791,11 @@ window.FAMILY_DATA = {
           "src": "../assets/evidence/family_album_beach_raaya_moshe_kleiman.png",
           "kind": "photo",
           "caption": "רעייה ומשה עם חברים על שפת המים, כנראה בשנות ה-60"
+        },
+        {
+          "src": "img/raaya_tami_amit.jpg",
+          "kind": "photo",
+          "caption": "רעייה עם הנכדים התאומים, תמי ועמית"
         }
       ],
       "newWord": {
@@ -3891,7 +3907,18 @@ window.FAMILY_DATA = {
       "places": [],
       "story": "",
       "photo": "",
-      "pictures": [],
+      "pictures": [
+        {
+          "src": "img/tami_amit_tank.jpg",
+          "kind": "photo",
+          "caption": "התאומים תמי ועמית על טנק, כשהיו ילדים"
+        },
+        {
+          "src": "img/raaya_tami_amit.jpg",
+          "kind": "photo",
+          "caption": "רעייה עם הנכדים התאומים, תמי ועמית"
+        }
+      ],
       "newWord": null,
       "line": "neutral",
       "side": "mother",
