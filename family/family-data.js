@@ -3617,8 +3617,13 @@ window.FAMILY_DATA = {
         "אפיקים"
       ],
       "story": "רעייה נולדה בשנת 1925 בעיירה רפאלובקה שבפולין. כשהייתה נערה פרצה המלחמה, והיא ואחותה הגדולה גניה ברחו לרוסיה ועבדו שם במפעלים. אחרי המלחמה פגשה את משה קליימן, ושבוע אחר כך הוא ביקש את ידה. הם הפליגו לארץ ישראל באונייה «אקסודוס», והבריטים החזירו אותה לגרמניה, אבל הם לא ויתרו, ובדצמבר 1947 הגיעו לחיפה באונייה אחרת. בחיפה נולדה בתם הראשונה, שושנה, ואז הצטרפה רעייה למשה בקיבוץ אפיקים. שם גידלו חמש בנות, ובהן צבייה, סבתא של יואב וגלי.",
-      "photo": "",
+      "photo": "img/raaya_bard.jpg",
       "pictures": [
+        {
+          "src": "../assets/evidence/family_photo_bard_rafalowka.jpg",
+          "kind": "photo",
+          "caption": "רעייה בנערותה (למעלה משמאל) עם משפחתה ברפאלובקה לפני המלחמה: למעלה מימין אחותה גניה, יושבים ההורים צבי ורוזה, ובחזית משמאל אחותה יוכבד"
+        },
         {
           "src": "../assets/evidence/family_album_garden_raaya_kleiman.png",
           "kind": "photo",
@@ -3885,8 +3890,14 @@ window.FAMILY_DATA = {
         "פולין"
       ],
       "story": "צבי ברד הוא אבא של רעייה קליימן. הוא גר בעיירה רפאלובקה שבפולין, והיתה לו חנות מכולת, ואחר כך הוא סחר בעצים. היו לו ולרוזה שישה ילדים. בשנת 1942 הנאצים רצחו אותו, את רוזה ואת ארבעת הילדים הקטנים. רק רעייה ואחותה הגדולה גניה, שברחו לרוסיה, נשארו בחיים. כנראה שצבייה, סבתא של יואב וגלי, קיבלה את שמה על שמו.",
-      "photo": "",
-      "pictures": [],
+      "photo": "img/tzvi_bard.jpg",
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_photo_bard_rafalowka.jpg",
+          "kind": "photo",
+          "caption": "צבי ברד (יושב מימין) עם אשתו רוזה (יושבת משמאל) וששת ילדיהם ברפאלובקה לפני המלחמה: למעלה מימין גניה, למעלה משמאל רעייה, ובחזית משמאל יוכבד"
+        }
+      ],
       "newWord": null,
       "line": "kleiman",
       "side": "mother"
@@ -3918,8 +3929,14 @@ window.FAMILY_DATA = {
         "רפאלובקה"
       ],
       "story": "רוזה ברד היא אמא של רעייה קליימן. לפני החתונה קראו לה רוזה ברט. היא גרה עם המשפחה בעיירה רפאלובקה שבפולין וגידלה שישה ילדים. בשנת 1942 היא נרצחה בשואה יחד עם בעלה צבי וארבעת הילדים הקטנים.",
-      "photo": "",
-      "pictures": [],
+      "photo": "img/rosa_bard.jpg",
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_photo_bard_rafalowka.jpg",
+          "kind": "photo",
+          "caption": "רוזה ברד (יושבת משמאל) עם בעלה צבי (יושב מימין) וששת ילדיהם ברפאלובקה לפני המלחמה: למעלה מימין גניה, למעלה משמאל רעייה, ובחזית משמאל יוכבד"
+        }
+      ],
       "newWord": null,
       "line": "kleiman",
       "side": "mother"
@@ -4112,7 +4129,13 @@ window.FAMILY_DATA = {
       ],
       "story": "",
       "photo": "",
-      "pictures": [],
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_photo_bard_rafalowka.jpg",
+          "kind": "photo",
+          "caption": "משפחת ברד ברפאלובקה לפני המלחמה: ההורים צבי ורוזה עם ששת ילדיהם (בלה, גניה, רעייה, יצחק, יהושע ויוכבד)"
+        }
+      ],
       "newWord": null,
       "line": "neutral",
       "side": "mother"
@@ -4140,7 +4163,13 @@ window.FAMILY_DATA = {
       ],
       "story": "",
       "photo": "",
-      "pictures": [],
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_photo_bard_rafalowka.jpg",
+          "kind": "photo",
+          "caption": "משפחת ברד ברפאלובקה לפני המלחמה: ההורים צבי ורוזה עם ששת ילדיהם (יצחק, גניה, רעייה, בלה, יהושע ויוכבד)"
+        }
+      ],
       "newWord": null,
       "line": "neutral",
       "side": "mother"
@@ -4168,7 +4197,13 @@ window.FAMILY_DATA = {
       ],
       "story": "",
       "photo": "",
-      "pictures": [],
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_photo_bard_rafalowka.jpg",
+          "kind": "photo",
+          "caption": "משפחת ברד ברפאלובקה לפני המלחמה: ההורים צבי ורוזה עם ששת ילדיהם (יהושע, גניה, רעייה, בלה, יצחק ויוכבד)"
+        }
+      ],
       "newWord": null,
       "line": "neutral",
       "side": "mother"
@@ -4195,8 +4230,14 @@ window.FAMILY_DATA = {
         "רפאלובקה"
       ],
       "story": "",
-      "photo": "",
-      "pictures": [],
+      "photo": "img/yocheved_bard.jpg",
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_photo_bard_rafalowka.jpg",
+          "kind": "photo",
+          "caption": "יוכבד (בחזית משמאל) עם הוריה צבי ורוזה ואחיה ואחיותיה ברפאלובקה לפני המלחמה"
+        }
+      ],
       "newWord": null,
       "line": "neutral",
       "side": "mother"
@@ -4221,8 +4262,14 @@ window.FAMILY_DATA = {
       "died": "",
       "places": [],
       "story": "",
-      "photo": "",
-      "pictures": [],
+      "photo": "img/genya_bard.jpg",
+      "pictures": [
+        {
+          "src": "../assets/evidence/family_photo_bard_rafalowka.jpg",
+          "kind": "photo",
+          "caption": "גניה (למעלה מימין) עם אחותה רעייה (למעלה משמאל), ההורים צבי ורוזה והאחים"
+        }
+      ],
       "newWord": null,
       "line": "neutral",
       "side": "mother"
@@ -5461,6 +5508,34 @@ window.FAMILY_DATA = {
   "generations": 10,
   "timeContext": [
     {
+      "fromYear": 1770,
+      "toYear": 1855,
+      "place": "איזביצה",
+      "textHe": "איזביצה הייתה עיירה יהודית קטנה בין לובלין לזמושץ'. בה חיו לייבה וחנה פריימן, בנם הרשק ונכדם חיים פלטיאל - שמונה דורות אחורה במשפחת ברנבלט.",
+      "people": [
+        "Lejba_Frajman",
+        "Chana_Frajman",
+        "Herszek_Frajman",
+        "Bajla_Frajman_Elder",
+        "Chaim_Paltiel_Frajman",
+        "Col_Berek_Frajman",
+        "Col_Chana_Blima_Frajman",
+        "Col_Icek_Jankiel_Frajman"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_izbica_main_street.jpg",
+          "caption": "הרחוב הראשי באיזביצה",
+          "credit": "Yarek shalom, CC BY-SA 3.0 (resized), Wikimedia Commons"
+        },
+        {
+          "src": "img/map_lublin_region_1892.jpg",
+          "caption": "מפת דרום מחוז לובלין (1892) - איזביצה, זמושץ' וקרסנוברוד",
+          "credit": "Public domain (PD-RusEmpire), Wikimedia Commons"
+        }
+      ]
+    },
+    {
       "fromYear": 1772,
       "toYear": 1795,
       "place": "פולין",
@@ -5531,7 +5606,24 @@ window.FAMILY_DATA = {
         "Mindla_Kryger",
         "Szloma_Borg",
         "Ita_Borg",
-        "Golda_Gurtler"
+        "Golda_Gurtler",
+        "Szmul_Barenblat",
+        "Bajla_Frajman",
+        "Israel_Yaakov_Barenblat",
+        "Rajza_Brucha_Gajperman",
+        "Shaul_Berenblat",
+        "Dwojra_Berenblat",
+        "Majer_Gajperman",
+        "Symka_Gajperman",
+        "Ita_Frajman",
+        "Boruch_Cobel",
+        "Ita_Mala_Blajser_Cobel",
+        "Zelman_Wajsman",
+        "Sura_Fajga_Braunsztajn",
+        "Szloma_Gajst",
+        "Dwojra_Krejtner_Gajst",
+        "Col_Wolf_Wajsman",
+        "Col_Merla_Berenblat_Bronsztajn"
       ],
       "pictures": [
         {
@@ -5540,14 +5632,138 @@ window.FAMILY_DATA = {
           "credit": "Public domain, Wikimedia Commons"
         },
         {
-          "src": "img/place_bilgoraj_market_1900s.jpg",
-          "caption": "כיכר השוק בבילגוראי, לפני כ-120 שנה",
-          "credit": "Public domain, Wikimedia Commons"
+          "src": "img/place_tarnogrod_synagogue.jpg",
+          "caption": "בית הכנסת המבוצר בטרנוגרוד, שנבנה ב-1686 ועומד עד היום",
+          "credit": "Henryk Bielamowicz, CC BY-SA 4.0 (resized), Wikimedia Commons"
         },
         {
           "src": "img/place_laszczow_synagogue_today.jpg",
-          "caption": "מה שנשאר מבית הכנסת של לשצ'וב, היום",
+          "caption": "מה שנשאר מבית הכנסת של לאשצ'וב, היום",
           "credit": "Vandaniel89, CC BY-SA 4.0, Wikimedia Commons"
+        },
+        {
+          "src": "img/place_tyszowce_huczwa.jpg",
+          "caption": "נהר הוצ'ווה בעיירה טישובצה",
+          "credit": "Pojdulos, Public domain, Wikimedia Commons"
+        },
+        {
+          "src": "img/map_lublin_region_1790s.jpg",
+          "caption": "מפה עתיקה מסוף המאה ה-18 עם עיירות המשפחה בפולין",
+          "credit": "F. J. J. von Reilly, Public domain, Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1810,
+      "toYear": 1939,
+      "place": "יוזפוב וזמושץ'",
+      "textHe": "ביוזפוב שליד בילגוראי חיו משפחות לייטר ושטמר - ההורים והסבים של גולדה גורטלר. בזמושץ' הסמוכה עמד בית כנסת עתיק ומפואר שבו חיו משפחת קורנבליט ואחיו הבכור של שמואל גורטלר.",
+      "people": [
+        "Golda_Gurtler",
+        "David_Unknown_Surname_Krasnobrod",
+        "Chaya_Unknown_Surname_Krasnobrod",
+        "Jankiel_Lajter",
+        "Brana_Kagan",
+        "Lejzor_Sztemer",
+        "Ruchla_Gajst",
+        "Ankiel_Sztemer",
+        "Tajba_Sztemer",
+        "Chaja_Kornblit_Gortler",
+        "Jakob_Kornblit",
+        "Hena_Kornblit",
+        "Col_Tzipora_Sharf",
+        "Col_Izaak_Lajter",
+        "Col_Mordchaj_Lajter",
+        "Col_Avraham_Lajter",
+        "Col_Baruch_Lajter"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_jozefow_synagogue.jpg",
+          "caption": "בית הכנסת מאבן ביוזפוב",
+          "credit": "Rafał Pawłowski, Public domain (PD-self), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_jozefow_market_1977.jpg",
+          "caption": "יום שוק ביוזפוב - עריסות קש וסוסי עץ, 1977",
+          "credit": "Bogusław Linette, CC BY-SA 3.0 pl (resized), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_zamosc_synagogue_prewar.jpg",
+          "caption": "בית הכנסת הרנסנסי בזמושץ' לפני המלחמה",
+          "credit": "Public domain (PD-Poland), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_bilgoraj_market_1900s.jpg",
+          "caption": "כיכר השוק בבילגוראי, לפני כ-120 שנה",
+          "credit": "Public domain, Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1877,
+      "toYear": 1942,
+      "place": "רפאלובקה ואוסובה, ווהלין",
+      "textHe": "בצפון ווהלין, בין יערות, שדות ונהר הסטיר, שכנו העיירות רפאלובקה ואוסובה. בהן חיו משפחות ברד, ברט ופוסטרמן - הוריה וסביה של רעייה קליימן.",
+      "people": [
+        "Raaya",
+        "Tzvi_Bard",
+        "Rosa_Bard",
+        "Moshe_Bard",
+        "Lea_Bard",
+        "Yehoshua_Bart",
+        "Tova_Bart",
+        "Zissel_Bard",
+        "Henia_Bard",
+        "Yitzhak_Eliyahu_Fosterman",
+        "Col_Bela_Bard",
+        "Col_Yitzhak_Bard",
+        "Col_Yehoshua_Bard",
+        "Col_Yocheved_Bard"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_rafalowka_old_village.jpg",
+          "caption": "רפאלובקה הישנה - עצים וחסידה במעופה",
+          "credit": "Tanya Dedyukhina, CC BY 3.0 (resized), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_volhynia_rowne_synagogue.jpg",
+          "caption": "בית הכנסת הגדול ברובנה, עיר המחוז של ווהלין",
+          "credit": "Public domain, Wikimedia Commons"
+        },
+        {
+          "src": "img/map_volhynia_rafalowka_1913.jpg",
+          "caption": "מפת ווהלין (1913) - רפאלובקה, קוסטופול ורובנה",
+          "credit": "A. E. Ryabchenko & D. M. Rudnev, Public domain, Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1900,
+      "toYear": 1950,
+      "place": "צנעא ועדן, תימן",
+      "textHe": "משפחת חסיד באה מתימן - סבא זכריה מצנעא וסבתא יונה מעדן. במבצע «על כנפי נשרים» (1949-1950) עלו כמעט 50,000 מיהודי תימן ועדן במטוסים לישראל.",
+      "people": [
+        "Zecharia_Hasid",
+        "Yona_Hasid",
+        "Meir_Hasid"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_sanaa_01_bab_al_yemen_1958.jpg",
+          "caption": "הדרך אל שער באב אל-ימן בצנעא, 1958",
+          "credit": "W. Marek, CC BY-SA 3.0 de (resized), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_aden_01_steamer_point.jpg",
+          "caption": "נמל עדן, ראשית שנות ה-20",
+          "credit": "M. Howard, Public domain, Wikimedia Commons"
+        },
+        {
+          "src": "img/place_magic_carpet_02_aden_airfield.jpg",
+          "caption": "יהודי תימן ממתינים למטוס בעדן - «על כנפי נשרים», 1949",
+          "credit": "Zoltan Kluger, Public domain (PD Israel), Wikimedia Commons"
         }
       ]
     },
@@ -5697,9 +5913,19 @@ window.FAMILY_DATA = {
       ],
       "pictures": [
         {
-          "src": "img/place_cyprus_tents_1947.jpg",
-          "caption": "האוהלים במחנות בקפריסין",
-          "credit": "Public domain (PikiWiki Israel), Wikimedia Commons"
+          "src": "img/place_cyprus_01_tents.jpg",
+          "caption": "אוהלי מחנה המעצר בקפריסין, 1946",
+          "credit": "ארכיון ההגנה, Public domain (PD Israel), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_cyprus_03_on_board.jpg",
+          "caption": "עולים על סיפון האונייה «עצמאות» בדרך מקפריסין לארץ, 1949",
+          "credit": "Boris Carmi, CC BY 4.0 (resized), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_cyprus_02_group_flag.jpg",
+          "caption": "צעירים עם דגל ישראל בקפריסין, 1949",
+          "credit": "Benno Rothenberg, CC BY 4.0 (resized), Wikimedia Commons"
         }
       ]
     },
@@ -5723,6 +5949,23 @@ window.FAMILY_DATA = {
       "people": [
         "Moshe_Kleiman",
         "Raaya"
+      ],
+      "pictures": [
+        {
+          "src": "img/ship_exodus_01_haifa.jpg",
+          "caption": "האונייה «אקסודוס 1947» בנמל חיפה, יולי 1947",
+          "credit": "Frank Scherschel, Public domain (PD Israel), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_sete_harbor_1890s.jpg",
+          "caption": "נמל סט בצרפת, שממנו הפליגה «אקסודוס»",
+          "credit": "Photochrom Print Collection, Public domain, Wikimedia Commons"
+        },
+        {
+          "src": "img/place_lubeck_poppendorf_1947.jpg",
+          "caption": "מעפילי «אקסודוס» במחנה פפנדורף בגרמניה, 1947",
+          "credit": "Yitzhak Portnoy, CC BY-SA 4.0 (resized), Wikimedia Commons"
+        }
       ]
     },
     {
@@ -5766,7 +6009,17 @@ window.FAMILY_DATA = {
         {
           "src": "img/place_haifa_port_1948.jpg",
           "caption": "ספינה מלאה עולים בנמל חיפה, 1948",
-          "credit": "Hans Pinn, public domain (PikiWiki Israel), Wikimedia Commons"
+          "credit": "Hans Pinn, Public domain (PikiWiki Israel), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_shaar_haaliyah_01_registration.jpg",
+          "caption": "תחנת הרישום במחנה שער העלייה בחיפה, 1949",
+          "credit": "Zoltan Kluger, Public domain (PD Israel), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_haifa_01_hadar.jpg",
+          "caption": "שכונת הדר בחיפה, סביב 1950",
+          "credit": "Public domain (PikiWiki Israel), Wikimedia Commons"
         }
       ]
     },
@@ -5778,6 +6031,45 @@ window.FAMILY_DATA = {
       "people": [
         "Moshe_Kleiman",
         "Raaya"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_afikim_03_children_winter.jpg",
+          "caption": "ילדי קיבוץ אפיקים ביום חורף, 1966",
+          "credit": "Public domain (PikiWiki Israel), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_afikim_01_houses.jpg",
+          "caption": "הבתים ומגדל המים של קיבוץ אפיקים, 1940",
+          "credit": "Zoltan Kluger, Public domain (PD Israel), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_afikim_02_kelet_factory.jpg",
+          "caption": "מפעל «קלת» בקיבוץ אפיקים",
+          "credit": "Public domain (PikiWiki Israel), Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1949,
+      "toYear": 1949,
+      "place": "האונייה «טרנסילבניה»",
+      "textHe": "בנובמבר 1949 הפליגו אברהם וקלרה מרקו ובנם לזר מרומניה לחיפה באוניית הנוסעים הרומנית «טרנסילבניה», והתאחדו בארץ עם פאולה ויצחק.",
+      "people": [
+        "Avraham_Unknown_Surname",
+        "Clara_Unknown_Surname"
+      ],
+      "pictures": [
+        {
+          "src": "img/ship_transilvania_01_bow.jpg",
+          "caption": "האונייה «טרנסילבניה» - השם על החרטום (צולם ב-1960)",
+          "credit": "Fortepan / Csőke József, CC BY-SA 3.0 (resized), Wikimedia Commons"
+        },
+        {
+          "src": "img/ship_transilvania_02_side.jpg",
+          "caption": "אוניית הנוסעים «טרנסילבניה» ליד הרציף (צולם ב-1960)",
+          "credit": "Fortepan / Csőke József, CC BY-SA 3.0 (resized), Wikimedia Commons"
+        }
       ]
     },
     {
@@ -5806,6 +6098,49 @@ window.FAMILY_DATA = {
         {
           "src": "img/place_tiberias_view_1950s.jpg",
           "caption": "טבריה והכנרת, שנות ה-50",
+          "credit": "Public domain (PikiWiki Israel), Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1950,
+      "toYear": 2016,
+      "place": "רמת גן",
+      "textHe": "ברמת גן גרו צבי (הירש) ברנבלט, אחיו של יעקב, ואשתו ציפי, שהייתה זמרת ששרה שירי ארץ ישראל ויידיש.",
+      "people": [
+        "Tzvi_Barenblat",
+        "Col_Tzipi_Barenblat"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_ramat_gan_01_motorcycle.jpg",
+          "caption": "אם ובתה על אופנוע ברחוב ברמת גן, 1952",
+          "credit": "טדי בראונר, Public domain (PikiWiki Israel), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_ramat_gan_02_view.jpg",
+          "caption": "מבט על רמת גן, סביב 1950",
+          "credit": "Public domain (PikiWiki Israel), Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1951,
+      "toYear": 2023,
+      "place": "קיבוץ נחל עוז",
+      "textHe": "קיבוץ נחל עוז הוקם ב-1951 בנגב המערבי. שושנה (שושי) ברוש, בתם הבכורה של משה ורעייה קליימן, עברה אליו מאפיקים והקימה בו בית ומשפחה.",
+      "people": [
+        "Shoshana_Brosh"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_nahal_oz_01_road_rider.jpg",
+          "caption": "רוכב על סוס בדרך ליד נחל עוז, שנות ה-50",
+          "credit": "Boris Carmi, CC BY 4.0 (resized), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_nahal_oz_03_field_work.jpg",
+          "caption": "חברי נחל עוז עובדים בשדה, 1954",
           "credit": "Public domain (PikiWiki Israel), Wikimedia Commons"
         }
       ]

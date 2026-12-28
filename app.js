@@ -1204,6 +1204,18 @@
         .map((lk) => `<a href="${esc(lk.url)}" target="_blank" rel="noopener">↗ ${esc(lk.label)}</a>`)
         .join("");
 
+      const atmoList = loc.atmosphere || [];
+      const atmoHtml = atmoList.length
+        ? `<div><div class="rel-label">אווירה, אוניות ומפות היסטוריות (${atmoList.length})</div><div class="loc-atmo-grid">${atmoList
+            .map(
+              (a, i) => `<button type="button" class="loc-atmo-tile" data-open-atmo="${esc(loc.id)}" data-atmo-idx="${i}" title="${esc(a.caption)}">
+                <img src="${esc(a.src)}" alt="${esc(a.caption)}" loading="lazy" />
+                <span>${esc(a.caption)}</span>
+              </button>`
+            )
+            .join("")}</div></div>`
+        : "";
+
       return `<article class="location-card" id="loc-card-${esc(loc.id)}" data-line="${esc(loc.line)}">
         <div class="loc-head">
           <div>
@@ -1215,6 +1227,7 @@
         </div>
         <p class="loc-summary">${esc(loc.summary)}</p>
         <div class="loc-fond"><strong>מקורות ארכיוניים:</strong> ${esc(loc.archivalFond)}</div>
+        ${atmoHtml}
         ${docThumbs ? `<div><div class="rel-label">סריקות ותצלומים (${loc.documents.length})</div><div class="loc-thumbs">${docThumbs}</div></div>` : ""}
         ${peopleHtml ? `<div><div class="rel-label">בני משפחה קשורים (${loc.people.length})</div><div class="loc-people-wrap">${peopleHtml}</div></div>` : ""}
         ${linksHtml ? `<div class="loc-links">${linksHtml}</div>` : ""}
@@ -2723,7 +2736,10 @@
     photoOpener = document.activeElement;
     view.querySelector("img").src = photo.src;
     view.querySelector("img").alt = photo.caption || name;
-    view.querySelector("figcaption").textContent = photo.caption || name;
+    const cap = view.querySelector("figcaption");
+    cap.innerHTML = `<div class="ph-cap-main">${esc(photo.caption || name)}</div>${
+      photo.anecdote ? `<div class="ph-cap-anecdote">${esc(photo.anecdote)}</div>` : ""
+    }${photo.credit ? `<div class="ph-cap-credit">${esc(photo.credit)}</div>` : ""}`;
     view.classList.remove("hidden");
     view.querySelector(".ph-close").focus();
   }
@@ -2739,6 +2755,13 @@
       const tile = ev.target.closest(".ph-tile");
       const p = PEOPLE[state.selectedPersonId];
       if (tile && p) openPhoto(p.photos[Number(tile.dataset.photo)], p.nameHe);
+    });
+    document.getElementById("locationsGrid").addEventListener("click", (ev) => {
+      const tile = ev.target.closest("[data-open-atmo]");
+      if (!tile) return;
+      const loc = LOC_BY_ID[tile.dataset.openAtmo];
+      const item = loc && (loc.atmosphere || [])[Number(tile.dataset.atmoIdx)];
+      if (item) openPhoto(item, loc.name);
     });
     document.getElementById("photoView").addEventListener("click", closePhoto);
     document.getElementById("drawerCloseBtn").addEventListener("click", closePersonDrawer);
