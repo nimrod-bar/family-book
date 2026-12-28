@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 28.12.2026 · 16:44
+// נבנה בתאריך: 28.12.2026 · 16:53
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -16,7 +16,7 @@ window.GENEALOGY_DATA = {
     "yizkorPhotosCount": 9,
     "provenPlaces": 16,
     "timelineEvents": 63,
-    "generatedAt": "28.12.2026 · 16:44"
+    "generatedAt": "28.12.2026 · 16:53"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -5316,6 +5316,22 @@ window.GENEALOGY_DATA = {
         {
           "src": "family/img/tami_wooden_house.jpg",
           "caption": "תמי על מדרגות בית עץ"
+        },
+        {
+          "src": "family/img/tami_tzviya_vatican.jpg",
+          "caption": "תמי (משמאל) וצבייה בטיול בוותיקן. מאחור שומר מהמשמר השווייצרי, במדים הצבעוניים"
+        },
+        {
+          "src": "family/img/tzviya_shavuot.jpg",
+          "caption": "צבייה (משמאל), תמי ויואב (מצלם בטלפון) בחג השבועות"
+        },
+        {
+          "src": "family/img/tzviya_twins_yoav.jpg",
+          "caption": "צבייה עם הילדים התאומים, תמי (משמאל) ועמית (מימין), ועם הנכד יואב התינוק, עם זר פרחים על הראש"
+        },
+        {
+          "src": "family/img/four_generations_raaya.jpg",
+          "caption": "ארבעה דורות: רעייה מחזיקה את הנין יואב, הבת צבייה (עומדת משמאל) והנכדה תמי (עומדת מימין)"
         },
         {
           "src": "family/img/tami_amit_tank.jpg",
@@ -10640,6 +10656,10 @@ window.GENEALOGY_DATA = {
         {
           "src": "family/img/raaya_tami_amit.jpg",
           "caption": "רעייה עם הנכדים התאומים: אמית (משמאל) ותמי (מימין)"
+        },
+        {
+          "src": "family/img/four_generations_raaya.jpg",
+          "caption": "ארבעה דורות: רעייה מחזיקה את הנין יואב, הבת צבייה (עומדת משמאל) והנכדה תמי (עומדת מימין)"
         }
       ]
     },
@@ -10844,7 +10864,36 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [],
       "sex": "F",
-      "photos": []
+      "photos": [
+        {
+          "src": "family/img/face_tzviya.jpg",
+          "caption": ""
+        },
+        {
+          "src": "family/img/four_generations_raaya.jpg",
+          "caption": "ארבעה דורות: רעייה מחזיקה את הנין יואב, הבת צבייה (עומדת משמאל) והנכדה תמי (עומדת מימין)"
+        },
+        {
+          "src": "family/img/tzviya_twins_yoav.jpg",
+          "caption": "צבייה עם הילדים התאומים, תמי (משמאל) ועמית (מימין), ועם הנכד יואב התינוק, עם זר פרחים על הראש"
+        },
+        {
+          "src": "family/img/tzviya_baby_gali.jpg",
+          "caption": "צבייה עם הנכדה גלי, כשהייתה תינוקת"
+        },
+        {
+          "src": "family/img/tami_tzviya_vatican.jpg",
+          "caption": "תמי (משמאל) וצבייה בטיול בוותיקן. מאחור שומר מהמשמר השווייצרי, במדים הצבעוניים"
+        },
+        {
+          "src": "family/img/tzviya_thailand.jpg",
+          "caption": "צבייה בטיול בתאילנד"
+        },
+        {
+          "src": "family/img/tzviya_shavuot.jpg",
+          "caption": "צבייה (משמאל), תמי ויואב (מצלם בטלפון) בחג השבועות"
+        }
+      ]
     },
     "Amit_Kleiman": {
       "id": "Amit_Kleiman",
@@ -10900,6 +10949,10 @@ window.GENEALOGY_DATA = {
         {
           "src": "family/img/amit_kleiman.jpg",
           "caption": ""
+        },
+        {
+          "src": "family/img/tzviya_twins_yoav.jpg",
+          "caption": "צבייה עם הילדים התאומים, תמי (משמאל) ועמית (מימין), ועם הנכד יואב התינוק, עם זר פרחים על הראש"
         },
         {
           "src": "family/img/tami_amit_tank.jpg",

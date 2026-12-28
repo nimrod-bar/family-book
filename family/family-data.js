@@ -1900,6 +1900,26 @@ window.FAMILY_DATA = {
           "caption": "תמי על מדרגות בית עץ"
         },
         {
+          "src": "img/tami_tzviya_vatican.jpg",
+          "kind": "photo",
+          "caption": "תמי (משמאל) וצבייה בטיול בוותיקן. מאחור שומר מהמשמר השווייצרי, במדים הצבעוניים"
+        },
+        {
+          "src": "img/tzviya_shavuot.jpg",
+          "kind": "photo",
+          "caption": "צבייה (משמאל), תמי ויואב (מצלם בטלפון) בחג השבועות"
+        },
+        {
+          "src": "img/tzviya_twins_yoav.jpg",
+          "kind": "photo",
+          "caption": "צבייה עם הילדים התאומים, תמי (משמאל) ועמית (מימין), ועם הנכד יואב התינוק, עם זר פרחים על הראש"
+        },
+        {
+          "src": "img/four_generations_raaya.jpg",
+          "kind": "photo",
+          "caption": "ארבעה דורות: רעייה מחזיקה את הנין יואב, הבת צבייה (עומדת משמאל) והנכדה תמי (עומדת מימין)"
+        },
+        {
           "src": "img/tami_amit_tank.jpg",
           "kind": "photo",
           "caption": "התאומים אמית (משמאל, עם הקסדה) ותמי על טנק, כשהיו ילדים"
@@ -4212,6 +4232,11 @@ window.FAMILY_DATA = {
           "src": "img/raaya_tami_amit.jpg",
           "kind": "photo",
           "caption": "רעייה עם הנכדים התאומים: אמית (משמאל) ותמי (מימין)"
+        },
+        {
+          "src": "img/four_generations_raaya.jpg",
+          "kind": "photo",
+          "caption": "ארבעה דורות: רעייה מחזיקה את הנין יואב, הבת צבייה (עומדת משמאל) והנכדה תמי (עומדת מימין)"
         }
       ],
       "newWord": {
@@ -4299,8 +4324,39 @@ window.FAMILY_DATA = {
       "died": "",
       "places": [],
       "story": "",
-      "photo": "",
-      "pictures": [],
+      "photo": "img/face_tzviya.jpg",
+      "pictures": [
+        {
+          "src": "img/four_generations_raaya.jpg",
+          "kind": "photo",
+          "caption": "ארבעה דורות: רעייה מחזיקה את הנין יואב, הבת צבייה (עומדת משמאל) והנכדה תמי (עומדת מימין)"
+        },
+        {
+          "src": "img/tzviya_twins_yoav.jpg",
+          "kind": "photo",
+          "caption": "צבייה עם הילדים התאומים, תמי (משמאל) ועמית (מימין), ועם הנכד יואב התינוק, עם זר פרחים על הראש"
+        },
+        {
+          "src": "img/tzviya_baby_gali.jpg",
+          "kind": "photo",
+          "caption": "צבייה עם הנכדה גלי, כשהייתה תינוקת"
+        },
+        {
+          "src": "img/tami_tzviya_vatican.jpg",
+          "kind": "photo",
+          "caption": "תמי (משמאל) וצבייה בטיול בוותיקן. מאחור שומר מהמשמר השווייצרי, במדים הצבעוניים"
+        },
+        {
+          "src": "img/tzviya_thailand.jpg",
+          "kind": "photo",
+          "caption": "צבייה בטיול בתאילנד"
+        },
+        {
+          "src": "img/tzviya_shavuot.jpg",
+          "kind": "photo",
+          "caption": "צבייה (משמאל), תמי ויואב (מצלם בטלפון) בחג השבועות"
+        }
+      ],
       "newWord": null,
       "line": "neutral",
       "side": "mother",
@@ -4324,6 +4380,11 @@ window.FAMILY_DATA = {
       "story": "",
       "photo": "img/amit_kleiman.jpg",
       "pictures": [
+        {
+          "src": "img/tzviya_twins_yoav.jpg",
+          "kind": "photo",
+          "caption": "צבייה עם הילדים התאומים, תמי (משמאל) ועמית (מימין), ועם הנכד יואב התינוק, עם זר פרחים על הראש"
+        },
         {
           "src": "img/tami_amit_tank.jpg",
           "kind": "photo",
