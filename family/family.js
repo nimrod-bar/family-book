@@ -1019,6 +1019,7 @@ const STOP_LABEL_OFFSETS = {
   קרסנוברוד: [0, 48],
   אפיקים: [56, 8],
   "סט, צרפת": [36, 52],
+  לוצק: [44, 26],
 };
 
 const validStops = (journey) =>
@@ -1037,12 +1038,15 @@ function leg(from, to, bend) {
 const turnedBack = (stops, i) => i > 0 && stops[i - 1].turnedBack;
 
 // each journey bends by a different amount, so shared legs stay apart; the leg after a stop
-// where the ship was turned back is left out, and drawn by backPaths
+// where the ship was turned back is left out, and drawn by backPaths. A secondStart stop is where
+// the other traveller set out: no line runs to it, and both starts lead to the stop after it
 function routePath(stops, bend) {
+  const moveTo = (stop) => `M${project(stop.lat, stop.lon)}`;
   return stops
     .map((stop, i) => {
-      const [x, y] = project(stop.lat, stop.lon);
-      return !i || turnedBack(stops, i) ? `M${x},${y}` : leg(stops[i - 1], stop, bend);
+      if (!i || turnedBack(stops, i) || stop.secondStart) return moveTo(stop);
+      const step = leg(stops[i - 1], stop, bend);
+      return stops[i - 1].secondStart ? `${step} ${moveTo(stops[i - 2])} ${leg(stops[i - 2], stop, bend)}` : step;
     })
     .join(" ");
 }
