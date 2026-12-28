@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 28.12.2026 · 17:55
+// נבנה בתאריך: 28.12.2026 · 17:58
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -16,7 +16,7 @@ window.GENEALOGY_DATA = {
     "yizkorPhotosCount": 9,
     "provenPlaces": 16,
     "timelineEvents": 63,
-    "generatedAt": "28.12.2026 · 17:55"
+    "generatedAt": "28.12.2026 · 17:58"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -5239,7 +5239,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "src": "family/img/hadar_nimrod_tami_mountains.jpg",
-          "caption": "בטיול בהרים. משמאל לימין: הדר, נמרוד ותמי"
+          "caption": "בטיול בהרים של רומניה. משמאל לימין: הדר, נמרוד ותמי"
         },
         {
           "src": "family/img/nimrod_family_train.jpg",
@@ -5324,7 +5324,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "src": "family/img/hadar_nimrod_tami_mountains.jpg",
-          "caption": "בטיול בהרים. משמאל לימין: הדר, נמרוד ותמי"
+          "caption": "בטיול בהרים של רומניה. משמאל לימין: הדר, נמרוד ותמי"
         },
         {
           "src": "family/img/tami_tzviya_vatican.jpg",
@@ -5344,7 +5344,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "src": "family/img/rachel_tami_mor_hadar.jpg",
-          "caption": "תמי, רחל, מור והדר יחד במסעדה"
+          "caption": "יחד במסעדה. משמאל לימין: תמי, רחל, מור והדר"
         },
         {
           "src": "family/img/tzviya_twins_yoav.jpg",
@@ -5660,7 +5660,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "src": "family/img/hadar_nimrod_tami_mountains.jpg",
-          "caption": "בטיול בהרים. משמאל לימין: הדר, נמרוד ותמי"
+          "caption": "בטיול בהרים של רומניה. משמאל לימין: הדר, נמרוד ותמי"
         },
         {
           "src": "family/img/rachel_hadar_mor.jpg",
@@ -5672,7 +5672,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "src": "family/img/rachel_tami_mor_hadar.jpg",
-          "caption": "תמי, רחל, מור והדר יחד במסעדה"
+          "caption": "יחד במסעדה. משמאל לימין: תמי, רחל, מור והדר"
         },
         {
           "src": "family/img/yoav_birthday.jpg",
@@ -5856,7 +5856,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "src": "family/img/rachel_tami_mor_hadar.jpg",
-          "caption": "תמי, רחל, מור והדר יחד במסעדה"
+          "caption": "יחד במסעדה. משמאל לימין: תמי, רחל, מור והדר"
         },
         {
           "src": "family/img/rachel_reading.jpg",
@@ -14889,7 +14889,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "src": "family/img/rachel_tami_mor_hadar.jpg",
-          "caption": "תמי, רחל, מור והדר יחד במסעדה"
+          "caption": "יחד במסעדה. משמאל לימין: תמי, רחל, מור והדר"
         }
       ]
     },

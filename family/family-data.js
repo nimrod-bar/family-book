@@ -1858,7 +1858,7 @@ window.FAMILY_DATA = {
         {
           "src": "img/hadar_nimrod_tami_mountains.jpg",
           "kind": "photo",
-          "caption": "בטיול בהרים. משמאל לימין: הדר, נמרוד ותמי"
+          "caption": "בטיול בהרים של רומניה. משמאל לימין: הדר, נמרוד ותמי"
         },
         {
           "src": "img/nimrod_family_train.jpg",
@@ -1907,7 +1907,7 @@ window.FAMILY_DATA = {
         {
           "src": "img/hadar_nimrod_tami_mountains.jpg",
           "kind": "photo",
-          "caption": "בטיול בהרים. משמאל לימין: הדר, נמרוד ותמי"
+          "caption": "בטיול בהרים של רומניה. משמאל לימין: הדר, נמרוד ותמי"
         },
         {
           "src": "img/tami_tzviya_vatican.jpg",
@@ -1932,7 +1932,7 @@ window.FAMILY_DATA = {
         {
           "src": "img/rachel_tami_mor_hadar.jpg",
           "kind": "photo",
-          "caption": "תמי, רחל, מור והדר יחד במסעדה"
+          "caption": "יחד במסעדה. משמאל לימין: תמי, רחל, מור והדר"
         },
         {
           "src": "img/tzviya_twins_yoav.jpg",
@@ -2132,7 +2132,7 @@ window.FAMILY_DATA = {
         {
           "src": "img/hadar_nimrod_tami_mountains.jpg",
           "kind": "photo",
-          "caption": "בטיול בהרים. משמאל לימין: הדר, נמרוד ותמי"
+          "caption": "בטיול בהרים של רומניה. משמאל לימין: הדר, נמרוד ותמי"
         },
         {
           "src": "img/rachel_hadar_mor.jpg",
@@ -2147,7 +2147,7 @@ window.FAMILY_DATA = {
         {
           "src": "img/rachel_tami_mor_hadar.jpg",
           "kind": "photo",
-          "caption": "תמי, רחל, מור והדר יחד במסעדה"
+          "caption": "יחד במסעדה. משמאל לימין: תמי, רחל, מור והדר"
         },
         {
           "src": "img/yoav_birthday.jpg",
@@ -2278,7 +2278,7 @@ window.FAMILY_DATA = {
         {
           "src": "img/rachel_tami_mor_hadar.jpg",
           "kind": "photo",
-          "caption": "תמי, רחל, מור והדר יחד במסעדה"
+          "caption": "יחד במסעדה. משמאל לימין: תמי, רחל, מור והדר"
         },
         {
           "src": "img/rachel_reading.jpg",
@@ -5965,7 +5965,7 @@ window.FAMILY_DATA = {
         {
           "src": "img/rachel_tami_mor_hadar.jpg",
           "kind": "photo",
-          "caption": "תמי, רחל, מור והדר יחד במסעדה"
+          "caption": "יחד במסעדה. משמאל לימין: תמי, רחל, מור והדר"
         }
       ],
       "newWord": null,
