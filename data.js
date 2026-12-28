@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 28.12.2026 · 18:20
+// נבנה בתאריך: 28.12.2026 · 18:30
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -16,7 +16,7 @@ window.GENEALOGY_DATA = {
     "yizkorPhotosCount": 9,
     "provenPlaces": 16,
     "timelineEvents": 63,
-    "generatedAt": "28.12.2026 · 18:20"
+    "generatedAt": "28.12.2026 · 18:30"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -20657,7 +20657,7 @@ window.GENEALOGY_DATA = {
         "Shmuel_Gurtler",
         "Yocheved_Gurtler_Nus"
       ],
-      "externalUrl": "https://www.jewishgen.org/yizkor/krasnobrod/",
+      "externalUrl": "https://www.jewishgen.org/yizkor/krasnobrod/krasnobrod.html",
       "externalLabel": "ספר היזכור של קרסנוברוד",
       "vaultTranscriptionFile": "",
       "vaultTranscriptionUrl": "",
@@ -20714,7 +20714,7 @@ window.GENEALOGY_DATA = {
         "Shmuel_Gurtler",
         "Wolf_Gortler"
       ],
-      "externalUrl": "https://www.jewishgen.org/yizkor/krasnobrod/",
+      "externalUrl": "https://www.jewishgen.org/yizkor/krasnobrod/krasnobrod.html",
       "externalLabel": "ספר היזכור של קרסנוברוד",
       "vaultTranscriptionFile": "",
       "vaultTranscriptionUrl": "",
@@ -20774,7 +20774,7 @@ window.GENEALOGY_DATA = {
       "people": [
         "Zeev_Welwel_Gurtler"
       ],
-      "externalUrl": "https://www.jewishgen.org/yizkor/krasnobrod/",
+      "externalUrl": "https://www.jewishgen.org/yizkor/krasnobrod/krasnobrod.html",
       "externalLabel": "ספר היזכור של קרסנוברוד",
       "vaultTranscriptionFile": "",
       "vaultTranscriptionUrl": "",
@@ -20838,7 +20838,7 @@ window.GENEALOGY_DATA = {
       "people": [
         "Shmuel_Gurtler"
       ],
-      "externalUrl": "https://www.jewishgen.org/yizkor/krasnobrod/",
+      "externalUrl": "https://www.jewishgen.org/yizkor/krasnobrod/krasnobrod.html",
       "externalLabel": "ספר היזכור של קרסנוברוד",
       "vaultTranscriptionFile": "",
       "vaultTranscriptionUrl": "",
@@ -20894,7 +20894,7 @@ window.GENEALOGY_DATA = {
       "people": [
         "Shmuel_Gurtler"
       ],
-      "externalUrl": "https://www.jewishgen.org/yizkor/krasnobrod/",
+      "externalUrl": "https://www.jewishgen.org/yizkor/krasnobrod/krasnobrod.html",
       "externalLabel": "ספר היזכור של קרסנוברוד",
       "vaultTranscriptionFile": "",
       "vaultTranscriptionUrl": "",
@@ -20954,7 +20954,7 @@ window.GENEALOGY_DATA = {
       "people": [
         "Shmuel_Gurtler"
       ],
-      "externalUrl": "https://www.jewishgen.org/yizkor/krasnobrod/",
+      "externalUrl": "https://www.jewishgen.org/yizkor/krasnobrod/krasnobrod.html",
       "externalLabel": "ספר היזכור של קרסנוברוד",
       "vaultTranscriptionFile": "",
       "vaultTranscriptionUrl": "",
@@ -26785,8 +26785,57 @@ window.GENEALOGY_DATA = {
       "badge": "קובץ מקומי · 46.0 MB",
       "description": "הספר המלא בעברית וביידיש הכולל את פרקי שמואל גורטלר ויוכבד גורטלר-נוס, תצלומי משפחת גורטלר ורשימת הנספים.",
       "url": "",
-      "secondaryUrl": "https://www.jewishgen.org/yizkor/krasnobrod/",
-      "secondaryLabel": "תרגומי JewishGen"
+      "secondaryUrl": "https://www.jewishgen.org/yizkor/krasnobrod/krasnobrod.html",
+      "secondaryLabel": "תרגומי JewishGen",
+      "people": [
+        "Chaja_Kornblit_Gortler",
+        "Etla_Libel_Gortler",
+        "Golda_Gurtler",
+        "Jakob_Kornblit",
+        "Lejzor_Gortler",
+        "Mindl_Gurtler",
+        "Perla_Buterman_Gortler",
+        "Ryfka_Lerner_Gortler",
+        "Shmuel_Gurtler",
+        "Tewel_Chaim_Gortler",
+        "Tzipora_Barenblat",
+        "Wolf_Gortler",
+        "Wolf_Gortler_Elder",
+        "Yaakov_Gal",
+        "Yaakov_Gurtler",
+        "Yocheved_Gurtler_Nus",
+        "Zeev_Welwel_Gurtler",
+        "Col_Mojsze_Mordko_Gortler",
+        "Col_Szlema_Gortler",
+        "Col_Perla_Kam",
+        "Col_Ruvin_Gortler",
+        "Hena_Kornblit",
+        "Tyta_Gortler",
+        "Col_Sara_Gortler_Tauman"
+      ]
+    },
+    {
+      "id": "ref_yizkor_rafalowka",
+      "title": "נר תמיד - ספר הזיכרון לרפאלובקה הישנה, רפאלובקה החדשה, אוליזרקה, ז'לוצק והסביבה (תל אביב, 1996)",
+      "type": "yizkor",
+      "badge": "הספר המלא ברשת",
+      "description": "ספר הזיכרון של העיירה של משפחת ברד, בעריכת פנחס חגין. ברשימת הנספים (עמ' 422) מופיעים רוזה ברד, צבי וארבעת הילדים: יצחק-אליהו, יהושע, בלה ויוכבד. הספר מתאר גם את העיירה, את בית הספר «תרבות» ואת הגטו.",
+      "url": "https://archive.org/details/nybc313909",
+      "secondaryUrl": "https://www.jewishgen.org/yizkor/rafalovka/rafalovka.html",
+      "secondaryLabel": "תרגום לאנגלית ב-JewishGen",
+      "people": [
+        "Raaya",
+        "Tzvi_Bard",
+        "Rosa_Bard",
+        "Tova_Bart",
+        "Col_Bela_Bard",
+        "Col_Yitzhak_Bard",
+        "Col_Yehoshua_Bard",
+        "Col_Yocheved_Bard",
+        "Living_Genya_Abramovski",
+        "Col_Sima_Bard",
+        "Col_Michael_Bart"
+      ]
     }
   ],
   "locations": [
@@ -26810,7 +26859,7 @@ window.GENEALOGY_DATA = {
       "links": [
         {
           "label": "ספר היזכור של קרסנוברוד (JewishGen)",
-          "url": "https://www.jewishgen.org/yizkor/krasnobrod/"
+          "url": "https://www.jewishgen.org/yizkor/krasnobrod/krasnobrod.html"
         },
         {
           "label": "קובץ ספר היזכור המקומי (PDF)",
@@ -27743,6 +27792,10 @@ window.GENEALOGY_DATA = {
         {
           "label": "דף ההנצחה של רעיה קליימן (אפיקים)",
           "url": "https://info.afikim.org.il/memorials/%d7%a7%d7%9c%d7%99%d7%99%d7%9e%d7%9f-%d7%a8%d7%a2%d7%99%d7%94-%d7%96%d7%9c/"
+        },
+        {
+          "label": "ספר הזיכרון של רפאלובקה (JewishGen)",
+          "url": "https://www.jewishgen.org/yizkor/rafalovka/rafalovka.html"
         }
       ],
       "atmosphere": [

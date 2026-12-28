@@ -1946,10 +1946,22 @@
   // TAB 3: Documents & Evidence Gallery + Reference Books
   // --------------------------------------------------------------------------
 
+  // the pill a reference book answers to; research guides share the pill of the guesses
+  const refIsOf = (ref, kind) =>
+    kind === "all" || (kind === "yizkor" && ref.type === "yizkor") || (kind === "hypothesis" && ["hypothesis", "reference"].includes(ref.type));
+
   function renderDocumentsTab() {
     const grid = document.getElementById("docsGrid");
+    const familyRefs = (DATA.referenceDocs || []).filter((r) => meetsCircle(r.people));
 
     const family = DOCS.filter((d) => meetsCircle(d.people || []));
+    // a kind the center's family has nothing of is no choice
+    document.querySelectorAll("[data-doc-filter]").forEach((pill) => {
+      const kind = pill.dataset.docFilter;
+      pill.hidden = isNarrowed() && kind !== "all" && !family.some((d) => d.category === kind) && !familyRefs.some((r) => refIsOf(r, kind));
+      if (pill.hidden && state.docFilter === kind) state.docFilter = "all";
+    });
+    document.querySelectorAll("[data-doc-filter]").forEach((b) => b.classList.toggle("active", b.dataset.docFilter === state.docFilter));
     // a document is on the lines of its people
     const filtered = family.filter(
       (d) => (state.docFilter === "all" || d.category === state.docFilter) && onLine(state.docLine, linesOf(d.people || []))
@@ -1993,14 +2005,8 @@
 
     // Reference PDFs, Yizkor Book Excerpts & Dossiers
     const refGrid = document.getElementById("refDocsGrid");
-    // the reference books belong to no line
-    const refs = (DATA.referenceDocs || []).filter((r) => {
-      if (state.docLine !== "all") return false;
-      if (state.docFilter === "all") return true;
-      if (state.docFilter === "yizkor") return r.type === "yizkor";
-      if (state.docFilter === "hypothesis") return r.type === "hypothesis" || r.type === "reference";
-      return false;
-    });
+    // a reference book too is on the lines of its people
+    const refs = familyRefs.filter((r) => refIsOf(r, state.docFilter) && onLine(state.docLine, linesOf(r.people)));
 
     document.getElementById("refDocsSection").classList.toggle("hidden", refs.length === 0);
     refGrid.innerHTML = refs
@@ -2021,7 +2027,6 @@
     document.querySelectorAll("[data-doc-filter]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.docFilter = btn.dataset.docFilter;
-        document.querySelectorAll("[data-doc-filter]").forEach((b) => b.classList.toggle("active", b === btn));
         renderDocumentsTab();
       });
     });
