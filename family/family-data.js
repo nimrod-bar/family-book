@@ -426,8 +426,8 @@ window.FAMILY_DATA = {
       "name": "אתלה גורטלר (לבית ליבל)",
       "living": false,
       "probable": false,
-      "father": null,
-      "mother": null,
+      "father": "Josef_Libel",
+      "mother": "Ester_Liba_Jegerhorn",
       "children": [
         "Shmuel_Gurtler",
         "Zeev_Welwel_Gurtler",
@@ -443,7 +443,7 @@ window.FAMILY_DATA = {
       "places": [
         "קרסנוברוד"
       ],
-      "story": "אתלה, שלפני החתונה קראו לה אתלה ליבל, היא אמא של שמואל גורטלר. היא גרה בקרסנוברוד, עיירה קטנה בפולין, והייתה האישה השנייה של יעקב גורטלר. כששמואל נולד, בשנת 1905, שכחו לרשום אותו. רק כשהיה בן 15 הלך אבא שלו יעקב לרשום אותו, וכך נשמר בדף הזה גם השם של אתלה.",
+      "story": "אתלה, שלפני החתונה קראו לה אתלה ליבל, היא אמא של שמואל גורטלר. אבא שלה, יוסף, היה סוחר, ואמא שלה, אסתר ליבה, באה מהעיר זמושץ'. אתלה גרה בקרסנוברוד, עיירה קטנה בפולין, והייתה האישה השנייה של יעקב גורטלר. כששמואל נולד, בשנת 1905, שכחו לרשום אותו. רק כשהיה בן 15 הלך אבא שלו יעקב לרשום אותו, וכך נשמר בדף הזה גם השם של אתלה.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -1129,11 +1129,11 @@ window.FAMILY_DATA = {
         "Col_Wolf_Wajsman"
       ],
       "born": "15 במרץ 1898, טרנוגרוד",
-      "died": "בערך דצמבר 1931, לבוב",
+      "died": "11 בינואר 1932, לבוב",
       "places": [
         "טרנוגרוד"
       ],
-      "story": "שרה, שבבית קראו לה סרקה, נולדה בעיירה טרנוגרוד בפולין, הבת של זלמן ושל שרה פייגה וייסמן. בשנת 1926 התחתנה עם חיים פלטיאל ברנבלט, ונולדו להם שני בנים: יעקב וצבי. היא חלתה ונפטרה צעירה, כשצבי היה תינוק בן שנה וקצת. על המצבה של יעקב בחיפה כתוב: \"בן חיים ושרה\", ואחד הנכדים שלה קיבל את השם שלה.",
+      "story": "שרה, שבבית קראו לה סרקה, נולדה בעיירה טרנוגרוד בפולין, הבת של זלמן ושל שרה פייגה וייסמן. בשנת 1926 התחתנה עם חיים פלטיאל ברנבלט, ונולדו להם שני בנים: יעקב וצבי. היא חלתה, וכנראה נסעה לעיר הגדולה לבוב כדי שרופאים יטפלו בה. היא נפטרה שם בינואר 1932, כשצבי היה תינוק בן שנה וקצת. על המצבה של יעקב בחיפה כתוב: \"בן חיים ושרה\", ואחד הנכדים שלה קיבל את השם שלה.",
       "photo": "",
       "pictures": [],
       "newWord": {
@@ -3773,8 +3773,8 @@ window.FAMILY_DATA = {
       "name": "זלמן פינחס וייסמן",
       "living": false,
       "probable": false,
-      "father": null,
-      "mother": null,
+      "father": "Bencjon_Wajsman",
+      "mother": "Esterka_Zylbercwajg",
       "children": [
         "Sarah_Barenblat",
         "Col_Wolf_Wajsman"
@@ -3783,12 +3783,12 @@ window.FAMILY_DATA = {
         "Sura_Fajga_Braunsztajn"
       ],
       "siblings": [],
-      "born": "שנות ה-1870",
+      "born": "בערך 1860, טרנוגרוד",
       "died": "",
       "places": [
         "טרנוגרוד"
       ],
-      "story": "זלמן פינחס וייסמן הוא אבא של שרה (סרקה), אמא של יעקב ברנבלט. הוא גר עם אשתו שרה פייגה בטרנוגרוד, עיירה קטנה בפולין. בשנת 1926 התחתנה שם הבת שלהם, סרקה, עם חיים פלטיאל ברנבלט, והשם של זלמן נכתב בתעודת הנישואין.",
+      "story": "זלמן פינחס וייסמן הוא אבא של סרקה, אמא של יעקב וצבי ברנבלט. הוא נולד בטרנוגרוד, עיירה קטנה בפולין, ובגיל 19 התחתן שם עם שרה פייגה. הוא היה סוחר ונסע הרבה. פעם אחת, בשנת 1900, הוא בא למשרד ורשם חמישה ילדים ביום אחד! הגדול כבר היה בן 11, וסרקה הייתה בת שנתיים.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -3801,8 +3801,8 @@ window.FAMILY_DATA = {
       "name": "שרה פייגה וייסמן (לבית בראונשטיין)",
       "living": false,
       "probable": false,
-      "father": null,
-      "mother": null,
+      "father": "Wulf_Braunsztajn",
+      "mother": "Maryma_Rendler",
       "children": [
         "Sarah_Barenblat",
         "Col_Wolf_Wajsman"
@@ -3811,12 +3811,13 @@ window.FAMILY_DATA = {
         "Zelman_Wajsman"
       ],
       "siblings": [],
-      "born": "שנות ה-1870",
+      "born": "בערך 1861, טורובין",
       "died": "",
       "places": [
+        "טורובין",
         "טרנוגרוד"
       ],
-      "story": "שרה פייגה היא אמא של שרה (סרקה), אמא של יעקב ברנבלט. לפני החתונה קראו לה שרה פייגה בראונשטיין. היא גרה עם בעלה זלמן פינחס וייסמן בטרנוגרוד שבפולין, ושם, בשנת 1926, התחתנה הבת שלהם עם חיים פלטיאל ברנבלט.",
+      "story": "שרה פייגה היא אמא של סרקה, אמא של יעקב וצבי ברנבלט. היא נולדה בעיירה טורובין, ואחר כך עברה עם ההורים שלה לטרנוגרוד. בגיל 18 התחתנה עם זלמן פינחס, וחתמה על הדף בעצמה, באותיות לטיניות. הרבה נשים אז לא ידעו לכתוב, אבל שרה פייגה ידעה.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -4169,8 +4170,8 @@ window.FAMILY_DATA = {
       "name": "יאנקל לייטר",
       "living": false,
       "probable": false,
-      "father": null,
-      "mother": null,
+      "father": "Berek_Lajterer",
+      "mother": "Chana_Laja_Dychter",
       "children": [
         "David_Unknown_Surname_Krasnobrod"
       ],
@@ -4178,12 +4179,12 @@ window.FAMILY_DATA = {
         "Brana_Kagan"
       ],
       "siblings": [],
-      "born": "",
-      "died": "כנראה 1868, יוזפוב",
+      "born": "בערך 1825, יוזפוב",
+      "died": "6 במאי 1868, יוזפוב",
       "places": [
         "יוזפוב"
       ],
-      "story": "יאנקל לייטר הוא אבא של דוד-שלמה לייטר, וסבא של גולדה גורטלר. הוא גר בעיירה יוזפוב שבפולין לפני יותר מ-150 שנה, עם אשתו ברנה. כנראה נפטר כשדוד היה תינוק. את השם שלו אנחנו יודעים מתעודת הנישואין של דוד וחיה משנת 1898, שנכתבה ברוסית.",
+      "story": "יאנקל לייטר הוא אבא של דוד-שלמה, וסבא של גולדה גורטלר. הוא היה אופה בעיירה יוזפוב שבפולין, ומכר גם תבואה. אבא שלו, ברק, מכר מלח. יאנקל ידע לכתוב, וחתם את שמו באותיות עבריות על הרבה דפים ישנים. הוא נפטר בשנת 1868, כשהיה בן 43.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -4205,8 +4206,8 @@ window.FAMILY_DATA = {
         "Jankiel_Lajter"
       ],
       "siblings": [],
-      "born": "",
-      "died": "",
+      "born": "בערך 1830",
+      "died": "אחרי דצמבר 1868",
       "places": [
         "יוזפוב"
       ],
@@ -6060,7 +6061,7 @@ window.FAMILY_DATA = {
       "siblings": [
         "Sarah_Barenblat"
       ],
-      "born": "15 בינואר 1895, טרנוגרוד",
+      "born": "15 באפריל 1896, טרנוגרוד",
       "died": "19 בדצמבר 1980 (י\"ב טבת תשמ\"א), חיפה",
       "places": [
         "טרנוגרוד",
@@ -6615,6 +6616,604 @@ window.FAMILY_DATA = {
       "line": "neutral",
       "side": "mother",
       "spouseLine": ""
+    },
+    "Bencjon_Wajsman": {
+      "id": "Bencjon_Wajsman",
+      "name": "בנציון וייסמן",
+      "living": false,
+      "probable": false,
+      "father": "Pinkwas_Wajsman",
+      "mother": "Serka_Wajsman_Elder",
+      "children": [
+        "Zelman_Wajsman"
+      ],
+      "spouses": [
+        "Esterka_Zylbercwajg"
+      ],
+      "siblings": [],
+      "born": "בערך 1841",
+      "died": "28 באוגוסט 1913, טרנוגרוד",
+      "places": [
+        "טרנוגרוד"
+      ],
+      "story": "בנציון וייסמן הוא אבא של זלמן פינחס, וסבא של סרקה ברנבלט. בבית קראו לו בנץ. הוא גר בטרנוגרוד, ובשנת 1879 בא לחתונה של הבן שלו וחתם על הדף בעצמו. החתימה שלו שמורה עד היום! הוא נפטר בשנת 1913, כשהיה בן 72.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Esterka_Zylbercwajg": {
+      "id": "Esterka_Zylbercwajg",
+      "name": "אסתרקה (אסתר) וייסמן (לבית זילברצווייג)",
+      "living": false,
+      "probable": false,
+      "father": "Mendel_Zylbercwajg",
+      "mother": "Hinda_Puter",
+      "children": [
+        "Zelman_Wajsman"
+      ],
+      "spouses": [
+        "Bencjon_Wajsman"
+      ],
+      "siblings": [],
+      "born": "בערך 1842",
+      "died": "20 ביוני 1898, טרנוגרוד",
+      "places": [
+        "טרנוגרוד"
+      ],
+      "story": "אסתרקה היא אמא של זלמן פינחס וייסמן, וסבתא של סרקה ברנבלט. לפני החתונה קראו לה אסתרקה זילברצווייג, שם שפירושו ביידיש \"ענף של כסף\". היא גרה בטרנוגרוד עם בעלה בנציון.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Wulf_Braunsztajn": {
+      "id": "Wulf_Braunsztajn",
+      "name": "וולף בראונשטיין",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Sura_Fajga_Braunsztajn"
+      ],
+      "spouses": [
+        "Maryma_Rendler"
+      ],
+      "siblings": [],
+      "born": "לפני 1843",
+      "died": "אחרי יוני 1879",
+      "places": [
+        "טורובין",
+        "טרנוגרוד"
+      ],
+      "story": "וולף בראונשטיין הוא אבא של שרה פייגה. המשפחה גרה קודם בעיירה טורובין, ואחר כך עברה לטרנוגרוד. כששרה פייגה התחתנה, בשנת 1879, וולף חתם על תעודת הנישואין שלה בכתב ידו.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Maryma_Rendler": {
+      "id": "Maryma_Rendler",
+      "name": "מרימה שיינדלה בראונשטיין (לבית רנדלר)",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Sura_Fajga_Braunsztajn"
+      ],
+      "spouses": [
+        "Wulf_Braunsztajn"
+      ],
+      "siblings": [],
+      "born": "לפני 1843",
+      "died": "אחרי יוני 1879",
+      "places": [
+        "טורובין",
+        "טרנוגרוד"
+      ],
+      "story": "מרימה שיינדלה היא אמא של שרה פייגה. לפני החתונה קראו לה מרימה שיינדלה רנדלר. את השם שלה מצאנו בתעודת הנישואין של שרה פייגה משנת 1879.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Pinkwas_Wajsman": {
+      "id": "Pinkwas_Wajsman",
+      "name": "פינחס (פינקוס) וייסמן",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Bencjon_Wajsman"
+      ],
+      "spouses": [
+        "Serka_Wajsman_Elder"
+      ],
+      "siblings": [],
+      "born": "לפני 1823",
+      "died": "לפני אוגוסט 1913",
+      "places": [
+        "טרנוגרוד"
+      ],
+      "story": "פינקוס (פינחס) וייסמן הוא אבא של בנציון. הוא חי לפני כמעט 200 שנה, כנראה בטרנוגרוד. הנכד שלו נקרא זלמן פינחס, והשם פינחס נשאר במשפחה גם אחר כך.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Serka_Wajsman_Elder": {
+      "id": "Serka_Wajsman_Elder",
+      "name": "סרקה וייסמן (הסבתא)",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Bencjon_Wajsman"
+      ],
+      "spouses": [
+        "Pinkwas_Wajsman"
+      ],
+      "siblings": [],
+      "born": "לפני 1823",
+      "died": "לפני אוגוסט 1913",
+      "places": [
+        "טרנוגרוד"
+      ],
+      "story": "סרקה וייסמן היא אמא של בנציון. היא חיה לפני כמעט 200 שנה. הרבה שנים אחר כך קרא זלמן פינחס, הנכד שלה, לבת שלו סרקה, כנראה על שמה. הבת הזאת היא סרקה ברנבלט, אמא של יעקב וצבי.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Mendel_Zylbercwajg": {
+      "id": "Mendel_Zylbercwajg",
+      "name": "מנדל זילברצווייג (קודם: ברנר)",
+      "living": false,
+      "probable": false,
+      "father": "Izrael_Zylbercwajg",
+      "mother": "Laja_Gitla_Zylbercwajg",
+      "children": [
+        "Esterka_Zylbercwajg"
+      ],
+      "spouses": [
+        "Hinda_Puter"
+      ],
+      "siblings": [],
+      "born": "בערך 1813, טרנוגרוד",
+      "died": "31 באוגוסט 1890, טרנוגרוד",
+      "places": [
+        "טרנוגרוד"
+      ],
+      "story": "מנדל זילברצווייג הוא אבא של אסתרקה. הוא נולד בטרנוגרוד לפני יותר מ-200 שנה, ובשנת 1833 התחתן בטומשוב עם הינדה. בדף החתונה כתוב משהו מעניין: פעם קראו לו מנדל ברנר, ורק אחר כך קיבל את שם המשפחה זילברצווייג. הוא חי עד גיל 76.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Hinda_Puter": {
+      "id": "Hinda_Puter",
+      "name": "הינדה זילברצווייג (לבית פוטר)",
+      "living": false,
+      "probable": false,
+      "father": "Abus_Puter",
+      "mother": "Fajga_Puter",
+      "children": [
+        "Esterka_Zylbercwajg"
+      ],
+      "spouses": [
+        "Mendel_Zylbercwajg"
+      ],
+      "siblings": [],
+      "born": "בערך 1814",
+      "died": "24 בינואר 1892, טרנוגרוד",
+      "places": [
+        "טומשוב לובלסקי",
+        "טרנוגרוד"
+      ],
+      "story": "הינדה היא אמא של אסתרקה. היא התחתנה עם מנדל בטומשוב בשנת 1833, כשהייתה בת 18, והם גרו בטרנוגרוד. היא חיה עד גיל 78. שנתיים אחרי שנפטרה נולדה במשפחה תינוקת, וגם לה קראו הינדה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Izrael_Zylbercwajg": {
+      "id": "Izrael_Zylbercwajg",
+      "name": "ישראל זילברצווייג (קודם: ברנר)",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Mendel_Zylbercwajg"
+      ],
+      "spouses": [
+        "Laja_Gitla_Zylbercwajg"
+      ],
+      "siblings": [],
+      "born": "לפני 1795",
+      "died": "בין 1833 ל-1890",
+      "places": [
+        "טרנוגרוד"
+      ],
+      "story": "ישראל זילברצווייג הוא אבא של מנדל. הוא חי בטרנוגרוד לפני יותר מ-200 שנה. בשנת 1833 בא לחתונה של מנדל ואמר לרב שהוא מסכים.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Laja_Gitla_Zylbercwajg": {
+      "id": "Laja_Gitla_Zylbercwajg",
+      "name": "לאה גיטלה זילברצווייג",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Mendel_Zylbercwajg"
+      ],
+      "spouses": [
+        "Izrael_Zylbercwajg"
+      ],
+      "siblings": [],
+      "born": "לפני 1795",
+      "died": "לפני אוגוסט 1890",
+      "places": [
+        "טרנוגרוד"
+      ],
+      "story": "לאה גיטלה היא אמא של מנדל זילברצווייג. היא חיה בטרנוגרוד לפני יותר מ-200 שנה. השם שלה כתוב בדף משנת 1890, כמעט 60 שנה אחרי החתונה של הבן שלה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Abus_Puter": {
+      "id": "Abus_Puter",
+      "name": "אבוש (אברהם) פוטר",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Hinda_Puter"
+      ],
+      "spouses": [
+        "Fajga_Puter"
+      ],
+      "siblings": [],
+      "born": "לפני 1797",
+      "died": "בין 1833 ל-1892",
+      "places": [
+        "טומשוב לובלסקי"
+      ],
+      "story": "אבוש פוטר הוא אבא של הינדה. הוא גר בטומשוב לפני יותר מ-200 שנה, ובשנת 1833 הבת שלו התחתנה שם עם מנדל. \"אבוש\" הוא כינוי חיבה לאברהם.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Fajga_Puter": {
+      "id": "Fajga_Puter",
+      "name": "פייגה פוטר",
+      "living": false,
+      "probable": true,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Hinda_Puter"
+      ],
+      "spouses": [
+        "Abus_Puter"
+      ],
+      "siblings": [],
+      "born": "לפני 1797",
+      "died": "לפני ינואר 1892",
+      "places": [
+        "טומשוב לובלסקי"
+      ],
+      "story": "פייגה פוטר היא אמא של הינדה. היא חיה לפני יותר מ-200 שנה. השם פייגה פירושו ביידיש \"ציפור\".",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "barenblat",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Josef_Libel": {
+      "id": "Josef_Libel",
+      "name": "יוסף ליבל",
+      "living": false,
+      "probable": false,
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "children": [
+        "Etla_Libel_Gortler"
+      ],
+      "spouses": [
+        "Ester_Liba_Jegerhorn"
+      ],
+      "siblings": [],
+      "born": "16 בינואר 1843, קרסנוברוד",
+      "died": "אחרי ינואר 1897",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "יוסף ליבל הוא אבא של אתלה, וסבא של שמואל גורטלר. הוא נולד בקרסנוברוד בינואר 1843 והיה סוחר. כשהיה בן 19 נסע לזמושץ', העיר הגדולה, והתחתן שם עם אסתר ליבה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Ester_Liba_Jegerhorn": {
+      "id": "Ester_Liba_Jegerhorn",
+      "name": "אסתר ליבה ליבל (לבית יגרהורן)",
+      "living": false,
+      "probable": false,
+      "father": "Nusyn_Jegerhorn",
+      "mother": "Sura_Burg",
+      "children": [
+        "Etla_Libel_Gortler"
+      ],
+      "spouses": [
+        "Josef_Libel"
+      ],
+      "siblings": [],
+      "born": "1845, זמושץ'",
+      "died": "כנראה 1884, זמושץ'",
+      "places": [
+        "זמושץ'",
+        "קרסנוברוד"
+      ],
+      "story": "אסתר ליבה היא אמא של אתלה, וסבתא של שמואל גורטלר. היא נולדה בזמושץ', עיר מוקפת חומות, להורים שעבדו בבנייה. כשהייתה בת 17 התחתנה עם יוסף ליבל ועברה לגור בקרסנוברוד. נכדה אחת שלה קיבלה בדיוק את השם שלה: אסתר ליבה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Berek_Libel": {
+      "id": "Berek_Libel",
+      "name": "ברק ליבל",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Josef_Libel"
+      ],
+      "spouses": [
+        "Etla_Libel_Elder"
+      ],
+      "siblings": [],
+      "born": "בערך 1805",
+      "died": "אחרי ספטמבר 1862",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "ברק ליבל הוא אבא של יוסף. הייתה לו חנות בקרסנוברוד לפני כמעט 200 שנה. בשנת 1862 נסע עם יוסף לזמושץ', לחתונה, וחתם על הדף באותיות עבריות.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Etla_Libel_Elder": {
+      "id": "Etla_Libel_Elder",
+      "name": "אתלה ליבל (הסבתא)",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Josef_Libel"
+      ],
+      "spouses": [
+        "Berek_Libel"
+      ],
+      "siblings": [],
+      "born": "בערך 1807",
+      "died": "בין 1843 ל-1862",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "אתלה ליבל היא אמא של יוסף. היא גרה בקרסנוברוד עם בעלה ברק, שהייתה לו חנות. היא נפטרה לפני שיוסף התחתן, וכנראה על שמה קרא יוסף לבת שלו אתלה - אמא של שמואל גורטלר.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Nusyn_Jegerhorn": {
+      "id": "Nusyn_Jegerhorn",
+      "name": "נוסן יגרהורן",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Ester_Liba_Jegerhorn"
+      ],
+      "spouses": [
+        "Sura_Burg"
+      ],
+      "siblings": [],
+      "born": "לפני 1825",
+      "died": "אחרי ספטמבר 1862",
+      "places": [
+        "זמושץ'"
+      ],
+      "story": "נוסן יגרהורן הוא אבא של אסתר ליבה. הוא היה בנאי בזמושץ' לפני יותר מ-150 שנה, ובנה בתים מלבנים. בשנת 1862 בא לחתונה של הבת שלו וחתם על הדף.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Sura_Burg": {
+      "id": "Sura_Burg",
+      "name": "שרה יגרהורן (לבית בורג)",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Ester_Liba_Jegerhorn"
+      ],
+      "spouses": [
+        "Nusyn_Jegerhorn"
+      ],
+      "siblings": [],
+      "born": "לפני 1828",
+      "died": "אחרי ספטמבר 1862",
+      "places": [
+        "זמושץ'"
+      ],
+      "story": "שרה היא אמא של אסתר ליבה. לפני החתונה קראו לה שרה בורג. בספר הנישואין משנת 1862 כתוב שהיא ובעלה נוסן עבדו שניהם בבנייה בזמושץ'.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Berek_Lajterer": {
+      "id": "Berek_Lajterer",
+      "name": "ברק לייטרר",
+      "living": false,
+      "probable": false,
+      "father": "Wolw_Lajterer",
+      "mother": "Malka_Lajterer",
+      "children": [
+        "Jankiel_Lajter"
+      ],
+      "spouses": [
+        "Chana_Laja_Dychter"
+      ],
+      "siblings": [],
+      "born": "בערך 1803",
+      "died": "27 במרץ 1857, יוזפוב",
+      "places": [
+        "יוזפוב"
+      ],
+      "story": "ברק לייטרר הוא אבא של יאנקל לייטר. הוא גר ביוזפוב לפני כמעט 200 שנה, ובשנת 1835 העבודה שלו הייתה למכור מלח. פעם המלח היה יקר וחשוב מאוד, כי בעזרתו שמרו על אוכל שלא יתקלקל. ברק ידע לכתוב, וחתם את שמו באותיות עבריות.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Chana_Laja_Dychter": {
+      "id": "Chana_Laja_Dychter",
+      "name": "חנה לאה לייטרר (לבית דיכטר)",
+      "living": false,
+      "probable": true,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Jankiel_Lajter"
+      ],
+      "spouses": [
+        "Berek_Lajterer"
+      ],
+      "siblings": [],
+      "born": "בערך 1803",
+      "died": "בין מרץ 1854 לאוגוסט 1862",
+      "places": [
+        "יוזפוב"
+      ],
+      "story": "חנה לאה הייתה אשתו של ברק לייטרר, מוכר המלח מיוזפוב, וכנראה אמא של יאנקל. לפני החתונה קראו לה חנה לאה דיכטר, שזה \"משורר\" ביידיש. בשנת 1854, כשהבת שלה רבקה התחתנה, גם חנה לאה חתמה על הדף.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Wolw_Lajterer": {
+      "id": "Wolw_Lajterer",
+      "name": "וולף לייטרר",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Berek_Lajterer"
+      ],
+      "spouses": [
+        "Malka_Lajterer"
+      ],
+      "siblings": [],
+      "born": "לפני 1785",
+      "died": "לפני 1857, יוזפוב",
+      "places": [
+        "יוזפוב"
+      ],
+      "story": "וולף לייטרר הוא אבא של ברק, מוכר המלח מיוזפוב. הוא חי לפני יותר מ-200 שנה. את השם שלו מצאנו בדף אחד ישן משנת 1857, ליד השם של אשתו מלכה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Malka_Lajterer": {
+      "id": "Malka_Lajterer",
+      "name": "מלכה לייטרר",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Berek_Lajterer"
+      ],
+      "spouses": [
+        "Wolw_Lajterer"
+      ],
+      "siblings": [],
+      "born": "לפני 1785",
+      "died": "לפני 1857, יוזפוב",
+      "places": [
+        "יוזפוב"
+      ],
+      "story": "מלכה לייטרר היא אמא של ברק, מוכר המלח מיוזפוב. היא חיה לפני יותר מ-200 שנה. ברק קרא לבת הקטנה שלו מלכה, כנראה על שם אמא שלו.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
     }
   },
   "fan": {
@@ -6666,8 +7265,14 @@ window.FAMILY_DATA = {
     "65": "Rajza_Brucha_Gajperman",
     "66": "Chaim_Paltiel_Frajman",
     "67": "Ita_Frajman",
+    "68": "Bencjon_Wajsman",
+    "69": "Esterka_Zylbercwajg",
+    "70": "Wulf_Braunsztajn",
+    "71": "Maryma_Rendler",
     "72": "Wolf_Gortler",
     "73": "Perla_Buterman_Gortler",
+    "74": "Josef_Libel",
+    "75": "Ester_Liba_Jegerhorn",
     "76": "Jankiel_Lajter",
     "77": "Brana_Kagan",
     "78": "Lejzor_Sztemer",
@@ -6683,10 +7288,20 @@ window.FAMILY_DATA = {
     "133": "Bajla_Frajman_Elder",
     "134": "Boruch_Cobel",
     "135": "Ita_Mala_Blajser_Cobel",
+    "136": "Pinkwas_Wajsman",
+    "137": "Serka_Wajsman_Elder",
+    "138": "Mendel_Zylbercwajg",
+    "139": "Hinda_Puter",
     "144": "Lejzor_Gortler",
     "145": "Chaja_Kornblit_Gortler",
     "146": "Beniamin_Buterman",
     "147": "Ita_Buterman",
+    "148": "Berek_Libel",
+    "149": "Etla_Libel_Elder",
+    "150": "Nusyn_Jegerhorn",
+    "151": "Sura_Burg",
+    "152": "Berek_Lajterer",
+    "153": "Chana_Laja_Dychter",
     "156": "Ankiel_Sztemer",
     "157": "Tajba_Sztemer",
     "158": "Szloma_Gajst",
@@ -6695,10 +7310,16 @@ window.FAMILY_DATA = {
     "243": "Raaya_Weiner_Goldberg",
     "264": "Lejba_Frajman",
     "265": "Chana_Frajman",
+    "276": "Izrael_Zylbercwajg",
+    "277": "Laja_Gitla_Zylbercwajg",
+    "278": "Abus_Puter",
+    "279": "Fajga_Puter",
     "288": "Tewel_Chaim_Gortler",
     "289": "Ryfka_Lerner_Gortler",
     "290": "Jakob_Kornblit",
     "291": "Hena_Kornblit",
+    "304": "Wolw_Lajterer",
+    "305": "Malka_Lajterer",
     "576": "Wolf_Gortler_Elder",
     "577": "Tyta_Gortler"
   },
@@ -6838,10 +7459,20 @@ window.FAMILY_DATA = {
     "133": "barenblat",
     "134": "barenblat",
     "135": "barenblat",
+    "136": "barenblat",
+    "137": "barenblat",
+    "138": "barenblat",
+    "139": "barenblat",
     "144": "gurtler",
     "145": "gurtler",
     "146": "gurtler",
     "147": "gurtler",
+    "148": "gurtler",
+    "149": "gurtler",
+    "150": "gurtler",
+    "151": "gurtler",
+    "152": "gurtler",
+    "153": "gurtler",
     "156": "gurtler",
     "157": "gurtler",
     "158": "gurtler",
@@ -6850,10 +7481,16 @@ window.FAMILY_DATA = {
     "243": "kleiman",
     "264": "barenblat",
     "265": "barenblat",
+    "276": "barenblat",
+    "277": "barenblat",
+    "278": "barenblat",
+    "279": "barenblat",
     "288": "gurtler",
     "289": "gurtler",
     "290": "gurtler",
     "291": "gurtler",
+    "304": "gurtler",
+    "305": "gurtler",
     "576": "gurtler",
     "577": "gurtler"
   },

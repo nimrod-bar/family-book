@@ -1054,7 +1054,7 @@
           const pt = loc.mainMap;
           if (!pt) return "";
           const fill = loc.status === "hypothesis" ? "#6B5B8D" : loc.status === "oral" ? "#4D6E8C" : "#8C2F23";
-          const isLublin = ["krasnobrod", "laszczow_tyszowce", "tomaszow_tarnogrod", "zamosc", "bilgoraj"].includes(loc.id);
+          const isLublin = ["krasnobrod", "laszczow_tyszowce", "tomaszow_tarnogrod", "zamosc", "bilgoraj", "turobin"].includes(loc.id);
           if (isLublin && loc.id !== "krasnobrod") {
             return `<circle data-dot-loc="${esc(loc.id)}" cx="${pt.x}" cy="${pt.y}" r="3.5" fill="${fill}" opacity="0.85" />`;
           }
@@ -1103,7 +1103,7 @@
           <g class="map-pin-group" data-focus-loc="zamosc">
             <circle class="pin-pulse" cx="156" cy="48" r="9" fill="#8C2F23" opacity="0.2" />
             <circle cx="156" cy="48" r="5" fill="#8C2F23" stroke="#FFF" stroke-width="1.5" />
-            <text x="166" y="52" font-family="Frank Ruhl Libre, serif" font-size="11.5" font-weight="700" fill="#1C1A17">זמושץ'</text>
+            <text x="166" y="52" font-family="Frank Ruhl Libre, serif" font-size="11.5" font-weight="700" fill="#1C1A17">זמושץ׳</text>
           </g>
 
           <!-- Krasnobród (Anchor Shtetl) -->
@@ -1127,7 +1127,7 @@
             <circle class="pin-pulse" cx="196" cy="150" r="10" fill="#6B5B8D" opacity="0.22" />
             <circle cx="196" cy="150" r="5.5" fill="#6B5B8D" stroke="#FFF" stroke-width="1.6" />
             <text x="206" y="153" font-family="Frank Ruhl Libre, serif" font-size="11.5" font-weight="700" fill="#584878">טומשוב לובלסקי</text>
-            <text x="206" y="165" font-family="Heebo, sans-serif" font-size="9.5" fill="#6B5B8D">ברנבלט (1892–1901?)</text>
+            <text x="206" y="165" font-family="Heebo, sans-serif" font-size="9.5" fill="#6B5B8D">ברנבלט · פריימן</text>
           </g>
 
           <!-- Tarnogród -->
@@ -1135,7 +1135,7 @@
             <circle class="pin-pulse" cx="62" cy="176" r="10" fill="#6B5B8D" opacity="0.22" />
             <circle cx="62" cy="176" r="5.5" fill="#6B5B8D" stroke="#FFF" stroke-width="1.6" />
             <text x="62" y="196" text-anchor="middle" font-family="Frank Ruhl Libre, serif" font-size="11.5" font-weight="700" fill="#584878">טרנוגרוד</text>
-            <text x="62" y="208" text-anchor="middle" font-family="Heebo, sans-serif" font-size="9.5" fill="#6B5B8D">השערת נישואין 1926</text>
+            <text x="62" y="208" text-anchor="middle" font-family="Heebo, sans-serif" font-size="9.5" fill="#6B5B8D">וייסמן · זילברצווייג</text>
           </g>
 
           <!-- Scale Bar -->
@@ -2217,7 +2217,7 @@
       .map((l) => String(l.nativeName || "").split("·")[0].trim())
       .filter((name) => /[A-Za-z]/.test(name))
       .slice(0, 2);
-    const years = [yearOf(p.bornShort), yearOf(p.diedShort)].filter(Boolean).join(" - ");
+    const years = [yearLabel(p.bornShort), yearLabel(p.diedShort)].filter(Boolean).join(" - ");
     return [places.join(" · "), years].filter(Boolean).join(", ");
   }
 
@@ -2351,12 +2351,26 @@
 
   const yearOf = (text) => (String(text || "").match(/\d{4}/) || [""])[0];
 
+  // "לפני 1785", "אחרי 1862", "בין 1833 ל-1890": a limit from another record, not a year of birth or death
+  const yearLimit = (text) => (String(text || "").match(/^\D*?((?:לפני|אחרי|בין)(?=\s))\D*(?:\d{1,2}\D+)?(\d{4})/) || []).slice(1);
+
+  const limitLabel = (text) => (yearLimit(text)[0] === "בין" ? "" : yearLimit(text).join(" "));
+
+  // a year as a label: "~" when the source only gives it roughly, nothing when it is a limit
+  // (the marks around it keep "~" on the left of the number in a Hebrew line)
+  function yearLabel(text) {
+    const year = yearOf(text);
+    if (!year || yearLimit(text).length) return "";
+    const rough = /בערך|כנראה|סביב|ייתכן|שנות/.test(String(text).split(year)[0]) || new RegExp(`${year}\\s*[–-]\\s*\\d{4}`).test(text);
+    return rough ? `\u200e~${year}\u200f` : year;
+  }
+
   function lifeYears(p) {
-    const born = yearOf(p.bornShort);
-    const died = yearOf(p.diedShort);
+    const born = yearLabel(p.bornShort);
+    const died = yearLabel(p.diedShort);
     if (born && died) return `${born} - ${died}`;
     if (died) return `עד ${died}`;
-    return born;
+    return born || limitLabel(p.bornShort) || limitLabel(p.diedShort);
   }
 
   // the name without nicknames in brackets or "לבית", as the fan and the path show it
@@ -2427,7 +2441,7 @@
       selected: drawerOpen ? (fanState.slotOf.get(state.selectedPersonId) ?? null) : null,
       // a birth year only when the center is one person
       // one person goes by the short name; the center bar has the full one
-      center: { lines: [others.length ? centerName() : plainName(rootId)], sub: others.length ? "" : yearOf(PEOPLE[rootId].bornShort), id: rootId, size: 26 },
+      center: { lines: [others.length ? centerName() : plainName(rootId)], sub: others.length ? "" : yearLabel(PEOPLE[rootId].bornShort) || limitLabel(PEOPLE[rootId].bornShort), id: rootId, size: 26 },
       ariaLabel: "מניפת הדורות",
     });
     // a center with no known parents: the fan is the center alone, the family is in the tree
