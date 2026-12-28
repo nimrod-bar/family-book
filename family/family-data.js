@@ -30,7 +30,8 @@ window.FAMILY_DATA = {
         "meaning": "כשבני משפחה שחיו רחוק זה מזה חוזרים לגור יחד."
       },
       "line": "marko",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Beniamin_Buterman": {
       "id": "Beniamin_Buterman",
@@ -59,7 +60,8 @@ window.FAMILY_DATA = {
         "meaning": "דף חשוב שכתוב בו מי התחתן, מתי ואיפה, ומי ההורים של החתן והכלה."
       },
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Chaim_Barenblat": {
       "id": "Chaim_Barenblat",
@@ -105,7 +107,8 @@ window.FAMILY_DATA = {
         "meaning": "מקום ששומרים בו מסמכים ודפים ישנים, ואפשר לחפש בהם מידע."
       },
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Chaja_Kornblit_Gortler": {
       "id": "Chaja_Kornblit_Gortler",
@@ -135,7 +138,8 @@ window.FAMILY_DATA = {
         "meaning": "כל העבודות בבית: בישול, כביסה, ניקיון ודאגה לילדים."
       },
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Chaja_Ruchla_Frysz": {
       "id": "Chaja_Ruchla_Frysz",
@@ -164,7 +168,8 @@ window.FAMILY_DATA = {
         "meaning": "כשיש לאדם שני שמות פרטיים ביחד, כמו חיה רחל."
       },
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Chaya_Unknown_Surname_Krasnobrod": {
       "id": "Chaya_Unknown_Surname_Krasnobrod",
@@ -204,7 +209,8 @@ window.FAMILY_DATA = {
       ],
       "newWord": null,
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Clara_Unknown_Surname": {
       "id": "Clara_Unknown_Surname",
@@ -238,7 +244,8 @@ window.FAMILY_DATA = {
         "meaning": "נסיעה בים בספינה או באונייה, לפעמים במשך כמה ימים."
       },
       "line": "marko",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "David_Unknown_Surname_Krasnobrod": {
       "id": "David_Unknown_Surname_Krasnobrod",
@@ -274,7 +281,8 @@ window.FAMILY_DATA = {
         "meaning": "כאן זו לא כתובת של בית, אלא מילים שחורטים על אבן, למשל על מצבה, כדי שיישארו הרבה שנים."
       },
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Dawid_Frysz": {
       "id": "Dawid_Frysz",
@@ -310,7 +318,8 @@ window.FAMILY_DATA = {
         "meaning": "גבר שאשתו נפטרה."
       },
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Dawid_Kryger": {
       "id": "Dawid_Kryger",
@@ -336,7 +345,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Dov_Cohen": {
       "id": "Dov_Cohen",
@@ -370,7 +380,8 @@ window.FAMILY_DATA = {
         "meaning": "העיר החשובה ביותר במדינה, שבה נמצאת הממשלה."
       },
       "line": "cohen",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Dyna_Kryger_Frysz": {
       "id": "Dyna_Kryger_Frysz",
@@ -406,7 +417,8 @@ window.FAMILY_DATA = {
         "meaning": "מחברת שרושמים בה דברים. בעיירות רשמו בפנקס גדול מי נולד, מי התחתן ומי נפטר."
       },
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Etla_Libel_Gortler": {
       "id": "Etla_Libel_Gortler",
@@ -435,7 +447,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Golda_Gurtler": {
       "id": "Golda_Gurtler",
@@ -482,7 +495,8 @@ window.FAMILY_DATA = {
         "meaning": "מקום שבו אופים לחם ועוגות."
       },
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Iosif_Cohn": {
       "id": "Iosif_Cohn",
@@ -510,7 +524,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Ita_Borg": {
       "id": "Ita_Borg",
@@ -536,7 +551,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Jakob_Kornblit": {
       "id": "Jakob_Kornblit",
@@ -565,7 +581,8 @@ window.FAMILY_DATA = {
         "meaning": "רשימה מסודרת שעוזרת למצוא מהר מידע, כמו שמות בתעודות ישנות."
       },
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Lazar_Marko": {
       "id": "Lazar_Marko",
@@ -588,7 +605,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Lejbus_Kryger": {
       "id": "Lejbus_Kryger",
@@ -618,7 +636,8 @@ window.FAMILY_DATA = {
         "meaning": "הצורה שבה אדם כותב בעצמו, בעט או בעיפרון, בלי מחשב."
       },
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Lejzor_Gortler": {
       "id": "Lejzor_Gortler",
@@ -647,7 +666,8 @@ window.FAMILY_DATA = {
         "meaning": "מי ששוכר אדמה או חווה של מישהו אחר כדי לעבוד בה."
       },
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Malka_Borg_Kryger": {
       "id": "Malka_Borg_Kryger",
@@ -677,7 +697,8 @@ window.FAMILY_DATA = {
         "meaning": "הזמן שבו אנשים עצובים וזוכרים מישהו קרוב שנפטר."
       },
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Mina_Cohen": {
       "id": "Mina_Cohen",
@@ -721,7 +742,8 @@ window.FAMILY_DATA = {
         "meaning": "המשפחה הגדולה: לא רק הורים וילדים, אלא גם סבים, דודים ובני דודים."
       },
       "line": "cohen",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Mindl_Gurtler": {
       "id": "Mindl_Gurtler",
@@ -760,7 +782,8 @@ window.FAMILY_DATA = {
         "meaning": "ילדה ששני ההורים שלה נפטרו."
       },
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Mindla_Kryger": {
       "id": "Mindla_Kryger",
@@ -786,7 +809,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Mordechai_Yosef_Bar": {
       "id": "Mordechai_Yosef_Bar",
@@ -850,7 +874,8 @@ window.FAMILY_DATA = {
         "meaning": "הילדים, הנכדים וכל מי שנולד אחריהם במשפחה."
       },
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Paula_Pnina_Cohen": {
       "id": "Paula_Pnina_Cohen",
@@ -896,7 +921,8 @@ window.FAMILY_DATA = {
         "meaning": "עלייה לארץ ישראל בספינות בסתר, בזמן שהבריטים לא נתנו ליהודים להיכנס."
       },
       "line": "marko",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Perla_Buterman_Gortler": {
       "id": "Perla_Buterman_Gortler",
@@ -926,7 +952,8 @@ window.FAMILY_DATA = {
         "meaning": "כשנותנים לתינוק שם של קרוב משפחה, כדי לזכור ולכבד אותו."
       },
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Rachel_Marko": {
       "id": "Rachel_Marko",
@@ -955,7 +982,8 @@ window.FAMILY_DATA = {
         "meaning": "רשימה שכתבו בה את השמות והפרטים של כל מי שהגיע בספינה לגור בארץ."
       },
       "line": "marko",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Rafael_Cohen": {
       "id": "Rafael_Cohen",
@@ -1003,7 +1031,8 @@ window.FAMILY_DATA = {
         "meaning": "מקום שבו ספר גוזר ומסדר לאנשים את השיער."
       },
       "line": "cohen",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Ryfka_Lerner_Gortler": {
       "id": "Ryfka_Lerner_Gortler",
@@ -1032,7 +1061,8 @@ window.FAMILY_DATA = {
         "meaning": "אישה שבעלה נפטר."
       },
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Sarah_Barenblat": {
       "id": "Sarah_Barenblat",
@@ -1064,7 +1094,8 @@ window.FAMILY_DATA = {
         "meaning": "אבן שמציבים על קבר. כותבים עליה את שם האדם, ולפעמים גם את שמות ההורים שלו."
       },
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Shimon_Marko": {
       "id": "Shimon_Marko",
@@ -1093,7 +1124,8 @@ window.FAMILY_DATA = {
         "meaning": "שורה של דורות במשפחה: סבא, אבא, בן, נכד וכך הלאה."
       },
       "line": "marko",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Shmuel_Gurtler": {
       "id": "Shmuel_Gurtler",
@@ -1158,7 +1190,8 @@ window.FAMILY_DATA = {
         "meaning": "ספר שכתבו אנשים מעיירה אחת, כדי לזכור את המקום ואת האנשים שחיו בו."
       },
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Szloma_Borg": {
       "id": "Szloma_Borg",
@@ -1184,7 +1217,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Szloma_Frysz": {
       "id": "Szloma_Frysz",
@@ -1213,7 +1247,8 @@ window.FAMILY_DATA = {
         "meaning": "השם שאדם כותב בכתב היד שלו, כדי להראות שהוא היה שם או מסכים."
       },
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Tewel_Chaim_Gortler": {
       "id": "Tewel_Chaim_Gortler",
@@ -1242,7 +1277,8 @@ window.FAMILY_DATA = {
         "meaning": "דבר שמשפחה או עם עושים שוב ושוב, ומעבירים מדור לדור."
       },
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Tzipora_Barenblat": {
       "id": "Tzipora_Barenblat",
@@ -1293,7 +1329,8 @@ window.FAMILY_DATA = {
         "meaning": "מי שנשארה בחיים אחרי סכנה גדולה, כמו המלחמה."
       },
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Tzvi_Barenblat": {
       "id": "Tzvi_Barenblat",
@@ -1329,7 +1366,8 @@ window.FAMILY_DATA = {
         "meaning": "השפה שדיברו הרבה יהודים בפולין. הירש הוא השם צבי ביידיש."
       },
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Wolf_Gortler": {
       "id": "Wolf_Gortler",
@@ -1358,7 +1396,8 @@ window.FAMILY_DATA = {
         "meaning": "גגון מבד שהחתן והכלה עומדים מתחתיו בחתונה יהודית."
       },
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Wolf_Gortler_Elder": {
       "id": "Wolf_Gortler_Elder",
@@ -1387,7 +1426,8 @@ window.FAMILY_DATA = {
         "meaning": "אדם מהמשפחה שחי לפני הרבה מאוד דורות, ושהמשפחה שלנו באה ממנו."
       },
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Yaakov_Barenblat": {
       "id": "Yaakov_Barenblat",
@@ -1448,7 +1488,8 @@ window.FAMILY_DATA = {
         "meaning": "מקום סגור שמחזיקים בו אנשים, ואסור להם לצאת ממנו כשהם רוצים."
       },
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Yaakov_Gal": {
       "id": "Yaakov_Gal",
@@ -1475,7 +1516,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Yaakov_Gurtler": {
       "id": "Yaakov_Gurtler",
@@ -1521,7 +1563,8 @@ window.FAMILY_DATA = {
         "meaning": "אדם שמקבל עבודה וכסף רק ליום אחד. לכן לפעמים בכל יום הוא עובד במקום אחר."
       },
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Yitzhak_Marko": {
       "id": "Yitzhak_Marko",
@@ -1548,7 +1591,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Yocheved_Gurtler_Nus": {
       "id": "Yocheved_Gurtler_Nus",
@@ -1582,7 +1626,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Zeev_Welwel_Gurtler": {
       "id": "Zeev_Welwel_Gurtler",
@@ -1615,7 +1660,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Nimrod_Bar": {
       "id": "Nimrod_Bar",
@@ -1684,7 +1730,8 @@ window.FAMILY_DATA = {
       ],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Tami_Kleiman_Bar": {
       "id": "Tami_Kleiman_Bar",
@@ -1711,7 +1758,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Yoav_Bar": {
       "id": "Yoav_Bar",
@@ -1733,7 +1781,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "both"
+      "side": "both",
+      "spouseLine": ""
     },
     "Gali_Bar": {
       "id": "Gali_Bar",
@@ -1755,7 +1804,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "both"
+      "side": "both",
+      "spouseLine": ""
     },
     "Arnon_Bar": {
       "id": "Arnon_Bar",
@@ -1780,7 +1830,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Hadar_Bar": {
       "id": "Hadar_Bar",
@@ -1805,7 +1856,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Emma_Hadar": {
       "id": "Emma_Hadar",
@@ -1825,7 +1877,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Rachel_Bar": {
       "id": "Rachel_Bar",
@@ -1889,7 +1942,8 @@ window.FAMILY_DATA = {
       ],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Dov_Cohen_Son": {
       "id": "Col_Dov_Cohen_Son",
@@ -1924,7 +1978,8 @@ window.FAMILY_DATA = {
       ],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Fanny_Cohen": {
       "id": "Col_Fanny_Cohen",
@@ -1958,7 +2013,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Zigo_Stoleru": {
       "id": "Col_Zigo_Stoleru",
@@ -1986,7 +2042,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": "בעלה של פאני"
     },
     "Living_Beni": {
       "id": "Living_Beni",
@@ -2008,7 +2065,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Living_Rivka": {
       "id": "Living_Rivka",
@@ -2030,7 +2088,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Dora_Cohen": {
       "id": "Col_Dora_Cohen",
@@ -2064,7 +2123,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": "אשתו של יעקב"
     },
     "Col_Yanku": {
       "id": "Col_Yanku",
@@ -2094,7 +2154,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": "בעלה של דורינה"
     },
     "Living_Bella": {
       "id": "Living_Bella",
@@ -2116,7 +2177,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Living_Rachel": {
       "id": "Living_Rachel",
@@ -2138,7 +2200,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Harry_Cohen": {
       "id": "Col_Harry_Cohen",
@@ -2167,7 +2230,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Meir_Cohen": {
       "id": "Col_Meir_Cohen",
@@ -2198,7 +2262,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Adela_Cohen": {
       "id": "Col_Adela_Cohen",
@@ -2223,7 +2288,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": "אשתו של מאיר"
     },
     "Col_Mojsze_Mordko_Gortler": {
       "id": "Col_Mojsze_Mordko_Gortler",
@@ -2257,7 +2323,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Szlema_Gortler": {
       "id": "Col_Szlema_Gortler",
@@ -2290,7 +2357,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Perla_Kam": {
       "id": "Col_Perla_Kam",
@@ -2323,7 +2391,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Ruvin_Gortler": {
       "id": "Col_Ruvin_Gortler",
@@ -2356,7 +2425,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Chava_Weissman": {
       "id": "Col_Chava_Weissman",
@@ -2381,7 +2451,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Yaakov_Nadler": {
       "id": "Yaakov_Nadler",
@@ -2409,7 +2480,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "cohen",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Bella_Nadler": {
       "id": "Bella_Nadler",
@@ -2437,7 +2509,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "cohen",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Ita_Buterman": {
       "id": "Ita_Buterman",
@@ -2466,7 +2539,8 @@ window.FAMILY_DATA = {
         "meaning": "שם המשפחה שהיה לאישה לפני שהתחתנה."
       },
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Hena_Kornblit": {
       "id": "Hena_Kornblit",
@@ -2495,7 +2569,8 @@ window.FAMILY_DATA = {
         "meaning": "המקומות והאנשים שמהם באה המשפחה שלנו, לפני הרבה שנים."
       },
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Tyta_Gortler": {
       "id": "Tyta_Gortler",
@@ -2521,7 +2596,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Zehava_Fisz": {
       "id": "Col_Zehava_Fisz",
@@ -2546,7 +2622,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Shmuel_Feibish": {
       "id": "Shmuel_Feibish",
@@ -2573,7 +2650,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "marko",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Rachel_Feibish": {
       "id": "Rachel_Feibish",
@@ -2600,7 +2678,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "marko",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Tzipora_Sharf": {
       "id": "Col_Tzipora_Sharf",
@@ -2631,7 +2710,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Maor_Cohen": {
       "id": "Col_Maor_Cohen",
@@ -2654,7 +2734,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Living_Pnina_Dubi": {
       "id": "Living_Pnina_Dubi",
@@ -2677,7 +2758,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Living_Roni_Dubi": {
       "id": "Living_Roni_Dubi",
@@ -2700,7 +2782,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Living_Tziona": {
       "id": "Living_Tziona",
@@ -2733,7 +2816,8 @@ window.FAMILY_DATA = {
       ],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Living_Yoni": {
       "id": "Living_Yoni",
@@ -2758,7 +2842,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": "בעלה של ציונה"
     },
     "Living_Lior": {
       "id": "Living_Lior",
@@ -2780,7 +2865,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Living_Shahar": {
       "id": "Living_Shahar",
@@ -2802,7 +2888,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Baruch_Lajter": {
       "id": "Col_Baruch_Lajter",
@@ -2834,7 +2921,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Avraham_Lajter": {
       "id": "Col_Avraham_Lajter",
@@ -2867,7 +2955,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Rachela_Lajter": {
       "id": "Col_Rachela_Lajter",
@@ -2901,7 +2990,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Pesia_Lajter": {
       "id": "Col_Pesia_Lajter",
@@ -2933,7 +3023,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Living_Yehudit_Rachela": {
       "id": "Living_Yehudit_Rachela",
@@ -2956,7 +3047,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Living_Baruch_Rachela": {
       "id": "Living_Baruch_Rachela",
@@ -2979,7 +3071,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Miriam_Rachela": {
       "id": "Col_Miriam_Rachela",
@@ -3002,7 +3095,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Sucha_Gortler": {
       "id": "Col_Sucha_Gortler",
@@ -3033,7 +3127,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Hena_Gortler": {
       "id": "Col_Hena_Gortler",
@@ -3064,7 +3159,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Itel_Gortler": {
       "id": "Col_Itel_Gortler",
@@ -3095,7 +3191,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Szmul_Barenblat": {
       "id": "Szmul_Barenblat",
@@ -3128,7 +3225,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Bajla_Frajman": {
       "id": "Bajla_Frajman",
@@ -3159,7 +3257,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Zelman_Wajsman": {
       "id": "Zelman_Wajsman",
@@ -3186,7 +3285,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Sura_Fajga_Braunsztajn": {
       "id": "Sura_Fajga_Braunsztajn",
@@ -3213,7 +3313,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Meir_Barenblat": {
       "id": "Col_Meir_Barenblat",
@@ -3242,7 +3343,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Moshe_Barenblat": {
       "id": "Col_Moshe_Barenblat",
@@ -3269,7 +3371,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Dvora_Barenblat": {
       "id": "Col_Dvora_Barenblat",
@@ -3312,7 +3415,8 @@ window.FAMILY_DATA = {
       ],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Itche_Meir_Goldstein": {
       "id": "Col_Itche_Meir_Goldstein",
@@ -3351,7 +3455,8 @@ window.FAMILY_DATA = {
       ],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": "בעלה של דבורה"
     },
     "Living_Yaakov_Goldstein": {
       "id": "Living_Yaakov_Goldstein",
@@ -3373,7 +3478,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Living_Yehoshua_Goldstein": {
       "id": "Living_Yehoshua_Goldstein",
@@ -3395,7 +3501,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Israel_Yaakov_Barenblat": {
       "id": "Israel_Yaakov_Barenblat",
@@ -3424,7 +3531,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Chaim_Paltiel_Frajman": {
       "id": "Chaim_Paltiel_Frajman",
@@ -3455,7 +3563,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Rajza_Brucha_Gajperman": {
       "id": "Rajza_Brucha_Gajperman",
@@ -3484,7 +3593,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Ita_Frajman": {
       "id": "Ita_Frajman",
@@ -3511,7 +3621,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Jankiel_Lajter": {
       "id": "Jankiel_Lajter",
@@ -3537,7 +3648,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Brana_Kagan": {
       "id": "Brana_Kagan",
@@ -3563,7 +3675,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Lejzor_Sztemer": {
       "id": "Lejzor_Sztemer",
@@ -3589,7 +3702,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Ruchla_Gajst": {
       "id": "Ruchla_Gajst",
@@ -3616,7 +3730,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Raaya": {
       "id": "Raaya",
@@ -3672,7 +3787,8 @@ window.FAMILY_DATA = {
         "meaning": "כפר שבו כל החברים עובדים יחד, ומה שיש בו שייך לכולם."
       },
       "line": "kleiman",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Shoshana_Brosh": {
       "id": "Shoshana_Brosh",
@@ -3701,7 +3817,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Yonatan_Brosh": {
       "id": "Yonatan_Brosh",
@@ -3723,7 +3840,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": "בעלה של שושנה"
     },
     "Tzviya_Kleiman": {
       "id": "Tzviya_Kleiman",
@@ -3753,7 +3871,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Amit_Kleiman": {
       "id": "Amit_Kleiman",
@@ -3775,7 +3894,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Living_Roni_Raaya": {
       "id": "Living_Roni_Raaya",
@@ -3800,7 +3920,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Living_Nirit_Raaya": {
       "id": "Living_Nirit_Raaya",
@@ -3825,7 +3946,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Living_Moran_Raaya": {
       "id": "Living_Moran_Raaya",
@@ -3850,7 +3972,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Moshe_Kleiman": {
       "id": "Moshe_Kleiman",
@@ -3890,7 +4013,8 @@ window.FAMILY_DATA = {
         "meaning": "מקום שבו צעירים גרו ועבדו יחד, ולמדו לעבוד באדמה, כדי להתכונן לחיים בארץ ישראל."
       },
       "line": "kleiman",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Tzvi_Bard": {
       "id": "Tzvi_Bard",
@@ -3933,7 +4057,8 @@ window.FAMILY_DATA = {
       ],
       "newWord": null,
       "line": "kleiman",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Rosa_Bard": {
       "id": "Rosa_Bard",
@@ -3972,7 +4097,8 @@ window.FAMILY_DATA = {
       ],
       "newWord": null,
       "line": "kleiman",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Eliyahu_Kleiman": {
       "id": "Eliyahu_Kleiman",
@@ -3998,7 +4124,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "kleiman",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Tova_Kleiman": {
       "id": "Tova_Kleiman",
@@ -4024,7 +4151,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "kleiman",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Moshe_Bard": {
       "id": "Moshe_Bard",
@@ -4060,7 +4188,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "kleiman",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Lea_Bard": {
       "id": "Lea_Bard",
@@ -4091,7 +4220,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "kleiman",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Yehoshua_Bart": {
       "id": "Yehoshua_Bart",
@@ -4116,7 +4246,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "kleiman",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Tova_Bart": {
       "id": "Tova_Bart",
@@ -4144,7 +4275,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "kleiman",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Col_Bela_Bard": {
       "id": "Col_Bela_Bard",
@@ -4178,7 +4310,8 @@ window.FAMILY_DATA = {
       ],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Col_Yitzhak_Bard": {
       "id": "Col_Yitzhak_Bard",
@@ -4212,7 +4345,8 @@ window.FAMILY_DATA = {
       ],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Col_Yehoshua_Bard": {
       "id": "Col_Yehoshua_Bard",
@@ -4246,7 +4380,8 @@ window.FAMILY_DATA = {
       ],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Col_Yocheved_Bard": {
       "id": "Col_Yocheved_Bard",
@@ -4280,7 +4415,8 @@ window.FAMILY_DATA = {
       ],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Living_Genya_Abramovski": {
       "id": "Living_Genya_Abramovski",
@@ -4312,7 +4448,8 @@ window.FAMILY_DATA = {
       ],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Col_Tzipi_Barenblat": {
       "id": "Col_Tzipi_Barenblat",
@@ -4342,7 +4479,8 @@ window.FAMILY_DATA = {
       ],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": "אשתו של צבי"
     },
     "Meir_Hasid": {
       "id": "Meir_Hasid",
@@ -4371,7 +4509,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Zecharia_Hasid": {
       "id": "Zecharia_Hasid",
@@ -4399,7 +4538,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "hasid",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Yona_Hasid": {
       "id": "Yona_Hasid",
@@ -4426,7 +4566,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "hasid",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Living_Rachel_Eisenbach": {
       "id": "Living_Rachel_Eisenbach",
@@ -4448,7 +4589,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Shaul_Berenblat": {
       "id": "Shaul_Berenblat",
@@ -4474,7 +4616,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Dwojra_Berenblat": {
       "id": "Dwojra_Berenblat",
@@ -4500,7 +4643,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Majer_Gajperman": {
       "id": "Majer_Gajperman",
@@ -4526,7 +4670,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Symka_Gajperman": {
       "id": "Symka_Gajperman",
@@ -4552,7 +4697,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Herszek_Frajman": {
       "id": "Herszek_Frajman",
@@ -4583,7 +4729,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Bajla_Frajman_Elder": {
       "id": "Bajla_Frajman_Elder",
@@ -4612,7 +4759,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Boruch_Cobel": {
       "id": "Boruch_Cobel",
@@ -4638,7 +4786,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Ita_Mala_Blajser_Cobel": {
       "id": "Ita_Mala_Blajser_Cobel",
@@ -4664,7 +4813,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Ankiel_Sztemer": {
       "id": "Ankiel_Sztemer",
@@ -4691,7 +4841,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Tajba_Sztemer": {
       "id": "Tajba_Sztemer",
@@ -4718,7 +4869,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Szloma_Gajst": {
       "id": "Szloma_Gajst",
@@ -4745,7 +4897,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Dwojra_Krejtner_Gajst": {
       "id": "Dwojra_Krejtner_Gajst",
@@ -4772,7 +4925,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "gurtler",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Zissel_Bard": {
       "id": "Zissel_Bard",
@@ -4802,7 +4956,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "kleiman",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Henia_Bard": {
       "id": "Henia_Bard",
@@ -4838,7 +4993,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "kleiman",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Yitzhak_Eliyahu_Fosterman": {
       "id": "Yitzhak_Eliyahu_Fosterman",
@@ -4863,7 +5019,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "kleiman",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Col_Izaak_Lajter": {
       "id": "Col_Izaak_Lajter",
@@ -4894,7 +5051,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Mordchaj_Lajter": {
       "id": "Col_Mordchaj_Lajter",
@@ -4925,7 +5083,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Henia_Frajman": {
       "id": "Col_Henia_Frajman",
@@ -4949,7 +5108,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Sima_Bard": {
       "id": "Col_Sima_Bard",
@@ -4977,7 +5137,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Col_Yehoshua_Avigdor_Bard": {
       "id": "Col_Yehoshua_Avigdor_Bard",
@@ -5005,7 +5166,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Col_Toiba_Bard": {
       "id": "Col_Toiba_Bard",
@@ -5033,7 +5195,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Col_Michael_Bart": {
       "id": "Col_Michael_Bart",
@@ -5058,7 +5221,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Lejba_Frajman": {
       "id": "Lejba_Frajman",
@@ -5086,7 +5250,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Chana_Frajman": {
       "id": "Chana_Frajman",
@@ -5114,7 +5279,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "barenblat",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Berek_Frajman": {
       "id": "Col_Berek_Frajman",
@@ -5139,7 +5305,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Chana_Blima_Frajman": {
       "id": "Col_Chana_Blima_Frajman",
@@ -5165,7 +5332,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Icek_Jankiel_Frajman": {
       "id": "Col_Icek_Jankiel_Frajman",
@@ -5191,7 +5359,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Mor_Bar": {
       "id": "Mor_Bar",
@@ -5213,7 +5382,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": "אשתו של ארנון"
     },
     "Col_Sara_Gortler_Tauman": {
       "id": "Col_Sara_Gortler_Tauman",
@@ -5247,7 +5417,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Wolf_Wajsman": {
       "id": "Col_Wolf_Wajsman",
@@ -5272,7 +5443,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Merla_Berenblat_Bronsztajn": {
       "id": "Col_Merla_Berenblat_Bronsztajn",
@@ -5301,7 +5473,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Dawid_Saloma_Lajter_Jr": {
       "id": "Col_Dawid_Saloma_Lajter_Jr",
@@ -5321,7 +5494,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Sylka_Berenblat_Goldbart": {
       "id": "Col_Sylka_Berenblat_Goldbart",
@@ -5351,7 +5525,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Michael_Goldbart": {
       "id": "Col_Michael_Goldbart",
@@ -5376,7 +5551,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Shmuel_Menachem_Goldbart": {
       "id": "Col_Shmuel_Menachem_Goldbart",
@@ -5401,7 +5577,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Sander_Bronsztajn": {
       "id": "Col_Sander_Bronsztajn",
@@ -5424,7 +5601,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": ""
     },
     "Col_Leah_Feiga_Barenblat": {
       "id": "Col_Leah_Feiga_Barenblat",
@@ -5449,7 +5627,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "father"
+      "side": "father",
+      "spouseLine": "אשתו של מאיר"
     },
     "Raaya_Weiner_Goldberg": {
       "id": "Raaya_Weiner_Goldberg",
@@ -5480,7 +5659,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "kleiman",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Unknown_Goldberg": {
       "id": "Unknown_Goldberg",
@@ -5511,7 +5691,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "kleiman",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Col_Lena_Goldberg_Polak": {
       "id": "Col_Lena_Goldberg_Polak",
@@ -5537,7 +5718,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Col_Avraham_Goldberg": {
       "id": "Col_Avraham_Goldberg",
@@ -5566,7 +5748,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Col_Boris_Harold_Goldberg": {
       "id": "Col_Boris_Harold_Goldberg",
@@ -5597,7 +5780,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Col_Samuel_Goldberg": {
       "id": "Col_Samuel_Goldberg",
@@ -5628,7 +5812,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Col_Sarah_Rachel_Kentor_Lockhart": {
       "id": "Col_Sarah_Rachel_Kentor_Lockhart",
@@ -5657,7 +5842,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Col_Lea_Bard_Fishbein": {
       "id": "Col_Lea_Bard_Fishbein",
@@ -5687,7 +5873,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Col_Rivka_Bard": {
       "id": "Col_Rivka_Bard",
@@ -5714,7 +5901,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Col_Pinchas_Bard": {
       "id": "Col_Pinchas_Bard",
@@ -5742,7 +5930,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     },
     "Col_Levi_Fishbein": {
       "id": "Col_Levi_Fishbein",
@@ -5767,7 +5956,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": "בעלה של סאסע"
     },
     "Col_Yosef_Bard": {
       "id": "Col_Yosef_Bard",
@@ -5795,7 +5985,8 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
-      "side": "mother"
+      "side": "mother",
+      "spouseLine": ""
     }
   },
   "fan": {

@@ -121,9 +121,16 @@
     return `${TIE_WORDS[tie][form(sex)]} ${of}`;
   }
 
+  // "אשתו של מאיר": the husband or wife of a sibling in the circle, who stays outside it
+  function besideSibling(people, found, pid, opts) {
+    if (!allowedIn(people, opts)(pid)) return "";
+    const sibling = people[pid].spouses.find((id) => found.get(id)?.tie === "sibling");
+    return sibling ? `${TIE_WORDS.spouse[form(people[pid].sex)]} ${people[sibling].nameHe.split(" ")[0]}` : "";
+  }
+
   function relation(people, centerIds, pid, opts = {}) {
     const found = members(people, centerIds, opts);
-    if (!found.has(pid)) return { kind: null, steps: 0, text: "" };
+    if (!found.has(pid)) return { kind: null, steps: 0, text: besideSibling(people, found, pid, opts) };
     const { kind, steps, anchor } = found.get(pid);
     const out = { kind, steps, text: word(people, found, pid) };
     if (anchor) Object.assign(out, { anchor, anchorKind: found.get(anchor).kind });

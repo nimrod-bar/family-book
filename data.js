@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 28.12.2026 · 14:24
+// נבנה בתאריך: 28.12.2026 · 15:01
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -16,7 +16,7 @@ window.GENEALOGY_DATA = {
     "yizkorPhotosCount": 9,
     "provenPlaces": 16,
     "timelineEvents": 59,
-    "generatedAt": "28.12.2026 · 14:24"
+    "generatedAt": "28.12.2026 · 15:01"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -25989,6 +25989,18 @@ window.GENEALOGY_DATA = {
           "caption": "אגם ברובנה, גלויה משנות ה-30",
           "anecdote": "מראה בין-מלחמתי מווהלין הפולנית של שנות ה-30.",
           "credit": "Public domain (PD-Poland), Wikimedia Commons"
+        },
+        {
+          "src": "family/img/place_osowa_01_kostopol_tarbut_1933.jpg",
+          "caption": "בית הספר «תרבות» בקוסטופול, עיר המחוז של אוסובה, 1933",
+          "anecdote": "על התמונה כתוב בעברית: «המחזור השני של בית הספר תרבות בקוסטופול». בבתי הספר של רשת «תרבות» למדו בעברית.",
+          "credit": "Tsurnamal family, CC BY-SA 3.0 (resized), Wikimedia Commons"
+        },
+        {
+          "src": "family/img/place_osowa_02_kostopol_station.jpg",
+          "caption": "תחנת הרכבת של קוסטופול, עיר המחוז של אוסובה, גלויה ישנה",
+          "anecdote": "בתחתית הגלויה כתוב בפולנית Dworzec kolejowy, כלומר «תחנת רכבת».",
+          "credit": "Public domain, Wikimedia Commons"
         }
       ],
       "people": [
@@ -26034,6 +26046,26 @@ window.GENEALOGY_DATA = {
           "url": "https://www.esjf-cemeteries.org/survey/kashivka-jewish-cemetery/"
         }
       ],
+      "atmosphere": [
+        {
+          "src": "family/img/place_kashivka_01_map1916.jpg",
+          "caption": "קשיבקה על מפה צבאית אוסטרית, 1916",
+          "anecdote": "חפשו במרכז המפה את השם Kaszowka. הבתים עומדים ממש על גדת הנהר סטוכוד (Stochod).",
+          "credit": "Austro-Hungarian Military Mapping Survey, Public domain (cropped), Wikimedia Commons"
+        },
+        {
+          "src": "family/img/place_kashivka_02_kovel_judengasse_1916.jpg",
+          "caption": "רחוב היהודים ובית הכנסת הגדול בקובל, עיר המחוז של קשיבקה, 1916",
+          "anecdote": "זו לא קשיבקה עצמה, אלא העיר הגדולה של האזור. בגלויה הרחוב נקרא בגרמנית Judengasse, כלומר «רחוב היהודים».",
+          "credit": "Public domain, Wikimedia Commons"
+        },
+        {
+          "src": "family/img/place_kashivka_03_kovel_synagogue_street_1916.jpg",
+          "caption": "ילדים ברחוב בקובל, עיר המחוז של קשיבקה, 1916",
+          "anecdote": "גם זו קובל ולא קשיבקה. במלחמת העולם הראשונה קיבל הרחוב בגלויה שם גרמני: Bayernstrasse, «רחוב בוואריה».",
+          "credit": "Public domain, Wikimedia Commons"
+        }
+      ],
       "people": [
         "Moshe_Bard",
         "Col_Lea_Bard_Fishbein",
@@ -26075,6 +26107,20 @@ window.GENEALOGY_DATA = {
           "url": "https://collections.arolsen-archives.org/en/document/78805761"
         }
       ],
+      "atmosphere": [
+        {
+          "src": "family/img/place_vienna_rothschild_01_dp_1946.jpg",
+          "caption": "ילדים במחנה העקורים בבית החולים רוטשילד בווינה, 1946",
+          "anecdote": "כתב של עיתון יידי מניו יורק בא לדבר עם הילדים. התמונה צולמה שנה לפני שמשפחת כהן הייתה כאן.",
+          "credit": "US Army Signal Corps, Public domain (cropped/resized), USHMM / NARA"
+        },
+        {
+          "src": "family/img/place_vienna_rothschild_02_building_tram.jpg",
+          "caption": "בית החולים רוטשילד בווינה, לפני יותר ממאה שנה",
+          "anecdote": "התמונה ישנה בעשרות שנים מהזמן שבו המשפחה הייתה כאן. את החשמלית שלפני הבניין משכו אז סוסים.",
+          "credit": "Public domain, Wikimedia Commons"
+        }
+      ],
       "people": [
         "Col_Adela_Cohen",
         "Col_Dora_Cohen",
@@ -26109,6 +26155,32 @@ window.GENEALOGY_DATA = {
         {
           "label": "כרטיס העקורים של משה (ארכיון ארולסן)",
           "url": "https://collections.arolsen-archives.org/en/document/87898087"
+        }
+      ],
+      "atmosphere": [
+        {
+          "src": "family/img/place_lutsk_01_map1916.jpg",
+          "caption": "לוצק וסביבתה על מפה אוסטרית, 1916",
+          "anecdote": "על המפה כתוב ŁUCK, השם הפולני של העיר. הקו הכחול המתפתל לידה הוא נהר הסטיר.",
+          "credit": "Austro-Hungarian Military Mapping Survey, Public domain (cropped), Wikimedia Commons"
+        },
+        {
+          "src": "family/img/place_lutsk_02_synagogue_1930.jpg",
+          "caption": "בית הכנסת הגדול של לוצק, גלויה, 1930",
+          "anecdote": "זה בית כנסת שהוא גם מבצר: מהמגדל שלצדו אפשר היה להגן על העיר. כשצולמה הגלויה משה קליימן היה ילד.",
+          "credit": "Public domain, Wikimedia Commons"
+        },
+        {
+          "src": "family/img/place_lutsk_03_bridge_market.jpg",
+          "caption": "רוכלים ועגלות ליד גשר בלוצק, שנות ה-10 של המאה ה-20",
+          "anecdote": "הגלויה הצבעונית הזו נדפסה עוד לפני שמשה נולד. למעלה כתוב שם הגשר בשתי שפות, גרמנית ופולנית.",
+          "credit": "Shmul Gorokhovsky (publisher), Public domain, Wikimedia Commons"
+        },
+        {
+          "src": "family/img/place_lutsk_04_castle_1920.jpg",
+          "caption": "טירת לוברט בלוצק, גלויה, 1920",
+          "anecdote": "המגדל של הטירה הזו מצויר היום על השטר של 200 הריבניה, הכסף של אוקראינה.",
+          "credit": "Public domain, Wikimedia Commons"
         }
       ],
       "people": [
@@ -26146,6 +26218,14 @@ window.GENEALOGY_DATA = {
         {
           "label": "חוות ההכשרה לוסאו (after-the-shoah.org)",
           "url": "https://www.after-the-shoah.org/losau-kibbuz-maapilim-hachschara-kibbutz-maapilim-hachsharah/"
+        }
+      ],
+      "atmosphere": [
+        {
+          "src": "family/img/place_losau_01_farmland_near_prebitz.jpg",
+          "caption": "שדות ליד אלטנקרויסן, כפר שכן של לוסאו (צילום מ-2017)",
+          "anecdote": "זו לא החווה עצמה, אלא הנוף באזור שלה, היום. בחוות הכשרה למדו צעירים עבודה חקלאית, לקראת החיים בארץ ישראל.",
+          "credit": "PeterBraun74, CC BY-SA 4.0 (resized), Wikimedia Commons"
         }
       ],
       "people": [

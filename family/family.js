@@ -82,6 +82,12 @@ function relationOf(id) {
   return `${grand} מלפני ${depth} דורות`;
 }
 
+// the relation as a card shows it; a sibling's husband or wife is named through the sibling
+const relationWord = (person) => relationOf(person.id) || person.spouseLine;
+
+// and as a page says it, from the children: "סבא רבא של יואב וגלי"
+const relationLine = (person) => (relationOf(person.id) ? `${relationOf(person.id)} של ${childrenNames()}` : person.spouseLine);
+
 // people outside the fan sit one generation below a parent who is in it, beside a spouse or
 // a sibling, one generation above a child or below a parent placed that way; null (inner call) or the oldest group when none helps
 function generationOf(person, viaFamily = true, seen = null) {
@@ -676,7 +682,7 @@ function spreadHtml(person, n = 1) {
   const id = person.id;
   const spreads = bookSpreads(person);
   const index = spreads.findIndex((spread) => spread.id === id && spread.n === n);
-  const relation = relationOf(id);
+  const relation = relationLine(person);
   const g = generationOf(person);
   // a living person's page has no generation count: it would be the only number on it
   const eyebrow = person.living ? "" : [g > 0 && g < DATA.generations ? `${g} דורות אחורה` : "", person.places[0] || ""].filter(Boolean).join(" · ");
@@ -706,7 +712,7 @@ function spreadHtml(person, n = 1) {
         <article class="page page-text story">
           ${eyebrow ? `<p class="eyebrow">${eyebrow}</p>` : ""}
           <h2>${person.name}</h2>
-          ${relation ? `<p class="relation">${relation} של ${childrenNames()}</p>` : ""}
+          ${relation ? `<p class="relation">${relation}</p>` : ""}
           ${person.story ? `<p class="story-text lead">${ltrRanges(person.story)}</p>` : ""}
           ${word}
           ${section("מה קרה אז?", cards, "contexts")}
@@ -820,7 +826,7 @@ function flip(oldBook, newBook, delta) {
 }
 
 function storyCard(person, hidden = false) {
-  const relation = relationOf(person.id);
+  const relation = relationWord(person);
   return `<a class="story-card" href="#story/${person.id}"${hidden ? " hidden" : ""}>${avatar(person)}<span class="who"><span class="nm">${person.name}</span>${
     relation ? `<span class="relation">${relation}</span>` : ""
   }</span></a>`;
@@ -837,7 +843,7 @@ function featureCard(people) {
   const picture = cardPicture(people[0]);
   const names = people
     .map((person) => {
-      const relation = relationOf(person.id);
+      const relation = relationWord(person);
       return `<a class="who" href="#story/${person.id}"><span class="nm">${shortName(person.name)}</span>${
         relation ? `<span class="relation">${relation}</span>` : ""
       }</a>`;
@@ -1195,7 +1201,7 @@ function renderTeaser() {
   section.hidden = !id;
   if (!id) return;
   const person = DATA.people[id];
-  const relation = relationOf(id);
+  const relation = relationLine(person);
   const photos = person.pictures.filter((picture) => picture.kind === "photo");
   const word = person.newWord
     ? `<aside class="new-word"><span class="tag">מילה חדשה</span><p><b>${person.newWord.word}</b> · ${ltrRanges(person.newWord.meaning)}</p></aside>`
@@ -1212,7 +1218,7 @@ function renderTeaser() {
       <div class="page page-text story">
         ${person.places[0] ? `<p class="eyebrow">${person.places[0]}</p>` : ""}
         <h3>${person.name}</h3>
-        ${relation ? `<p class="relation">${relation} של ${childrenNames()}</p>` : ""}
+        ${relation ? `<p class="relation">${relation}</p>` : ""}
         <p class="story-text lead">${ltrRanges(person.story)}</p>
         ${word}
       </div>
