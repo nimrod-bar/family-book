@@ -4797,7 +4797,8 @@ window.FAMILY_DATA = {
         "Col_Lena_Goldberg_Polak",
         "Col_Avraham_Goldberg",
         "Col_Boris_Harold_Goldberg",
-        "Col_Samuel_Goldberg"
+        "Col_Samuel_Goldberg",
+        "Col_Sarah_Rachel_Kentor_Lockhart"
       ],
       "born": "לפני 1860",
       "died": "",
@@ -5435,7 +5436,8 @@ window.FAMILY_DATA = {
         "Col_Lena_Goldberg_Polak",
         "Col_Avraham_Goldberg",
         "Col_Boris_Harold_Goldberg",
-        "Col_Samuel_Goldberg"
+        "Col_Samuel_Goldberg",
+        "Col_Sarah_Rachel_Kentor_Lockhart"
       ],
       "spouses": [
         "Unknown_Goldberg"
@@ -5455,7 +5457,7 @@ window.FAMILY_DATA = {
     },
     "Unknown_Goldberg": {
       "id": "Unknown_Goldberg",
-      "name": "גולדברג (אבי הניה ברד)",
+      "name": "גולדברג (כנראה טוביה, אבי הניה ברד)",
       "living": false,
       "probable": true,
       "father": null,
@@ -5465,7 +5467,8 @@ window.FAMILY_DATA = {
         "Col_Lena_Goldberg_Polak",
         "Col_Avraham_Goldberg",
         "Col_Boris_Harold_Goldberg",
-        "Col_Samuel_Goldberg"
+        "Col_Samuel_Goldberg",
+        "Col_Sarah_Rachel_Kentor_Lockhart"
       ],
       "spouses": [
         "Raaya_Weiner_Goldberg"
@@ -5476,7 +5479,7 @@ window.FAMILY_DATA = {
       "places": [
         "ווהלין"
       ],
-      "story": "אבא של הניה ברד ובעלה של רעיה לבית ויינר, שבעה דורות אחורה מצד אמא תמי. אנחנו יודעים את שם המשפחה שלו - גולדברג - מאילן היוחסין המשפחתי ששלחה סבתא צבייה, ואת שמו הפרטי אנחנו עדיין מחפשים.",
+      "story": "אבא של הניה ברד ובעלה של רעיה לבית ויינר, שבעה דורות אחורה מצד אמא תמי. את שם המשפחה שלו, גולדברג, אנחנו מכירים מאילן היוחסין ששלחה סבתא צבייה. כנראה קראו לו טוביה, כי באמריקה מצאנו מצבה של שרה רחל, שהייתה כנראה הבת שלו, וכתוב עליה: «בת ר' טוביה». שלושה מהבנים שלו, סמואל, אברהם ובוריס, עברו לגור באמריקה.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -5496,7 +5499,8 @@ window.FAMILY_DATA = {
         "Henia_Bard",
         "Col_Avraham_Goldberg",
         "Col_Boris_Harold_Goldberg",
-        "Col_Samuel_Goldberg"
+        "Col_Samuel_Goldberg",
+        "Col_Sarah_Rachel_Kentor_Lockhart"
       ],
       "born": "",
       "died": "",
@@ -5510,9 +5514,9 @@ window.FAMILY_DATA = {
     },
     "Col_Avraham_Goldberg": {
       "id": "Col_Avraham_Goldberg",
-      "name": "אברהם גולדברג",
-      "living": true,
-      "probable": true,
+      "name": "אברהם גולדברג (קנטור)",
+      "living": false,
+      "probable": false,
       "father": "Unknown_Goldberg",
       "mother": "Raaya_Weiner_Goldberg",
       "children": [],
@@ -5521,11 +5525,15 @@ window.FAMILY_DATA = {
         "Henia_Bard",
         "Col_Lena_Goldberg_Polak",
         "Col_Boris_Harold_Goldberg",
-        "Col_Samuel_Goldberg"
+        "Col_Samuel_Goldberg",
+        "Col_Sarah_Rachel_Kentor_Lockhart"
       ],
-      "born": "",
-      "died": "",
-      "places": [],
+      "born": "14 באפריל 1882",
+      "died": "13 ביולי 1959",
+      "places": [
+        "פיטסבורג",
+        "פנסילבניה"
+      ],
       "story": "",
       "photo": "",
       "pictures": [],
@@ -5535,9 +5543,9 @@ window.FAMILY_DATA = {
     },
     "Col_Boris_Harold_Goldberg": {
       "id": "Col_Boris_Harold_Goldberg",
-      "name": "בוריס הרולד גולדברג",
-      "living": true,
-      "probable": true,
+      "name": "בוריס הרולד גולדברג (קנטור)",
+      "living": false,
+      "probable": false,
       "father": "Unknown_Goldberg",
       "mother": "Raaya_Weiner_Goldberg",
       "children": [],
@@ -5546,11 +5554,17 @@ window.FAMILY_DATA = {
         "Henia_Bard",
         "Col_Lena_Goldberg_Polak",
         "Col_Avraham_Goldberg",
-        "Col_Samuel_Goldberg"
+        "Col_Samuel_Goldberg",
+        "Col_Sarah_Rachel_Kentor_Lockhart"
       ],
-      "born": "",
-      "died": "",
-      "places": [],
+      "born": "1886/1887, אודסה",
+      "died": "1968, לוס אנג'לס, קליפורניה",
+      "places": [
+        "אודסה",
+        "לונדון",
+        "פיטסבורג",
+        "לוס אנג'לס"
+      ],
       "story": "",
       "photo": "",
       "pictures": [],
@@ -5561,7 +5575,38 @@ window.FAMILY_DATA = {
     "Col_Samuel_Goldberg": {
       "id": "Col_Samuel_Goldberg",
       "name": "סמואל גולדברג",
-      "living": true,
+      "living": false,
+      "probable": false,
+      "father": "Unknown_Goldberg",
+      "mother": "Raaya_Weiner_Goldberg",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Henia_Bard",
+        "Col_Lena_Goldberg_Polak",
+        "Col_Avraham_Goldberg",
+        "Col_Boris_Harold_Goldberg",
+        "Col_Sarah_Rachel_Kentor_Lockhart"
+      ],
+      "born": "1867/1870, ליד קובל, ווהלין",
+      "died": "8 במאי 1957, אויל סיטי, פנסילבניה",
+      "places": [
+        "קובל",
+        "ווהלין",
+        "אויל סיטי",
+        "פנסילבניה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Col_Sarah_Rachel_Kentor_Lockhart": {
+      "id": "Col_Sarah_Rachel_Kentor_Lockhart",
+      "name": "שרה רחל לוקהרט (לבית קנטור)",
+      "living": false,
       "probable": true,
       "father": "Unknown_Goldberg",
       "mother": "Raaya_Weiner_Goldberg",
@@ -5571,11 +5616,15 @@ window.FAMILY_DATA = {
         "Henia_Bard",
         "Col_Lena_Goldberg_Polak",
         "Col_Avraham_Goldberg",
-        "Col_Boris_Harold_Goldberg"
+        "Col_Boris_Harold_Goldberg",
+        "Col_Samuel_Goldberg"
       ],
-      "born": "",
-      "died": "",
-      "places": [],
+      "born": "בערך 1872",
+      "died": "26 בדצמבר 1944",
+      "places": [
+        "פיטסבורג",
+        "פנסילבניה"
+      ],
       "story": "",
       "photo": "",
       "pictures": [],

@@ -806,6 +806,8 @@
   // generations running away from them ("fit" still shows them all)
   const TREE_START_SCALE = 0.72;
   const TREE_START_PAD = 24;
+  // small, so a tall family does not shrink the cards
+  const TREE_START_PAD_Y = 4;
   function startTreeView() {
     const [first] = centerIds();
     const pos = state.tree.positions[first];
@@ -826,7 +828,7 @@
     const y0 = Math.min(...cards.map((c) => c.y));
     const w = Math.max(...cards.map((c) => c.x)) + CARD_W - x0;
     const h = Math.max(...cards.map((c) => c.y)) + CARD_H - y0;
-    const s = Math.max(0.32, Math.min(TREE_START_SCALE, (vw - 2 * TREE_START_PAD) / w, (vh - 2 * TREE_START_PAD) / h));
+    const s = Math.max(0.32, Math.min(TREE_START_SCALE, (vw - 2 * TREE_START_PAD) / w, (vh - 2 * TREE_START_PAD_Y) / h));
     state.tree.scale = s;
     const edge = pos.col > 0 ? (vw - w * s) / 2 : Math.min(48, (vw - w * s) / 2);
     state.tree.tx = edge - x0 * s;

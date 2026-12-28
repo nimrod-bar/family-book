@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 28.12.2026 · 13:28
+// נבנה בתאריך: 28.12.2026 · 14:07
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -8,15 +8,15 @@ window.GENEALOGY_DATA = {
   "stats": {
     "generationsReached": 9,
     "earliestEra": "1760–1775 בקירוב",
-    "deceasedProfiled": 157,
-    "totalPeopleNodes": 189,
-    "strongSignalCount": 142,
-    "moderateSignalCount": 15,
-    "scansArchived": 143,
+    "deceasedProfiled": 158,
+    "totalPeopleNodes": 190,
+    "strongSignalCount": 145,
+    "moderateSignalCount": 13,
+    "scansArchived": 145,
     "yizkorPhotosCount": 9,
     "provenPlaces": 16,
     "timelineEvents": 59,
-    "generatedAt": "28.12.2026 · 13:28"
+    "generatedAt": "28.12.2026 · 14:07"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -12964,7 +12964,8 @@ window.GENEALOGY_DATA = {
         "Col_Lena_Goldberg_Polak",
         "Col_Avraham_Goldberg",
         "Col_Boris_Harold_Goldberg",
-        "Col_Samuel_Goldberg"
+        "Col_Samuel_Goldberg",
+        "Col_Sarah_Rachel_Kentor_Lockhart"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -12972,7 +12973,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "אמו של משה ברד ואשתו של זיסל, דור 6 מצד תמי. שמה מופיע בחמישה דפי עד של שתי ממלאות שונות. שם נעוריה, גולדברג, ידוע רק מאילן היוחסין המשפחתי.",
-      "biography": "הניה ברד הייתה אשתו של זיסל ואמם של משה, סאסע לאה, רבקה ופנחס. שמה מופיע בארבעת דפי העד שמילאה נכדתה סוני אבל ב-1957 ובדף שמילאה נינתה גניה אברמובסקי ב-1999. גם גניה נקראה בעצם הניה, כנראה על שמה. לפי אילן היוחסין של משפחת ברד ששלחה צבייה קליימן (קובץ Word, בלי שם מחבר ובלי תאריך), שם נעוריה היה גולדברג, בתם של גולדברג (שמו הפרטי לא ידוע) ורעיה לבית ויינר, ואחיה היו לנה (פולק), אברהם, בוריס הרולד וסמואל.",
+      "biography": "הניה ברד הייתה אשתו של זיסל ואמם של משה, סאסע לאה, רבקה ופנחס. שמה מופיע בארבעת דפי העד שמילאה נכדתה סוני אבל ב-1957 ובדף שמילאה נינתה גניה אברמובסקי ב-1999. גם גניה נקראה בעצם הניה, כנראה על שמה. לפי אילן היוחסין של משפחת ברד ששלחה צבייה קליימן (קובץ Word, בלי שם מחבר ובלי תאריך), שם נעוריה היה גולדברג, בתם של גולדברג, שנקרא כנראה טוביה, ושל רעיה לבית ויינר, ואחיה היו לנה (פולק), אברהם, בוריס הרולד וסמואל. שלושת האחים היגרו לאמריקה, ושם נמצאו מסמכים עליהם. כנראה הייתה לה גם אחות בשם שרה רחל, שהאילן לא מזכיר.",
       "vitals": [
         {
           "field": "דור",
@@ -14732,7 +14733,8 @@ window.GENEALOGY_DATA = {
         "Col_Lena_Goldberg_Polak",
         "Col_Avraham_Goldberg",
         "Col_Boris_Harold_Goldberg",
-        "Col_Samuel_Goldberg"
+        "Col_Samuel_Goldberg",
+        "Col_Sarah_Rachel_Kentor_Lockhart"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -14741,7 +14743,7 @@ window.GENEALOGY_DATA = {
       "locations": [],
       "primaryDoc": "",
       "summaryHe": "אמה של הניה ברד (לבית גולדברג) וסבתו של משה ברד - דור 7 בצד משפחת קליימן-ברד. ידועה מאילן היוחסין המשפחתי של משפחת ברד (צבייה קליימן, 2026); אולי רעייה קליימן (1925) נקראה על שמה.",
-      "biography": "רעיה לבית ויינר, אשתו של גולדברג (שמו הפרטי לא ידוע) ואמה של הניה ברד, מתועדת באילן יוחסין משפחת בארד (קובץ Word שנמסר על ידי צבייה קליימן, 28 בדצמבר 2026; ללא שם מחבר או תאריך). נכדה משה ברד נולד ב-1877, ולכן חיה במאה ה-19. רעייה קליימן (ילידת 1925), הנכדה של נכדה משה, נקראה אולי על שמה.",
+      "biography": "רעיה לבית ויינר הייתה אשתו של גולדברג, שנקרא כנראה טוביה, ואמה של הניה ברד, לפי אילן היוחסין של משפחת ברד (קובץ Word ששלחה צבייה קליימן ב-28 בדצמבר 2026, בלי שם מחבר ובלי תאריך). שם הנעורים ויינר מופיע עכשיו גם במסמך אמריקאי: במפתח הפטירות של קליפורניה רשום ששם הנעורים של אמו של בנה, בוריס הרולד קנטור (נפטר ב-1968), היה ויינר. השם רעיה עצמו כתוב רק באילן המשפחתי. נכדה משה ברד נולד בין 1877 ל-1880, ולכן היא חיה במאה ה-19. רעייה קליימן (ילידת 1925), הנכדה של נכדה משה, נקראה אולי על שמה.",
       "vitals": [
         {
           "field": "דור",
@@ -14779,8 +14781,8 @@ window.GENEALOGY_DATA = {
     },
     "Unknown_Goldberg": {
       "id": "Unknown_Goldberg",
-      "nameHe": "גולדברג (אבי הניה ברד)",
-      "nameOrig": "[?] Goldberg",
+      "nameHe": "גולדברג (כנראה טוביה, אבי הניה ברד)",
+      "nameOrig": "[Tuvia?] Goldberg",
       "initials": "ג",
       "generation": 7,
       "line": "kleiman",
@@ -14807,7 +14809,8 @@ window.GENEALOGY_DATA = {
         "Col_Lena_Goldberg_Polak",
         "Col_Avraham_Goldberg",
         "Col_Boris_Harold_Goldberg",
-        "Col_Samuel_Goldberg"
+        "Col_Samuel_Goldberg",
+        "Col_Sarah_Rachel_Kentor_Lockhart"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -14815,8 +14818,8 @@ window.GENEALOGY_DATA = {
       "hypothesisLinks": [],
       "locations": [],
       "primaryDoc": "",
-      "summaryHe": "אביה של הניה ברד (לבית גולדברג) ובעלה של רעיה לבית ויינר - דור 7 בצד משפחת קליימן-ברד. שמו הפרטי מסומן בסימן שאלה באילן היוחסין המשפחתי (צבייה קליימן, 2026).",
-      "biography": "אביה של הניה ברד ובעלה של רעיה לבית ויינר. מופיע כ«? גולדברג» באילן יוחסין משפחת בארד (קובץ Word שנמסר על ידי צבייה קליימן, 28 בדצמבר 2026; ללא שם מחבר או תאריך). לילדיהם הניה, לנה (פולק), אברהם, בוריס הרולד וסמואל גולדברג.",
+      "summaryHe": "אביה של הניה ברד (לבית גולדברג) ובעלה של רעיה לבית ויינר - דור 7 בצד משפחת קליימן-ברד. שמו הפרטי היה כנראה טוביה, לפי המצבה של שרה רחל לוקהרט בפיטסבורג, שהייתה כנראה בתו.",
+      "biography": "אביה של הניה ברד ובעלה של רעיה לבית ויינר. באילן היוחסין של משפחת ברד (קובץ Word ששלחה צבייה קליימן ב-28 בדצמבר 2026) הוא מופיע כ«? גולדברג», בלי שם פרטי.\n\nכנראה קראו לו טוביה. על המצבה של שרה רחל לוקהרט בפיטסבורג שבאמריקה כתוב «בת ר' טוביה» (אתר Find a Grave, מספר 167550434). כשבוריס, אחיה של הניה, הגיע לאמריקה ב-1914, הוא רשם שהוא נוסע אל אחותו שרה בפיטסבורג, וכנראה זו אותה שרה.\n\nהשם עדיין לא מוכח: שרה לא מופיעה באילן המשפחתי, ועוד לא נמצא מסמך שכותב את שם האב ליד השם של הניה, סמואל, אברהם או בוריס. באמריקה השתמשו חלק מהילדים בשם המשפחה קנטור, ולא ידוע איזה משני השמות היה המקורי.",
       "vitals": [
         {
           "field": "דור",
@@ -14882,7 +14885,8 @@ window.GENEALOGY_DATA = {
         "Henia_Bard",
         "Col_Avraham_Goldberg",
         "Col_Boris_Harold_Goldberg",
-        "Col_Samuel_Goldberg"
+        "Col_Samuel_Goldberg",
+        "Col_Sarah_Rachel_Kentor_Lockhart"
       ],
       "hypothesisLinks": [],
       "locations": [],
@@ -14916,8 +14920,8 @@ window.GENEALOGY_DATA = {
     },
     "Col_Avraham_Goldberg": {
       "id": "Col_Avraham_Goldberg",
-      "nameHe": "אברהם גולדברג",
-      "nameOrig": "Avraham Goldberg",
+      "nameHe": "אברהם גולדברג (קנטור)",
+      "nameOrig": "Abraham Kentor Goldberg",
       "initials": "אג",
       "generation": 6,
       "line": "kleiman",
@@ -14925,11 +14929,11 @@ window.GENEALOGY_DATA = {
       "isLiving": false,
       "isHypothesis": false,
       "hypothesisOf": null,
-      "evidenceTier": "moderate_signal",
-      "bornShort": "",
+      "evidenceTier": "strong_signal",
+      "bornShort": "14 באפריל 1882",
       "aliyahShort": "",
-      "diedShort": "לא ידוע",
-      "originShort": "",
+      "diedShort": "13 ביולי 1959",
+      "originShort": "פיטסבורג, פנסילבניה",
       "occupationShort": "",
       "father": "Unknown_Goldberg",
       "mother": "Raaya_Weiner_Goldberg",
@@ -14944,13 +14948,14 @@ window.GENEALOGY_DATA = {
         "Henia_Bard",
         "Col_Lena_Goldberg_Polak",
         "Col_Boris_Harold_Goldberg",
-        "Col_Samuel_Goldberg"
+        "Col_Samuel_Goldberg",
+        "Col_Sarah_Rachel_Kentor_Lockhart"
       ],
       "hypothesisLinks": [],
       "locations": [],
       "primaryDoc": "",
-      "summaryHe": "אחיה של הניה ברד (לבית גולדברג), בן גולדברג ורעיה לבית ויינר. (לפי אילן היוחסין המשפחתי של משפחת ברד, 2026).",
-      "biography": "אחיה של הניה ברד (לבית גולדברג), בן גולדברג ורעיה לבית ויינר. מתועד באילן יוחסין משפחת בארד (קובץ Word שנמסר על ידי צבייה קליימן, 28 בדצמבר 2026; ללא שם מחבר או תאריך). תאריכים ומקומות אינם מצוינים במסמך.",
+      "summaryHe": "אחיה של הניה ברד (לבית גולדברג), בן גולדברג ורעיה לבית ויינר. היגר לאמריקה, חי בפיטסבורג ונקרא שם אייב (אברהם) קנטור. נפטר ביולי 1959.",
+      "biography": "אברהם היה אחיה של הניה ברד, בן גולדברג ורעיה לבית ויינר, לפי אילן היוחסין של משפחת ברד (קובץ Word ששלחה צבייה קליימן ב-28 בדצמבר 2026, בלי שם מחבר ובלי תאריך). באמריקה הוא חי בפיטסבורג שבפנסילבניה ונקרא אייב (אברהם) קנטור, ובמפתח למודעת האבל שלו הוא רשום בשם אברהם קנטור גולדברג. אשתו נקראה אנני.\n\nעל מצבתו כתוב שנולד ב-14 באפריל 1882 ונפטר ב-13 ביולי 1959 (אתר Find a Grave, מספר 189497242).\n\nאיך יודעים שזה הוא? המפתח למודעת האבל של סמואל גולדברג מאויל סיטי (9 במאי 1957) מונה שני אחים, בוריס קנטור ואייב קנטור, והמפתח למודעה של אברהם (15 ביולי 1959) מונה את אחיו בוריס קנטור. סמואל, אברהם ובוריס הם גם שלושת האחים באילן המשפחתי. את המודעות עצמן עוד לא ראינו. לא ידוע איזה משני שמות המשפחה, גולדברג או קנטור, היה המקורי.",
       "vitals": [
         {
           "field": "דור",
@@ -14958,8 +14963,18 @@ window.GENEALOGY_DATA = {
           "source": "עץ המשפחה"
         },
         {
+          "field": "לידה",
+          "value": "14 באפריל 1882",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "פיטסבורג, פנסילבניה",
+          "source": "ארכיון משפחתי"
+        },
+        {
           "field": "פטירה",
-          "value": "לא ידוע",
+          "value": "13 ביולי 1959",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -14978,8 +14993,8 @@ window.GENEALOGY_DATA = {
     },
     "Col_Boris_Harold_Goldberg": {
       "id": "Col_Boris_Harold_Goldberg",
-      "nameHe": "בוריס הרולד גולדברג",
-      "nameOrig": "Boris Harold Goldberg",
+      "nameHe": "בוריס הרולד גולדברג (קנטור)",
+      "nameOrig": "Boris Harold Kentor (Goldberg)",
       "initials": "בג",
       "generation": 6,
       "line": "kleiman",
@@ -14987,11 +15002,11 @@ window.GENEALOGY_DATA = {
       "isLiving": false,
       "isHypothesis": false,
       "hypothesisOf": null,
-      "evidenceTier": "moderate_signal",
-      "bornShort": "",
+      "evidenceTier": "strong_signal",
+      "bornShort": "1886/1887, אודסה",
       "aliyahShort": "",
-      "diedShort": "לא ידוע",
-      "originShort": "",
+      "diedShort": "1968, לוס אנג'לס, קליפורניה",
+      "originShort": "אודסה ← לונדון ← פיטסבורג ← לוס אנג'לס",
       "occupationShort": "",
       "father": "Unknown_Goldberg",
       "mother": "Raaya_Weiner_Goldberg",
@@ -15006,13 +15021,14 @@ window.GENEALOGY_DATA = {
         "Henia_Bard",
         "Col_Lena_Goldberg_Polak",
         "Col_Avraham_Goldberg",
-        "Col_Samuel_Goldberg"
+        "Col_Samuel_Goldberg",
+        "Col_Sarah_Rachel_Kentor_Lockhart"
       ],
       "hypothesisLinks": [],
       "locations": [],
       "primaryDoc": "",
-      "summaryHe": "אחיה של הניה ברד (לבית גולדברג), בן גולדברג ורעיה לבית ויינר. (לפי אילן היוחסין המשפחתי של משפחת ברד, 2026).",
-      "biography": "אחיה של הניה ברד (לבית גולדברג), בן גולדברג ורעיה לבית ויינר. מתועד באילן יוחסין משפחת בארד (קובץ Word שנמסר על ידי צבייה קליימן, 28 בדצמבר 2026; ללא שם מחבר או תאריך). תאריכים ומקומות אינם מצוינים במסמך.",
+      "summaryHe": "אחיה של הניה ברד (לבית גולדברג), בן גולדברג ורעיה לבית ויינר. היה טבח באוניות, ובמרץ 1914 הגיע מלונדון לאמריקה באונייה «מאורטניה». שם נקרא בוריס הרולד קנטור. נפטר ב-1968.",
+      "biography": "בוריס הרולד היה אחיה של הניה ברד, בן גולדברג ורעיה לבית ויינר, לפי אילן היוחסין של משפחת ברד (קובץ Word ששלחה צבייה קליימן ב-28 בדצמבר 2026, בלי שם מחבר ובלי תאריך). באמריקה נקרא בוריס הרולד קנטור.\n\nהוא היה טבח באוניות וגר בלונדון. ב-7 במרץ 1914 הפליג מליוורפול באונייה «מאורטניה», וב-13 במרץ הגיע לניו יורק. ברשימת הנוסעים כתוב שהוא בן 26, שיש לו קעקוע של עוגן ושל נשר, ושהוא נוסע אל אחותו שרה בפיטסבורג. אחר כך גר בפיטסבורג, ובסביבות 1920 גם באויל סיטי, העיר של אחיו סמואל. ב-1921 ביקש אזרחות אמריקאית. הוא נפטר ב-1968 במחוז לוס אנג'לס. אשתו רוז נפטרה ב-1979.\n\nבמפתח הפטירות של קליפורניה רשום ששם הנעורים של אמו היה ויינר, בדיוק כמו באילן המשפחתי.\n\nהתאריכים לא זהים: על לוח הזיכרון שלו כתוב 1886, ובבקשת האזרחות 7 בינואר 1887. אולי זה אותו יום, כי 7 בינואר 1887 היה ברוסיה 26 בדצמבר 1886 לפי הלוח הישן. בכל המסמכים האמריקאיים שלו כתוב שנולד באודסה, אבל סמואל נולד באזור קובל, וההבדל עדיין לא מוסבר.",
       "vitals": [
         {
           "field": "דור",
@@ -15020,8 +15036,18 @@ window.GENEALOGY_DATA = {
           "source": "עץ המשפחה"
         },
         {
+          "field": "לידה",
+          "value": "1886/1887, אודסה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "אודסה ← לונדון ← פיטסבורג ← לוס אנג'לס",
+          "source": "ארכיון משפחתי"
+        },
+        {
           "field": "פטירה",
-          "value": "לא ידוע",
+          "value": "1968, לוס אנג'לס, קליפורניה",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -15033,6 +15059,7 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1914_manifest_boris_kantor",
         "doc_family_tree_bard"
       ],
       "sex": "M",
@@ -15049,11 +15076,11 @@ window.GENEALOGY_DATA = {
       "isLiving": false,
       "isHypothesis": false,
       "hypothesisOf": null,
-      "evidenceTier": "moderate_signal",
-      "bornShort": "",
+      "evidenceTier": "strong_signal",
+      "bornShort": "1867/1870, ליד קובל, ווהלין",
       "aliyahShort": "",
-      "diedShort": "לא ידוע",
-      "originShort": "",
+      "diedShort": "8 במאי 1957, אויל סיטי, פנסילבניה",
+      "originShort": "קובל (האזור), ווהלין ← אויל סיטי, פנסילבניה",
       "occupationShort": "",
       "father": "Unknown_Goldberg",
       "mother": "Raaya_Weiner_Goldberg",
@@ -15068,13 +15095,14 @@ window.GENEALOGY_DATA = {
         "Henia_Bard",
         "Col_Lena_Goldberg_Polak",
         "Col_Avraham_Goldberg",
-        "Col_Boris_Harold_Goldberg"
+        "Col_Boris_Harold_Goldberg",
+        "Col_Sarah_Rachel_Kentor_Lockhart"
       ],
       "hypothesisLinks": [],
       "locations": [],
       "primaryDoc": "",
-      "summaryHe": "אחיה של הניה ברד (לבית גולדברג), בן גולדברג ורעיה לבית ויינר; נשוי לפאני (Fanny). (לפי אילן היוחסין המשפחתי של משפחת ברד, 2026).",
-      "biography": "אחיה של הניה ברד (לבית גולדברג), בן גולדברג ורעיה לבית ויינר; נשוי לפאני (Fanny). מתועד באילן יוחסין משפחת בארד (קובץ Word שנמסר על ידי צבייה קליימן, 28 בדצמבר 2026; ללא שם מחבר או תאריך). תאריכים ומקומות אינם מצוינים במסמך. כנראה הוא סמואל גולדברג מאויל סיטי, פנסילבניה (נולד בקובל בערך ב-1870, נפטר ב-1957), כי שמות האישה וארבעת הבנים תואמים; הזיהוי עדיין בבדיקה.",
+      "summaryHe": "אחיה של הניה ברד (לבית גולדברג), בן גולדברג ורעיה לבית ויינר; נשוי לפאני (Fanny). היגר לאמריקה בסביבות 1900 וחי באויל סיטי שבפנסילבניה. נפטר ב-8 במאי 1957.",
+      "biography": "סמואל היה אחיה של הניה ברד, בן גולדברג ורעיה לבית ויינר, לפי אילן היוחסין של משפחת ברד (קובץ Word ששלחה צבייה קליימן ב-28 בדצמבר 2026, בלי שם מחבר ובלי תאריך). הוא נולד באזור קובל, היגר לאמריקה, ואשתו פאני והבנים באו אחריו ב-1904. הם גרו באויל סיטי שבפנסילבניה.\n\nבמפקד האוכלוסין של 1920 כתוב שלסמואל היה מגרש גרוטאות, ששלושה מבניו היו שותפים בו, ושאשתו ניהלה חנות מכולת. ארבעת הבנים היו סיימון, ויליאם (נפטר ב-1958), צ'רלס והארי (נפטר ב-1993). סמואל נפטר ב-8 במאי 1957.\n\nאיך יודעים שזה הוא? שמות האישה וארבעת הבנים זהים לשמות באילן המשפחתי. המפתח למודעת האבל שלו (9 במאי 1957) מונה את אחיו בוריס קנטור ואייב קנטור, וגם באילן המשפחתי אחיו הם בוריס הרולד ואברהם. את המודעה עצמה עוד לא ראינו.\n\nהתאריכים לא זהים: על המצבה כתוב שנולד ב-1867 (אתר Find a Grave, מספר 113082547), אבל לפי המפקד ולפי אילן יוחסין אמריקאי נולד בערך ב-1870. שנת ההגירה היא 1899 במפקד ו-1901 באילן האמריקאי. במפקד אשתו רשומה בשם אטה ולא פאני.",
       "vitals": [
         {
           "field": "דור",
@@ -15082,8 +15110,18 @@ window.GENEALOGY_DATA = {
           "source": "עץ המשפחה"
         },
         {
+          "field": "לידה",
+          "value": "1867/1870, ליד קובל, ווהלין",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קובל (האזור), ווהלין ← אויל סיטי, פנסילבניה",
+          "source": "ארכיון משפחתי"
+        },
+        {
           "field": "פטירה",
-          "value": "לא ידוע",
+          "value": "8 במאי 1957, אויל סיטי, פנסילבניה",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -15095,9 +15133,83 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1920_census_samuel_goldberg",
         "doc_family_tree_bard"
       ],
       "sex": "M",
+      "photos": []
+    },
+    "Col_Sarah_Rachel_Kentor_Lockhart": {
+      "id": "Col_Sarah_Rachel_Kentor_Lockhart",
+      "nameHe": "שרה רחל לוקהרט (לבית קנטור)",
+      "nameOrig": "Sarah Rachel Lockhart née Kentor",
+      "initials": "של",
+      "generation": 6,
+      "line": "kleiman",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "moderate_signal",
+      "bornShort": "בערך 1872",
+      "aliyahShort": "",
+      "diedShort": "26 בדצמבר 1944",
+      "originShort": "פיטסבורג, פנסילבניה",
+      "occupationShort": "",
+      "father": "Unknown_Goldberg",
+      "mother": "Raaya_Weiner_Goldberg",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Henia_Bard",
+        "Col_Lena_Goldberg_Polak",
+        "Col_Avraham_Goldberg",
+        "Col_Boris_Harold_Goldberg",
+        "Col_Samuel_Goldberg"
+      ],
+      "hypothesisLinks": [],
+      "locations": [],
+      "primaryDoc": "",
+      "summaryHe": "כנראה אחותה של הניה ברד (לבית גולדברג). חיה בפיטסבורג שבאמריקה. על מצבתה כתוב «שרה רחל בת ר' טוביה», ומכאן השם שהיה כנראה לאביה של הניה.",
+      "biography": "שרה רחל לוקהרט, לבית קנטור, הייתה כנראה אחותה של הניה ברד. היא חיה בפיטסבורג שבפנסילבניה. בעלה היה ג'וזף לוקהרט, וב-1930 היא כבר הייתה אלמנה.\n\nלמה כנראה? כשבוריס קנטור, אחיה של הניה, הגיע לאמריקה ב-1914, הוא רשם שהוא נוסע אל אחותו שרה בפיטסבורג. שם המשפחה שלה כתוב שם משובש וקשה לקריאה, אבל הוא מתחיל ב-L. שרה לוקהרט מפיטסבורג נולדה בשם קנטור, לפי רישיונות הנישואין של שניים מבניה (1937 ו-1939). לעומת זאת, באילן היוחסין של משפחת ברד היא לא מופיעה.\n\nעל מצבתה כתוב בעברית «פ\"נ שרה רחל בת ר' טוביה», ובאנגלית שנפטרה ב-26 בדצמבר 1944, בגיל 72 (אתר Find a Grave, מספר 167550434). זה המקור היחיד לשם של אביה. בדף שלה באתר כתוב תאריך אחר, 12 בדצמבר, ולפי מפקד 1930 נולדה בערך ב-1875.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "בערך 1872",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "פיטסבורג, פנסילבניה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "26 בדצמבר 1944",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1914_manifest_boris_kantor"
+      ],
+      "sex": "F",
       "photos": []
     },
     "Col_Lea_Bard_Fishbein": {
@@ -17313,6 +17425,53 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_1914_manifest_boris_kantor",
+      "title": "בוריס קנטור מגיע לאמריקה באונייה «מאורטניה» (1914)",
+      "category": "civil_scan",
+      "date": "13 במרץ 1914",
+      "year": 1914,
+      "location": null,
+      "locationLabel": "נמל ניו יורק, ארצות הברית",
+      "archive": "רשימות הנוסעים לניו יורק, הארכיון הלאומי של ארצות הברית (דרך FamilySearch: 3Q9M-C9T6-2RMX, 3Q9M-C9T6-2R96)",
+      "language": "אנגלית",
+      "summary": "השורה של בוריס, אחיה של הניה ברד, ברשימת הנוסעים. הוא רשום בשם בוריס קנטור, בן 26, טבח באוניות, יהודי מרוסיה, שגר בלונדון. הוא נוסע אל אחותו שרה, ברחוב פסטור 1320 בפיטסבורג. שם המשפחה שלה כתוב משובש, וכנראה זו שרה רחל לוקהרט. בתמונה הכותרות והשורה שלו בלבד, משני חלקי הדף.",
+      "image": "assets/evidence/manifest_1914_mauretania_boris_kantor.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Boris_Harold_Goldberg",
+        "Col_Sarah_Rachel_Kentor_Lockhart"
+      ],
+      "externalUrl": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9T6-2RMX",
+      "externalLabel": "FamilySearch (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "LIST OR MANIFEST OF ALIEN PASSENGERS FOR THE UNITED STATES IMMIGRATION OFFICER AT PORT OF ARRIVAL\nS.S. MAURETANIA   sailing from LIVERPOOL   7 MAR 1914\nArriving at Port of NEW YORK   13 MAR 1914        List 5   (68)\n\nNo. on List                        3\nFamily Name / Given Name           Kantor  Boris\nAge                                26\nSex / Married or Single            [ditto: m]  [ditto: S]\nCalling or Occupation              Ships Chef\nAble to read / write               [ditto: yes]  [ditto: yes]\nNationality                        Russia\nRace or People                     Hebrew\nLast Permanent Residence           [ditto: England]  [ditto: London]\nNearest relative or friend         Friend Mr Bradley\nin country whence alien came       14 Curate Rd Cabbage Hall Liverpool\nFinal Destination                  Pa  Pittsburg\nWhether in possession of $50       more\nWhether going to join a relative   Sister Serah L[e?]r[a?]ko[?]k\nor friend                          1320 Pasture St Pittsburg Pa\nHeight                             5 6\nComplexion / Hair / Eyes           Fresh  Dark  Blue\nMarks of Identification            Tattoo marks  Eagle on wr[ist?]  anchor on right arm\nPlace of Birth                     Russia  Odessa",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "האונייה «מאורטניה» הפליגה מליוורפול ב-7 במרץ 1914 והגיעה לניו יורק ב-13 במרץ 1914. שורה 3: קנטור בוריס, בן 26, רווק, טבח באוניות, קורא וכותב, אזרח רוסיה, יהודי. מקום המגורים האחרון: לונדון, אנגליה. חבר באנגליה: מר ברדלי, ליוורפול. היעד: פיטסבורג, פנסילבניה. נוסע אל אחותו שרה [שם משפחה לא ברור], רחוב פסטור 1320, פיטסבורג. עיניים כחולות ושיער כהה. קעקועים: נשר [כנראה על פרק היד] ועוגן על יד ימין. נולד באודסה, רוסיה."
+      ],
+      "facts": [
+        {
+          "field": "האחות",
+          "value": "השם הפרטי שרה (Serah) ברור. שם המשפחה מתחיל ב-L וכתוב משובש, ואי אפשר לקרוא בו «לוקהרט» בוודאות. הזיהוי עם שרה רחל לוקהרט מפיטסבורג, לבית קנטור, הוא «כנראה»"
+        },
+        {
+          "field": "הגיל",
+          "value": "26 במרץ 1914 מתאים ללידה ב-1887 או 1888. בבקשת האזרחות שלו כתוב 7 בינואר 1887, ועל לוח הזיכרון 1886"
+        },
+        {
+          "field": "התמונה",
+          "value": "הכותרות ושורה 3 בלבד, משני חלקי הדף. שאר הנוסעים הוסרו"
+        }
+      ],
+      "notes": []
+    },
+    {
       "id": "doc_1917_birth_jochweta",
       "title": "תעודת לידה #6 בקרסנוברוד (1917) - יוכבד גורטלר",
       "category": "civil_scan",
@@ -17385,6 +17544,60 @@ window.GENEALOGY_DATA = {
       "notes": [
         "Significance\nזו תעודת הלידה של יוכבד גורטלר-נוס, אחותו הצעירה של שמואל גורטלר (הסבא-רבא), שכתבה פרק בספר היזכור של קרסנוברוד. התעודה מוכיחה שאמה היא אתלה לבית ליבל, אמו של שמואל, ולכן יוכבד הייתה אחותו המלאה ולא אחות למחצה, וקובעת את תאריך לידתה: 2 במאי 1917."
       ]
+    },
+    {
+      "id": "doc_1920_census_samuel_goldberg",
+      "title": "משפחת סמואל גולדברג במפקד האוכלוסין, אויל סיטי (1920)",
+      "category": "civil_scan",
+      "date": "10-11 בפברואר 1920",
+      "year": 1920,
+      "location": null,
+      "locationLabel": "אויל סיטי, פנסילבניה, ארצות הברית",
+      "archive": "מפקד האוכלוסין של ארצות הברית 1920, הארכיון הלאומי (דרך FamilySearch: 33SQ-GRJF-XCL)",
+      "language": "אנגלית",
+      "summary": "סמואל גולדברג, אחיה של הניה ברד, עם אשתו והילדים באויל סיטי. הוא בן 50, בעל מגרש גרוטאות, ושלושת בניו הגדולים שותפים בו. האישה, שרשומה כאן בשם אטה, מנהלת חנות מכולת. סמואל הגיע לאמריקה ב-1899 והמשפחה ב-1904. בתמונה הכותרות והשורות של המשפחה בלבד.",
+      "image": "assets/evidence/census_1920_oil_city_samuel_goldberg.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Samuel_Goldberg"
+      ],
+      "externalUrl": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJF-XCL",
+      "externalLabel": "FamilySearch (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "FOURTEENTH CENSUS OF THE UNITED STATES: 1920 - POPULATION\nState Pennsylvania   County Venango   Oil City   Ward 3rd\nSupervisor's District 17   Enumeration District 127   Sheet 15 A\nEnumerated by me on the 10th-11 day of February, 1920.   Clara M Netzler, Enumerator\n\nHouse 11   Dwelling 284   Family 334   Owned, free of mortgage\nLine  Name             Relation  Sex Age      Immigr.  Natur.   Birthplace    Occupation\n19    Goldberg Samuel  Head      M   50  M    1899     Na 1909  Russia        Keeper, Junk Yard\n20    -- Etta          Wife      F   45  M    1904     Na 1909  Russia        Keeper, Grocery store\n21    -- Simon         Son       M   25  S    1904     Na 1909  Russia        Partnership, Junk Yard\n22    -- William       Son       M   23  S    1904     Na 1909  Russia        Partnership, Junk Yard\n23    -- Charles       Son       M   21  S    1904     Na 1909  Russia        Partnership, Junk Yard\n24    -- Alice         Daughter  F   13  S                      Pennsylvania  none\nMother tongue (lines 19-23) and parents' mother tongue: Jewish. Parents' birthplace: Russia.",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "אויל סיטי, מחוז ונאנגו, פנסילבניה, רובע 3, 10-11 בפברואר 1920. בית 11, בבעלות המשפחה. סמואל גולדברג, ראש המשפחה, בן 50, הגיע ב-1899, קיבל אזרחות ב-1909, בעל מגרש גרוטאות. אטה, אשתו, בת 45, הגיעה ב-1904, בעלת חנות מכולת. הבנים סיימון (25), ויליאם (23) וצ'רלס (21), הגיעו ב-1904, שותפים במגרש הגרוטאות. אליס, בת, 13, נולדה בפנסילבניה. שפת האם: יידיש («Jewish»). כולם חוץ מאליס נולדו ברוסיה."
+      ],
+      "facts": [
+        {
+          "field": "זיהוי",
+          "value": "שמות שלושת הבנים הגדולים, העיר והעיסוק מתאימים למשפחת סמואל ופאני גולדברג"
+        },
+        {
+          "field": "שם האישה",
+          "value": "כאן כתוב אטה, ובשאר המקורות פאני"
+        },
+        {
+          "field": "«אליס»",
+          "value": "כנראה טעות של הפוקד. לסמואל היה בן רביעי, הארי, שנולד ב-1906 בפנסילבניה, ובת בשם אליס לא מופיעה בשום מקור אחר"
+        },
+        {
+          "field": "גיל",
+          "value": "50 ב-1920 מתאים ללידה בערך ב-1870. על המצבה כתוב 1867"
+        },
+        {
+          "field": "התמונה",
+          "value": "הכותרות ושורות 19-24 בלבד. שאר המשפחות בדף הוסרו"
+        }
+      ],
+      "notes": []
     },
     {
       "id": "doc_1922_birth_izaak_lajter",
@@ -27355,7 +27568,7 @@ window.GENEALOGY_DATA = {
           "url": ""
         },
         {
-          "text": "FamilySearch (דורש כניסה): רישיונות נישואין בניו יורק אחרי 1950 עם כלה ברנבלט; עתירות ההתאזרחות של ליטמן וסורה ברנבלט (1940, SDNY 348886-348887).",
+          "text": "FamilySearch (דורש כניסה): רישיונות נישואין בניו יורק אחרי 1950 עם כלה ברנבלט.",
           "url": ""
         }
       ]
