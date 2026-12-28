@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 28.12.2026 · 09:56
+// נבנה בתאריך: 28.12.2026 · 10:06
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -12,11 +12,11 @@ window.GENEALOGY_DATA = {
     "totalPeopleNodes": 173,
     "strongSignalCount": 130,
     "moderateSignalCount": 11,
-    "scansArchived": 122,
+    "scansArchived": 123,
     "yizkorPhotosCount": 9,
     "provenPlaces": 12,
     "timelineEvents": 58,
-    "generatedAt": "28.12.2026 · 09:56"
+    "generatedAt": "28.12.2026 · 10:06"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -8648,7 +8648,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "אביה של שרה (סרקה) ברנבלט, אמם של יעקב וצבי. נזכר כאבי הכלה בתעודת הנישואין מטרנוגרוד (1926 #11). המשפחה אישרה (2026).",
-      "biography": "זלמן פינחס וייסמן מטרנוגרוד נזכר כאבי הכלה סרקה וייסמן בתעודת הנישואין #11 בטרנוגרוד (1926), בנישואיה לחיים פלטיאל ברנבלט. אשתו: שרה פייגה לבית בראונשטיין. המשפחה אישרה בדצמבר 2026 שהשמות תואמים למה שקרובה זוכרת. מתי ואיפה נפטר, לא ידוע.",
+      "biography": "זלמן פינחס וייסמן מטרנוגרוד נזכר כאבי הכלה סרקה וייסמן בתעודת הנישואין #11 בטרנוגרוד (1926), בנישואיה לחיים פלטיאל ברנבלט. אשתו: שרה פייגה לבית בראונשטיין. המשפחה אישרה בדצמבר 2026 שהשמות תואמים למה שקרובה זוכרת. מתי ואיפה נפטר, לא ידוע. על מצבת בנו זאב וולף וייסמן בשדה יהושע בחיפה (ח\"ק #46131, 1980) מופיע שמו העברי המלא: «פנחס שלמה» (זלמן הוא כינוי יידי לשלמה).",
       "vitals": [
         {
           "field": "דור",
@@ -8680,7 +8680,8 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [
         "doc_1923_death_szmul_wajsman",
-        "doc_1926_marriage_berenblat_wajsman"
+        "doc_1926_marriage_berenblat_wajsman",
+        "doc_kdh_zeev_wolf_weisman"
       ],
       "sex": "M",
       "photos": []
@@ -8755,7 +8756,8 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [
         "doc_1923_death_szmul_wajsman",
-        "doc_1926_marriage_berenblat_wajsman"
+        "doc_1926_marriage_berenblat_wajsman",
+        "doc_kdh_zeev_wolf_weisman"
       ],
       "sex": "F",
       "photos": []
@@ -13987,8 +13989,8 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "15 בינואר 1895, טרנוגרוד",
       "aliyahShort": "",
-      "diedShort": "אחרי השואה (ישראל)",
-      "originShort": "טרנוגרוד ← ישראל",
+      "diedShort": "19 בדצמבר 1980 (י\"ב טבת תשמ\"א), חיפה",
+      "originShort": "טרנוגרוד ← חיפה",
       "occupationShort": "",
       "father": "Zelman_Wajsman",
       "mother": "Sura_Fajga_Braunsztajn",
@@ -14004,11 +14006,12 @@ window.GENEALOGY_DATA = {
       ],
       "hypothesisLinks": [],
       "locations": [
-        "tomaszow_tarnogrod"
+        "tomaszow_tarnogrod",
+        "haifa"
       ],
-      "primaryDoc": "",
-      "summaryHe": "אחיה של שרה (סרקה) ברנבלט (לבית וייסמן), בן זלמן פינחס ושרה פייגה לבית בראונשטיין. נולד בטרנוגרוד ב-15 בינואר 1895 ושרד לישראל (כרטיס ארולסן).",
-      "biography": "וולף וייסמן נולד בטרנוגרוד ב-15 בינואר 1895 לזלמן פינחס וייסמן ושרה פייגה לבית בראונשטיין (Arolsen Red Line Card #103943150, דרך JewishGen). שרד את השואה והגיע לישראל.",
+      "primaryDoc": "doc_kdh_zeev_wolf_weisman",
+      "summaryHe": "אחיה של שרה (סרקה) ברנבלט (לבית וייסמן), בן פנחס שלמה (זלמן פינחס) ושרה פייגה לבית בראונשטיין. נולד בטרנוגרוד ב-15 בינואר 1895, שרד ועלה לחיפה, ונפטר ב-19 בדצמבר 1980 בגיל 85 (קבור בשדה יהושע).",
+      "biography": "זאב וולף וייסמן נולד בטרנוגרוד ב-15 בינואר 1895 לפנחס שלמה (זלמן פינחס) וייסמן ושרה פייגה לבית בראונשטיין (Arolsen Red Line Card #103943150, דרך JewishGen). שרד את השואה והשתקע בחיפה. נפטר בערב שבת י\"ב בטבת תשמ\"א (19 בדצמבר 1980) בגיל 85, ונטמן בבית העלמין שדה יהושע (כפר סמיר) בחיפה (חלקה לז, שורה 2, מקום 5; חברה קדישא חיפה #46131). על מצבתו נחקק: «ר' זאב וולף ויסמן ז\"ל בן פנחס שלמה ושרה, גווע בשיבה טובה זקן ושבע ימים, ערש\"ק י\"ב בטבת תשמ\"א».",
       "vitals": [
         {
           "field": "דור",
@@ -14022,12 +14025,12 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "מוצא ומגורים",
-          "value": "טרנוגרוד ← ישראל",
+          "value": "טרנוגרוד ← חיפה",
           "source": "ארכיון משפחתי"
         },
         {
           "field": "פטירה",
-          "value": "אחרי השואה (ישראל)",
+          "value": "19 בדצמבר 1980 (י\"ב טבת תשמ\"א), חיפה",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -14038,7 +14041,9 @@ window.GENEALOGY_DATA = {
       "externalUrls": [],
       "vaultFile": "",
       "vaultUrl": "",
-      "documents": [],
+      "documents": [
+        "doc_kdh_zeev_wolf_weisman"
+      ],
       "sex": "M",
       "photos": []
     },
@@ -18585,6 +18590,68 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_kdh_zeev_wolf_weisman",
+      "title": "מצבת ר' זאב וולף וייסמן ז\"ל - שדה יהושע, חיפה (1980)",
+      "category": "headstone",
+      "date": "19 בדצמבר 1980 (י\"ב טבת תשמ\"א)",
+      "year": 1980,
+      "location": "haifa",
+      "locationLabel": "בית העלמין שדה יהושע (כפר סמיר), חיפה (חלקה לז, שורה 2, מקום 5)",
+      "archive": "חברה קדישא חיפה (kdh.org.il #46131)",
+      "language": "עברית",
+      "summary": "מצבתו של זאב וולף וייסמן, אחיה של שרה (סרקה) ברנבלט, בשדה יהושע בחיפה: «ר' זאב וולף ויסמן ז\"ל בן פנחס שלמה ושרה», נפטר ערב שבת י\"ב בטבת תשמ\"א (19 בדצמבר 1980) בגיל 85. מאשרת את שמו העברי המלא של האב (פנחס שלמה = זלמן פינחס).",
+      "image": "assets/evidence/kdh_46131_zeev_wolf_weisman.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Wolf_Wajsman",
+        "Zelman_Wajsman",
+        "Sura_Fajga_Braunsztajn"
+      ],
+      "externalUrl": "https://kdh.org.il/regular-serch/search-results-deceased/grave-info/?deceased=46131",
+      "externalLabel": "חברה קדישא חיפה (רשומה #46131)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "הצור תמים פעלו\nציון לנפש\nר' זאב וולף ויסמן ז\"ל\nבן פנחס שלמה ושרה\nגווע בשיבה טובה\nזקן ושבע ימים\nערש\"ק י\"ב בטבת תשמ\"א\nת נ צ ב \" ה",
+          "dir": "rtl"
+        }
+      ],
+      "translations": [
+        "המצבה בעברית: «הצור תמים פעלו / ציון לנפש / ר' זאב וולף ויסמן ז\"ל / בן פנחס שלמה ושרה / גווע בשיבה טובה / זקן ושבע ימים / ערב שבת קודש י\"ב בטבת תשמ\"א / תנצב\"ה»."
+      ],
+      "facts": [
+        {
+          "field": "הנפטר (דור 4, ענף צדדי)",
+          "value": "זאב וולף וייסמן (Wolf Wajsman), אחיה של שרה (סרקה) ברנבלט"
+        },
+        {
+          "field": "הורים (דור 5)",
+          "value": "פנחס שלמה (זלמן פינחס וייסמן) ושרה (שרה פייגה לבית בראונשטיין)"
+        },
+        {
+          "field": "לידה (לפי רישום ח\"ק חיפה)",
+          "value": "פולין, 01/01/1895 (רישום שנת לידה כללי התואם בדיוק את 15 בינואר 1895 בטרנוגרוד מארכיון ארולסן #103943150)"
+        },
+        {
+          "field": "פטירה",
+          "value": "ערב שבת, י\"ב בטבת תשמ\"א - 19 בדצמבר 1980, בגיל 85"
+        },
+        {
+          "field": "מיקום הקבר",
+          "value": "בית העלמין שדה יהושע (כפר סמיר), חיפה - חלקה לז, שורה 2, מקום 5"
+        },
+        {
+          "field": "מקור",
+          "value": "חברה קדישא חיפה, רשומה #46131 (https://kdh.org.il/regular-serch/search-results-deceased/grave-info/?deceased=46131), תמונה picmaz/46459.jpg"
+        }
+      ],
+      "notes": [
+        "Significance\nמאמתת את מקום קבורתו ותאריך פטירתו המדויק של וולף (זאב) וייסמן בחיפה (באותו בית עלמין שבו קבורים גיסו חיים פלטיאל ברנבלט ואחיינו יעקב), וכן חושפת לראשונה כי שמו העברי המלא של אביו זלמן פינחס וייסמן היה פנחס שלמה (זלמן = כינוי יידי לשלמה)."
+      ]
+    },
+    {
       "id": "doc_headstone_mina_cohen",
       "title": "מצבה - מינה כהן ואחותה חוה, בנות יעקב נדלר",
       "category": "headstone",
@@ -22491,6 +22558,7 @@ window.GENEALOGY_DATA = {
         "Avraham_Unknown_Surname",
         "Golda_Gurtler",
         "Col_Dvora_Barenblat",
+        "Col_Wolf_Wajsman",
         "Col_Zehava_Fisz",
         "Col_Chava_Weissman",
         "Chaim_Barenblat",
@@ -22514,6 +22582,7 @@ window.GENEALOGY_DATA = {
         "doc_headstone_shmuel",
         "doc_headstone_dvora_goldstein",
         "doc_headstone_meir_cohen",
+        "doc_kdh_zeev_wolf_weisman",
         "doc_headstone_mina_cohen",
         "doc_headstone_zigo_stoleru",
         "doc_headstone_moshe_barenblat",
