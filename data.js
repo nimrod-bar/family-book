@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 28.12.2026 · 16:32
+// נבנה בתאריך: 28.12.2026 · 16:44
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -8,15 +8,15 @@ window.GENEALOGY_DATA = {
   "stats": {
     "generationsReached": 9,
     "earliestEra": "1760–1775 בקירוב",
-    "deceasedProfiled": 161,
-    "totalPeopleNodes": 193,
-    "strongSignalCount": 150,
+    "deceasedProfiled": 162,
+    "totalPeopleNodes": 195,
+    "strongSignalCount": 151,
     "moderateSignalCount": 11,
     "scansArchived": 162,
     "yizkorPhotosCount": 9,
     "provenPlaces": 16,
     "timelineEvents": 63,
-    "generatedAt": "28.12.2026 · 16:32"
+    "generatedAt": "28.12.2026 · 16:44"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -1493,7 +1493,16 @@ window.GENEALOGY_DATA = {
         "doc_1952_marriage_certificate_barenblat_gurtler"
       ],
       "sex": "F",
-      "photos": []
+      "photos": [
+        {
+          "src": "family/img/face_golda.jpg",
+          "caption": ""
+        },
+        {
+          "src": "family/img/dubi_shoshi_wedding.jpg",
+          "caption": "ארבעה דורות בחתונה של דובי ושושי: גולדה (עם הפרחים), הבת צפורה (שלישית מימין), הנכד מוטי (ראשון מימין) והנין נמרוד (יושב באמצע)"
+        }
+      ]
     },
     "Iosif_Cohn": {
       "id": "Iosif_Cohn",
@@ -2489,7 +2498,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "נולד בחיפה ב-4 ביוני 1954, בנם של יעקב ברנבלט וצפורה לבית גורטלר. נשא את שם המשפחה העברי «בר», שקוצר מן השם «ברנבלט» כשנשלח, כאיש קבע, בשליחות לארצות הברית ולאיטליה. נפטר בשנת 2010.",
-      "biography": "מרדכי יוסף (מוטי) בר נולד בחיפה ב-4 ביוני 1954 להוריו יעקב ברנבלט וצפורה פייגה לבית גורטלר, שניהם ניצולי שואה מפולין שעלו לארץ והקימו את ביתם בחיפה. בתעודת הנישואין שלו משנת 1976 שמותיו רשומים בסדר «יוסף מרדכי», שם המשפחה עדיין ברנבלט, והוא רשום כחייל (תעודת נישואין, המועצה הדתית חיפה, 1976 (עותק משפחתי)). מוטי היה איש קבע בצבא. לפי רחל, כשנשלח בשליחות לארצות הברית ולאיטליה ביקשו מהמשפחה לעברת את שם המשפחה, וכך ברנבלט הפך ל«בר» (עדות המשפחה).",
+      "biography": "מרדכי יוסף (מוטי) בר נולד בחיפה ב-4 ביוני 1954 להוריו יעקב ברנבלט וצפורה פייגה לבית גורטלר, שניהם ניצולי שואה מפולין שעלו לארץ והקימו את ביתם בחיפה. בתעודת הנישואין שלו משנת 1976 שמותיו רשומים בסדר «יוסף מרדכי», שם המשפחה עדיין ברנבלט, והוא רשום כחייל (תעודת נישואין, המועצה הדתית חיפה, 1976 (עותק משפחתי)). מוטי היה איש קבע בצבא. לפי רחל, כשנשלח בשליחות לארצות הברית ולאיטליה ביקשו מהמשפחה לעברת את שם המשפחה, וכך ברנבלט הפך ל«בר» (עדות המשפחה). השליחות בארצות הברית הייתה כנראה בסביבות 1980, בעיקר במינסוטה (עדות המשפחה).",
       "vitals": [
         {
           "field": "שם מלא",
@@ -2566,6 +2575,10 @@ window.GENEALOGY_DATA = {
           "caption": "מוטי, נער (שלישי מימין, בסוודר הלבן), בברית של נתן, הבן של הדוד צבי. מאחוריו אבא שלו יעקב, ובאמצע אמא שלו צפורה ואחותו ציונה"
         },
         {
+          "src": "family/img/moti_tzipora_baby_nimrod.jpg",
+          "caption": "מוטי מחזיק את נמרוד התינוק. מימין עומדת צפורה, אמא של מוטי"
+        },
+        {
           "src": "family/img/moti_new_york_liberty.jpg",
           "caption": "מוטי בניו יורק, ליד פסל החירות, בזמן השליחות שלו בארצות הברית"
         },
@@ -2576,6 +2589,18 @@ window.GENEALOGY_DATA = {
         {
           "src": "family/img/moti_rachel_bench.jpg",
           "caption": "מוטי ורחל בטיול"
+        },
+        {
+          "src": "family/img/moti_arnon_brit.jpg",
+          "caption": "מוטי, עטוף בטלית, מחזיק את ארנון התינוק בברית שלו. מאחור, מימין, עומד יוני"
+        },
+        {
+          "src": "family/img/nimrod_bar_mitzvah.jpg",
+          "caption": "בר המצווה של נמרוד, עם מוטי (משמאל) ורחל (מימין)"
+        },
+        {
+          "src": "family/img/hadar_graduation.jpg",
+          "caption": "טקס הסיום של הדר בתיכון. מימין לשמאל: ארנון, מוטי, הדר ורחל"
         },
         {
           "src": "family/img/moti_trip_2008.jpg",
@@ -2735,8 +2760,20 @@ window.GENEALOGY_DATA = {
       "sex": "F",
       "photos": [
         {
+          "src": "family/img/face_paula_cohen.jpg",
+          "caption": ""
+        },
+        {
           "src": "assets/evidence/family_album_wedding_rafael_paula.jpg",
           "caption": "החתונה של רפא ופאולה"
+        },
+        {
+          "src": "family/img/arnon_brit_grandparents.jpg",
+          "caption": "ארנון, שרק נולד, עם הסבים והסבתות. מימין: פאולה עם הדר, רפא, רחל עם ארנון, צפורה, נמרוד ויעקב"
+        },
+        {
+          "src": "family/img/dubi_shoshi_wedding.jpg",
+          "caption": "החתונה של דובי ושושי. עומדים מימין: מוטי, רחל, צפורה, שושי, רפא, יעקב, דובי, ציונה ויוני. יושבים מימין: פאולה, נמרוד וגולדה"
         }
       ]
     },
@@ -3067,8 +3104,20 @@ window.GENEALOGY_DATA = {
       "sex": "M",
       "photos": [
         {
+          "src": "family/img/face_rafael_cohen.jpg",
+          "caption": ""
+        },
+        {
           "src": "assets/evidence/family_album_wedding_rafael_paula.jpg",
           "caption": "החתונה של רפא ופאולה"
+        },
+        {
+          "src": "family/img/arnon_brit_grandparents.jpg",
+          "caption": "ארנון, שרק נולד, עם הסבים והסבתות. מימין: פאולה עם הדר, רפא, רחל עם ארנון, צפורה, נמרוד ויעקב"
+        },
+        {
+          "src": "family/img/dubi_shoshi_wedding.jpg",
+          "caption": "החתונה של דובי ושושי. עומדים מימין: מוטי, רחל, צפורה, שושי, רפא, יעקב, דובי, ציונה ויוני. יושבים מימין: פאולה, נמרוד וגולדה"
         }
       ]
     },
@@ -3949,6 +3998,18 @@ window.GENEALOGY_DATA = {
         {
           "src": "assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
           "caption": "צפורה (באמצע, בשמלה המפוספסת) בברית של נתן, הבן של צבי. לפניה הבת שלה ציונה, ומימין בעלה יעקב והבן מוטי"
+        },
+        {
+          "src": "family/img/moti_tzipora_baby_nimrod.jpg",
+          "caption": "מוטי מחזיק את נמרוד התינוק. מימין עומדת צפורה, אמא של מוטי"
+        },
+        {
+          "src": "family/img/arnon_brit_grandparents.jpg",
+          "caption": "ארנון, שרק נולד, עם הסבים והסבתות. מימין: פאולה עם הדר, רפא, רחל עם ארנון, צפורה, נמרוד ויעקב"
+        },
+        {
+          "src": "family/img/dubi_shoshi_wedding.jpg",
+          "caption": "החתונה של דובי ושושי. עומדים מימין: מוטי, רחל, צפורה, שושי, רפא, יעקב, דובי, ציונה ויוני. יושבים מימין: פאולה, נמרוד וגולדה"
         }
       ]
     },
@@ -4301,10 +4362,12 @@ window.GENEALOGY_DATA = {
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [
-        "Tzipora_Barenblat"
+        "Tzipora_Barenblat",
+        "Col_Anna_Barenblat"
       ],
       "marriageInfo": {
-        "Tzipora_Barenblat": "נישואין: 24 בדצמבר 1952 (ו' בטבת תשי\"ג), חיפה, אולם \"כרמליה\""
+        "Tzipora_Barenblat": "נישואין: 24 בדצמבר 1952 (ו' בטבת תשי\"ג), חיפה, אולם \"כרמליה\"",
+        "Col_Anna_Barenblat": "נישואין שניים: כשנה אחרי פטירתה של צפורה"
       },
       "children": [
         "Mordechai_Yosef_Bar",
@@ -4323,7 +4386,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "doc_headstone_barenblat",
       "summaryHe": "נולד בפולין ב-10 במאי 1928 לחיים ושרה ברנבלט, התייתם מאמו בילדותו ושרד את השואה כנער, לפי המשפחה יחד עם אביו ואחיו ברוסיה (כנראה סיביר). אוניית המעפילים שלו נתפסה בידי הבריטים והוא נכלא במחנות המעצר בקפריסין לפני שהגיע לארץ בשנת 1948 והקים את ביתו בחיפה.",
-      "biography": "יעקב ברנבלט נולד בפולין ב-10 במאי 1928 לחיים ושרה ברנבלט. בבית קראו לו שרול יענקל (ישראל יעקב), על שם סבו של אביו, ישראל יעקב ברנבלט (זיכרונותיו של צבי). על פי המסורת המשפחתית אמו שרה נפטרה בעוד יעקב ואחיו היחיד צבי (הירש) היו ילדים קטנים. עם פרוץ מלחמת העולם השנייה היה בן 11, ובשחרור בן 17. לפי המשפחה, בזמן המלחמה עבר יחד עם אביו חיים ואחיו צבי דרך רוסיה (כנראה סיביר). הוא עלה על אוניית מעפילים, נתפס בידי הבריטים וגורש למחנות המעצר בקפריסין — ורק בשנת 1948 זכה לעלות לארץ ישראל ולהשתקע בחיפה. נישא לצפורה פייגה לבית גורטלר ונטמן לצידה בבית העלמין שדה יהושע בחיפה (חלקה 25, שורה 121, קבר 11א) בגיל 84. ב-1976 עבד כפקיד וגר בחיפה (תעודת נישואין, המועצה הדתית חיפה, 1976 (עותק משפחתי)). יעקב וצפורה נישאו בחיפה ביום רביעי, ו' בטבת תשי\"ג (24 בדצמבר 1952), באולם \"כרמליה\" ברחוב הרצליה; בתעודת הנישואין הוא רשום כפקיד, וגם הוריו, חיים ושרה, וגם הורי הכלה, גרו בחיפה (ההזמנה ותעודת הנישואין מאלבום המשפחה, 2026). לפי זיכרונותיו של אחיו צבי: המשפחה עברה את המלחמה בסיביר (מחוז אלטאי) ובאוזגן שבקירגיזסטן, שם חלה יעקב בטיפוס והחלים. ב-1946 חזרו ללודז' ויעקב הצטרף לתנועת המזרחי. יעקב ואביו עלו בעלייה ב' דרך איטליה, נתפסו ונשלחו לקפריסין, ושוחררו ב-1948. בחיפה גרו ברחוב צלאח א-דין ועבדו במוסך הגדול של מיכאל גולדבלט, בן דודו של אביו.",
+      "biography": "יעקב ברנבלט נולד בפולין ב-10 במאי 1928 לחיים ושרה ברנבלט. בבית קראו לו שרול יענקל (ישראל יעקב), על שם סבו של אביו, ישראל יעקב ברנבלט (זיכרונותיו של צבי). על פי המסורת המשפחתית אמו שרה נפטרה בעוד יעקב ואחיו היחיד צבי (הירש) היו ילדים קטנים. עם פרוץ מלחמת העולם השנייה היה בן 11, ובשחרור בן 17. לפי המשפחה, בזמן המלחמה עבר יחד עם אביו חיים ואחיו צבי דרך רוסיה (כנראה סיביר). הוא עלה על אוניית מעפילים, נתפס בידי הבריטים וגורש למחנות המעצר בקפריסין — ורק בשנת 1948 זכה לעלות לארץ ישראל ולהשתקע בחיפה. נישא לצפורה פייגה לבית גורטלר ונטמן לצידה בבית העלמין שדה יהושע בחיפה (חלקה 25, שורה 121, קבר 11א) בגיל 84. ב-1976 עבד כפקיד וגר בחיפה (תעודת נישואין, המועצה הדתית חיפה, 1976 (עותק משפחתי)). יעקב וצפורה נישאו בחיפה ביום רביעי, ו' בטבת תשי\"ג (24 בדצמבר 1952), באולם \"כרמליה\" ברחוב הרצליה; בתעודת הנישואין הוא רשום כפקיד, וגם הוריו, חיים ושרה, וגם הורי הכלה, גרו בחיפה (ההזמנה ותעודת הנישואין מאלבום המשפחה, 2026). לפי זיכרונותיו של אחיו צבי: המשפחה עברה את המלחמה בסיביר (מחוז אלטאי) ובאוזגן שבקירגיזסטן, שם חלה יעקב בטיפוס והחלים. ב-1946 חזרו ללודז' ויעקב הצטרף לתנועת המזרחי. יעקב ואביו עלו בעלייה ב' דרך איטליה, נתפסו ונשלחו לקפריסין, ושוחררו ב-1948. בחיפה גרו ברחוב צלאח א-דין ועבדו במוסך הגדול של מיכאל גולדבלט, בן דודו של אביו. כשנה אחרי פטירתה של צפורה נישא יעקב בשנית, לאנה (עדות המשפחה).",
       "vitals": [
         {
           "field": "שם מלא",
@@ -4376,6 +4439,11 @@ window.GENEALOGY_DATA = {
           "source": "Shared double headstone (kdh_113921_upright.jpg); GEDCOM @F500003@"
         },
         {
+          "field": "Second spouse",
+          "value": "Anna (אנה), surname and dates unknown; married about a year after Tzipora died",
+          "source": "Family testimony (Nimrod, 2026-12-28), Research_Log #184"
+        },
+        {
           "field": "ילדים",
           "value": "Mordechai Yosef (Moti) Bar, Living",
           "source": "GEDCOM @F500003@"
@@ -4424,6 +4492,18 @@ window.GENEALOGY_DATA = {
         {
           "src": "assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
           "caption": "יעקב (שני מימין, מאחור) בברית של נתן, הבן של אחיו צבי, עם כל המשפחה. לפניו הבן שלו מוטי, ובאמצע אשתו צפורה והבת ציונה"
+        },
+        {
+          "src": "family/img/arnon_brit_grandparents.jpg",
+          "caption": "ארנון, שרק נולד, עם הסבים והסבתות. מימין: פאולה עם הדר, רפא, רחל עם ארנון, צפורה, נמרוד ויעקב"
+        },
+        {
+          "src": "family/img/dubi_shoshi_wedding.jpg",
+          "caption": "החתונה של דובי ושושי. עומדים מימין: מוטי, רחל, צפורה, שושי, רפא, יעקב, דובי, ציונה ויוני. יושבים מימין: פאולה, נמרוד וגולדה"
+        },
+        {
+          "src": "family/img/family_group_yaakov_anna.jpg",
+          "caption": "יעקב ואשתו אנה עם המשפחה. עומדים מימין: יהודית (אמא של יוני), רחל, הדר, יוני, מוטי, אנה, ציונה ויעקב. למטה מימין: ארנון, ליאור ושחר"
         },
         {
           "src": "family/img/moti_seder_2009.jpg",
@@ -5085,6 +5165,50 @@ window.GENEALOGY_DATA = {
           "caption": ""
         },
         {
+          "src": "family/img/rachel_moti_baby_nimrod.jpg",
+          "caption": "רחל (משמאל) ומוטי עם נמרוד התינוק"
+        },
+        {
+          "src": "family/img/moti_tzipora_baby_nimrod.jpg",
+          "caption": "מוטי מחזיק את נמרוד התינוק. מימין עומדת צפורה, אמא של מוטי"
+        },
+        {
+          "src": "family/img/nimrod_kiryat_haim.jpg",
+          "caption": "נמרוד כשהיה ילד קטן, בקריית חיים"
+        },
+        {
+          "src": "family/img/nimrod_rachel_usa.jpg",
+          "caption": "רחל ונמרוד בארצות הברית, בזמן השליחות של מוטי"
+        },
+        {
+          "src": "family/img/nimrod_purim_usa.jpg",
+          "caption": "נמרוד מחופש בפורים, בארצות הברית, בזמן השליחות של מוטי"
+        },
+        {
+          "src": "family/img/nimrod_baby_hadar.jpg",
+          "caption": "נמרוד מחזיק את אחותו הדר, שרק נולדה"
+        },
+        {
+          "src": "family/img/nimrod_hadar.jpg",
+          "caption": "נמרוד ואחותו הקטנה הדר"
+        },
+        {
+          "src": "family/img/arnon_brit_grandparents.jpg",
+          "caption": "ארנון, שרק נולד, עם הסבים והסבתות. מימין: פאולה עם הדר, רפא, רחל עם ארנון, צפורה, נמרוד ויעקב"
+        },
+        {
+          "src": "family/img/dubi_shoshi_wedding.jpg",
+          "caption": "החתונה של דובי ושושי. עומדים מימין: מוטי, רחל, צפורה, שושי, רפא, יעקב, דובי, ציונה ויוני. יושבים מימין: פאולה, נמרוד וגולדה"
+        },
+        {
+          "src": "family/img/nimrod_bar_mitzvah.jpg",
+          "caption": "בר המצווה של נמרוד, עם מוטי (משמאל) ורחל (מימין)"
+        },
+        {
+          "src": "family/img/arnon_bar_mitzvah.jpg",
+          "caption": "בר המצווה של ארנון. מימין לשמאל: ארנון, נמרוד והדר"
+        },
+        {
           "src": "family/img/nimrod_arnon_lake.jpg",
           "caption": "נמרוד (מימין) ואחיו ארנון בטיול"
         },
@@ -5184,6 +5308,14 @@ window.GENEALOGY_DATA = {
         {
           "src": "family/img/tami_kleiman_bar.jpg",
           "caption": ""
+        },
+        {
+          "src": "family/img/tami_abu_dhabi.jpg",
+          "caption": "תמי ליד מסגד שייח' זאיד באבו דאבי"
+        },
+        {
+          "src": "family/img/tami_wooden_house.jpg",
+          "caption": "תמי על מדרגות בית עץ"
         },
         {
           "src": "family/img/tami_amit_tank.jpg",
@@ -5359,7 +5491,40 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [],
       "sex": "",
-      "photos": []
+      "photos": [
+        {
+          "src": "family/img/face_arnon_bar.jpg",
+          "caption": ""
+        },
+        {
+          "src": "family/img/moti_arnon_brit.jpg",
+          "caption": "מוטי, עטוף בטלית, מחזיק את ארנון התינוק בברית שלו. מאחור, מימין, עומד יוני"
+        },
+        {
+          "src": "family/img/arnon_brit_grandparents.jpg",
+          "caption": "ארנון, שרק נולד, עם הסבים והסבתות. מימין: פאולה עם הדר, רפא, רחל עם ארנון, צפורה, נמרוד ויעקב"
+        },
+        {
+          "src": "family/img/hadar_baby_arnon.jpg",
+          "caption": "הדר ואחיה התינוק ארנון"
+        },
+        {
+          "src": "family/img/arnon_hadar.jpg",
+          "caption": "ארנון (משמאל) ואחותו הדר"
+        },
+        {
+          "src": "family/img/arnon_bar_mitzvah.jpg",
+          "caption": "בר המצווה של ארנון. מימין לשמאל: ארנון, נמרוד והדר"
+        },
+        {
+          "src": "family/img/family_group_yaakov_anna.jpg",
+          "caption": "יעקב ואשתו אנה עם המשפחה. עומדים מימין: יהודית (אמא של יוני), רחל, הדר, יוני, מוטי, אנה, ציונה ויעקב. למטה מימין: ארנון, ליאור ושחר"
+        },
+        {
+          "src": "family/img/hadar_graduation.jpg",
+          "caption": "טקס הסיום של הדר בתיכון. מימין לשמאל: ארנון, מוטי, הדר ורחל"
+        }
+      ]
     },
     "Hadar_Bar": {
       "id": "Hadar_Bar",
@@ -5419,7 +5584,44 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [],
       "sex": "F",
-      "photos": []
+      "photos": [
+        {
+          "src": "family/img/face_hadar_bar.jpg",
+          "caption": ""
+        },
+        {
+          "src": "family/img/nimrod_baby_hadar.jpg",
+          "caption": "נמרוד מחזיק את אחותו הדר, שרק נולדה"
+        },
+        {
+          "src": "family/img/nimrod_hadar.jpg",
+          "caption": "נמרוד ואחותו הקטנה הדר"
+        },
+        {
+          "src": "family/img/hadar_baby_arnon.jpg",
+          "caption": "הדר ואחיה התינוק ארנון"
+        },
+        {
+          "src": "family/img/arnon_brit_grandparents.jpg",
+          "caption": "ארנון, שרק נולד, עם הסבים והסבתות. מימין: פאולה עם הדר, רפא, רחל עם ארנון, צפורה, נמרוד ויעקב"
+        },
+        {
+          "src": "family/img/arnon_hadar.jpg",
+          "caption": "ארנון (משמאל) ואחותו הדר"
+        },
+        {
+          "src": "family/img/arnon_bar_mitzvah.jpg",
+          "caption": "בר המצווה של ארנון. מימין לשמאל: ארנון, נמרוד והדר"
+        },
+        {
+          "src": "family/img/family_group_yaakov_anna.jpg",
+          "caption": "יעקב ואשתו אנה עם המשפחה. עומדים מימין: יהודית (אמא של יוני), רחל, הדר, יוני, מוטי, אנה, ציונה ויעקב. למטה מימין: ארנון, ליאור ושחר"
+        },
+        {
+          "src": "family/img/hadar_graduation.jpg",
+          "caption": "טקס הסיום של הדר בתיכון. מימין לשמאל: ארנון, מוטי, הדר ורחל"
+        }
+      ]
     },
     "Emma_Hadar": {
       "id": "Emma_Hadar",
@@ -5544,6 +5746,10 @@ window.GENEALOGY_DATA = {
           "caption": "רחל כשהייתה צעירה"
         },
         {
+          "src": "family/img/rachel_moti_baby_nimrod.jpg",
+          "caption": "רחל (משמאל) ומוטי עם נמרוד התינוק"
+        },
+        {
           "src": "family/img/moti_rachel_bench.jpg",
           "caption": "רחל ומוטי בטיול"
         },
@@ -5552,12 +5758,36 @@ window.GENEALOGY_DATA = {
           "caption": "רחל ונמרוד בהרי האלפים, בשווייץ"
         },
         {
+          "src": "family/img/nimrod_rachel_usa.jpg",
+          "caption": "רחל ונמרוד בארצות הברית, בזמן השליחות של מוטי"
+        },
+        {
           "src": "family/img/rachel_nimrod_cowboy.jpg",
           "caption": "רחל ונמרוד, מחופש לקאובוי"
         },
         {
           "src": "family/img/rachel_nimrod_birthday.jpg",
           "caption": "רחל ונמרוד ביום ההולדת הרביעי שלו בגן"
+        },
+        {
+          "src": "family/img/arnon_brit_grandparents.jpg",
+          "caption": "ארנון, שרק נולד, עם הסבים והסבתות. מימין: פאולה עם הדר, רפא, רחל עם ארנון, צפורה, נמרוד ויעקב"
+        },
+        {
+          "src": "family/img/dubi_shoshi_wedding.jpg",
+          "caption": "החתונה של דובי ושושי. עומדים מימין: מוטי, רחל, צפורה, שושי, רפא, יעקב, דובי, ציונה ויוני. יושבים מימין: פאולה, נמרוד וגולדה"
+        },
+        {
+          "src": "family/img/nimrod_bar_mitzvah.jpg",
+          "caption": "בר המצווה של נמרוד, עם מוטי (משמאל) ורחל (מימין)"
+        },
+        {
+          "src": "family/img/family_group_yaakov_anna.jpg",
+          "caption": "יעקב ואשתו אנה עם המשפחה. עומדים מימין: יהודית (אמא של יוני), רחל, הדר, יוני, מוטי, אנה, ציונה ויעקב. למטה מימין: ארנון, ליאור ושחר"
+        },
+        {
+          "src": "family/img/hadar_graduation.jpg",
+          "caption": "טקס הסיום של הדר בתיכון. מימין לשמאל: ארנון, מוטי, הדר ורחל"
         },
         {
           "src": "family/img/rachel_dov.jpg",
@@ -5590,7 +5820,9 @@ window.GENEALOGY_DATA = {
       "mother": "Paula_Pnina_Cohen",
       "hypothesisFather": null,
       "hypothesisMother": null,
-      "spouses": [],
+      "spouses": [
+        "Living_Shoshi_Cohen"
+      ],
       "marriageInfo": {},
       "children": [
         "Col_Maor_Cohen",
@@ -5608,8 +5840,8 @@ window.GENEALOGY_DATA = {
         "tiberias_migdal"
       ],
       "primaryDoc": "",
-      "summaryHe": "בנם של רפאל ופאולה (פנינה) כהן ואחיה של רחל. נפטר וקבור במגדל העמק (עדות המשפחה). תאריכים לא ידועים.",
-      "biography": "דוב כהן, בנם של רפאל ופאולה (פנינה) כהן לבית מרקו ואחיה של רחל בר. נקרא כנראה על שם סבו דוב (ברנרד) כהן מבוקרשט. לפי עדות המשפחה נפטר ונקבר במגדל העמק, העיר שבה חי גם דודו לזר מרקו, אחי אמו. היו לו שלושה ילדים: מאור, שחלה ונפטר בגיל תשע, ופנינה ורוני. תאריכי הלידה והפטירה לא ידועים.",
+      "summaryHe": "בנם של רפאל ופאולה (פנינה) כהן ואחיה של רחל, בעלה של שושי. נפטר וקבור במגדל העמק (עדות המשפחה). תאריכים לא ידועים.",
+      "biography": "דוב כהן, בנם של רפאל ופאולה (פנינה) כהן לבית מרקו ואחיה של רחל בר. נקרא כנראה על שם סבו דוב (ברנרד) כהן מבוקרשט. לפי עדות המשפחה נפטר ונקבר במגדל העמק, העיר שבה חי גם דודו לזר מרקו, אחי אמו. לו ולאשתו שושי נולדו שלושה ילדים: מאור, שחלה ונפטר בגיל תשע, ופנינה ורוני. תאריכי הלידה והפטירה לא ידועים.",
       "vitals": [
         {
           "field": "דור",
@@ -5642,8 +5874,145 @@ window.GENEALOGY_DATA = {
           "caption": ""
         },
         {
+          "src": "family/img/dubi_shoshi_wedding.jpg",
+          "caption": "החתונה של דובי ושושי. עומדים מימין: מוטי, רחל, צפורה, שושי, רפא, יעקב, דובי, ציונה ויוני. יושבים מימין: פאולה, נמרוד וגולדה"
+        },
+        {
           "src": "family/img/rachel_dov.jpg",
           "caption": "דובי ואחותו רחל, 2015"
+        }
+      ]
+    },
+    "Living_Shoshi_Cohen": {
+      "id": "Living_Shoshi_Cohen",
+      "nameHe": "שושי (אשתו של דובי)",
+      "nameOrig": "Shoshi",
+      "initials": "ש",
+      "generation": 2,
+      "line": "cohen",
+      "category": "collateral",
+      "isLiving": true,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "",
+      "aliyahShort": "",
+      "diedShort": "",
+      "originShort": "",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Col_Dov_Cohen_Son"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Col_Maor_Cohen",
+        "Living_Pnina_Dubi",
+        "Living_Roni_Dubi"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [],
+      "primaryDoc": "",
+      "summaryHe": "אשתו של דוב (דובי) כהן ואמם של מאור, פנינה ורוני (עדות המשפחה).",
+      "biography": "אשתו של דוב (דובי) כהן ואמם של מאור, פנינה ורוני (עדות המשפחה).",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 2",
+          "source": "עץ המשפחה"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "F",
+      "photos": [
+        {
+          "src": "family/img/face_shoshi_cohen.jpg",
+          "caption": ""
+        },
+        {
+          "src": "family/img/dubi_shoshi_wedding.jpg",
+          "caption": "החתונה של דובי ושושי. עומדים מימין: מוטי, רחל, צפורה, שושי, רפא, יעקב, דובי, ציונה ויוני. יושבים מימין: פאולה, נמרוד וגולדה"
+        }
+      ]
+    },
+    "Col_Anna_Barenblat": {
+      "id": "Col_Anna_Barenblat",
+      "nameHe": "אנה (אשתו השנייה של יעקב ברנבלט)",
+      "nameOrig": "Anna",
+      "initials": "א",
+      "generation": 3,
+      "line": "barenblat",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "",
+      "aliyahShort": "",
+      "diedShort": "נפטרה",
+      "originShort": "",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Yaakov_Barenblat"
+      ],
+      "marriageInfo": {
+        "Yaakov_Barenblat": "נישואין: כשנה אחרי פטירתה של צפורה"
+      },
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [],
+      "primaryDoc": "",
+      "summaryHe": "אשתו השנייה של יעקב ברנבלט. הם נישאו כשנה אחרי פטירתה של צפורה. אנה נפטרה (עדות המשפחה).",
+      "biography": "אנה הייתה אשתו השנייה של יעקב ברנבלט. לפי המשפחה הם נישאו כשנה אחרי שאשתו הראשונה, צפורה לבית גורטלר, נפטרה. שם משפחתה של אנה, מוצאה ותאריכי הלידה והפטירה שלה לא ידועים (עדות המשפחה).",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 3",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "פטירה",
+          "value": "נפטרה",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "F",
+      "photos": [
+        {
+          "src": "family/img/face_anna.jpg",
+          "caption": ""
+        },
+        {
+          "src": "family/img/family_group_yaakov_anna.jpg",
+          "caption": "יעקב ואשתו אנה עם המשפחה. עומדים מימין: יהודית (אמא של יוני), רחל, הדר, יוני, מוטי, אנה, ציונה ויעקב. למטה מימין: ארנון, ליאור ושחר"
         }
       ]
     },
@@ -7502,7 +7871,7 @@ window.GENEALOGY_DATA = {
       "originShort": "",
       "occupationShort": "",
       "father": "Col_Dov_Cohen_Son",
-      "mother": null,
+      "mother": "Living_Shoshi_Cohen",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [],
@@ -7517,8 +7886,8 @@ window.GENEALOGY_DATA = {
       "hypothesisLinks": [],
       "locations": [],
       "primaryDoc": "",
-      "summaryHe": "בנו של דוב (דובי) כהן. חלה ונפטר בגיל תשע, צער גדול למשפחה (עדות המשפחה).",
-      "biography": "בנו של דוב (דובי) כהן. חלה ונפטר בגיל תשע, צער גדול למשפחה (עדות המשפחה).",
+      "summaryHe": "בנם של דוב (דובי) כהן ושושי. חלה ונפטר בגיל תשע, צער גדול למשפחה (עדות המשפחה).",
+      "biography": "בנם של דוב (דובי) כהן ושושי. חלה ונפטר בגיל תשע, צער גדול למשפחה (עדות המשפחה).",
       "vitals": [
         {
           "field": "דור",
@@ -7560,7 +7929,7 @@ window.GENEALOGY_DATA = {
       "originShort": "",
       "occupationShort": "",
       "father": "Col_Dov_Cohen_Son",
-      "mother": null,
+      "mother": "Living_Shoshi_Cohen",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [],
@@ -7575,8 +7944,8 @@ window.GENEALOGY_DATA = {
       "hypothesisLinks": [],
       "locations": [],
       "primaryDoc": "",
-      "summaryHe": "בתו של דוב (דובי) כהן (עדות המשפחה).",
-      "biography": "בתו של דוב (דובי) כהן (עדות המשפחה).",
+      "summaryHe": "בתם של דוב (דובי) כהן ושושי (עדות המשפחה).",
+      "biography": "בתם של דוב (דובי) כהן ושושי (עדות המשפחה).",
       "vitals": [
         {
           "field": "דור",
@@ -7613,7 +7982,7 @@ window.GENEALOGY_DATA = {
       "originShort": "",
       "occupationShort": "",
       "father": "Col_Dov_Cohen_Son",
-      "mother": null,
+      "mother": "Living_Shoshi_Cohen",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [],
@@ -7628,8 +7997,8 @@ window.GENEALOGY_DATA = {
       "hypothesisLinks": [],
       "locations": [],
       "primaryDoc": "",
-      "summaryHe": "בתו של דוב (דובי) כהן (עדות המשפחה).",
-      "biography": "בתו של דוב (דובי) כהן (עדות המשפחה).",
+      "summaryHe": "בתם של דוב (דובי) כהן ושושי (עדות המשפחה).",
+      "biography": "בתם של דוב (דובי) כהן ושושי (עדות המשפחה).",
       "vitals": [
         {
           "field": "דור",
@@ -7707,8 +8076,20 @@ window.GENEALOGY_DATA = {
       "sex": "F",
       "photos": [
         {
+          "src": "family/img/face_tziona.jpg",
+          "caption": ""
+        },
+        {
           "src": "assets/evidence/family_photo_brit_natan_group_barenblat_goldstein.jpg",
           "caption": "ציונה (שלישית משמאל, ילדה בסוודר לבן) בברית של נתן, הבן של הדוד צבי. מאחוריה אמא שלה צפורה"
+        },
+        {
+          "src": "family/img/dubi_shoshi_wedding.jpg",
+          "caption": "החתונה של דובי ושושי. עומדים מימין: מוטי, רחל, צפורה, שושי, רפא, יעקב, דובי, ציונה ויוני. יושבים מימין: פאולה, נמרוד וגולדה"
+        },
+        {
+          "src": "family/img/family_group_yaakov_anna.jpg",
+          "caption": "יעקב ואשתו אנה עם המשפחה. עומדים מימין: יהודית (אמא של יוני), רחל, הדר, יוני, מוטי, אנה, ציונה ויעקב. למטה מימין: ארנון, ליאור ושחר"
         }
       ]
     },
@@ -7765,7 +8146,24 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [],
       "sex": "M",
-      "photos": []
+      "photos": [
+        {
+          "src": "family/img/face_yoni.jpg",
+          "caption": ""
+        },
+        {
+          "src": "family/img/moti_arnon_brit.jpg",
+          "caption": "מוטי, עטוף בטלית, מחזיק את ארנון התינוק בברית שלו. מאחור, מימין, עומד יוני"
+        },
+        {
+          "src": "family/img/dubi_shoshi_wedding.jpg",
+          "caption": "החתונה של דובי ושושי. עומדים מימין: מוטי, רחל, צפורה, שושי, רפא, יעקב, דובי, ציונה ויוני. יושבים מימין: פאולה, נמרוד וגולדה"
+        },
+        {
+          "src": "family/img/family_group_yaakov_anna.jpg",
+          "caption": "יעקב ואשתו אנה עם המשפחה. עומדים מימין: יהודית (אמא של יוני), רחל, הדר, יוני, מוטי, אנה, ציונה ויעקב. למטה מימין: ארנון, ליאור ושחר"
+        }
+      ]
     },
     "Living_Lior": {
       "id": "Living_Lior",
@@ -7817,7 +8215,16 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [],
       "sex": "F",
-      "photos": []
+      "photos": [
+        {
+          "src": "family/img/face_lior.jpg",
+          "caption": ""
+        },
+        {
+          "src": "family/img/family_group_yaakov_anna.jpg",
+          "caption": "יעקב ואשתו אנה עם המשפחה. עומדים מימין: יהודית (אמא של יוני), רחל, הדר, יוני, מוטי, אנה, ציונה ויעקב. למטה מימין: ארנון, ליאור ושחר"
+        }
+      ]
     },
     "Living_Shahar": {
       "id": "Living_Shahar",
@@ -7869,7 +8276,16 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [],
       "sex": "M",
-      "photos": []
+      "photos": [
+        {
+          "src": "family/img/face_shahar.jpg",
+          "caption": ""
+        },
+        {
+          "src": "family/img/family_group_yaakov_anna.jpg",
+          "caption": "יעקב ואשתו אנה עם המשפחה. עומדים מימין: יהודית (אמא של יוני), רחל, הדר, יוני, מוטי, אנה, ציונה ויעקב. למטה מימין: ארנון, ליאור ושחר"
+        }
+      ]
     },
     "Col_Baruch_Lajter": {
       "id": "Col_Baruch_Lajter",
