@@ -1856,6 +1856,11 @@ window.FAMILY_DATA = {
           "caption": "נמרוד ותמי בטיול במדבר"
         },
         {
+          "src": "img/hadar_nimrod_tami_mountains.jpg",
+          "kind": "photo",
+          "caption": "בטיול בהרים. משמאל לימין: הדר, נמרוד ותמי"
+        },
+        {
           "src": "img/nimrod_family_train.jpg",
           "kind": "photo",
           "caption": "נמרוד, תמי, יואב וגלי בטיול ברכבת"
@@ -1900,6 +1905,11 @@ window.FAMILY_DATA = {
           "caption": "תמי על מדרגות בית עץ"
         },
         {
+          "src": "img/hadar_nimrod_tami_mountains.jpg",
+          "kind": "photo",
+          "caption": "בטיול בהרים. משמאל לימין: הדר, נמרוד ותמי"
+        },
+        {
           "src": "img/tami_tzviya_vatican.jpg",
           "kind": "photo",
           "caption": "תמי (משמאל) וצבייה בטיול בוותיקן. מאחור שומר מהמשמר השווייצרי, במדים הצבעוניים"
@@ -1908,6 +1918,21 @@ window.FAMILY_DATA = {
           "src": "img/tzviya_shavuot.jpg",
           "kind": "photo",
           "caption": "צבייה (משמאל), תמי ויואב (מצלם בטלפון) בחג השבועות"
+        },
+        {
+          "src": "img/yoav_birthday.jpg",
+          "kind": "photo",
+          "caption": "יואב ותמי מכבים נרות ביום ההולדת של יואב. משמאל סבתא רחל, ומאחור הדר"
+        },
+        {
+          "src": "img/rhodes_trip_car.jpg",
+          "kind": "photo",
+          "caption": "בטיול ברודוס: תמי ויואב מלפנים, ומאחור מור (משמאל) והדר (מימין)"
+        },
+        {
+          "src": "img/rachel_tami_mor_hadar.jpg",
+          "kind": "photo",
+          "caption": "תמי, רחל, מור והדר יחד במסעדה"
         },
         {
           "src": "img/tzviya_twins_yoav.jpg",
@@ -2103,6 +2128,31 @@ window.FAMILY_DATA = {
           "src": "img/hadar_graduation.jpg",
           "kind": "photo",
           "caption": "טקס הסיום של הדר בתיכון. מימין לשמאל: ארנון, מוטי, הדר ורחל"
+        },
+        {
+          "src": "img/hadar_nimrod_tami_mountains.jpg",
+          "kind": "photo",
+          "caption": "בטיול בהרים. משמאל לימין: הדר, נמרוד ותמי"
+        },
+        {
+          "src": "img/rachel_hadar_mor.jpg",
+          "kind": "photo",
+          "caption": "רחל (באמצע) עם הבת הדר (מימין) ועם מור, אשתו של ארנון (משמאל)"
+        },
+        {
+          "src": "img/rhodes_trip_car.jpg",
+          "kind": "photo",
+          "caption": "בטיול ברודוס: תמי ויואב מלפנים, ומאחור מור (משמאל) והדר (מימין)"
+        },
+        {
+          "src": "img/rachel_tami_mor_hadar.jpg",
+          "kind": "photo",
+          "caption": "תמי, רחל, מור והדר יחד במסעדה"
+        },
+        {
+          "src": "img/yoav_birthday.jpg",
+          "kind": "photo",
+          "caption": "יואב ותמי מכבים נרות ביום ההולדת של יואב. משמאל סבתא רחל, ומאחור הדר"
         }
       ],
       "newWord": null,
@@ -2221,9 +2271,24 @@ window.FAMILY_DATA = {
           "caption": "רחל ואחיה דובי"
         },
         {
+          "src": "img/rachel_hadar_mor.jpg",
+          "kind": "photo",
+          "caption": "רחל (באמצע) עם הבת הדר (מימין) ועם מור, אשתו של ארנון (משמאל)"
+        },
+        {
+          "src": "img/rachel_tami_mor_hadar.jpg",
+          "kind": "photo",
+          "caption": "תמי, רחל, מור והדר יחד במסעדה"
+        },
+        {
           "src": "img/rachel_reading.jpg",
           "kind": "photo",
           "caption": "רחל קוראת ספר לנכד שלה"
+        },
+        {
+          "src": "img/yoav_birthday.jpg",
+          "kind": "photo",
+          "caption": "יואב ותמי מכבים נרות ביום ההולדת של יואב. משמאל סבתא רחל, ומאחור הדר"
         }
       ],
       "newWord": null,
@@ -5885,8 +5950,24 @@ window.FAMILY_DATA = {
       "died": "",
       "places": [],
       "story": "",
-      "photo": "",
-      "pictures": [],
+      "photo": "img/face_mor.jpg",
+      "pictures": [
+        {
+          "src": "img/rachel_hadar_mor.jpg",
+          "kind": "photo",
+          "caption": "רחל (באמצע) עם הבת הדר (מימין) ועם מור, אשתו של ארנון (משמאל)"
+        },
+        {
+          "src": "img/rhodes_trip_car.jpg",
+          "kind": "photo",
+          "caption": "בטיול ברודוס: תמי ויואב מלפנים, ומאחור מור (משמאל) והדר (מימין)"
+        },
+        {
+          "src": "img/rachel_tami_mor_hadar.jpg",
+          "kind": "photo",
+          "caption": "תמי, רחל, מור והדר יחד במסעדה"
+        }
+      ],
       "newWord": null,
       "line": "neutral",
       "side": "father",
