@@ -334,6 +334,104 @@ img {
   }
 }
 
+/* ---------- home: Yoav's film and slides ---------- */
+.show {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: clamp(44px, 5vw, 76px) var(--gutter) 0;
+  text-align: center;
+}
+
+.show h2 {
+  margin-top: 10px;
+  font-size: clamp(34px, 3.6vw, 52px);
+}
+
+.show-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(24px, 3vw, 44px);
+  margin-top: 28px;
+  text-align: start;
+}
+
+.show figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.show video,
+.slides {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  background: var(--paper-3);
+  box-shadow: 0 10px 28px rgb(70 45 20 / 18%);
+}
+
+/* the browser's own sideways scroll turns the slides: a swipe, the arrow keys or the buttons.
+   The next slide is on the right (Nimrod's choice), unlike the pages of the book */
+.slides {
+  direction: ltr;
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.slides::-webkit-scrollbar {
+  display: none;
+}
+
+.slides img {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.show figcaption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 14px;
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.show figcaption b {
+  display: block;
+  color: var(--accent);
+}
+
+.slides-go {
+  direction: ltr;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.slides-go button {
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1.5px solid rgb(35 30 25 / 45%);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink);
+  font-size: 22px;
+}
+
+.slides-go button:disabled {
+  opacity: 0.3;
+}
+
 /* ---------- home: four generations, one photo from each side ---------- */
 .four-gens {
   max-width: 1180px;
@@ -2285,6 +2383,7 @@ a.chip:hover {
     font-size: 15px;
   }
 
+  .show-row,
   .four-gens-row {
     grid-template-columns: 1fr;
   }

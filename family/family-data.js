@@ -2028,14 +2028,14 @@ window.FAMILY_DATA = {
       "photo": "img/face_arnon_bar.jpg",
       "pictures": [
         {
-          "src": "img/moti_arnon_brit.jpg",
-          "kind": "photo",
-          "caption": "מוטי, עטוף בטלית, מחזיק את ארנון התינוק בברית שלו. מאחור, מימין, עומד יוני"
-        },
-        {
           "src": "img/arnon_brit_grandparents.jpg",
           "kind": "photo",
           "caption": "ארנון, שרק נולד, עם הסבים והסבתות. מימין: פאולה עם הדר, רפא, רחל עם ארנון, צפורה, נמרוד ויעקב"
+        },
+        {
+          "src": "img/moti_arnon_brit.jpg",
+          "kind": "photo",
+          "caption": "מוטי, עטוף בטלית, מחזיק את ארנון התינוק בברית שלו. מאחור, מימין, עומד יוני"
         },
         {
           "src": "img/hadar_baby_arnon.jpg",
@@ -2061,6 +2061,21 @@ window.FAMILY_DATA = {
           "src": "img/hadar_graduation.jpg",
           "kind": "photo",
           "caption": "טקס הסיום של הדר בתיכון. מימין לשמאל: ארנון, מוטי, הדר ורחל"
+        },
+        {
+          "src": "img/yoav_arnon_mor.jpg",
+          "kind": "photo",
+          "caption": "משמאל לימין: יואב, ארנון ומור"
+        },
+        {
+          "src": "img/mor_arnon_hadar.jpg",
+          "kind": "photo",
+          "caption": "משמאל לימין: מור, ארנון והדר"
+        },
+        {
+          "src": "img/arnon_yoav_football.jpg",
+          "kind": "photo",
+          "caption": "ארנון ויואב בדרך למשחק כדורגל"
         }
       ],
       "newWord": null,
@@ -2138,6 +2153,11 @@ window.FAMILY_DATA = {
           "src": "img/rachel_hadar_mor.jpg",
           "kind": "photo",
           "caption": "רחל (באמצע) עם הבת הדר (מימין) ועם מור, אשתו של ארנון (משמאל)"
+        },
+        {
+          "src": "img/mor_arnon_hadar.jpg",
+          "kind": "photo",
+          "caption": "משמאל לימין: מור, ארנון והדר"
         },
         {
           "src": "img/rhodes_trip_car.jpg",
@@ -4338,7 +4358,7 @@ window.FAMILY_DATA = {
         "אפיקים"
       ],
       "story": "",
-      "photo": "",
+      "photo": "img/shoshana_brosh.jpg",
       "pictures": [],
       "newWord": null,
       "line": "neutral",
@@ -5966,6 +5986,16 @@ window.FAMILY_DATA = {
           "src": "img/rachel_tami_mor_hadar.jpg",
           "kind": "photo",
           "caption": "יחד במסעדה. משמאל לימין: תמי, רחל, מור והדר"
+        },
+        {
+          "src": "img/yoav_arnon_mor.jpg",
+          "kind": "photo",
+          "caption": "משמאל לימין: יואב, ארנון ומור"
+        },
+        {
+          "src": "img/mor_arnon_hadar.jpg",
+          "kind": "photo",
+          "caption": "משמאל לימין: מור, ארנון והדר"
         }
       ],
       "newWord": null,

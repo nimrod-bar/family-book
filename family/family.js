@@ -1244,6 +1244,34 @@ function renderHome() {
   renderStairs();
 }
 
+// Yoav's slides: the strip scrolls by itself, the buttons and the count follow it
+{
+  const strip = document.getElementById("slides");
+  const buttons = [...document.querySelectorAll("[data-slide]")];
+  const total = strip.children.length;
+  let shown = 0;
+  let goal = 0; // where the buttons are heading, so quick clicks add up while the strip still moves
+  let settle;
+  const update = () => {
+    document.getElementById("slideCount").textContent = `${shown + 1} מתוך ${total}`;
+    buttons.forEach((b) => (b.disabled = b.dataset.slide === "1" ? shown === total - 1 : shown === 0));
+  };
+  strip.addEventListener("scroll", () => {
+    if (!strip.clientWidth) return;
+    shown = Math.round(strip.scrollLeft / strip.clientWidth);
+    update();
+    clearTimeout(settle);
+    settle = setTimeout(() => (goal = shown), 200);
+  });
+  buttons.forEach((b) =>
+    b.addEventListener("click", () => {
+      goal = Math.min(total - 1, Math.max(0, goal + Number(b.dataset.slide)));
+      strip.scrollTo({ left: goal * strip.clientWidth, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    }),
+  );
+  update();
+}
+
 // one listener for the switch wherever it is drawn
 document.addEventListener("click", (event) => {
   const button = event.target.closest("[data-side]");
