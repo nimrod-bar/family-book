@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 28.12.2026 · 17:11
+// נבנה בתאריך: 28.12.2026 · 17:41
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -16,7 +16,7 @@ window.GENEALOGY_DATA = {
     "yizkorPhotosCount": 9,
     "provenPlaces": 16,
     "timelineEvents": 63,
-    "generatedAt": "28.12.2026 · 17:11"
+    "generatedAt": "28.12.2026 · 17:41"
   },
   "people": {
     "Avraham_Unknown_Surname": {

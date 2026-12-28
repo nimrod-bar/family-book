@@ -1259,7 +1259,9 @@ document.addEventListener("click", (event) => {
   if (view === "fan") renderFan(fanRoot);
   if (view === "journeys") renderJourneys();
   // the switch was drawn again, so the focus goes back to it
-  document.querySelector(`[data-view="${view}"] [data-side="${sideNow}"]`).focus({ preventScroll: true });
+  document.querySelector(`[data-view="${view}"] .sides [data-side="${sideNow}"]`).focus({ preventScroll: true });
+  // a photo in the opening shows its side of the family, which starts under it
+  if (button.matches(".hero-half")) document.getElementById("homeSides").scrollIntoView();
 });
 
 // ---------- views and routing ----------

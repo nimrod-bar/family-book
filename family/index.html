@@ -23,9 +23,16 @@
   <main>
     <section data-view="home">
       <div class="hero">
-        <img class="hero-photo" src="img/youth_krasnobrod.jpg" alt="" />
-        <div class="hero-shade" aria-hidden="true"></div>
-        <div class="grain" aria-hidden="true"></div>
+        <div class="hero-split">
+          <button type="button" class="hero-half" data-side="father">
+            <img src="img/hero_krasnobrod.jpg" alt="" />
+            <span>הצד של אבא</span>
+          </button>
+          <button type="button" class="hero-half" data-side="mother">
+            <img src="img/hero_rafalovka.jpg" alt="" />
+            <span>הצד של אמא</span>
+          </button>
+        </div>
         <div class="hero-body">
           <p class="eyebrow">יואב וגלי מציגים</p>
           <h1>הספר של המשפחה שלנו</h1>
@@ -35,12 +42,27 @@
             <a class="btn btn-ghost" href="#fan">המניפה של המשפחה</a>
           </div>
         </div>
-        <p class="photo-cap"><b>בתמונה</b>בני נוער בקרסנוברוד, לפני המלחמה. ביניהם זאב, האח של שמוליק, וגם גרונה גורטלר</p>
+        <p class="photo-cap"><b>בתמונות, לפני המלחמה</b>מימין: בני נוער בקרסנוברוד. בקצה הימני זאב, האח של שמוליק, ומשמאל, בשורה העליונה, גרונה גורטלר. משמאל: רעייה (למעלה משמאל) עם ההורים, האחיות והאחים ברפאלובקה.</p>
       </div>
 
       <div class="home-sides" id="homeSides"></div>
 
       <section class="teaser" id="teaser" aria-labelledby="teaserTitle" hidden></section>
+
+      <section class="four-gens" aria-labelledby="fourGensTitle">
+        <p class="eyebrow">תמונה אחת מכל צד</p>
+        <h2 id="fourGensTitle">ארבעה דורות בתמונה אחת</h2>
+        <div class="four-gens-row">
+          <figure>
+            <img src="img/dubi_shoshi_wedding.jpg" alt="" loading="lazy" />
+            <figcaption><b>הצד של אבא</b>גולדה (עם הפרחים), הבת צפורה (שלישית מימין), הנכד מוטי (ראשון מימין) והנין נמרוד (יושב באמצע), בחתונה של דובי ושושי.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/four_generations_raaya.jpg" alt="" loading="lazy" />
+            <figcaption><b>הצד של אמא</b>רעייה, הבת צבייה (משמאל), הנכדה תמי (מימין) והנין יואב, על הברכיים של רעייה.</figcaption>
+          </figure>
+        </div>
+      </section>
 
       <section class="stairs-wrap" aria-labelledby="stairsTitle">
         <div class="stairs-head">

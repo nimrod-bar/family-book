@@ -166,64 +166,68 @@ img {
   color: #fff6ec;
 }
 
-/* ---------- home: the opening photo ---------- */
+/* ---------- home: the opening, one photo from each side ---------- */
 .hero {
   position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  min-height: min(calc(100svh - 62px), 860px);
-  display: flex;
-  align-items: flex-end;
-  background: #e9d6b4;
+  display: grid;
+  grid-template-columns: 38fr 62fr;
+  background: var(--paper);
 }
 
-.hero-photo {
+/* wide enough that both relatives in the Krasnobrod photo stay in the frame */
+.hero-split {
+  order: 2;
+  display: grid;
+  grid-template-columns: 62fr 38fr;
+  gap: 6px;
+  min-height: calc(62vw / 1.54);
+}
+
+.hero-half {
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: #e9d6b4;
+  cursor: pointer;
+}
+
+.hero-half img {
   position: absolute;
-  z-index: -3;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 30% 30%;
-  filter: sepia(0.62) saturate(1.35) contrast(0.9) brightness(1.1) hue-rotate(-6deg);
-  transform-origin: 30% 35%;
-  animation: hero-zoom 40s ease-in-out infinite alternate;
+  filter: grayscale(1) sepia(0.55) saturate(1.25) contrast(0.92) brightness(1.1);
+  transition: filter 0.3s;
 }
 
-@keyframes hero-zoom {
-  from {
-    transform: scale(1.02);
-  }
-
-  to {
-    transform: scale(1.14) translate(1.5%, -1%);
-  }
+.hero-half:hover img {
+  filter: grayscale(1) sepia(0.35) saturate(1.2) brightness(1.18);
 }
 
-/* golden hour: honey light over the photo, fading into cream where the words sit */
-.hero-shade {
+.hero-half:focus-visible {
+  outline: 4px solid var(--accent);
+  outline-offset: -4px;
+}
+
+.hero-half span {
   position: absolute;
-  z-index: -2;
-  inset: 0;
-  background:
-    radial-gradient(ellipse 46% 56% at 74% 66%, rgb(251 245 233 / 97%) 0%, rgb(251 245 233 / 93%) 55%, rgb(251 245 233 / 0%) 100%),
-    linear-gradient(to top, var(--paper) 0%, rgb(251 245 233 / 0%) 26%),
-    linear-gradient(150deg, rgb(240 170 80 / 34%), rgb(168 75 36 / 14%) 70%);
-}
-
-.grain {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  pointer-events: none;
-  opacity: 0.5;
-  background-image: var(--grain);
-  mix-blend-mode: multiply;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 7px 18px;
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 700 18px var(--display);
+  white-space: nowrap;
 }
 
 .hero-body {
-  width: min(100%, 980px);
-  padding: 0 var(--gutter) clamp(56px, 10vh, 110px);
+  align-self: center;
+  padding: 32px var(--gutter) 32px 32px;
 }
 
 .hero h1 {
@@ -286,14 +290,11 @@ img {
 }
 
 .photo-cap {
-  position: absolute;
-  left: var(--gutter);
-  bottom: 28px;
-  max-width: 30ch;
+  grid-column: 1 / -1;
+  order: 3;
   margin: 0;
-  padding: 10px 14px;
-  border-radius: 10px;
-  background: rgb(251 245 233 / 82%);
+  padding: 12px var(--gutter);
+  border-bottom: 1px solid var(--rule);
   font-size: 15px;
   line-height: 1.45;
   color: var(--ink-2);
@@ -306,14 +307,75 @@ img {
   color: var(--accent);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .hero-photo {
-    animation: none;
+@media (max-width: 1200px) {
+  /* the photos on top, the words below them */
+  .hero {
+    grid-template-columns: 1fr;
   }
 
+  .hero-split {
+    order: 0;
+    min-height: calc(100vw / 1.54);
+  }
+
+  .photo-cap {
+    order: 1;
+  }
+
+  .hero-body {
+    order: 2;
+    padding: 28px var(--gutter) 32px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
   .book {
     animation: none !important;
   }
+}
+
+/* ---------- home: four generations, one photo from each side ---------- */
+.four-gens {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: clamp(50px, 6vw, 90px) var(--gutter) 0;
+  text-align: center;
+}
+
+/* the columns follow the photos' shapes, so both stand at one height, uncropped */
+.four-gens-row {
+  display: grid;
+  grid-template-columns: 1.43fr 0.75fr;
+  gap: clamp(20px, 3vw, 40px);
+  margin-top: 28px;
+  text-align: start;
+}
+
+.four-gens h2 {
+  font-size: clamp(34px, 3.6vw, 52px);
+}
+
+.four-gens figure {
+  margin: 0;
+}
+
+.four-gens img {
+  display: block;
+  width: 100%;
+  border: 10px solid #fffdf8;
+  box-shadow: 0 10px 28px rgb(70 45 20 / 18%);
+}
+
+.four-gens figcaption {
+  margin-top: 14px;
+  font-size: 17px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.four-gens figcaption b {
+  display: block;
+  color: var(--accent);
 }
 
 /* ---------- home: stairs down into the past ---------- */
@@ -1606,6 +1668,7 @@ a.chip:hover {
 }
 
 .home-sides {
+  scroll-margin-top: 90px;
   padding: clamp(30px, 4vw, 48px) var(--gutter) 0;
   text-align: center;
 }
@@ -2208,58 +2271,22 @@ a.chip:hover {
     font-size: 16px;
   }
 
-  /* the photo on top with every face showing, the words on cream below it */
-  .hero {
-    --photo: 360px;
-    min-height: 0;
-    background: var(--paper);
-  }
-
-  .hero-photo {
-    position: relative;
-    flex: none;
-    height: var(--photo);
-    object-position: 40% 20%;
-    /* the slow zoom grows upward, so the photo never slides past its cream fade */
-    transform-origin: 40% 100%;
-  }
-
-  .hero-shade,
-  .grain {
-    bottom: auto;
-    height: var(--photo);
-  }
-
-  .hero-shade {
-    background:
-      linear-gradient(to top, var(--paper) 0%, rgb(251 245 233 / 0%) 24%),
-      linear-gradient(150deg, rgb(240 170 80 / 34%), rgb(168 75 36 / 14%) 70%);
-  }
-
-  .hero-body {
-    margin-top: -36px;
-    padding-bottom: 32px;
-  }
-
   .hero h1 {
     font-size: 54px;
   }
 
-  .hero {
-    flex-direction: column;
-    justify-content: flex-end;
+  .photo-cap {
+    font-size: 14px;
   }
 
-  /* under the buttons, so it never covers a face */
-  .photo-cap {
-    position: static;
-    max-width: none;
-    margin: 0 var(--gutter) 24px;
-    padding: 12px 0 0;
-    border-top: 1px solid var(--rule);
-    border-radius: 0;
-    background: none;
-    font-size: 14px;
+  .hero-half span {
+    bottom: 10px;
+    padding: 5px 12px;
+    font-size: 15px;
+  }
+
+  .four-gens-row {
+    grid-template-columns: 1fr;
   }
 
   .btn {
