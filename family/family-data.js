@@ -426,7 +426,7 @@ window.FAMILY_DATA = {
       ],
       "siblings": [],
       "born": "כנראה כ-1872",
-      "died": "",
+      "died": "כנראה בין 1939 ל-1946",
       "places": [
         "קרסנוברוד"
       ],
@@ -701,7 +701,7 @@ window.FAMILY_DATA = {
         "Col_Chava_Weissman",
         "Col_Zehava_Fisz"
       ],
-      "born": "1898, רומניה",
+      "born": "10 במאי 1897, רומניה",
       "died": "13 בנובמבר 1983, חיפה",
       "places": [
         "בוקרשט",
@@ -2185,7 +2185,7 @@ window.FAMILY_DATA = {
         "Col_Harry_Cohen",
         "Iosif_Cohn"
       ],
-      "born": "1919, רומניה",
+      "born": "27 בדצמבר 1919, רומניה",
       "died": "16 בדצמבר 1979, חיפה",
       "places": [
         "בוקרשט",
@@ -3087,7 +3087,8 @@ window.FAMILY_DATA = {
         "Bajla_Frajman"
       ],
       "siblings": [
-        "Col_Merla_Berenblat_Bronsztajn"
+        "Col_Merla_Berenblat_Bronsztajn",
+        "Col_Sylka_Berenblat_Goldbart"
       ],
       "born": "10 באפריל 1869, מיונצ'ין (ליד גרבובייץ)",
       "died": "21 בדצמבר 1950 (י\"ב טבת תשי\"א), חיפה",
@@ -3195,7 +3196,9 @@ window.FAMILY_DATA = {
       "father": "Szmul_Barenblat",
       "mother": "Bajla_Frajman",
       "children": [],
-      "spouses": [],
+      "spouses": [
+        "Col_Leah_Feiga_Barenblat"
+      ],
       "siblings": [
         "Chaim_Barenblat",
         "Col_Moshe_Barenblat",
@@ -3376,7 +3379,8 @@ window.FAMILY_DATA = {
       "mother": "Dwojra_Berenblat",
       "children": [
         "Szmul_Barenblat",
-        "Col_Merla_Berenblat_Bronsztajn"
+        "Col_Merla_Berenblat_Bronsztajn",
+        "Col_Sylka_Berenblat_Goldbart"
       ],
       "spouses": [
         "Rajza_Brucha_Gajperman"
@@ -3435,7 +3439,8 @@ window.FAMILY_DATA = {
       "mother": "Symka_Gajperman",
       "children": [
         "Szmul_Barenblat",
-        "Col_Merla_Berenblat_Bronsztajn"
+        "Col_Merla_Berenblat_Bronsztajn",
+        "Col_Sylka_Berenblat_Goldbart"
       ],
       "spouses": [
         "Israel_Yaakov_Barenblat"
@@ -3841,7 +3846,7 @@ window.FAMILY_DATA = {
       "born": "25 בספטמבר 1924, פולין",
       "died": "2 בינואר 2013",
       "places": [
-        "פולין",
+        "כנראה לוצק",
         "אפיקים"
       ],
       "story": "משה קליימן הוא אבא של צבייה, ולכן סבא-רבא של יואב וגלי. ממנו בא שם המשפחה קליימן. הוא נולד בפולין בשנת 1924. במלחמה הוא, אביו ואחיו נשלחו למחנה עבודה קשה ברוסיה, ומשה, שהיה נער חזק, שרד. אחרי המלחמה פגש את רעייה, ויחד עלו לארץ באונייה «אקסודוס». בקיבוץ אפיקים היה הנהג של הקיבוץ, ואחר כך נהג האמבולנס.",
@@ -3881,7 +3886,8 @@ window.FAMILY_DATA = {
       "siblings": [
         "Col_Sima_Bard",
         "Col_Yehoshua_Avigdor_Bard",
-        "Col_Glika_Bard"
+        "Col_Glika_Bard",
+        "Col_Yosef_Bard"
       ],
       "born": "בערך 1897–1900",
       "died": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
@@ -4004,19 +4010,25 @@ window.FAMILY_DATA = {
         "Tzvi_Bard",
         "Col_Sima_Bard",
         "Col_Yehoshua_Avigdor_Bard",
-        "Col_Glika_Bard"
+        "Col_Glika_Bard",
+        "Col_Yosef_Bard"
       ],
       "spouses": [
         "Lea_Bard"
       ],
-      "siblings": [],
-      "born": "1877",
+      "siblings": [
+        "Col_Lea_Bard_Fishbein",
+        "Col_Rivka_Bard",
+        "Col_Pinchas_Bard"
+      ],
+      "born": "1877–1880, קשיבקה (מחוז קובל)",
       "died": "יולי 1942 (אב תש\"ב), אוסובה",
       "places": [
+        "קשיבקה",
         "אוסובה",
-        "פולין"
+        "ווהלין"
       ],
-      "story": "משה ברד הוא אבא של צבי ברד, וסבא של רעייה קליימן. הוא נולד בשנת 1877, עבד כצבע בעיירה אוסובה שבפולין והיה חבר תנועת המזרחי. נכדתו גניה רשמה את שמו ואת שמות הוריו זיסל והניה בדף עד ביד ושם.",
+      "story": "משה ברד הוא אבא של צבי ברד, וסבא של רעייה קליימן. הוא נולד בערך בשנת 1880 בעיירה קשיבקה, וגר עם אשתו לאה ועם ילדיהם באוסובה שבפולין. אביו היה זיסל ואמו הניה.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -4025,7 +4037,7 @@ window.FAMILY_DATA = {
     },
     "Lea_Bard": {
       "id": "Lea_Bard",
-      "name": "לאה ברד (לבית פוסטרמן)",
+      "name": "לאה ברד (לבית פוטרמן)",
       "living": false,
       "probable": false,
       "father": "Yitzhak_Eliyahu_Fosterman",
@@ -4034,7 +4046,8 @@ window.FAMILY_DATA = {
         "Tzvi_Bard",
         "Col_Sima_Bard",
         "Col_Yehoshua_Avigdor_Bard",
-        "Col_Glika_Bard"
+        "Col_Glika_Bard",
+        "Col_Yosef_Bard"
       ],
       "spouses": [
         "Moshe_Bard"
@@ -4046,7 +4059,7 @@ window.FAMILY_DATA = {
         "אוסובה",
         "פולין"
       ],
-      "story": "לאה ברד (לבית פוסטרמן) הייתה אמא של צבי ברד ואשתו של משה. היא נולדה בשנת 1877, בתו של יצחק אליהו פוסטרמן, וחיה עם משפחתה באוסובה שבפולין.",
+      "story": "לאה ברד (לבית פוטרמן) הייתה אמא של צבי ברד ואשתו של משה. היא נולדה בשנת 1877, בתו של יצחק אליהו פוטרמן, וחיה עם משפחתה באוסובה שבפולין.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -4738,11 +4751,14 @@ window.FAMILY_DATA = {
       "id": "Zissel_Bard",
       "name": "זיסל ברד",
       "living": false,
-      "probable": true,
+      "probable": false,
       "father": null,
       "mother": null,
       "children": [
-        "Moshe_Bard"
+        "Moshe_Bard",
+        "Col_Lea_Bard_Fishbein",
+        "Col_Rivka_Bard",
+        "Col_Pinchas_Bard"
       ],
       "spouses": [
         "Henia_Bard"
@@ -4751,10 +4767,10 @@ window.FAMILY_DATA = {
       "born": "לפני 1860",
       "died": "",
       "places": [
-        "ווהלין",
-        "פולין"
+        "קשיבקה",
+        "ווהלין"
       ],
-      "story": "זיסל ברד הוא אבא של משה ברד, הסבא הכי ותיק שאנחנו מכירים מצד אמא תמי. את שמו כתבה נינתו גניה בדף עד שמילאה ביד ושם בשנת 1999.",
+      "story": "זיסל ברד הוא אבא של משה ברד. הוא ואשתו הניה גידלו לפחות ארבעה ילדים, כנראה בעיירה קטנה בשם קשיבקה, ליד העיר קובל. את שמו כתבו נכדתו סוני ונינתו גניה בדפי עד ביד ושם.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -4763,25 +4779,33 @@ window.FAMILY_DATA = {
     },
     "Henia_Bard": {
       "id": "Henia_Bard",
-      "name": "הניה ברד",
+      "name": "הניה ברד (לבית גולדברג)",
       "living": false,
-      "probable": true,
-      "father": null,
-      "mother": null,
+      "probable": false,
+      "father": "Unknown_Goldberg",
+      "mother": "Raaya_Weiner_Goldberg",
       "children": [
-        "Moshe_Bard"
+        "Moshe_Bard",
+        "Col_Lea_Bard_Fishbein",
+        "Col_Rivka_Bard",
+        "Col_Pinchas_Bard"
       ],
       "spouses": [
         "Zissel_Bard"
       ],
-      "siblings": [],
+      "siblings": [
+        "Col_Lena_Goldberg_Polak",
+        "Col_Avraham_Goldberg",
+        "Col_Boris_Harold_Goldberg",
+        "Col_Samuel_Goldberg"
+      ],
       "born": "לפני 1860",
       "died": "",
       "places": [
-        "ווהלין",
-        "פולין"
+        "קשיבקה",
+        "ווהלין"
       ],
-      "story": "הניה ברד הייתה אמא של משה ברד ואשתו של זיסל. נינתה גניה (שחתמה לפעמים גם בשם הניה) כתבה את שמה בדף העד ביד ושם בשנת 1999.",
+      "story": "הניה ברד (לבית גולדברג) הייתה אמא של משה ברד ואשתו של זיסל. גם לנינתה גניה קראו בעצם הניה, כנראה על שמה. את שם נעוריה ואת הוריה גילינו באילן היוחסין ששלחה סבתא צבייה.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -4790,7 +4814,7 @@ window.FAMILY_DATA = {
     },
     "Yitzhak_Eliyahu_Fosterman": {
       "id": "Yitzhak_Eliyahu_Fosterman",
-      "name": "יצחק אליהו פוסטרמן",
+      "name": "יצחק אליהו פוטרמן",
       "living": false,
       "probable": true,
       "father": null,
@@ -4806,7 +4830,7 @@ window.FAMILY_DATA = {
         "ווהלין",
         "פולין"
       ],
-      "story": "יצחק אליהו פוסטרמן הוא אבא של לאה ברד (לבית פוסטרמן), סבתה של רעייה קליימן. כנראה שאחיה של רעייה, יצחק אליהו ברד, נקרא על שמו.",
+      "story": "יצחק אליהו פוטרמן הוא אבא של לאה ברד (לבית פוטרמן), סבתה של רעייה קליימן. כנראה שאחיה של רעייה, יצחק אליהו ברד, נקרא על שמו.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -4859,7 +4883,8 @@ window.FAMILY_DATA = {
         "Col_Avraham_Lajter",
         "Col_Baruch_Lajter",
         "Col_Rachela_Lajter",
-        "Col_Pesia_Lajter"
+        "Col_Pesia_Lajter",
+        "Col_Tzipora_Sharf"
       ],
       "born": "3 בספטמבר 1901, יוזפוב",
       "died": "",
@@ -4910,7 +4935,8 @@ window.FAMILY_DATA = {
       "siblings": [
         "Tzvi_Bard",
         "Col_Yehoshua_Avigdor_Bard",
-        "Col_Glika_Bard"
+        "Col_Glika_Bard",
+        "Col_Yosef_Bard"
       ],
       "born": "בערך 1893 או 1910, אוסובה",
       "died": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), רפאלובקה",
@@ -4927,7 +4953,7 @@ window.FAMILY_DATA = {
     },
     "Col_Yehoshua_Avigdor_Bard": {
       "id": "Col_Yehoshua_Avigdor_Bard",
-      "name": "יהושע (אביגדור) ברד",
+      "name": "יהושע (תאודור) ברד",
       "living": false,
       "probable": true,
       "father": "Moshe_Bard",
@@ -4937,7 +4963,8 @@ window.FAMILY_DATA = {
       "siblings": [
         "Tzvi_Bard",
         "Col_Sima_Bard",
-        "Col_Glika_Bard"
+        "Col_Glika_Bard",
+        "Col_Yosef_Bard"
       ],
       "born": "1902, אוסובה",
       "died": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), אוסובה / קוסטופול",
@@ -4964,7 +4991,8 @@ window.FAMILY_DATA = {
       "siblings": [
         "Tzvi_Bard",
         "Col_Sima_Bard",
-        "Col_Yehoshua_Avigdor_Bard"
+        "Col_Yehoshua_Avigdor_Bard",
+        "Col_Yosef_Bard"
       ],
       "born": "1906, אוסובה",
       "died": "29 באוגוסט 1942 (ט\"ז אלול תש\"ב), אוסובה",
@@ -5181,13 +5209,13 @@ window.FAMILY_DATA = {
         "Col_Itel_Gortler"
       ],
       "born": "15 במאי 1910, קרסנוברוד",
-      "died": "אחרי השואה (ישראל)",
+      "died": "18 ביוני 1982 (כ\"ז סיון תשמ\"ב), חיפה",
       "places": [
         "קרסנוברוד",
-        "ישראל"
+        "חיפה"
       ],
       "story": "",
-      "photo": "",
+      "photo": "img/sara_tauman.jpg",
       "pictures": [],
       "newWord": null,
       "line": "neutral",
@@ -5225,17 +5253,20 @@ window.FAMILY_DATA = {
       "probable": false,
       "father": "Israel_Yaakov_Barenblat",
       "mother": "Rajza_Brucha_Gajperman",
-      "children": [],
+      "children": [
+        "Col_Sander_Bronsztajn"
+      ],
       "spouses": [],
       "siblings": [
-        "Szmul_Barenblat"
+        "Szmul_Barenblat",
+        "Col_Sylka_Berenblat_Goldbart"
       ],
       "born": "20 בספטמבר 1892, טומשוב לובלסקי",
-      "died": "אחרי השואה (צרפת / ישראל)",
+      "died": "21 בדצמבר 1975 (י\"ז טבת תשל\"ו), חיפה",
       "places": [
         "טומשוב לובלסקי",
         "צרפת",
-        "ישראל"
+        "חיפה"
       ],
       "story": "",
       "photo": "",
@@ -5263,6 +5294,432 @@ window.FAMILY_DATA = {
       "newWord": null,
       "line": "neutral",
       "side": "father"
+    },
+    "Col_Sylka_Berenblat_Goldbart": {
+      "id": "Col_Sylka_Berenblat_Goldbart",
+      "name": "סילקה גולדברט (לבית ברנבלט)",
+      "living": false,
+      "probable": false,
+      "father": "Israel_Yaakov_Barenblat",
+      "mother": "Rajza_Brucha_Gajperman",
+      "children": [
+        "Col_Michael_Goldbart",
+        "Col_Shmuel_Menachem_Goldbart"
+      ],
+      "spouses": [],
+      "siblings": [
+        "Szmul_Barenblat",
+        "Col_Merla_Berenblat_Bronsztajn"
+      ],
+      "born": "בערך 1883, פולין",
+      "died": "14 ביולי 1952 (כ\"א תמוז תשי\"ב), חיפה",
+      "places": [
+        "טומשוב לובלסקי",
+        "איזביצה",
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Michael_Goldbart": {
+      "id": "Col_Michael_Goldbart",
+      "name": "מיכאל גולדברט",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": "Col_Sylka_Berenblat_Goldbart",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Col_Shmuel_Menachem_Goldbart"
+      ],
+      "born": "1915, פולין",
+      "died": "8 במאי 1987 (ט' אייר תשמ\"ז), חיפה",
+      "places": [
+        "איזביצה",
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Shmuel_Menachem_Goldbart": {
+      "id": "Col_Shmuel_Menachem_Goldbart",
+      "name": "שמואל מנחם גולדברט",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": "Col_Sylka_Berenblat_Goldbart",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Col_Michael_Goldbart"
+      ],
+      "born": "14 במרץ 1918, פולין",
+      "died": "31 במרץ 1990 (ד'-ה' ניסן תש\"ן), חיפה",
+      "places": [
+        "פולין",
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Sander_Bronsztajn": {
+      "id": "Col_Sander_Bronsztajn",
+      "name": "אלכסנדר (סנדר) ברונשטיין",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": "Col_Merla_Berenblat_Bronsztajn",
+      "children": [],
+      "spouses": [],
+      "siblings": [],
+      "born": "13 ביוני 1922, טומשוב לובלסקי",
+      "died": "5 ביוני 2003 (ה' סיון תשס\"ג), חיפה",
+      "places": [
+        "טומשוב לובלסקי",
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Col_Leah_Feiga_Barenblat": {
+      "id": "Col_Leah_Feiga_Barenblat",
+      "name": "לאה פייגה ברנבלט (לבית גולדברנר)",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [],
+      "spouses": [
+        "Col_Meir_Barenblat"
+      ],
+      "siblings": [],
+      "born": "1909",
+      "died": "15 בדצמבר 2001 (ל' כסלו תשס\"ב), חיפה",
+      "places": [
+        "פולין",
+        "חיפה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father"
+    },
+    "Raaya_Weiner_Goldberg": {
+      "id": "Raaya_Weiner_Goldberg",
+      "name": "רעיה גולדברג (לבית ויינר)",
+      "living": false,
+      "probable": true,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Henia_Bard",
+        "Col_Lena_Goldberg_Polak",
+        "Col_Avraham_Goldberg",
+        "Col_Boris_Harold_Goldberg",
+        "Col_Samuel_Goldberg"
+      ],
+      "spouses": [
+        "Unknown_Goldberg"
+      ],
+      "siblings": [],
+      "born": "לפני 1845",
+      "died": "",
+      "places": [
+        "ווהלין"
+      ],
+      "story": "רעיה גולדברג (לבית ויינר) היא הסבתא הקדומה ביותר שאנחנו מכירים מצד אמא תמי, שבעה דורות אחורה! היא הייתה אמא של הניה ברד וסבתא של משה ברד. אולי רעייה קליימן נקראה על שמה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "kleiman",
+      "side": "mother"
+    },
+    "Unknown_Goldberg": {
+      "id": "Unknown_Goldberg",
+      "name": "גולדברג (אבי הניה ברד)",
+      "living": false,
+      "probable": true,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Henia_Bard",
+        "Col_Lena_Goldberg_Polak",
+        "Col_Avraham_Goldberg",
+        "Col_Boris_Harold_Goldberg",
+        "Col_Samuel_Goldberg"
+      ],
+      "spouses": [
+        "Raaya_Weiner_Goldberg"
+      ],
+      "siblings": [],
+      "born": "לפני 1845",
+      "died": "",
+      "places": [
+        "ווהלין"
+      ],
+      "story": "אבא של הניה ברד ובעלה של רעיה לבית ויינר, שבעה דורות אחורה מצד אמא תמי. אנחנו יודעים את שם המשפחה שלו - גולדברג - מאילן היוחסין המשפחתי ששלחה סבתא צבייה, ואת שמו הפרטי אנחנו עדיין מחפשים.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "kleiman",
+      "side": "mother"
+    },
+    "Col_Lena_Goldberg_Polak": {
+      "id": "Col_Lena_Goldberg_Polak",
+      "name": "לנה פולק (לבית גולדברג)",
+      "living": true,
+      "probable": true,
+      "father": "Unknown_Goldberg",
+      "mother": "Raaya_Weiner_Goldberg",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Henia_Bard",
+        "Col_Avraham_Goldberg",
+        "Col_Boris_Harold_Goldberg",
+        "Col_Samuel_Goldberg"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Col_Avraham_Goldberg": {
+      "id": "Col_Avraham_Goldberg",
+      "name": "אברהם גולדברג",
+      "living": true,
+      "probable": true,
+      "father": "Unknown_Goldberg",
+      "mother": "Raaya_Weiner_Goldberg",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Henia_Bard",
+        "Col_Lena_Goldberg_Polak",
+        "Col_Boris_Harold_Goldberg",
+        "Col_Samuel_Goldberg"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Col_Boris_Harold_Goldberg": {
+      "id": "Col_Boris_Harold_Goldberg",
+      "name": "בוריס הרולד גולדברג",
+      "living": true,
+      "probable": true,
+      "father": "Unknown_Goldberg",
+      "mother": "Raaya_Weiner_Goldberg",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Henia_Bard",
+        "Col_Lena_Goldberg_Polak",
+        "Col_Avraham_Goldberg",
+        "Col_Samuel_Goldberg"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Col_Samuel_Goldberg": {
+      "id": "Col_Samuel_Goldberg",
+      "name": "סמואל גולדברג",
+      "living": true,
+      "probable": true,
+      "father": "Unknown_Goldberg",
+      "mother": "Raaya_Weiner_Goldberg",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Henia_Bard",
+        "Col_Lena_Goldberg_Polak",
+        "Col_Avraham_Goldberg",
+        "Col_Boris_Harold_Goldberg"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Col_Lea_Bard_Fishbein": {
+      "id": "Col_Lea_Bard_Fishbein",
+      "name": "סאסע לאה פישביין (לבית ברד)",
+      "living": false,
+      "probable": false,
+      "father": "Zissel_Bard",
+      "mother": "Henia_Bard",
+      "children": [],
+      "spouses": [
+        "Col_Levi_Fishbein"
+      ],
+      "siblings": [
+        "Moshe_Bard",
+        "Col_Rivka_Bard",
+        "Col_Pinchas_Bard"
+      ],
+      "born": "1894, קשיבקה",
+      "died": "23 באוגוסט 1942 (י' באלול תש\"ב), רוז'ישץ'",
+      "places": [
+        "קשיבקה",
+        "רוז'ישץ'",
+        "ווהלין"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Col_Rivka_Bard": {
+      "id": "Col_Rivka_Bard",
+      "name": "רבקה ברד",
+      "living": false,
+      "probable": false,
+      "father": "Zissel_Bard",
+      "mother": "Henia_Bard",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Moshe_Bard",
+        "Col_Lea_Bard_Fishbein",
+        "Col_Pinchas_Bard"
+      ],
+      "born": "1896, קשיבקה",
+      "died": "1943, קשיבקה",
+      "places": [
+        "קשיבקה",
+        "ווהלין"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Col_Pinchas_Bard": {
+      "id": "Col_Pinchas_Bard",
+      "name": "פנחס ברד",
+      "living": false,
+      "probable": false,
+      "father": "Zissel_Bard",
+      "mother": "Henia_Bard",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Moshe_Bard",
+        "Col_Lea_Bard_Fishbein",
+        "Col_Rivka_Bard"
+      ],
+      "born": "1897, קשיבקה",
+      "died": "1943, קוסטופול",
+      "places": [
+        "קשיבקה",
+        "קוסטופול",
+        "ווהלין"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Col_Levi_Fishbein": {
+      "id": "Col_Levi_Fishbein",
+      "name": "לוי פישביין",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [],
+      "spouses": [
+        "Col_Lea_Bard_Fishbein"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "23 באוגוסט 1942 (י' באלול תש\"ב), רוז'ישץ'",
+      "places": [
+        "רוז'ישץ'",
+        "ווהלין"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
+    },
+    "Col_Yosef_Bard": {
+      "id": "Col_Yosef_Bard",
+      "name": "יוסף (יוסל) ברד",
+      "living": false,
+      "probable": false,
+      "father": "Moshe_Bard",
+      "mother": "Lea_Bard",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Tzvi_Bard",
+        "Col_Sima_Bard",
+        "Col_Yehoshua_Avigdor_Bard",
+        "Col_Glika_Bard"
+      ],
+      "born": "1907, אוסובה",
+      "died": "1942, רוסיה",
+      "places": [
+        "אוסובה",
+        "ווהלין"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "mother"
     }
   },
   "fan": {
@@ -5339,6 +5796,8 @@ window.FAMILY_DATA = {
     "157": "Tajba_Sztemer",
     "158": "Szloma_Gajst",
     "159": "Dwojra_Krejtner_Gajst",
+    "242": "Unknown_Goldberg",
+    "243": "Raaya_Weiner_Goldberg",
     "264": "Lejba_Frajman",
     "265": "Chana_Frajman",
     "288": "Tewel_Chaim_Gortler",
@@ -5492,6 +5951,8 @@ window.FAMILY_DATA = {
     "157": "gurtler",
     "158": "gurtler",
     "159": "gurtler",
+    "242": "kleiman",
+    "243": "kleiman",
     "264": "barenblat",
     "265": "barenblat",
     "288": "gurtler",
@@ -5704,7 +6165,7 @@ window.FAMILY_DATA = {
       "fromYear": 1877,
       "toYear": 1942,
       "place": "רפאלובקה ואוסובה, ווהלין",
-      "textHe": "בצפון ווהלין, בין יערות, שדות ונהר הסטיר, שכנו העיירות רפאלובקה ואוסובה. בהן חיו משפחות ברד, ברט ופוסטרמן - הוריה וסביה של רעייה קליימן.",
+      "textHe": "בצפון ווהלין, בין יערות, שדות ונהר הסטיר, שכנו העיירות רפאלובקה, אוסובה וקשיבקה. בהן חיו משפחות ברד, ברט ופוטרמן - הוריה וסביה של רעייה קליימן.",
       "people": [
         "Raaya",
         "Tzvi_Bard",
@@ -6276,7 +6737,7 @@ window.FAMILY_DATA = {
     },
     {
       "id": "cohen",
-      "titleHe": "רפאל: כנראה מבוקרשט לחיפה",
+      "titleHe": "רפאל: כנראה מבוקרשט דרך וינה לחיפה",
       "people": [
         "Rafael_Cohen"
       ],
@@ -6287,6 +6748,12 @@ window.FAMILY_DATA = {
           "lon": 26.1,
           "year": 1922,
           "probable": true
+        },
+        {
+          "placeHe": "וינה",
+          "lat": 48.22,
+          "lon": 16.34,
+          "year": 1947
         },
         {
           "placeHe": "חיפה",
