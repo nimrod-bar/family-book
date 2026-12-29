@@ -659,7 +659,9 @@ window.FAMILY_DATA = {
       "spouses": [
         "Chaja_Kornblit_Gortler"
       ],
-      "siblings": [],
+      "siblings": [
+        "Col_Szmul_Gortler"
+      ],
       "born": "בערך 1823, קרסנוברוד",
       "died": "אחרי 20 ביוני 1866",
       "places": [
@@ -1092,7 +1094,8 @@ window.FAMILY_DATA = {
       "father": null,
       "mother": null,
       "children": [
-        "Lejzor_Gortler"
+        "Lejzor_Gortler",
+        "Col_Szmul_Gortler"
       ],
       "spouses": [
         "Tewel_Chaim_Gortler"
@@ -1308,7 +1311,8 @@ window.FAMILY_DATA = {
       "father": "Wolf_Gortler_Elder",
       "mother": "Tyta_Gortler",
       "children": [
-        "Lejzor_Gortler"
+        "Lejzor_Gortler",
+        "Col_Szmul_Gortler"
       ],
       "spouses": [
         "Ryfka_Lerner_Gortler"
@@ -7011,14 +7015,16 @@ window.FAMILY_DATA = {
       "spouses": [
         "Josef_Libel"
       ],
-      "siblings": [],
-      "born": "1845, זמושץ'",
+      "siblings": [
+        "Col_Rywka_Jegerhorn"
+      ],
+      "born": "19 באוקטובר 1845, זמושץ'",
       "died": "כנראה 1884, זמושץ'",
       "places": [
         "זמושץ'",
         "קרסנוברוד"
       ],
-      "story": "אסתר ליבה היא אמא של אתלה, וסבתא של שמואל גורטלר. היא נולדה בזמושץ', עיר מוקפת חומות, להורים שעבדו בבנייה. כשהייתה בת 17 התחתנה עם יוסף ליבל ועברה לגור בקרסנוברוד. נכדה אחת שלה קיבלה בדיוק את השם שלה: אסתר ליבה.",
+      "story": "אסתר ליבה היא אמא של אתלה, וסבתא של שמואל גורטלר. היא נולדה בזמושץ', עיר מוקפת חומות, ב-19 באוקטובר 1845 בשמונה בבוקר, בשכונה שמחוץ לחומה. אבא שלה היה צבע. כשהייתה בת 17 התחתנה עם יוסף ליבל ועברה לגור בקרסנוברוד. נכדה אחת שלה קיבלה בדיוק את השם שלה: אסתר ליבה.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -7086,7 +7092,9 @@ window.FAMILY_DATA = {
       "spouses": [
         "Berek_Libel"
       ],
-      "siblings": [],
+      "siblings": [
+        "Col_Beniamin_Elbaum"
+      ],
       "born": "בערך 1810, קרסנוברוד",
       "died": "בין מרץ 1855 לספטמבר 1862",
       "places": [
@@ -7108,18 +7116,19 @@ window.FAMILY_DATA = {
       "father": "Berek_Laufer",
       "mother": "Ita_Laufer",
       "children": [
-        "Ester_Liba_Jegerhorn"
+        "Ester_Liba_Jegerhorn",
+        "Col_Rywka_Jegerhorn"
       ],
       "spouses": [
         "Sura_Burg"
       ],
       "siblings": [],
-      "born": "בערך 1820, זמושץ'",
-      "died": "אחרי ספטמבר 1862",
+      "born": "בערך 1819, זמושץ'",
+      "died": "אחרי מאי 1863",
       "places": [
         "זמושץ'"
       ],
-      "story": "נוסן הוא אבא של אסתר ליבה. בזמושץ' הוא עבד בבנייה ובצביעה של בתים לפני יותר מ-150 שנה. בדף החתונה שלו, משנת 1842, כתוב סוד קטן: קודם קראו למשפחה לאופר, ורק אחר כך היא קיבלה את השם יגרהורן. בשנת 1862 בא לחתונה של הבת שלו וחתם על הדף.",
+      "story": "נוסן הוא אבא של אסתר ליבה. הוא היה צַבָּע בזמושץ' לפני יותר מ-150 שנה - בשלושה דפים שונים כתוב ליד השם שלו «malarz», כלומר צבע. בדף החתונה שלו, משנת 1842, כתוב סוד קטן: קודם קראו למשפחה לאופר, ורק אחר כך היא קיבלה את השם יגרהורן.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -7129,24 +7138,25 @@ window.FAMILY_DATA = {
     },
     "Sura_Burg": {
       "id": "Sura_Burg",
-      "name": "שרה יגרהורן (לבית בוראק)",
+      "name": "שרה יגרהורן (לבית בורג / בוראק)",
       "living": false,
       "probable": false,
       "father": "Dawid_Burak",
       "mother": "Frayda_Burak",
       "children": [
-        "Ester_Liba_Jegerhorn"
+        "Ester_Liba_Jegerhorn",
+        "Col_Rywka_Jegerhorn"
       ],
       "spouses": [
         "Nusyn_Jegerhorn"
       ],
       "siblings": [],
-      "born": "בערך 1824, זמושץ'",
-      "died": "אחרי ספטמבר 1862",
+      "born": "בערך 1823, זמושץ'",
+      "died": "אחרי מאי 1863",
       "places": [
         "זמושץ'"
       ],
-      "story": "שרה היא אמא של אסתר ליבה. לפני החתונה קראו לה שרה בוראק, והיא הייתה בת 18 ביום שהתחתנה עם נוסן בזמושץ'. אבא שלה, דוד, עבד בעבודות יום בעיר.",
+      "story": "שרה היא אמא של אסתר ליבה. לפני החתונה קראו לה שרה בוראק, או בורג - בכל דף כתבו קצת אחרת. היא הייתה בת 18 ביום שהתחתנה עם נוסן בזמושץ', ואבא שלה, דוד, עבד בעבודות יום בעיר.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -7551,7 +7561,8 @@ window.FAMILY_DATA = {
       "father": null,
       "mother": null,
       "children": [
-        "Etla_Libel_Elder"
+        "Etla_Libel_Elder",
+        "Col_Beniamin_Elbaum"
       ],
       "spouses": [
         "Zysla_Elbaum"
@@ -7578,7 +7589,8 @@ window.FAMILY_DATA = {
       "father": null,
       "mother": null,
       "children": [
-        "Etla_Libel_Elder"
+        "Etla_Libel_Elder",
+        "Col_Beniamin_Elbaum"
       ],
       "spouses": [
         "Tewel_Elbaum"
@@ -8024,6 +8036,81 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Rywka_Jegerhorn": {
+      "id": "Col_Rywka_Jegerhorn",
+      "name": "רבקה יגרהורן",
+      "living": false,
+      "probable": false,
+      "father": "Nusyn_Jegerhorn",
+      "mother": "Sura_Burg",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Ester_Liba_Jegerhorn"
+      ],
+      "born": "בערך פברואר 1863, זמושץ'",
+      "died": "9 במאי 1863, זמושץ'",
+      "places": [
+        "זמושץ'"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Beniamin_Elbaum": {
+      "id": "Col_Beniamin_Elbaum",
+      "name": "בנימין אלבאום",
+      "living": false,
+      "probable": false,
+      "father": "Tewel_Elbaum",
+      "mother": "Zysla_Elbaum",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Etla_Libel_Elder"
+      ],
+      "born": "בערך 1815, קרסנוברוד",
+      "died": "",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Szmul_Gortler": {
+      "id": "Col_Szmul_Gortler",
+      "name": "שמואל גורטלר",
+      "living": false,
+      "probable": false,
+      "father": "Tewel_Chaim_Gortler",
+      "mother": "Ryfka_Lerner_Gortler",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Lejzor_Gortler"
+      ],
+      "born": "בערך 1810, קרסנוברוד",
+      "died": "",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
       "side": "father",
       "spouseLine": ""
     }

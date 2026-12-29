@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 29.12.2026 · 20:45
+// נבנה בתאריך: 29.12.2026 · 22:02
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -8,15 +8,15 @@ window.GENEALOGY_DATA = {
   "stats": {
     "generationsReached": 9,
     "earliestEra": "1760–1775 בקירוב",
-    "deceasedProfiled": 211,
-    "totalPeopleNodes": 244,
-    "strongSignalCount": 179,
+    "deceasedProfiled": 214,
+    "totalPeopleNodes": 247,
+    "strongSignalCount": 180,
     "moderateSignalCount": 13,
     "scansArchived": 204,
     "yizkorPhotosCount": 9,
     "provenPlaces": 21,
     "timelineEvents": 63,
-    "generatedAt": "29.12.2026 · 20:45"
+    "generatedAt": "29.12.2026 · 22:02"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -1983,7 +1983,9 @@ window.GENEALOGY_DATA = {
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
-      "siblings": [],
+      "siblings": [
+        "Col_Szmul_Gortler"
+      ],
       "hypothesisLinks": [],
       "locations": [
         "krasnobrod"
@@ -3157,7 +3159,8 @@ window.GENEALOGY_DATA = {
       ],
       "marriageInfo": {},
       "children": [
-        "Lejzor_Gortler"
+        "Lejzor_Gortler",
+        "Col_Szmul_Gortler"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -3786,7 +3789,8 @@ window.GENEALOGY_DATA = {
       ],
       "marriageInfo": {},
       "children": [
-        "Lejzor_Gortler"
+        "Lejzor_Gortler",
+        "Col_Szmul_Gortler"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -3797,7 +3801,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "בנו של וולף גורטלר הזקן ובעלה של רבקה לרנר. מייד לאחר פטירתו בשנת 1848, ארבעה מילדיו — לייזור, שמואל, רובין ואיטה — קראו לבניהם הנולדים «חיים טבל» על שמו!",
-      "biography": "טבל חיים גורטלר, בן וולף וטיטה, נפטר בקרסנוברוד ב-13 בנובמבר 1848 בגיל 51 (תעודת פטירה 35), ולכן נולד בערך ב-1797. בתעודה הוא נקרא \"Dozorca Bóżniczny\", משגיח (גבאי) בית הכנסת, ובחתונת בנו לייזור ב-1842 נכח, נתן את הסכמתו וחתם בעברית. הוא האב הקדמון המשותף של שני ענפי משפחת גורטלר בקרסנוברוד (דרך בניו לייזור ושמואל). אשתו רבקה נפטרה כאלמנה ב-1854.",
+      "biography": "טבל חיים גורטלר, בן וולף וטיטה, נפטר בקרסנוברוד ב-13 בנובמבר 1848 בגיל 51 (תעודת פטירה 35), ולכן נולד בערך ב-1797. בתעודה הוא נקרא \"Dozorca Bóżniczny\", משגיח (גבאי) בית הכנסת, ובחתונת בנו לייזור ב-1842 נכח, נתן את הסכמתו וחתם בעברית. הוא האב הקדמון המשותף של שני ענפי משפחת גורטלר בקרסנוברוד (דרך בניו לייזור ושמואל). אשתו רבקה נפטרה כאלמנה ב-1854. חתונת בנו שמואל ב-1832 - התעודה המוקדמת ביותר שיש לנו בענף - נותנת לשמואל גיל 22, ולכן טבל חיים נולד כנראה כמה שנים לפני 1797; הגיל שנרשם בתעודת הפטירה שלו הוקטן.",
       "vitals": [
         {
           "field": "שם מלא",
@@ -17624,7 +17628,7 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "1845, זמושץ'",
+      "bornShort": "19 באוקטובר 1845, זמושץ'",
       "aliyahShort": "",
       "diedShort": "כנראה 1884, זמושץ'",
       "originShort": "זמושץ' ← קרסנוברוד",
@@ -17644,7 +17648,9 @@ window.GENEALOGY_DATA = {
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
-      "siblings": [],
+      "siblings": [
+        "Col_Rywka_Jegerhorn"
+      ],
       "hypothesisLinks": [],
       "locations": [
         "zamosc",
@@ -17652,7 +17658,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "אמה של אתלה גורטלר, וסבתו של שמואל גורטלר. נולדה בזמושץ'.",
-      "biography": "אסתר ליבה יגרהורן נולדה בזמושץ' ב-1845 (לפי אינדקס, תעודה #131), בת נוסן ושרה, בנאים בעיר. בגיל 17 נישאה שם ליוסף ליבל מקרסנוברוד (10 בספטמבר 1862, תעודה #35). לפי אינדקס של זמושץ' נפטרה שם ב-1884 (תעודה #21); הספר עצמו לא נסרק, ולכן התאריך הוא «כנראה». בתה אתלה קראה לבתה, שנולדה ב-1897, אסתר ליבה, כנראה על שמה.",
+      "biography": "אסתר ליבה יגרהורן נולדה בזמושץ' ב-19 באוקטובר 1845 בשמונה בבוקר, בשכונת «נובה אוסדה» שמחוץ לחומות (תעודת לידה #131). אביה נוסן, צבע בן 26, בא לרשום אותה בעצמו; אמה שרה הייתה בת 22. בגיל 17 נישאה שם ליוסף ליבל מקרסנוברוד (10 בספטמבר 1862, תעודה #35). ב-1863 נולדה לה אחות קטנה, רבקה, שנפטרה בת שלושה חודשים. לפי אינדקס של זמושץ' נפטרה אסתר ליבה שם ב-1884 (תעודה #21); הספר עצמו לא נסרק, ולכן התאריך הוא «כנראה». בתה אתלה קראה לבתה, שנולדה ב-1897, אסתר ליבה, כנראה על שמה.",
       "vitals": [
         {
           "field": "דור",
@@ -17661,7 +17667,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "לידה",
-          "value": "1845, זמושץ'",
+          "value": "19 באוקטובר 1845, זמושץ'",
           "source": "ארכיון משפחתי"
         },
         {
@@ -17821,7 +17827,9 @@ window.GENEALOGY_DATA = {
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
-      "siblings": [],
+      "siblings": [
+        "Col_Beniamin_Elbaum"
+      ],
       "hypothesisLinks": [],
       "locations": [
         "krasnobrod"
@@ -17881,11 +17889,11 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "בערך 1820, זמושץ'",
+      "bornShort": "בערך 1819, זמושץ'",
       "aliyahShort": "",
-      "diedShort": "אחרי ספטמבר 1862",
+      "diedShort": "אחרי מאי 1863",
       "originShort": "זמושץ'",
-      "occupationShort": "בעל מלאכה בזמושץ'",
+      "occupationShort": "צבע בזמושץ'",
       "father": "Berek_Laufer",
       "mother": "Ita_Laufer",
       "hypothesisFather": null,
@@ -17897,7 +17905,8 @@ window.GENEALOGY_DATA = {
         "Sura_Burg": "נישואין: 9 במרץ 1842, זמושץ' (#5)"
       },
       "children": [
-        "Ester_Liba_Jegerhorn"
+        "Ester_Liba_Jegerhorn",
+        "Col_Rywka_Jegerhorn"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -17907,8 +17916,8 @@ window.GENEALOGY_DATA = {
         "zamosc"
       ],
       "primaryDoc": "",
-      "summaryHe": "אביה של אסתר ליבה ליבל. בעל מלאכה בזמושץ', ממשפחת לאופר.",
-      "biography": "ב-9 במרץ 1842 נישא בזמושץ' «נוסן לאופר, ובשמו החדש שאומץ - יגרהורן», בן 22 (תעודה #5). השורה הזאת פותרת את שם המשפחה: המשפחה נקראה לאופר, ויגרהורן הוא שם שאומץ זה לא מכבר - כנראה בעקבות חוק 1821 שחייב יהודי פולין הקונגרסאית לקבוע שם משפחה. הוריו, ברק ואיטה לאופר, כבר לא היו בחיים באותו יום. בתעודת 1842 מקצועו נכתב «malarz» (צַבָּע) ובתעודת 1862 «mularz» (בנאי) - שתי מילים שנבדלות באות אחת, וכנראה מדובר באותה מלאכה שהפקיד כתב פעמיים אחרת. ב-10 בספטמבר 1862 נכח בחתונת בתו אסתר ליבה עם יוסף ליבל, ובעוד שהחתן ואביו חתמו באותיות עבריות, נוסן חתם באותיות לטיניות (תעודה #35). הזיהוי בין שתי התעודות נשען על העיר, על שני השמות הפרטיים, על שם המשפחה ועל העובדה שבאינדקסים של 1834 ו-1836-1841 אין נוסן יגרהורן אחר - אך אין ביניהן הפניה מפורשת, ולכן הוא «כמעט ודאי» ולא «ודאי».",
+      "summaryHe": "אביה של אסתר ליבה ליבל. צבע בזמושץ', ממשפחת לאופר.",
+      "biography": "ב-9 במרץ 1842 נישא בזמושץ' «נוסן לאופר, ובשמו החדש שאומץ - יגרהורן», בן 22 (תעודה #5). השורה הזאת פותרת את שם המשפחה: המשפחה נקראה לאופר, ויגרהורן הוא שם שאומץ זה לא מכבר - כנראה בעקבות חוק 1821 שחייב יהודי פולין הקונגרסאית לקבוע שם משפחה. הוריו, ברק ואיטה לאופר, כבר לא היו בחיים באותו יום. מקצועו נכתב «malarz» - צַבָּע - בשלוש תעודות נפרדות: בחתונתו (1842), בלידת בתו (1845) ובפטירת בתו הקטנה (1863); בתעודת 1862 קראנו «mularz», בנאי, שתי מילים הנבדלות באות אחת, וכנראה זו אותה מילה שנקראה פעם אחת אחרת. הוא גר ב«נובה אוסדה», השכונה היהודית שמחוץ לחומות זמושץ'. בלידת אסתר ליבה ב-1845 נכתב עליו שאינו יודע לכתוב, ואילו בחתונתה ב-1862 הוא חתם באותיות לטיניות - ייתכן שלמד בינתיים, וייתכן שאחת משתי השורות היא נוסח קבוע של הפקיד. העדות האחרונה שיש לנו עליו היא 9 במאי 1863, כשבתו התינוקת רבקה נפטרה ושני ההורים נרשמו כחיים בזמושץ'. את רישומי הפטירה של זמושץ' מ-1862 עד 1870 קראנו אות-אות, ואין בהם לא יגרהורן ולא לאופר מלבד התינוקת - כלומר נוסן ושרה עזבו את העיר, או נפטרו אחרי 1870. הזיהוי בין תעודת 1842 לתעודות המאוחרות נשען על העיר, על שני השמות הפרטיים, על שם המשפחה, על המקצוע ועל הגיל שמתאים בכולן.",
       "vitals": [
         {
           "field": "דור",
@@ -17917,7 +17926,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "לידה",
-          "value": "בערך 1820, זמושץ'",
+          "value": "בערך 1819, זמושץ'",
           "source": "ארכיון משפחתי"
         },
         {
@@ -17927,12 +17936,12 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "פטירה",
-          "value": "אחרי ספטמבר 1862",
+          "value": "אחרי מאי 1863",
           "source": "ארכיון משפחתי"
         },
         {
           "field": "עיסוק",
-          "value": "בעל מלאכה בזמושץ'",
+          "value": "צבע בזמושץ'",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -17951,8 +17960,8 @@ window.GENEALOGY_DATA = {
     },
     "Sura_Burg": {
       "id": "Sura_Burg",
-      "nameHe": "שרה יגרהורן (לבית בוראק)",
-      "nameOrig": "Sura Jegerhorn née Burak · זמושץ'",
+      "nameHe": "שרה יגרהורן (לבית בורג / בוראק)",
+      "nameOrig": "Sura Jegerhorn née Burak / Burg · זמושץ'",
       "initials": "שי",
       "generation": 7,
       "line": "gurtler",
@@ -17961,9 +17970,9 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "בערך 1824, זמושץ'",
+      "bornShort": "בערך 1823, זמושץ'",
       "aliyahShort": "",
-      "diedShort": "אחרי ספטמבר 1862",
+      "diedShort": "אחרי מאי 1863",
       "originShort": "זמושץ'",
       "occupationShort": "",
       "father": "Dawid_Burak",
@@ -17977,7 +17986,8 @@ window.GENEALOGY_DATA = {
         "Nusyn_Jegerhorn": "נישואין: 9 במרץ 1842, זמושץ' (#5)"
       },
       "children": [
-        "Ester_Liba_Jegerhorn"
+        "Ester_Liba_Jegerhorn",
+        "Col_Rywka_Jegerhorn"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -17988,7 +17998,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "אמה של אסתר ליבה ליבל. בת דוד בוראק מזמושץ'.",
-      "biography": "בתעודת הנישואין של בתה (1862) שמה נכתב «בורג» או «בורג'», ובתעודת הנישואין שלה עצמה (זמושץ', 9 במרץ 1842, תעודה #5) הוא נכתב במלואו: שורה בוראק, בת 18, בתו של דוד בוראק, פועל יומי בזמושץ', ושל פריידה שכבר נפטרה. «בורג» הוא כנראה קיצור של «בוראק» בכתב ידו של פקיד אחר, עשרים שנה אחר כך.",
+      "biography": "שם נעוריה כתוב בשתי צורות: בחתונתה שלה (זמושץ', 9 במרץ 1842, תעודה #5) הוא נכתב **בוראק** - שם, בת 18, היא «בתו של דוד בוראק, פועל יומי בזמושץ', ושל פריידה שכבר נפטרה» - ובלידת בתה (1845) ובחתונת בתה (1862) הוא נכתב **בורג**. שתי הצורות מתייחסות לאותה משפחה; התעודה שבה אביה עצמו נוכח היא זו שכותבת «בוראק». בלידת אסתר ליבה הייתה בת 22, ובאביב 1863 ילדה עוד בת, רבקה, שנפטרה בת שלושה חודשים. בכל רישומי הפטירה של זמושץ' מ-1862 עד 1870 אין זכר לה או לבעלה.",
       "vitals": [
         {
           "field": "דור",
@@ -17997,7 +18007,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "לידה",
-          "value": "בערך 1824, זמושץ'",
+          "value": "בערך 1823, זמושץ'",
           "source": "ארכיון משפחתי"
         },
         {
@@ -18007,7 +18017,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "פטירה",
-          "value": "אחרי ספטמבר 1862",
+          "value": "אחרי מאי 1863",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -18756,7 +18766,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "אביו של ברק ליבל, סוחר תבואה בקרסנוברוד. נולד בערך ב-1750.",
-      "biography": "לייבה ליבל חי בקרסנוברוד והחזיק שם מסחר בתבואה. באפריל 1828 הוא עצמו הצהיר על פטירת אשתו מלה, ונרשם אז בן 78. ב-12 בינואר 1830 נכח בחתונת בנו ברק וחתם על התעודה בכתב ידו, והפקיד כתב עליו שהוא חי בקרסנוברוד ו«מחזיק מסחר בתבואה». הוא נפטר ב-9 באפריל 1833 בגיל 80 והשאיר שני ילדים: סורה בת 25 וברק בן 23. רישום הפטירה שלו אינו מזכיר את הוריו - שני המצהירים היו שכנים ולא בני משפחה - ולכן הדור שמעליו אינו ידוע. באותה עיירה חיה משפחת ליבל נוספת, בניהם של שמואל וסורה ליבל; ייתכן שלייבה הוא אח שלישי, אבל זו רק השערה.",
+      "biography": "לייבה ליבל חי בקרסנוברוד והחזיק שם מסחר בתבואה. באפריל 1828 הוא עצמו הצהיר על פטירת אשתו מלה, ונרשם אז בן 78. ב-12 בינואר 1830 נכח בחתונת בנו ברק וחתם על התעודה בכתב ידו, והפקיד כתב עליו שהוא חי בקרסנוברוד ו«מחזיק מסחר בתבואה». הוא נפטר ב-9 באפריל 1833 בגיל 80 והשאיר שני ילדים: סורה בת 25 וברק בן 23. רישום הפטירה שלו אינו מזכיר את הוריו - שני המצהירים היו שכנים ולא בני משפחה - ולכן הדור שמעליו אינו ידוע. באותה עיירה חיה משפחת ליבל נוספת: חיים ליבל ואשתו מילכה לבית גרייף, ובניהם לייזור וולוו ובתם דבורה - ווולוו הוא כנראה «וולף ליבל» שמופיע בשנות ה-30. גם את ספר 1827 כולו קראנו, ואין בו שום רישום שמייחס את לייבה לאב כלשהו, ולא שום מסמך שמקשר בין שני בתי האב. הקרבה ביניהם, אם הייתה, אינה כתובה בשום מקום.",
       "vitals": [
         {
           "field": "דור",
@@ -19120,7 +19130,8 @@ window.GENEALOGY_DATA = {
       ],
       "marriageInfo": {},
       "children": [
-        "Etla_Libel_Elder"
+        "Etla_Libel_Elder",
+        "Col_Beniamin_Elbaum"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -19200,7 +19211,8 @@ window.GENEALOGY_DATA = {
       ],
       "marriageInfo": {},
       "children": [
-        "Etla_Libel_Elder"
+        "Etla_Libel_Elder",
+        "Col_Beniamin_Elbaum"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -20297,6 +20309,213 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [],
       "sex": "F",
+      "photos": []
+    },
+    "Col_Rywka_Jegerhorn": {
+      "id": "Col_Rywka_Jegerhorn",
+      "nameHe": "רבקה יגרהורן",
+      "nameOrig": "Rywka Jegerhorn · זמושץ'",
+      "initials": "רי",
+      "generation": 6,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "proven",
+      "bornShort": "בערך פברואר 1863, זמושץ'",
+      "aliyahShort": "",
+      "diedShort": "9 במאי 1863, זמושץ'",
+      "originShort": "זמושץ'",
+      "occupationShort": "",
+      "father": "Nusyn_Jegerhorn",
+      "mother": "Sura_Burg",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Ester_Liba_Jegerhorn"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "zamosc"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחותה הקטנה של אסתר ליבה. נפטרה בת שלושה חודשים.",
+      "biography": "רבקה נולדה בזמושץ' בערך בפברואר 1863, שמונה עשרה שנה אחרי אחותה אסתר ליבה, ונפטרה שם ב-9 במאי 1863 בשעה שמונה בבוקר, בת שלושה חודשים (רישום פטירה #31). הרישום שלה כותב על הוריה «נוסן ושרה יגרהורן, צבעים, תושבי זמושץ'» - וזו העדות האחרונה שיש לנו לכך ששניהם היו בחיים.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "בערך פברואר 1863, זמושץ'",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "זמושץ'",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "9 במאי 1863, זמושץ'",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Beniamin_Elbaum": {
+      "id": "Col_Beniamin_Elbaum",
+      "nameHe": "בנימין אלבאום",
+      "nameOrig": "Beniamin Elbaum · קרסנוברוד",
+      "initials": "בא",
+      "generation": 7,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "proven",
+      "bornShort": "בערך 1815, קרסנוברוד",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "",
+      "father": "Tewel_Elbaum",
+      "mother": "Zysla_Elbaum",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Etla_Libel_Elder"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחיה הצעיר של אתלה ליבל, בנם של תיוול וזייפטלה אלבאום.",
+      "biography": "בנימין אלבאום נישא בקרסנוברוד בנובמבר 1833, בן 18, לפסיה גראנד בת ה-20 (תעודה #7). בתעודה הוא «בנם של תיוול אלבאום, שנפטר, ושל זייפטלה שבחיים» - כלומר אחיה הצעיר של אתלה, שנישאה שלוש שנים לפניו. אביו נפטר שנתיים קודם לכן, ולכן האם היא שנתנה את ההסכמה. אחיו ואחיותיו האחרים של אתלה עדיין לא ידועים לנו.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 7",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "בערך 1815, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "M",
+      "photos": []
+    },
+    "Col_Szmul_Gortler": {
+      "id": "Col_Szmul_Gortler",
+      "nameHe": "שמואל גורטלר",
+      "nameOrig": "Szmul Gortler · קרסנוברוד",
+      "initials": "שג",
+      "generation": 7,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "בערך 1810, קרסנוברוד",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "",
+      "father": "Tewel_Chaim_Gortler",
+      "mother": "Ryfka_Lerner_Gortler",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Lejzor_Gortler"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחיו של לייזור גורטלר, ואב הענף השני של המשפחה בקרסנוברוד.",
+      "biography": "שמואל גורטלר נישא בקרסנוברוד ב-1832, «רוכל בן 22, בנם של תיוול ורבקה גורטלר» (תעודה #2) - וזו התעודה המוקדמת ביותר שיש לנו בכל ענף גורטלר. שידענו על קיומו ידענו כבר קודם: אחרי פטירת האב ב-1848 ארבעה מילדיו, ובהם שמואל, קראו לבניהם «חיים טבל» על שמו, ומענף שמואל יצא הענף השני של המשפחה בעיירה. התעודה הזאת גם פותחת שאלה: אם שמואל היה בן 22 ב-1832 הוא נולד בערך ב-1810, ואילו תעודת הפטירה של אביו אומרת שהאב נולד בערך ב-1797 - בן 13 בלידת בנו, מה שאינו אפשרי. אחד משני הגילים שגוי, וסביר יותר שגילו של האב בתעודת הפטירה הוקטן: הוא כנראה נולד כמה שנים לפני 1797.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 7",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "בערך 1810, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "M",
       "photos": []
     }
   },
@@ -33251,7 +33470,9 @@ window.GENEALOGY_DATA = {
         "Col_Rajzla_Libel",
         "Col_Szloma_Szmul_Libel",
         "Col_Perla_Libel",
-        "Col_Gitla_Libel"
+        "Col_Gitla_Libel",
+        "Col_Beniamin_Elbaum",
+        "Col_Szmul_Gortler"
       ]
     },
     {
@@ -33361,10 +33582,12 @@ window.GENEALOGY_DATA = {
         "Col_Rajzla_Libel",
         "Col_Szloma_Szmul_Libel",
         "Etla_Libel_Elder",
+        "Col_Beniamin_Elbaum",
         "Berek_Libel",
         "Chaja_Kornblit_Gortler",
         "Lejzor_Gortler",
         "Col_Sura_Libel",
+        "Col_Szmul_Gortler",
         "Hena_Kornblit",
         "Zysla_Elbaum",
         "Tewel_Chaim_Gortler",
@@ -34852,6 +35075,7 @@ window.GENEALOGY_DATA = {
         "Col_Mojsze_Mordko_Gortler",
         "Ester_Liba_Jegerhorn",
         "Josef_Libel",
+        "Col_Rywka_Jegerhorn",
         "Chaja_Kornblit_Gortler",
         "Nusyn_Jegerhorn",
         "Sura_Burg",
