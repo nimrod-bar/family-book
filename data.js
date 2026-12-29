@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 29.12.2026 · 14:36
+// נבנה בתאריך: 29.12.2026 · 14:39
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -12,11 +12,11 @@ window.GENEALOGY_DATA = {
     "totalPeopleNodes": 226,
     "strongSignalCount": 179,
     "moderateSignalCount": 13,
-    "scansArchived": 196,
+    "scansArchived": 197,
     "yizkorPhotosCount": 9,
     "provenPlaces": 21,
     "timelineEvents": 63,
-    "generatedAt": "29.12.2026 · 14:36"
+    "generatedAt": "29.12.2026 · 14:39"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -2261,6 +2261,7 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [
         "doc_1899_birth_mindel_nadler",
+        "doc_1912_socec_nadler_dudesti",
         "doc_1941_frizeria_bernard",
         "doc_1947_vienna_rothschild_cohn",
         "doc_1948_fabian_iosif",
@@ -7424,7 +7425,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "אביהן של מינה כהן (אמו של רפאל), רחל, חוה וזהבה. חייט בפרובוז'נה שבמזרח גליציה. ב-1913 כבר גר עם אשתו בלה בבוקרשט.",
-      "biography": "יעקב (ינקל) נדלר היה חייט בפרובוז'נה, עיירה במזרח גליציה (אז באוסטרו-הונגריה, היום באוקראינה). שם נולדו בנותיו רחל (1889), חנצ'ה אסתר (1897, נפטרה תינוקת), מינדל, היא מינה (1899), וחוה (1902). ב-1897 וב-1902 גרה המשפחה בבית מס' 278. במרץ 1913, כשרחל נישאה בבוקרשט, כבר גרו יעקב ובלה בבוקרשט, ברחוב דודשט 51, והוא עדיין היה חייט. מתי נפטר ואיפה נקבר לא ידוע.",
+      "biography": "יעקב (ינקל) נדלר היה חייט בפרובוז'נה, עיירה במזרח גליציה (אז באוסטרו-הונגריה, היום באוקראינה). שם נולדו בנותיו רחל (1889), חנצ'ה אסתר (1897, נפטרה תינוקת), מינדל, היא מינה (1899), וחוה (1902). ב-1897 וב-1902 גרה המשפחה בבית מס' 278. במרץ 1913, כשרחל נישאה בבוקרשט, כבר גרו יעקב ובלה בבוקרשט, ברחוב דודשט 51, והוא עדיין היה חייט. מתי נפטר ואיפה נקבר לא ידוע. בספר הכתובות של בוקרשט משנת 1912 רשום «יעקב נדלר, בית מלאכה לחייטות, רחוב דודשטי 59», וכנראה זה הוא: שנה אחר כך הוא גר באותו רחוב, בבית 51. באותו רחוב ממש, בבית 55, עבד חייט נוסף בשם נדלר, מוריץ, וייתכן שהוא אחיו.",
       "vitals": [
         {
           "field": "דור",
@@ -7463,6 +7464,7 @@ window.GENEALOGY_DATA = {
         "doc_1897_birth_chancie_ester_nadler",
         "doc_1899_birth_mindel_nadler",
         "doc_1902_birth_chawe_nadler",
+        "doc_1912_socec_nadler_dudesti",
         "doc_1913_marriage_rachel_nadler",
         "doc_1913_marriage_rachel_nadler_p2",
         "doc_headstone_mina_cohen",
@@ -7552,6 +7554,7 @@ window.GENEALOGY_DATA = {
         "doc_1897_birth_chancie_ester_nadler",
         "doc_1899_birth_mindel_nadler",
         "doc_1902_birth_chawe_nadler",
+        "doc_1912_socec_nadler_dudesti",
         "doc_1913_marriage_rachel_nadler",
         "doc_1913_marriage_rachel_nadler_p2",
         "doc_headstone_zehava_fisz"
@@ -22547,6 +22550,57 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_1912_socec_nadler_dudesti",
+      "title": "ספר הכתובות של בוקרשט (1912) - נדלר ברחוב דודשטי",
+      "category": "civil_scan",
+      "date": "1912",
+      "year": 1912,
+      "location": "bucharest",
+      "locationLabel": "בוקרשט, רומניה",
+      "archive": "Anuarul Socec al României și Capitalei București, 1912, כרך III עמ' 316 (וכרך IV עמ' 130); סריקה של הספרייה המחוזית בנאמץ",
+      "language": "רומנית",
+      "summary": "«יעקב נדלר, בית מלאכה לחייטות, דודשטי 59» ו«מוריץ נדלר, חייט, דודשטי 55». אביה של מינה היה חייט ברחוב דודשטי 51 ב-1913, ולכן השורה הראשונה היא כנראה הוא עצמו. מוריץ, שלושה בתים משם, הוא מועמד להיות אחיו - וההורים שלו יהיו ההורים שלו.",
+      "image": "assets/evidence/bucharest_1912_socec_nadler_dudesti.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Yaakov_Nadler",
+        "Bella_Nadler",
+        "Mina_Cohen"
+      ],
+      "externalUrl": "https://bibgtkneamt.ebibliophil.ro/",
+      "externalLabel": "הספרייה המחוזית נאמץ (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "[כותרת העמוד:] NAD                — 316\nNadler Engel, atel. croit., Vultur 62\n  — Heinerich, şepcar, Labirint 14\n  — Herman, croitor, Griviţei 141\n  — Herman, funcţ. comerc., Anton Pan 24\n  — Herman, atel. croit., Traian 12\n  — Herman, atel. croit., Soarelui (roşu) 4\n  — I., croitor, Bradului 33\n  — I., funcţ., C. A. Rosetti 24\n  — Iacob, atel. croit., Dudeşti 59\n  — Ionaş, funcţ., Dorobanţilor 77\n  — Iosef, funcţ. comerc., Foişor 12\n  ...\n  — Moritz, croitor, Dudeşti 55\n  — Moritz, at. croitorie, Atelierului 30\n  ...\n  — Solomon, funcţ. comerc., Dudeşti 76",
+          "dir": "rtl"
+        },
+        {
+          "label": "Verbatim text",
+          "text": "Nadler Iacob, Dudeşti 59\nNadler Moritz, Dudeşti 55",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "מתוך רשימת תושבי בוקרשט לפי שם משפחה, אות N, עמוד 316. הקו המקוצר מחליף את שם המשפחה «נדלר». השורות החשובות:\n\n- יעקב (Iacob) נדלר, בית מלאכה לחייטות, רחוב דודשטי 59\n- מוריץ נדלר, חייט, רחוב דודשטי 55\n- שלמה נדלר, פקיד מסחרי, דודשטי 76\n\nבכרך המקצועות שניהם רשומים שוב, תחת «בתי מלאכה לחייטות גברים»."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "ספר כתובות מסחרי, «Anuarul Socec al României și Capitalei București», 1912"
+        },
+        {
+          "field": "הסריקה",
+          "value": "הספרייה המחוזית «ג'ורג'ה ט' קירילאנו» במחוז נאמץ, רומניה (ebibliophil.ro)"
+        }
+      ],
+      "notes": [
+        "Significance\nיעקב (ינקל) נדלר, אביה של מינה כהן, היה חייט, וב-מרץ 1913 גר עם אשתו בלה ברחוב דודשטי 51. שנה קודם לכן רשום בספר הכתובות יעקב נדלר, בית מלאכה לחייטות, דודשטי 59: אותו שם, אותו מקצוע, אותו רחוב. כנראה אותו אדם, לפני מעבר של כמה בתים.\n\nמוריץ נדלר, חייט, דודשטי 55 הוא הממצא החדש. בדצמבר 1913 נולד לו ולאשתו סופיה בן, אושיאס, ברחוב דודשטי 57. שני חייטים בשם נדלר, במרחק שלושה בתים זה מזה, והשלישי שלנו ב-51 - סביר יותר שמדובר במשפחה אחת מאשר במקרה. מוריץ הוא מועמד חזק להיות אחיו של יעקב, ואם כן, רישום הנישואין או הפטירה שלו יגלה את שמות הוריהם - דור שאינו ידוע לנו כלל בענף נדלר. זה עדיין לא הוכח."
+      ]
+    },
+    {
       "id": "doc_1913_marriage_rachel_nadler",
       "title": "רישום נישואין #762 בבוקרשט (1913) - רחל נדלר ובר ארון",
       "category": "civil_scan",
@@ -31850,6 +31904,7 @@ window.GENEALOGY_DATA = {
         "Shimon_Marko"
       ],
       "documents": [
+        "doc_1912_socec_nadler_dudesti",
         "doc_1913_marriage_rachel_nadler",
         "doc_1913_marriage_rachel_nadler_p2",
         "doc_1941_frizeria_bernard",
