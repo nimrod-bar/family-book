@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 29.12.2026 · 14:39
+// נבנה בתאריך: 29.12.2026 · 19:16
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -8,15 +8,15 @@ window.GENEALOGY_DATA = {
   "stats": {
     "generationsReached": 9,
     "earliestEra": "1760–1775 בקירוב",
-    "deceasedProfiled": 193,
-    "totalPeopleNodes": 226,
-    "strongSignalCount": 179,
+    "deceasedProfiled": 203,
+    "totalPeopleNodes": 236,
+    "strongSignalCount": 175,
     "moderateSignalCount": 13,
-    "scansArchived": 197,
+    "scansArchived": 203,
     "yizkorPhotosCount": 9,
     "provenPlaces": 21,
     "timelineEvents": 63,
-    "generatedAt": "29.12.2026 · 14:39"
+    "generatedAt": "29.12.2026 · 19:16"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -17546,7 +17546,13 @@ window.GENEALOGY_DATA = {
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
-      "siblings": [],
+      "siblings": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel"
+      ],
       "hypothesisLinks": [],
       "locations": [
         "krasnobrod",
@@ -17685,12 +17691,12 @@ window.GENEALOGY_DATA = {
       "isLiving": false,
       "isHypothesis": false,
       "hypothesisOf": null,
-      "evidenceTier": "strong_signal",
-      "bornShort": "בערך 1806",
+      "evidenceTier": "proven",
+      "bornShort": "בערך 1807, קרסנוברוד",
       "aliyahShort": "",
       "diedShort": "28 בנובמבר 1867, קרסנוברוד",
       "originShort": "קרסנוברוד",
-      "occupationShort": "חנווני",
+      "occupationShort": "סוחר תבואה ואז חנווני",
       "father": "Lejba_Libel_Elder",
       "mother": "Mala_Libel_Elder",
       "hypothesisFather": null,
@@ -17700,18 +17706,25 @@ window.GENEALOGY_DATA = {
       ],
       "marriageInfo": {},
       "children": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel",
         "Josef_Libel"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
-      "siblings": [],
+      "siblings": [
+        "Col_Sura_Libel"
+      ],
       "hypothesisLinks": [],
       "locations": [
         "krasnobrod"
       ],
       "primaryDoc": "",
-      "summaryHe": "אביו של יוסף ליבל, חנווני בקרסנוברוד.",
-      "biography": "ברק ליבל היה חנווני בקרסנוברוד. בינואר 1843, בן 38, רשם את לידת בנו יוסף (תעודה #2). ב-10 בספטמבר 1862 נכח בחתונה של יוסף בזמושץ' וחתם באותיות עבריות: «בעריל ליבל» (תעודה #35). הוא נפטר בקרסנוברוד ב-28 בנובמבר 1867, אלמן בן 59 (תעודה #37), ורישום הפטירה מוסיף את שמות הוריו: לייבה ומלה ליבל, שכבר לא היו בחיים. התעודה אינה מזכירה אישה או ילדים, ולכן הזיהוי שלה עם ברק שלנו הוא כנראה, אבל חזק: אותו שם, אותה עיירה, אותו מקצוע ואלמן, בדיוק כמוהו.",
+      "summaryHe": "חנווני בקרסנוברוד, אביו של יוסף ליבל. נישא לאתלה אלבאום בינואר 1830.",
+      "biography": "ברק ליבל נולד בקרסנוברוד בערך ב-1807, בנם של לייבה ומלה ליבל. ב-12 בינואר 1830, בן 23, נישא שם לאתלה אלבאום בת ה-20; שני האבות נכחו בטקס וחתמו על התעודה בכתב ידם. באותה תעודה הוא נרשם «סוחר», ואביו «מחזיק מסחר בתבואה». כשנפטר אביו ב-1833 ירש ברק את העסק: בינואר 1834, בלידת בנו הראשון, הוא «סוחר תבואה» - ומ-1836 ואילך, בכל תעודה, «חנווני». ידועים לנו שישה מילדיו: מושקו תיוול (1834), מלה (1836), רוחלה (1838), חיה (1839), לייבה (1840) ויוסף (1843). ב-10 בספטמבר 1862 נכח בחתונת יוסף בזמושץ' וחתם באותיות עבריות: «בעריל ליבל». הוא נפטר בקרסנוברוד ב-28 בנובמבר 1867, אלמן בן 59.",
       "vitals": [
         {
           "field": "דור",
@@ -17720,7 +17733,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "לידה",
-          "value": "בערך 1806",
+          "value": "בערך 1807, קרסנוברוד",
           "source": "ארכיון משפחתי"
         },
         {
@@ -17735,7 +17748,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "עיסוק",
-          "value": "חנווני",
+          "value": "סוחר תבואה ואז חנווני",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -17747,7 +17760,10 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1830_marriage_berek_libel_etla_elbaum",
+        "doc_1833_death_lejba_libel",
         "doc_1843_birth_josef_libel",
+        "doc_1855_death_mala_libel",
         "doc_1862_marriage_josef_libel_ester_jegerhorn",
         "doc_1867_death_berko_libel"
       ],
@@ -17765,14 +17781,14 @@ window.GENEALOGY_DATA = {
       "isLiving": false,
       "isHypothesis": false,
       "hypothesisOf": null,
-      "evidenceTier": "strong_signal",
-      "bornShort": "בערך 1807",
+      "evidenceTier": "proven",
+      "bornShort": "בערך 1810, קרסנוברוד",
       "aliyahShort": "",
-      "diedShort": "בין 1843 ל-1862",
+      "diedShort": "בין מרץ 1855 לספטמבר 1862",
       "originShort": "קרסנוברוד",
       "occupationShort": "",
-      "father": null,
-      "mother": null,
+      "father": "Tewel_Elbaum",
+      "mother": "Zysla_Elbaum",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [
@@ -17780,6 +17796,11 @@ window.GENEALOGY_DATA = {
       ],
       "marriageInfo": {},
       "children": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel",
         "Josef_Libel"
       ],
       "livingChildrenNote": "",
@@ -17790,8 +17811,8 @@ window.GENEALOGY_DATA = {
         "krasnobrod"
       ],
       "primaryDoc": "",
-      "summaryHe": "אמו של יוסף ליבל. אתלה גורטלר, נכדתה, נקראה כנראה על שמה.",
-      "biography": "אתלה הייתה אשתו של ברק ליבל מקרסנוברוד. היא הייתה בת 36 כשנולד בנה יוסף, בינואר 1843 (תעודה #2). בספטמבר 1862, כשיוסף התחתן, כבר לא הייתה בחיים (תעודה #35). יוסף קרא לבתו אתלה, כנראה על שמה, והשם המשיך הלאה: גם יוכבד, בתה של אתלה גורטלר, קראה לבתה על שם אמה.",
+      "summaryHe": "אשתו של ברק ליבל ואמו של יוסף. בתם של תיוול וזייפטלה אלבאום מקרסנוברוד.",
+      "biography": "אתלה אלבאום נישאה לברק ליבל בקרסנוברוד ב-12 בינואר 1830, בת 20, «רווקה שחיה עד כה אצל הוריה». הוריה, תיוול וזייפטלה אלבאום, היו שניהם בחיים באותו יום, ואביה חתם על התעודה. בשתיים מתעודות הלידה של ילדיה הפקיד כותב את שמה במלואו - «אתלה לבית אלבאום» - ולכן הקשר בין שתי המשפחות כתוב על הדף ואינו מסקנה. ידועים לנו שישה ילדים שלה. היא הייתה בחיים ב-21 במרץ 1855, כשנפטרה בתה מלה, ובספטמבר 1862, בחתונת בנה יוסף, כבר לא הייתה בחיים - כך שהיא נפטרה באחת משבע השנים שביניהן. את רישום הפטירה שלה עדיין לא מצאנו, ובכל שנה בטווח הזה כבר חיפשנו את השם «ליבל»; ייתכן שהיא רשומה בשם נעוריה או באיות משובש.",
       "vitals": [
         {
           "field": "דור",
@@ -17800,7 +17821,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "לידה",
-          "value": "בערך 1807",
+          "value": "בערך 1810, קרסנוברוד",
           "source": "ארכיון משפחתי"
         },
         {
@@ -17810,7 +17831,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "פטירה",
-          "value": "בין 1843 ל-1862",
+          "value": "בין מרץ 1855 לספטמבר 1862",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -17822,7 +17843,11 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1830_marriage_berek_libel_etla_elbaum",
+        "doc_1831_death_tewel_elbaum",
         "doc_1843_birth_josef_libel",
+        "doc_1855_death_zejftla_elbaum",
+        "doc_1855_death_mala_libel",
         "doc_1862_marriage_josef_libel_ester_jegerhorn"
       ],
       "sex": "F",
@@ -18684,12 +18709,12 @@ window.GENEALOGY_DATA = {
       "isLiving": false,
       "isHypothesis": false,
       "hypothesisOf": null,
-      "evidenceTier": "strong_signal",
-      "bornShort": "לא ידוע",
+      "evidenceTier": "proven",
+      "bornShort": "בערך 1750",
       "aliyahShort": "",
-      "diedShort": "לפני 1867",
+      "diedShort": "9 באפריל 1833, קרסנוברוד",
       "originShort": "קרסנוברוד",
-      "occupationShort": "",
+      "occupationShort": "סוחר תבואה",
       "father": null,
       "mother": null,
       "hypothesisFather": null,
@@ -18699,6 +18724,7 @@ window.GENEALOGY_DATA = {
       ],
       "marriageInfo": {},
       "children": [
+        "Col_Sura_Libel",
         "Berek_Libel"
       ],
       "livingChildrenNote": "",
@@ -18709,8 +18735,8 @@ window.GENEALOGY_DATA = {
         "krasnobrod"
       ],
       "primaryDoc": "",
-      "summaryHe": "אביו של ברק ליבל, הדור הקדום ביותר הידוע בענף ליבל.",
-      "biography": "לייבה ליבל ואשתו מלה הם הוריו של ברק ליבל, החנווני מקרסנוברוד. שמותיהם כתובים ברישום הפטירה של ברק, מדצמבר 1867: «בנם של לייבה ומלה ליבל, שניהם כבר לא היו בחיים». ברק נולד בערך ב-1806, ולכן לייבה ומלה חיו בקרסנוברוד בראשית המאה ה-19. אילן יוחסין של חוקרת אחרת מוסיף שמלה הייתה לבית בראיטנר ושלייבה נפטר ב-1833, אבל זה עדיין לא נקרא באף מסמך.",
+      "summaryHe": "אביו של ברק ליבל, סוחר תבואה בקרסנוברוד. נולד בערך ב-1750.",
+      "biography": "לייבה ליבל חי בקרסנוברוד והחזיק שם מסחר בתבואה. באפריל 1828 הוא עצמו הצהיר על פטירת אשתו מלה, ונרשם אז בן 78. ב-12 בינואר 1830 נכח בחתונת בנו ברק וחתם על התעודה בכתב ידו, והפקיד כתב עליו שהוא חי בקרסנוברוד ו«מחזיק מסחר בתבואה». הוא נפטר ב-9 באפריל 1833 בגיל 80 והשאיר שני ילדים: סורה בת 25 וברק בן 23. רישום הפטירה שלו אינו מזכיר את הוריו - שני המצהירים היו שכנים ולא בני משפחה - ולכן הדור שמעליו אינו ידוע. באותה עיירה חיה משפחת ליבל נוספת, בניהם של שמואל וסורה ליבל; ייתכן שלייבה הוא אח שלישי, אבל זו רק השערה.",
       "vitals": [
         {
           "field": "דור",
@@ -18719,7 +18745,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "לידה",
-          "value": "לא ידוע",
+          "value": "בערך 1750",
           "source": "ארכיון משפחתי"
         },
         {
@@ -18729,7 +18755,12 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "פטירה",
-          "value": "לפני 1867",
+          "value": "9 באפריל 1833, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "עיסוק",
+          "value": "סוחר תבואה",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -18741,6 +18772,9 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1828_death_mala_libel",
+        "doc_1830_marriage_berek_libel_etla_elbaum",
+        "doc_1833_death_lejba_libel",
         "doc_1867_death_berko_libel"
       ],
       "sex": "M",
@@ -18748,8 +18782,8 @@ window.GENEALOGY_DATA = {
     },
     "Mala_Libel_Elder": {
       "id": "Mala_Libel_Elder",
-      "nameHe": "מלה ליבל",
-      "nameOrig": "Mala Libel · קרסנוברוד",
+      "nameHe": "מלה ליבל (לבית בראיטנר)",
+      "nameOrig": "Mala Libel née Brajtner · קרסנוברוד",
       "initials": "מל",
       "generation": 8,
       "line": "gurtler",
@@ -18757,14 +18791,14 @@ window.GENEALOGY_DATA = {
       "isLiving": false,
       "isHypothesis": false,
       "hypothesisOf": null,
-      "evidenceTier": "strong_signal",
-      "bornShort": "לא ידוע",
+      "evidenceTier": "proven",
+      "bornShort": "בערך 1774",
       "aliyahShort": "",
-      "diedShort": "לפני 1867",
+      "diedShort": "24 באפריל 1828, קרסנוברוד",
       "originShort": "קרסנוברוד",
       "occupationShort": "",
-      "father": null,
-      "mother": null,
+      "father": "Kiwa_Brajtner",
+      "mother": "Laja_Brajtner",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [
@@ -18772,6 +18806,7 @@ window.GENEALOGY_DATA = {
       ],
       "marriageInfo": {},
       "children": [
+        "Col_Sura_Libel",
         "Berek_Libel"
       ],
       "livingChildrenNote": "",
@@ -18782,8 +18817,8 @@ window.GENEALOGY_DATA = {
         "krasnobrod"
       ],
       "primaryDoc": "",
-      "summaryHe": "אמו של ברק ליבל מקרסנוברוד.",
-      "biography": "מלה ליבל הייתה אשתו של לייבה ליבל ואמו של ברק, החנווני מקרסנוברוד. שמה ידוע מרישום הפטירה של בנה, שנרשם בקרסנוברוד ב-1 בדצמבר 1867: שני ההורים כבר לא היו בחיים אז. אילן יוחסין של חוקרת אחרת קורא לה מלה בראיטנר, בת קיווה ולאה, אבל שם המשפחה הזה לא נקרא עדיין באף מסמך שלנו.",
+      "summaryHe": "אמו של ברק ליבל. בתם של קיווה ולאה בראיטנר מקרסנוברוד.",
+      "biography": "מלה נולדה בערך ב-1774 בקרסנוברוד, בתם של קיווה ולאה בראיטנר. היא נישאה ללייבה ליבל, שהיה מבוגר ממנה בערך בעשרים וארבע שנים, וילדה לו לפחות שני ילדים: סורה וברק. היא נפטרה ב-24 באפריל 1828 בשמונה בבוקר, בת 54; בעלה בעצמו התייצב יומיים אחר כך והצהיר על פטירתה, והתעודה מוסיפה שהיא «בתם של קיווה ולאה בראיטנר, שנפטרו מזמן». כשנישא בנה ברק, בינואר 1830, היא כבר לא הייתה בחיים. נכדתה מלה, שנולדה ב-1836, נקראה על שמה.",
       "vitals": [
         {
           "field": "דור",
@@ -18792,7 +18827,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "לידה",
-          "value": "לא ידוע",
+          "value": "בערך 1774",
           "source": "ארכיון משפחתי"
         },
         {
@@ -18802,7 +18837,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "פטירה",
-          "value": "לפני 1867",
+          "value": "24 באפריל 1828, קרסנוברוד",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -18814,6 +18849,8 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1828_death_mala_libel",
+        "doc_1830_marriage_berek_libel_etla_elbaum",
         "doc_1867_death_berko_libel"
       ],
       "sex": "F",
@@ -18890,6 +18927,745 @@ window.GENEALOGY_DATA = {
       ],
       "sex": "F",
       "photos": []
+    },
+    "Kiwa_Brajtner": {
+      "id": "Kiwa_Brajtner",
+      "nameHe": "קיווה בראיטנר",
+      "nameOrig": "Kiwa Brajtner · קרסנוברוד",
+      "initials": "קב",
+      "generation": 9,
+      "line": "gurtler",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "proven",
+      "bornShort": "לא ידוע",
+      "aliyahShort": "",
+      "diedShort": "לפני אפריל 1828",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Laja_Brajtner"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Mala_Libel_Elder"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אביה של מלה ליבל לבית בראיטנר, והאדם הקדום ביותר שידוע לנו בכל המשפחה.",
+      "biography": "קיווה בראיטנר ואשתו לאה היו הוריה של מלה, שנישאה ללייבה ליבל בקרסנוברוד. שמותיהם כתובים ברישום הפטירה של מלה, מאפריל 1828: «בתם של קיווה ולאה בראיטנר, שנפטרו מזמן». כלומר שניהם כבר לא היו בחיים ב-1828, ומלה עצמה נולדה בערך ב-1774 - אז קיווה חי בקרסנוברוד במחצית השנייה של המאה ה-18. בנו יקו בראיטנר נפטר בעיירה בינואר 1830, ורישום הפטירה שלו קורא לו «בנם של קיווה ולאה»; ממנו ידועים גם שלושה נכדים, אבוש, יול והרשק.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 9",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לפני אפריל 1828",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1828_death_mala_libel"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Laja_Brajtner": {
+      "id": "Laja_Brajtner",
+      "nameHe": "לאה בראיטנר",
+      "nameOrig": "Laja (Layka) Brajtner · קרסנוברוד",
+      "initials": "לב",
+      "generation": 9,
+      "line": "gurtler",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "proven",
+      "bornShort": "לא ידוע",
+      "aliyahShort": "",
+      "diedShort": "לפני אפריל 1828",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Kiwa_Brajtner"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Mala_Libel_Elder"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אמה של מלה ליבל לבית בראיטנר. האישה הקדומה ביותר שידועה לנו בשמה במשפחה.",
+      "biography": "לאה בראיטנר הייתה אשתו של קיווה בראיטנר ואמה של מלה, שנישאה ללייבה ליבל בקרסנוברוד. שמה כתוב ברישום הפטירה של בתה, מאפריל 1828 («בתם של קיווה ולאה בראיטנר, שנפטרו מזמן»), ושוב ברישום הפטירה של בנה יקו, מינואר 1830, שם הוא נכתב «לייקה». בת-נינה שלה, לאה בראיטנר הקטנה, נקראה על שמה ונפטרה בקרסנוברוד ב-1853 בגיל ארבע.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 9",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לפני אפריל 1828",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1828_death_mala_libel"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Tewel_Elbaum": {
+      "id": "Tewel_Elbaum",
+      "nameHe": "תיוול אלבאום",
+      "nameOrig": "Tewel Elbaum · קרסנוברוד",
+      "initials": "תא",
+      "generation": 8,
+      "line": "gurtler",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "proven",
+      "bornShort": "בערך 1768, קרסנוברוד",
+      "aliyahShort": "",
+      "diedShort": "8 במאי 1831, קרסנוברוד",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "סוחר",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Zysla_Elbaum"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Etla_Libel_Elder"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אביה של אתלה ליבל לבית אלבאום. סוחר בקרסנוברוד.",
+      "biography": "תיוול אלבאום היה סוחר בקרסנוברוד. ב-12 בינואר 1830 נכח בחתונת בתו אתלה עם ברק ליבל וחתם על התעודה בכתב ידו, לצד לייבה ליבל, אביו של החתן. שנה וארבעה חודשים אחר כך, ב-8 במאי 1831, נפטר בגיל 63, והשאיר את אשתו זיסלה אלמנה. על פטירתו הצהירו שני אחיו, מושקו ושימון אלבאום, שניהם עגלונים, בני 46 ו-40; מחקר שפורסם על משפחת אלבאום בקרסנוברוד אינו מונה את תיוול בין האחים הידועים, ושני השמות האלה הם המפתח לבדוק אם הוא שייך לאותה משפחה. הורי תיוול אינם רשומים בתעודה.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 8",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "בערך 1768, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "8 במאי 1831, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "עיסוק",
+          "value": "סוחר",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1830_marriage_berek_libel_etla_elbaum",
+        "doc_1831_death_tewel_elbaum",
+        "doc_1855_death_zejftla_elbaum"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Zysla_Elbaum": {
+      "id": "Zysla_Elbaum",
+      "nameHe": "זייפטלה (זיסלה) אלבאום",
+      "nameOrig": "Zejftla (Zysla, Zefla) Elbaum · קרסנוברוד",
+      "initials": "זא",
+      "generation": 8,
+      "line": "gurtler",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "proven",
+      "bornShort": "בערך 1785, קרסנוברוד",
+      "aliyahShort": "",
+      "diedShort": "6 במרץ 1855, קרסנוברוד",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Tewel_Elbaum"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Etla_Libel_Elder"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אמה של אתלה ליבל לבית אלבאום. התאלמנה ב-1831 וחיה עוד 24 שנה אצל ילדיה.",
+      "biography": "שמה נכתב בשלוש צורות בשלוש תעודות של אותה עיירה: «זפלה» בחתונת בתה אתלה ב-1830, «זיסלה» ברישום הפטירה של בעלה ב-1831, ו«זייפטלה» ברישום הפטירה שלה עצמה ב-1855 - אותה אישה. היא התאלמנה מתיוול אלבאום במאי 1831 וחיה עוד 24 שנה בקרסנוברוד, «מתפרנסת אצל ילדיה», כלשון התעודה. נפטרה ב-6 במרץ 1855 בגיל 70, חמישה עשר יום לפני נכדתה מלה. רישום הפטירה שלה כותב במפורש «בתם של הורים לא ידועים», ולכן הדור שמעליה אינו ידוע - ומחקר שפורסם, הטוען שהיא בתם של מורטקו כהן ורבקה, אינו נתמך בתעודה הזאת.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 8",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "בערך 1785, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "6 במרץ 1855, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1830_marriage_berek_libel_etla_elbaum",
+        "doc_1831_death_tewel_elbaum",
+        "doc_1855_death_zejftla_elbaum"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Sura_Libel": {
+      "id": "Col_Sura_Libel",
+      "nameHe": "סורה ליבל",
+      "nameOrig": "Sura Libel · קרסנוברוד",
+      "initials": "סל",
+      "generation": 7,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "proven",
+      "bornShort": "בערך 1808, קרסנוברוד",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "",
+      "father": "Lejba_Libel_Elder",
+      "mother": "Mala_Libel_Elder",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Berek_Libel"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחותו הגדולה של ברק ליבל. ידועה מרישום הפטירה של אביהם.",
+      "biography": "כשנפטר לייבה ליבל באפריל 1833, רשם הפקיד שהוא השאיר אחריו שני ילדים: «בת, סורה, בת 25, ובן, ברק, בן 23». זה כל מה שידוע עליה בינתיים. היא נולדה בערך ב-1808, שנתיים לפני אחיה, ועדיין לא מצאנו לה נישואין או פטירה בקרסנוברוד.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 7",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "בערך 1808, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1833_death_lejba_libel"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Moszko_Tewel_Libel": {
+      "id": "Col_Moszko_Tewel_Libel",
+      "nameHe": "מושקו תיוול ליבל",
+      "nameOrig": "Moszko Tewel Libel · קרסנוברוד",
+      "initials": "מל",
+      "generation": 6,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "proven",
+      "bornShort": "29 בינואר 1834, קרסנוברוד",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "",
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel",
+        "Josef_Libel"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "בנם הבכור הידוע של ברק ואתלה ליבל, ואחיו הגדול של יוסף.",
+      "biography": "מושקו תיוול נולד בקרסנוברוד ב-29 בינואר 1834, הילד הראשון שאנחנו מכירים לברק ואתלה, ארבע שנים אחרי חתונתם. בתעודת הלידה שלו ברק רשום «סוחר תבואה», בן 26 - המקצוע של סבו לייבה, שנפטר תשעה חודשים קודם לכן. שמו השני, תיוול, הוא שם סבו מצד אמו, תיוול אלבאום, שנפטר ב-1831.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "29 בינואר 1834, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "M",
+      "photos": []
+    },
+    "Col_Mala_Libel": {
+      "id": "Col_Mala_Libel",
+      "nameHe": "מלה ליבל",
+      "nameOrig": "Mala Libel · קרסנוברוד",
+      "initials": "מל",
+      "generation": 6,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "proven",
+      "bornShort": "16 באפריל 1836, קרסנוברוד",
+      "aliyahShort": "",
+      "diedShort": "21 במרץ 1855, קרסנוברוד",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "",
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel",
+        "Josef_Libel"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "בתם של ברק ואתלה ליבל, נקראה על שם סבתה. נפטרה בגיל 18.",
+      "biography": "מלה נולדה בקרסנוברוד ב-16 באפריל 1836 ונקראה על שם סבתה, מלה ליבל לבית בראיטנר, שנפטרה שמונה שנים לפני כן. היא נפטרה ב-21 במרץ 1855, בת 18, «רווקה, שחיה אצל הוריה» - חמישה עשר יום אחרי סבתה מהצד השני, זייפטלה אלבאום. רישום הפטירה שלה הוא גם העדות האחרונה שיש לנו לכך שאמה אתלה הייתה בחיים.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "16 באפריל 1836, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "21 במרץ 1855, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1855_death_mala_libel"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Ruchla_Libel": {
+      "id": "Col_Ruchla_Libel",
+      "nameHe": "רוחלה ליבל",
+      "nameOrig": "Ruchla Libel · קרסנוברוד",
+      "initials": "רל",
+      "generation": 6,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "proven",
+      "bornShort": "5 באפריל 1838, קרסנוברוד",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "",
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel",
+        "Josef_Libel"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "בתם של ברק ואתלה ליבל, אחותו של יוסף.",
+      "biography": "רוחלה נולדה בקרסנוברוד ב-5 באפריל 1838. בתעודת הלידה שלה אמה נכתבת במלואה, «אתלה לבית אלבאום ליבל», בת 27, ואביה «חנווני» בן 28. מה עלה בגורלה עדיין לא ידוע.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "5 באפריל 1838, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Chaja_Libel": {
+      "id": "Col_Chaja_Libel",
+      "nameHe": "חיה ליבל",
+      "nameOrig": "Chaja Libel · קרסנוברוד",
+      "initials": "חל",
+      "generation": 6,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "proven",
+      "bornShort": "20 במאי 1839, קרסנוברוד",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "",
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Lejba_Libel",
+        "Josef_Libel"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "בתם של ברק ואתלה ליבל, אחותו של יוסף.",
+      "biography": "חיה נולדה בקרסנוברוד ב-20 במאי 1839, שנה ושישה שבועות אחרי אחותה רוחלה. גם בתעודה שלה אמה נכתבת «אתלה לבית אלבאום», כך שהזיהוי של האם אינו מסקנה אלא כתוב על הדף.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "20 במאי 1839, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Lejba_Libel": {
+      "id": "Col_Lejba_Libel",
+      "nameHe": "לייבה ליבל",
+      "nameOrig": "Lejba Libel · קרסנוברוד",
+      "initials": "לל",
+      "generation": 6,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "proven",
+      "bornShort": "18 בנובמבר 1840, קרסנוברוד",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "",
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Josef_Libel"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "בנם של ברק ואתלה ליבל, נקרא על שם סבו.",
+      "biography": "לייבה נולד בקרסנוברוד ב-18 בנובמבר 1840 ונקרא על שם סבו לייבה ליבל, שנפטר שבע שנים קודם לכן. אביו רשום בתעודה «חנווני» בן 31.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "18 בנובמבר 1840, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "M",
+      "photos": []
     }
   },
   "documents": [
@@ -18956,6 +19732,208 @@ window.GENEALOGY_DATA = {
       ],
       "notes": [
         "Significance\nזו התעודה המוקדמת ביותר שמצאנו למשפחת לייטר. היא מראה שחנה הייתה אשתו של ברק כבר ב-1828, בערך שלוש שנים אחרי לידתו של יאנקל, ולכן היא כנראה גם אמו. דוד לא מוזכר בין הילדים שנשארו בחיים כשברק נפטר ב-1857. לפי מה שידוע לנו, בערך ארבעים שנה אחר כך קרא יאנקל לבנו דוד-שלמה."
+      ]
+    },
+    {
+      "id": "doc_1828_death_mala_libel",
+      "title": "תעודת פטירה #9 בקרסנוברוד (1828) - מלה ליבל לבית בראיטנר",
+      "category": "civil_scan",
+      "date": "24 באפריל 1828",
+      "year": 1828,
+      "location": "krasnobrod",
+      "locationLabel": "קרסנוברוד, פולין",
+      "archive": "AP Zamość, 88/777/0/2.1/2 (szukajwarchiwach, יחידה 32684366, סריקה 22)",
+      "language": "פולנית בכתב יד",
+      "summary": "«נפטרה מלה, אישה נשואה בת 54, והשאירה את בעלה לייבה ליבל אלמן; והיא בתם של קיווה ולאה בראיטנר, שנפטרו מזמן». בעלה בן ה-78 הצהיר בעצמו. מכאן הדור התשיעי בשושלת.",
+      "image": "assets/evidence/krasnobrod_1828_death_9_mala_libel.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Mala_Libel_Elder",
+        "Lejba_Libel_Elder",
+        "Kiwa_Brajtner",
+        "Laja_Brajtner"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32684366",
+      "externalLabel": "szukajwarchiwach (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "9. Dzieło się w Krasnobrodzie Dnia Dwudziestego Szóstego Kwie-\ntnia Tysiąc Ośm Set Dwudziestego Ósmego roku - o godzinie\nDziewiątey rano - Stawili się Świadkowie Starozakonni\nLeyba Libel Wyrobnik lat Siedmdziesiąt Ośm, y Leyzor\nLemkfeld Piekarz lat maiący pięćdziesiąt Trzy Sąsiad, w\nKrasnobrodzie Zamieszkali y Oświadczyli iż Dnia Dwudzie-\nstego Czwartego Kwietnia roku bieżącego, o Godzinie Ósmey\nz rana umarła Mala Mężatka lat pięćdziesiąt Cztery maiąca.\nZostawiwszy Owdowiałego Męża Leyby Libel, a Córka Kiwy\ny Lai Braytnerow oddawna zmarłych. Akt ten Sta-\nwaiącym przeczytany po przekonaniu się na Oczne\no Zeyściu Mali Libel - y przez tych podpisany został.\n        Leyba Libel\n        Leyzor Lemkfeld\nBurmistrz utrzymuiący Akta Stanu Cywilnego\n        Piętasiński",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "נעשה בקרסנוברוד ב-26 באפריל 1828, בתשע בבוקר. התייצבו העדים היהודים לייבה ליבל, פועל, בן 78, ולייזור למקפלד, אופה, בן 53, שכן, תושבי קרסנוברוד, והצהירו שב-24 באפריל השנה, בשמונה בבוקר, נפטרה מלה, אישה נשואה בת 54, והשאירה את בעלה לייבה ליבל אלמן; והיא בתם של קיווה ולאה בראיטנר, שנפטרו מזמן. התעודה הוקראה לנוכחים לאחר שנוכחו במו עיניהם בפטירתה של מלה ליבל, ונחתמה בידיהם."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "רישום פטירה, קרסנוברוד, מעשה מס' 9, שנת 1828"
+        },
+        {
+          "field": "הנפטרת",
+          "value": "מלה ליבל, אישה נשואה, בת 54 (נולדה בערך 1774)"
+        },
+        {
+          "field": "תאריך הפטירה",
+          "value": "24 באפריל 1828, בשמונה בבוקר (נרשם ב-26 באפריל)"
+        },
+        {
+          "field": "הורי הנפטרת",
+          "value": "קיווה ולאה בראיטנר, שניהם נפטרו זמן רב לפני כן"
+        },
+        {
+          "field": "הבעל",
+          "value": "לייבה ליבל, שנותר אלמן. הוא עצמו הצהיר על הפטירה, בן 78 (נולד בערך 1750), ורשום כפועל"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość, 88/777/0/2.1/2 (szukajwarchiwach, יחידה 32684366, סריקה 22)"
+        }
+      ],
+      "notes": [
+        "Significance\nהתעודה מוסיפה דור תשיעי לשושלת: קיווה ולאה בראיטנר, הוריה של מלה. עד עכשיו השמות האלה הופיעו רק באילן יוחסין של חוקרת אחרת, בלי שום מסמך מאחוריהם. עכשיו הם כתובים ברישום רשמי, בכתב ידו של חתנם.\n\nזו גם העדות הברורה ביותר לגילו של לייבה: בן 78 ב-1828, בן 80 בתעודת הפטירה שלו ב-1833 - כלומר נולד בערך ב-1750, כנראה עוד במחצית הראשונה של המאה ה-18."
+      ]
+    },
+    {
+      "id": "doc_1830_marriage_berek_libel_etla_elbaum",
+      "title": "תעודת נישואין #3 בקרסנוברוד (1830) - ברק ליבל ואתלה אלבאום",
+      "category": "civil_scan",
+      "date": "12 בינואר 1830",
+      "year": 1830,
+      "location": "krasnobrod",
+      "locationLabel": "קרסנוברוד, פולין",
+      "archive": "AP Zamość, 88/777/0/2.1/4 (szukajwarchiwach, יחידה 32684368, סריקה 11)",
+      "language": "פולנית בכתב יד",
+      "summary": "«ברק ליבל, סוחר בן 23, יליד קרסנוברוד, בנם של לייבה ליבל האב - שהוא בחיים ומחזיק מסחר בתבואה - ושל מלה ליבל האם, שנפטרה; ואתלה אלבאום, רווקה בת 20, בתם של תיוול וזפלה אלבאום, בני זוג המתגוררים כאן». שני האבות נכחו וחתמו בכתב ידם. התעודה היחידה שמחברת ארבעה אנשים מדור שמיני.",
+      "image": "assets/evidence/krasnobrod_1830_marriage_3_berek_libel_etla_elbaum.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Berek_Libel",
+        "Etla_Libel_Elder",
+        "Lejba_Libel_Elder",
+        "Mala_Libel_Elder",
+        "Tewel_Elbaum",
+        "Zysla_Elbaum"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32684368",
+      "externalLabel": "szukajwarchiwach (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "3. Działo się w Krasnobrodzie dnia dwunastego Stycznia Tysiąc Ośmset\nTrzydziestego roku - o godzinie piątey po południu, stawił się\nStarozakonny Leyzor Langfeld Zięć Rabina w mieście tuteyszym, wraz\nz Starozakonnym Berkiem Libel handlarzem w Krasnobrodzie zamieszkałym,\nlat dwadzieścia trzy liczącym, Urodzonym tu w Krasnobrodzie z Leyby Libel Oyca\nŻyiącego tu w Krasnobrodzie mieszkaiącego handel Zboża utrzy-\nmuiącego i Mali Libel Matki, zmarłey, Małżonków, i z Etlą\nElbaum panną lat dwadzieścia maiącą z Tewly Elbaum\ni Zefli Elbaum Małżonków tu mieszkaiących zrodzoną,\ndo tąd przy Rodzicach mieszkaiącą, i w przytomności Leyby\nLibel Oyca Berka Libel, tudzież Tewla Elbaum Oyca Etli,\ntudzież w obecności Zelmana Romer handlarza\nlat trzydzieści sześć i Arona Bluzer Garncarza, lat trzy-\ndzieści siedm liczącego, także tu mieszkaiących, oświadczył:\nŻe przed Nim na dniu dzisieyszym, między Berkiem\nLibel i Etlą Elbaum religijnie zawarte zostało Małżeń-\nstwo, że takowe poprzedziły trzy zapowiedzi w Krasnobro-\ndzie w dniach dwudziestego szóstego Grudnia roku ze-\nszłego, drugiego Stycznia roku bieżącego i dziewiątego\nStycznia bieżącego roku nastąpione, że na to Małżeństwo\nnastąpiło Zezwolenie ustne obecnych tu Leyby Libel i Tewla\nElbaum Oycow Osob nowo Zaślubionych i że tamowa-\nnie Małżeństwa nie zaszło, Małżonkowie Nowi oświad-\nczyli przytym, iż nie zawarli żadney umowy przedślu-\nbney. Akt ten Stawaiącym i Świadkom przeczytany\ni przez Nich podpisany został.\n        Leyzor Langfeld Zięć Rabina\nOycowie { Leyba Libel\n        { Tewel Elbaum\nŚwiadkowie { Zelman Romer\n           { Aron Bluzer\nUtrzymuiący Akta Stanu Cywilnego Burmistrz\n        Piętasiński",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "נעשה בקרסנוברוד ב-12 בינואר 1830, בחמש אחר הצהריים. התייצב היהודי לייזור לנגפלד, חתנו של הרב בעיר, יחד עם היהודי ברק ליבל, סוחר תושב קרסנוברוד, בן 23, יליד קרסנוברוד, בנם של לייבה ליבל האב - שהוא בחיים, מתגורר כאן בקרסנוברוד ומחזיק מסחר בתבואה - ושל מלה ליבל האם, שנפטרה; ועם אתלה אלבאום, רווקה בת 20, בתם של תיוול אלבאום וזפלה אלבאום, בני זוג המתגוררים כאן, שחיה עד כה אצל הוריה. בנוכחות לייבה ליבל, אביו של ברק, ותיוול אלבאום, אביה של אתלה, ובנוכחות העדים זלמן רומר, סוחר בן 36, ואהרן בלוזר, קדר בן 37, גם הם תושבי המקום - הצהיר שהיום נערכו לפניו נישואין כדת בין ברק ליבל לאתלה אלבאום, שקדמו להם שלוש הכרזות בקרסנוברוד ב-26 בדצמבר אשתקד, ב-2 בינואר וב-9 בינואר השנה, ושהאבות לייבה ליבל ותיוול אלבאום נתנו את הסכמתם בעל פה, ושלא הייתה התנגדות. בני הזוג הצהירו שלא ערכו הסכם ממון. התעודה הוקראה לנוכחים ולעדים ונחתמה בידיהם - האבות לייבה ליבל ותיוול אלבאום חתמו בעצמם, לצד חתימות בעברית."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "רישום נישואין, קרסנוברוד, מעשה מס' 3, שנת 1830"
+        },
+        {
+          "field": "תאריך",
+          "value": "12 בינואר 1830, בחמש אחר הצהריים"
+        },
+        {
+          "field": "החתן",
+          "value": "ברק (ברקו) ליבל, סוחר, בן 23 (נולד בערך 1807), יליד קרסנוברוד"
+        },
+        {
+          "field": "הורי החתן",
+          "value": "לייבה ליבל, בחיים, סוחר תבואה בקרסנוברוד; מלה ליבל, כבר נפטרה"
+        },
+        {
+          "field": "הכלה",
+          "value": "אתלה אלבאום, רווקה, בת 20 (נולדה בערך 1810), גרה אצל הוריה"
+        },
+        {
+          "field": "הורי הכלה",
+          "value": "תיוול אלבאום וזפלה (זיסלה) אלבאום, שניהם בחיים, תושבי קרסנוברוד"
+        },
+        {
+          "field": "עדים",
+          "value": "זלמן רומר, סוחר, 36; אהרן בלוזר, קדר, 37. המצהיר: לייזור לנגפלד, חתן הרב"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość, 88/777/0/2.1/4 (szukajwarchiwach, יחידה 32684368, סריקה 11)"
+        }
+      ],
+      "notes": [
+        "Significance\nזו התעודה החשובה ביותר שנמצאה עד כה בענף ליבל: היא מחברת בתעודה אחת ארבעה אנשים מדור שמיני - לייבה ומלה ליבל מצד אחד, ותיוול וזפלה אלבאום מצד שני - ושני האבות חתומים עליה בכתב ידם.\n\nהיא גם מתארכת במדויק את מה שידענו רק בערך: מלה ליבל כבר נפטרה בינואר 1830, ולייבה עוד חי. ספר הפטירות אישר אחר כך את שניהם - מלה נפטרה באפריל 1828, לייבה באפריל 1833.\n\nועוד פרט קטן ששווה הרבה: לייבה החזיק מסחר בתבואה, ובינואר 1834, כשנולד בנו הראשון של ברק, ברק עצמו נרשם «סוחר תבואה» - ומ-1836 ואילך הוא כבר «חנווני». כלומר ברק ירש את עסק התבואה של אביו ב-1833 ועבר לחנות תוך שנתיים-שלוש."
+      ]
+    },
+    {
+      "id": "doc_1831_death_tewel_elbaum",
+      "title": "תעודת פטירה #25 בקרסנוברוד (1831) - תיוול אלבאום",
+      "category": "civil_scan",
+      "date": "8 במאי 1831",
+      "year": 1831,
+      "location": "krasnobrod",
+      "locationLabel": "קרסנוברוד, פולין",
+      "archive": "AP Zamość, 88/777/0/2.1/5 (szukajwarchiwach, יחידה 32684369, סריקה 19)",
+      "language": "פולנית בכתב יד",
+      "summary": "«נפטר תיוול אלבאום, סוחר, בן 63, והשאיר את אשתו זיסלה אלמנה». על הפטירה הצהירו שני אחיו, מושקו ושימון אלבאום, עגלונים בני 46 ו-40 - שני שמות חדשים בענף אלבאום.",
+      "image": "assets/evidence/krasnobrod_1831_death_25_tewel_elbaum.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Tewel_Elbaum",
+        "Zysla_Elbaum",
+        "Etla_Libel_Elder"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32684369",
+      "externalLabel": "szukajwarchiwach (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "25. Działo się w Krasnobrodzie dnia dziesiątego Maia Tysiąc ośmset Trzy-\ndziestego pierwszego roku o godzinie dziewiątey zrana. Stawili się Świa-\ndkowie Starozakonni Moszko Elbaum Furmanką bawiący się lat\nCzterdzieści Sześć y Szymon Elbaum Furman lat Czterdzieści ma-\niący, Bracia zmarłego, tu w Krasnobrodzie Zamieszkali i oświadczyli\niż w dniu ósmem Maia roku bieżącego o godzinie Szostey w wieczor\numarł Tewel Elbaum Handlarz lat Sześćdziesiąt trzy maiący, Zo-\nstawiwszy, owdowiałą Zonę Zyslę tu w Krasnobrodzie Zamieszkałą.\nPo przekonaniu się naocznie o Zeysciu Tewla Elbaum - Akt ten sta-\nwaiącym przeczytany i przez tychże podpisany. -\n        Moszko Elbaum\n        Szyman Elbaum",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "נעשה בקרסנוברוד ב-10 במאי 1831, בתשע בבוקר. התייצבו העדים היהודים מושקו אלבאום, שעיסוקו עגלונות, בן 46, ושימון אלבאום, עגלון, בן 40 - אחיו של הנפטר - תושבי קרסנוברוד, והצהירו שב-8 במאי השנה, בשש בערב, נפטר תיוול אלבאום, סוחר, בן 63, והשאיר את אשתו זיסלה אלמנה בקרסנוברוד. לאחר שנוכחו במו עיניהם בפטירתו, הוקראה התעודה לנוכחים ונחתמה בידיהם."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "רישום פטירה, קרסנוברוד, מעשה מס' 25, שנת 1831"
+        },
+        {
+          "field": "הנפטר",
+          "value": "תיוול אלבאום, סוחר, בן 63 (נולד בערך 1768)"
+        },
+        {
+          "field": "תאריך הפטירה",
+          "value": "8 במאי 1831, בשש בערב (נרשם ב-10 במאי)"
+        },
+        {
+          "field": "האלמנה",
+          "value": "זיסלה אלבאום (באותה עיירה היא נרשמת גם «זייפטלה» ו«זפלה»)"
+        },
+        {
+          "field": "אחי הנפטר, שהצהירו וחתמו",
+          "value": "מושקו אלבאום, עגלון, בן 46 (נולד בערך 1785), ושימון אלבאום, עגלון, בן 40 (נולד בערך 1791)"
+        },
+        {
+          "field": "הורי הנפטר",
+          "value": "אינם רשומים"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość, 88/777/0/2.1/5 (szukajwarchiwach, יחידה 32684369, סריקה 19)"
+        }
+      ],
+      "notes": [
+        "Significance\nתיוול אלבאום הוא אביה של אתלה, אשתו של ברק ליבל - כלומר סבה של אתלה גורטלר מצד אמה של משפחת ליבל. התעודה נותנת את גילו, את מקצועו, ואת תאריך פטירתו המדויק, שנה וארבעה חודשים אחרי שחתם על תעודת הנישואין של בתו.\n\nהיא גם נותנת לו שני אחים, בשמם ובגילם: מושקו ושימון אלבאום, שניהם עגלונים. מחקר שפורסם על משפחת אלבאום מקרסנוברוד אינו מונה את תיוול בין האחים הידועים - אם ברשימה שלו יש מושקו ושימון בני אותן שנים, תיוול נכנס לשם בדיוק."
       ]
     },
     {
@@ -19036,6 +20014,72 @@ window.GENEALOGY_DATA = {
       ],
       "notes": [
         "Significance\nהתעודה מראה שהמשפחה החליפה את שם המשפחה שלה: קודם ברנר, ומ-1833 לכל המאוחר זילברצווייג. היא מחזירה את הענף דור אחד אחורה, אל ישראל וגיטלה זילברצווייג ואל אבוש פוטר. שם אמה של הינדה לא סגור: כאן כתוב חנה, ובתעודת הפטירה של הינדה מ-1892 כתוב פייגה; ייתכן שהרשם התבלבל, כי גם את הכלה עצמה הוא כינה פעם אחת חנה."
+      ]
+    },
+    {
+      "id": "doc_1833_death_lejba_libel",
+      "title": "תעודת פטירה #4 בקרסנוברוד (1833) - לייבה ליבל",
+      "category": "civil_scan",
+      "date": "9 באפריל 1833",
+      "year": 1833,
+      "location": "krasnobrod",
+      "locationLabel": "קרסנוברוד, פולין",
+      "archive": "AP Zamość, 88/777/0/2.1/7 (szukajwarchiwach, יחידה 32684371, סריקה 17)",
+      "language": "פולנית בכתב יד",
+      "summary": "«נפטר לייבה ליבל, אלמן, בן 80, והשאיר אחריו שני ילדים: בת, סורה, בת 25, ובן, ברק, בן 23». כך התגלתה סורה, אחותו של ברק. הורי לייבה אינם רשומים בתעודה, ולכן הדור שמעליו אינו ניתן להשגה מכאן.",
+      "image": "assets/evidence/krasnobrod_1833_death_4_lejba_libel.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Lejba_Libel_Elder",
+        "Berek_Libel",
+        "Col_Sura_Libel"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32684371",
+      "externalLabel": "szukajwarchiwach (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "4. Działo się w Mieście Krasnobrodzie dnia Jedynastego Kwie-\ntnia Tysiąc Ośmset Trzydziestego trzeciego, Roku o go-\ndzinie Dziewiątey rano. Stawili się Świadkowie Starozakon-\nni Josef Bank Łaziennik, lat pięćdziesiąt Cztery, i Ber-\nko Umcyg Szkolnik, lat Trzydzieści liczący, tu w Krasno-\nbrodzie zamieszkali, i Oświadczyli, że w dniu Dziewiątem\nMiesiąca Kwietnia roku bieżącego - o godzinie Siodmey\nrano, umarł Leyba Libel tu w Krasnobrodzie zamie-\nszkały wdowiec, Lat Osmdziesiąt maiący, zostawiwszy po\nsobie Dzieci Dwoie: Córkę Surę lat Dwadzieścia Pięć i\nSyna Berka lat Dwadzieścia Trzy maiącego. - Po\nprzekonaniu się na oczne podpisanego o zeyściu Leyby\nLibel - Akt ten stawaiącym Świadkom przeczytany,\ni przez tychże podpisany został.\nŚwiadkowie { Josef Bank\n           { Berko Umcyg",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "נעשה בעיר קרסנוברוד ב-11 באפריל 1833, בתשע בבוקר. התייצבו העדים היהודים יוסף בנק, בלן, בן 54, וברקו אומציג, שמש, בן 30, תושבי קרסנוברוד, והצהירו שב-9 באפריל השנה, בשבע בבוקר, נפטר לייבה ליבל, תושב קרסנוברוד, אלמן, בן 80, והשאיר אחריו שני ילדים: בת, סורה, בת 25, ובן, ברק, בן 23. לאחר שנוכחו במו עיניהם בפטירתו, הוקראה התעודה לעדים ונחתמה בידיהם."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "רישום פטירה, קרסנוברוד, מעשה מס' 4, שנת 1833"
+        },
+        {
+          "field": "הנפטר",
+          "value": "לייבה ליבל, אלמן, בן 80 (נולד בערך 1753; לפי תעודת 1828, בערך 1750)"
+        },
+        {
+          "field": "תאריך הפטירה",
+          "value": "9 באפריל 1833, בשבע בבוקר (נרשם ב-11 באפריל - וזה התאריך שמופיע באילן היוחסין של החוקרת האחרת)"
+        },
+        {
+          "field": "הילדים שהשאיר",
+          "value": "סורה, בת 25 (נולדה בערך 1808), וברק, בן 23"
+        },
+        {
+          "field": "הורי הנפטר",
+          "value": "אינם רשומים בתעודה"
+        },
+        {
+          "field": "העדים",
+          "value": "יוסף בנק, בלן, 54; ברקו אומציג, שמש, 30 - שכנים, לא בני משפחה"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość, 88/777/0/2.1/7 (szukajwarchiwach, יחידה 32684371, סריקה 17)"
+        }
+      ],
+      "notes": [
+        "Significance\nשני דברים, אחד חיובי ואחד שלילי.\n\nהחיובי: לברק הייתה אחות, סורה, שנולדה בערך ב-1808. עד עכשיו לא ידענו עליה דבר, והיא עדיין לא נחקרה - הנישואין והפטירה שלה פתוחים לחלוטין.\n\nהשלילי, וחשוב לא פחות: התעודה אינה מזכירה את הורי לייבה. קיווינו שדווקא כאן נמצא דור נוסף, אבל המצהירים היו שני שכנים - בלן ושמש - ולא קרובי משפחה, והפקיד לא רשם שום ייחוס. הדור שמעל לייבה אינו ניתן להשגה מהתעודה הזאת, וזה סוגר כיוון חיפוש שלם.\n\nבאותו ספר התגלתה משפחת ליבל שנייה בקרסנוברוד: שמואל ליבל וסורה, שבניהם חיים (נפטר 1831 בגיל 64) ויקו, מוזג מלח. ייתכן שלייבה שלנו הוא אח שלישי - הגילים מתאימים - אבל זה עדיין לא יותר מהשערה."
       ]
     },
     {
@@ -20076,6 +21120,126 @@ window.GENEALOGY_DATA = {
       ],
       "notes": [
         "Significance\nזו תעודת הנישואין של הוריה של ביילה סעריל ברנבלט (לבית פריימן), סבתו של יעקב ברנבלט. היא נותנת דור נוסף בשני הצדדים: הורי חיים פלטיאל, הרשקו וביילה פריימן מאיזביצה, והורי איטה רייזלה, ברוך ואיטה מאלי צובל, אופים בטומשוב. ביילה, שנולדה ב-1874, נקראה כנראה על שם סבתה ביילה פריימן. בתעודה מ-1874 הגילים 38 ו-39 נותנים לידה בערך ב-1835-1836; כאן שניהם בני 18 ב-1855."
+      ]
+    },
+    {
+      "id": "doc_1855_death_zejftla_elbaum",
+      "title": "תעודת פטירה #19 בקרסנוברוד (1855) - זייפטלה אלבאום",
+      "category": "civil_scan",
+      "date": "6 במרץ 1855",
+      "year": 1855,
+      "location": "krasnobrod",
+      "locationLabel": "קרסנוברוד, פולין",
+      "archive": "AP Zamość, 88/777/0/2.1/29 (szukajwarchiwach, יחידה 32684393, סריקה 33)",
+      "language": "פולנית בכתב יד",
+      "summary": "«נפטרה זייפטלה אלבאום, אלמנה בת 70, שהתפרנסה אצל ילדיה, בתם של הורים לא ידועים». הפקיד רשם במפורש שהוריה אינם ידועים, ולכן הדור שמעליה נשאר סגור.",
+      "image": "assets/evidence/krasnobrod_1855_death_19_zejftla_elbaum.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Zysla_Elbaum",
+        "Tewel_Elbaum",
+        "Etla_Libel_Elder"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32684393",
+      "externalLabel": "szukajwarchiwach (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "19. Działo się w Mieście Krasnobrodzie, dnia ósmego Marca, Ty-\nsiąc ośmset pięćdziesiątego piątego roku, o godzinie ósmej\nrano. Stawił się starozakonny Mortko Fogiel Szkolnik\nlat czterdzieści jeden, i Beniamin Elbaum Dozorca\nBożniczny lat czterdzieści jeden liczący, tu w Krasnobrodzie\nzamieszkali, i oświadczyli że w dniu szóstym Marca roku\nbieżącego, o godzinie drugiej po południu, umarła Starozakonna\nZejftla Elbaum Wdowa, lat siedemdziesiąt licząca, tu w\nKrasnobrodzie zamieszkała, przy dzieciach utrzymująca się,\ncórka niewiadomych Rodziców - Po przekonaniu się naocznie\npodpisanego o zejściu Starozakonnej Zejftli Elbaum - Akt\nten stawającym Świadkom przeczytany, i przez tychże pod-\npisany został.",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "נעשה בעיר קרסנוברוד ב-8 במרץ 1855, בשמונה בבוקר. התייצבו היהודים מורטקו פוגיאל, שמש, בן 41, ובנימין אלבאום, גבאי בית הכנסת, בן 41, תושבי קרסנוברוד, והצהירו שב-6 במרץ השנה, בשתיים אחר הצהריים, נפטרה היהודייה זייפטלה אלבאום, אלמנה, בת 70, תושבת קרסנוברוד, שהתפרנסה אצל ילדיה, בתם של הורים לא ידועים. לאחר שנוכח במו עיניו בפטירתה, הוקראה התעודה לעדים ונחתמה בידיהם."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "רישום פטירה, קרסנוברוד, מעשה מס' 19, שנת 1855"
+        },
+        {
+          "field": "הנפטרת",
+          "value": "זייפטלה אלבאום, אלמנה, בת 70 (נולדה בערך 1785). באותה עיירה שמה נרשם גם «זפלה» (1830) ו«זיסלה» (1831) - אותה אישה"
+        },
+        {
+          "field": "תאריך הפטירה",
+          "value": "6 במרץ 1855, בשתיים אחר הצהריים (נרשם ב-8 במרץ)"
+        },
+        {
+          "field": "הוריה",
+          "value": "רשומים כלא ידועים («córka niewiadomych Rodziców»)"
+        },
+        {
+          "field": "פרנסתה",
+          "value": "התפרנסה אצל ילדיה"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość, 88/777/0/2.1/29 (szukajwarchiwach, יחידה 32684393, סריקה 33)"
+        }
+      ],
+      "notes": [
+        "Significance\nזייפטלה היא אמה של אתלה, אשתו של ברק ליבל. היא התאלמנה מתיוול ב-1831 וחיה עוד 24 שנה אצל ילדיה.\n\nהתעודה גם סוגרת שאלה פתוחה, בשלילה: הפקיד רשם במפורש «בתם של הורים לא ידועים». מחקר שפורסם על משפחת אלבאום טוען שהיא בתם של מורטקו כהן (Kachan) ורבקה, אבל רישום הפטירה שלה עצמה אינו תומך בכך, ואי אפשר לצטט אותו לטובת הטענה. ייתכן שהמחקר נשען על מקור אחר; לפי שעה הדור שמעל זייפטלה אינו ידוע."
+      ]
+    },
+    {
+      "id": "doc_1855_death_mala_libel",
+      "title": "תעודת פטירה #25 בקרסנוברוד (1855) - מלה ליבל, בת 18",
+      "category": "civil_scan",
+      "date": "21 במרץ 1855",
+      "year": 1855,
+      "location": "krasnobrod",
+      "locationLabel": "קרסנוברוד, פולין",
+      "archive": "AP Zamość, 88/777/0/2.1/29 (szukajwarchiwach, יחידה 32684393, סריקה 36)",
+      "language": "פולנית בכתב יד",
+      "summary": "«נפטרה מלה ליבל, רווקה בת 18, שחיה אצל הוריה, בתם של ברק ואתלה לבית אלבאום ליבל, חנוונים בקרסנוברוד». זו גם העדות האחרונה לכך שאתלה הייתה בחיים.",
+      "image": "assets/evidence/krasnobrod_1855_death_25_mala_libel.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Mala_Libel",
+        "Berek_Libel",
+        "Etla_Libel_Elder"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32684393",
+      "externalLabel": "szukajwarchiwach (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "25. Działo się w mieście Krasnobrodzie, dnia dwudziestego trze-\nciego Marca Tysiąc ośmset pięćdziesiątego piątego roku\no godzinie siódmej rano. Stawił się starozakonny Mortko Fo-\ngiel Szkolnik lat czterdzieści jeden i Beniamin Elbaum\nDozorca Bożniczny lat czterdzieści jeden liczący, tu w Krasno-\nbrodzie zamieszkały, i oświadczyli: że w dniu dwudziestym\npierwszym Marca, roku bieżącego, o godzinie siodmej wieczo-\nrem, umarła starozakonna Mala Libel panna, lat\nośmnaście licząca, przy rodzicach zostająca, córka sta-\nrozakonnych Berka i Etli z Elbaumów Libel, Kramar-\nzy w mieście Krasnobrodzie zamieszkałych - po prze-\nkonaniu się naocznie podpisanego o Zejściu Starozakon-\nnej Mali Libel. Akt ten stawającym Świadkom\nprzeczytany i przez tychże podpisany został. -\nŚwiadkowie { Mortko Fogiel\n           { Beniamin Elbaum\nUtrzymujący Akta Stanu Cywilnego Burmistrz\n        Wawrzyniec Nowacki",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "נעשה בעיר קרסנוברוד ב-23 במרץ 1855, בשבע בבוקר. התייצבו היהודים מורטקו פוגיאל, שמש, בן 41, ובנימין אלבאום, גבאי בית הכנסת, בן 41, תושבי קרסנוברוד, והצהירו שב-21 במרץ השנה, בשבע בערב, נפטרה היהודייה מלה ליבל, רווקה, בת 18, שחיה אצל הוריה, בתם של היהודים ברק ואתלה לבית אלבאום ליבל, חנוונים תושבי העיר קרסנוברוד. לאחר שנוכח במו עיניו בפטירתה, הוקראה התעודה לעדים ונחתמה בידיהם."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "רישום פטירה, קרסנוברוד, מעשה מס' 25, שנת 1855"
+        },
+        {
+          "field": "הנפטרת",
+          "value": "מלה ליבל, רווקה, בת 18 (נולדה ב-16 באפריל 1836, מעשה לידה מס' 13 באותה עיירה)"
+        },
+        {
+          "field": "תאריך הפטירה",
+          "value": "21 במרץ 1855, בשבע בערב (נרשם ב-23 במרץ)"
+        },
+        {
+          "field": "ההורים",
+          "value": "ברק ואתלה לבית אלבאום ליבל, חנוונים בקרסנוברוד - שניהם בחיים"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość, 88/777/0/2.1/29 (szukajwarchiwach, יחידה 32684393, סריקה 36)"
+        }
+      ],
+      "notes": [
+        "Significance\nמלה הבת נקראה על שם סבתה, מלה ליבל לבית בראיטנר, שנפטרה שמונה שנים לפני שנולדה. היא נפטרה בגיל 18, בחודש שבו מתו בקרסנוברוד שבעה אנשים בעשרה ימים - ובהם סבתה מהצד השני, זייפטלה אלבאום, חמישה עשר יום לפניה.\n\nמעבר לכך יש כאן פרט שמצמצם חיפוש שנמשך זמן רב: אתלה ליבל הייתה בחיים ב-21 במרץ 1855. הפקיד רשם את שני ההורים בלי שום סימן של פטירה, ובאותן שנים הוא דייק בזה מאוד. ומתעודת הנישואין של יוסף ליבל, מספטמבר 1862, אנחנו יודעים שאז היא כבר לא הייתה בחיים. אתלה נפטרה אפוא בין מרץ 1855 לספטמבר 1862 - שבע שנים, במקום החיפוש הקודם שכוון לשנות הארבעים."
       ]
     },
     {
@@ -31378,7 +32542,17 @@ window.GENEALOGY_DATA = {
         "Berek_Libel",
         "Etla_Libel_Elder",
         "Lejba_Libel_Elder",
-        "Mala_Libel_Elder"
+        "Mala_Libel_Elder",
+        "Kiwa_Brajtner",
+        "Laja_Brajtner",
+        "Tewel_Elbaum",
+        "Zysla_Elbaum",
+        "Col_Sura_Libel",
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel"
       ]
     },
     {
@@ -31476,27 +32650,43 @@ window.GENEALOGY_DATA = {
         "Mindl_Gurtler",
         "Ester_Liba_Jegerhorn",
         "Wolf_Gortler",
+        "Col_Chaja_Libel",
         "Josef_Libel",
+        "Col_Lejba_Libel",
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
         "Perla_Buterman_Gortler",
+        "Col_Ruchla_Libel",
         "Etla_Libel_Elder",
         "Berek_Libel",
         "Chaja_Kornblit_Gortler",
         "Lejzor_Gortler",
+        "Col_Sura_Libel",
         "Hena_Kornblit",
+        "Zysla_Elbaum",
         "Tewel_Chaim_Gortler",
         "Jakob_Kornblit",
         "Lejba_Libel_Elder",
         "Mala_Libel_Elder",
         "Ryfka_Lerner_Gortler",
+        "Tewel_Elbaum",
         "Wolf_Gortler_Elder",
-        "Tyta_Gortler"
+        "Tyta_Gortler",
+        "Laja_Brajtner",
+        "Kiwa_Brajtner"
       ],
       "documents": [
+        "doc_1828_death_mala_libel",
+        "doc_1830_marriage_berek_libel_etla_elbaum",
+        "doc_1831_death_tewel_elbaum",
+        "doc_1833_death_lejba_libel",
         "doc_1842_marriage_lejzor_chaja",
         "doc_1843_birth_josef_libel",
         "doc_1848_death_tewel_chaim",
         "doc_1854_krasnobrod_death23_index_scan23",
         "doc_1854_death_ryfka",
+        "doc_1855_death_zejftla_elbaum",
+        "doc_1855_death_mala_libel",
         "doc_1866_marriage_gortler",
         "doc_1866_death_tema_elbaum_gortler",
         "doc_1867_death_berko_libel",

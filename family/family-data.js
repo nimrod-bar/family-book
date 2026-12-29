@@ -6974,7 +6974,13 @@ window.FAMILY_DATA = {
       "spouses": [
         "Ester_Liba_Jegerhorn"
       ],
-      "siblings": [],
+      "siblings": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel"
+      ],
       "born": "16 בינואר 1843, קרסנוברוד",
       "died": "אחרי ינואר 1897",
       "places": [
@@ -7024,13 +7030,20 @@ window.FAMILY_DATA = {
       "father": "Lejba_Libel_Elder",
       "mother": "Mala_Libel_Elder",
       "children": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel",
         "Josef_Libel"
       ],
       "spouses": [
         "Etla_Libel_Elder"
       ],
-      "siblings": [],
-      "born": "בערך 1806",
+      "siblings": [
+        "Col_Sura_Libel"
+      ],
+      "born": "בערך 1807, קרסנוברוד",
       "died": "28 בנובמבר 1867, קרסנוברוד",
       "places": [
         "קרסנוברוד"
@@ -7048,17 +7061,22 @@ window.FAMILY_DATA = {
       "name": "אתלה ליבל (הסבתא)",
       "living": false,
       "probable": false,
-      "father": null,
-      "mother": null,
+      "father": "Tewel_Elbaum",
+      "mother": "Zysla_Elbaum",
       "children": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel",
         "Josef_Libel"
       ],
       "spouses": [
         "Berek_Libel"
       ],
       "siblings": [],
-      "born": "בערך 1807",
-      "died": "בין 1843 ל-1862",
+      "born": "בערך 1810, קרסנוברוד",
+      "died": "בין מרץ 1855 לספטמבר 1862",
       "places": [
         "קרסנוברוד"
       ],
@@ -7384,14 +7402,15 @@ window.FAMILY_DATA = {
       "father": null,
       "mother": null,
       "children": [
+        "Col_Sura_Libel",
         "Berek_Libel"
       ],
       "spouses": [
         "Mala_Libel_Elder"
       ],
       "siblings": [],
-      "born": "",
-      "died": "לפני 1867",
+      "born": "בערך 1750",
+      "died": "9 באפריל 1833, קרסנוברוד",
       "places": [
         "קרסנוברוד"
       ],
@@ -7405,20 +7424,21 @@ window.FAMILY_DATA = {
     },
     "Mala_Libel_Elder": {
       "id": "Mala_Libel_Elder",
-      "name": "מלה ליבל",
+      "name": "מלה ליבל (לבית בראיטנר)",
       "living": false,
       "probable": false,
-      "father": null,
-      "mother": null,
+      "father": "Kiwa_Brajtner",
+      "mother": "Laja_Brajtner",
       "children": [
+        "Col_Sura_Libel",
         "Berek_Libel"
       ],
       "spouses": [
         "Lejba_Libel_Elder"
       ],
       "siblings": [],
-      "born": "",
-      "died": "לפני 1867",
+      "born": "בערך 1774",
+      "died": "24 באפריל 1828, קרסנוברוד",
       "places": [
         "קרסנוברוד"
       ],
@@ -7448,6 +7468,284 @@ window.FAMILY_DATA = {
       "places": [
         "פרובוז'נה",
         "גליציה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Kiwa_Brajtner": {
+      "id": "Kiwa_Brajtner",
+      "name": "קיווה בראיטנר",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Mala_Libel_Elder"
+      ],
+      "spouses": [
+        "Laja_Brajtner"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "לפני אפריל 1828",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "קיווה בראיטנר הוא אבא של מלה, ובן למעלה מ-250 שנה הוא האדם הכי רחוק שאנחנו מכירים בכל המשפחה. הוא חי בקרסנוברוד, וכבר לא היה בחיים כשהבת שלו נפטרה. את השם שלו גילינו בדף שנכתב ביום שמלה נפטרה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Laja_Brajtner": {
+      "id": "Laja_Brajtner",
+      "name": "לאה בראיטנר",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Mala_Libel_Elder"
+      ],
+      "spouses": [
+        "Kiwa_Brajtner"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "לפני אפריל 1828",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "לאה בראיטנר היא אמא של מלה, והאישה הכי רחוקה שאנחנו מכירים בשמה. היא חיה בקרסנוברוד לפני יותר מ-200 שנה. בת-נינה שלה נקראה על שמה לאה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Tewel_Elbaum": {
+      "id": "Tewel_Elbaum",
+      "name": "תיוול אלבאום",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Etla_Libel_Elder"
+      ],
+      "spouses": [
+        "Zysla_Elbaum"
+      ],
+      "siblings": [],
+      "born": "בערך 1768, קרסנוברוד",
+      "died": "8 במאי 1831, קרסנוברוד",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "תיוול אלבאום היה סוחר בקרסנוברוד, והוא אבא של אתלה. בחתונה של הבת שלו הוא חתם בעצמו על הדף, ליד אבא של החתן. היו לו שני אחים, מושקו ושימון, ושניהם היו עגלונים.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Zysla_Elbaum": {
+      "id": "Zysla_Elbaum",
+      "name": "זייפטלה (זיסלה) אלבאום",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Etla_Libel_Elder"
+      ],
+      "spouses": [
+        "Tewel_Elbaum"
+      ],
+      "siblings": [],
+      "born": "בערך 1785, קרסנוברוד",
+      "died": "6 במרץ 1855, קרסנוברוד",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "זייפטלה אלבאום היא אמא של אתלה. השם שלה נכתב בשלוש צורות שונות בשלושה דפים, אבל זו אותה אישה. אחרי שבעלה נפטר היא חיה עוד הרבה שנים אצל הילדים שלה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Sura_Libel": {
+      "id": "Col_Sura_Libel",
+      "name": "סורה ליבל",
+      "living": false,
+      "probable": false,
+      "father": "Lejba_Libel_Elder",
+      "mother": "Mala_Libel_Elder",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Berek_Libel"
+      ],
+      "born": "בערך 1808, קרסנוברוד",
+      "died": "",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Moszko_Tewel_Libel": {
+      "id": "Col_Moszko_Tewel_Libel",
+      "name": "מושקו תיוול ליבל",
+      "living": false,
+      "probable": false,
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel",
+        "Josef_Libel"
+      ],
+      "born": "29 בינואר 1834, קרסנוברוד",
+      "died": "",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Mala_Libel": {
+      "id": "Col_Mala_Libel",
+      "name": "מלה ליבל",
+      "living": false,
+      "probable": false,
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel",
+        "Josef_Libel"
+      ],
+      "born": "16 באפריל 1836, קרסנוברוד",
+      "died": "21 במרץ 1855, קרסנוברוד",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Ruchla_Libel": {
+      "id": "Col_Ruchla_Libel",
+      "name": "רוחלה ליבל",
+      "living": false,
+      "probable": false,
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel",
+        "Josef_Libel"
+      ],
+      "born": "5 באפריל 1838, קרסנוברוד",
+      "died": "",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Chaja_Libel": {
+      "id": "Col_Chaja_Libel",
+      "name": "חיה ליבל",
+      "living": false,
+      "probable": false,
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Lejba_Libel",
+        "Josef_Libel"
+      ],
+      "born": "20 במאי 1839, קרסנוברוד",
+      "died": "",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Lejba_Libel": {
+      "id": "Col_Lejba_Libel",
+      "name": "לייבה ליבל",
+      "living": false,
+      "probable": false,
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Josef_Libel"
+      ],
+      "born": "18 בנובמבר 1840, קרסנוברוד",
+      "died": "",
+      "places": [
+        "קרסנוברוד"
       ],
       "story": "",
       "photo": "",
@@ -7564,10 +7862,14 @@ window.FAMILY_DATA = {
     "291": "Hena_Kornblit",
     "296": "Lejba_Libel_Elder",
     "297": "Mala_Libel_Elder",
+    "298": "Tewel_Elbaum",
+    "299": "Zysla_Elbaum",
     "304": "Wolw_Lajterer",
     "305": "Malka_Lajterer",
     "576": "Wolf_Gortler_Elder",
-    "577": "Tyta_Gortler"
+    "577": "Tyta_Gortler",
+    "594": "Kiwa_Brajtner",
+    "595": "Laja_Brajtner"
   },
   "lineOfSlot": {
     "1": "neutral",
@@ -7737,10 +8039,14 @@ window.FAMILY_DATA = {
     "291": "gurtler",
     "296": "gurtler",
     "297": "gurtler",
+    "298": "gurtler",
+    "299": "gurtler",
     "304": "gurtler",
     "305": "gurtler",
     "576": "gurtler",
-    "577": "gurtler"
+    "577": "gurtler",
+    "594": "gurtler",
+    "595": "gurtler"
   },
   "children": [
     "Yoav_Bar",
