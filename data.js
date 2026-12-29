@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 29.12.2026 · 23:50
+// נבנה בתאריך: 30.12.2026 · 00:07
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -16,7 +16,7 @@ window.GENEALOGY_DATA = {
     "yizkorPhotosCount": 9,
     "provenPlaces": 21,
     "timelineEvents": 63,
-    "generatedAt": "29.12.2026 · 23:50"
+    "generatedAt": "30.12.2026 · 00:07"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -3802,7 +3802,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "בנו של וולף גורטלר הזקן ובעלה של רבקה לרנר. מייד לאחר פטירתו בשנת 1848, ארבעה מילדיו — לייזור, שמואל, רובין ואיטה — קראו לבניהם הנולדים «חיים טבל» על שמו!",
-      "biography": "טבל חיים גורטלר, בן וולף וטיטה, נפטר בקרסנוברוד ב-13 בנובמבר 1848 בגיל 51 (תעודת פטירה 35), ולכן נולד בערך ב-1797. בתעודה הוא נקרא \"Dozorca Bóżniczny\", משגיח (גבאי) בית הכנסת, ובחתונת בנו לייזור ב-1842 נכח, נתן את הסכמתו וחתם בעברית. הוא האב הקדמון המשותף של שני ענפי משפחת גורטלר בקרסנוברוד (דרך בניו לייזור ושמואל). אשתו רבקה נפטרה כאלמנה ב-1854. חתונת בנו שמואל ב-1832 - התעודה המוקדמת ביותר שיש לנו בענף - נותנת לשמואל גיל 22, ולכן טבל חיים נולד כנראה כמה שנים לפני 1797; הגיל שנרשם בתעודת הפטירה שלו הוקטן. אותה תעודה מוסיפה גם את פרנסת הבית: טבל חיים ורבקה **החזיקו בשחיטת הבקר** בעיירה, והוא חתם עליה בכתב ידו. החתימה הזאת נקראה: שם פרטי קצר הנפתח באות ט (טעבל), ושם משפחה בן שש אותיות הנפתח ב-ג ומסתיים ב-ר - **גורטלר**. זה האיות העברי היחיד של שם המשפחה שבא מידי המשפחה עצמה ולא מידי פקיד.",
+      "biography": "טבל חיים גורטלר, בן וולף וטיטה, נפטר בקרסנוברוד ב-13 בנובמבר 1848 בגיל 51 (תעודת פטירה 35), ולכן נולד בערך ב-1797. בתעודה הוא נקרא \"Dozorca Bóżniczny\", משגיח (גבאי) בית הכנסת, ובחתונת בנו לייזור ב-1842 נכח, נתן את הסכמתו וחתם בעברית. הוא האב הקדמון המשותף של שני ענפי משפחת גורטלר בקרסנוברוד (דרך בניו לייזור ושמואל). אשתו רבקה נפטרה כאלמנה ב-1854. חתונת בנו שמואל ב-1832 - התעודה המוקדמת ביותר שיש לנו בענף - נותנת לשמואל גיל 22, ולכן טבל חיים נולד כנראה כמה שנים לפני 1797; הגיל שנרשם בתעודת הפטירה שלו הוקטן. אותה תעודה מוסיפה גם את פרנסת הבית: טבל חיים ורבקה **החזיקו בשחיטת הבקר** בעיירה, והוא חתם עליה בכתב ידו. החתימה הזאת נקראה: **«טעל גורטלער»** - שם המשפחה באיות היידי המלא, שבע אותיות, והשם הפרטי מקוצר לשלוש אותיות בלבד. זה האיות העברי היחיד של שם המשפחה שבא מידי המשפחה עצמה ולא מידי פקיד.",
       "vitals": [
         {
           "field": "שם מלא",
@@ -17776,7 +17776,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "חנווני בקרסנוברוד, אביו של יוסף ליבל. נישא לאתלה אלבאום בינואר 1830.",
-      "biography": "ברק ליבל נולד בקרסנוברוד בערך ב-1807, בנם של לייבה ומלה ליבל. ב-12 בינואר 1830, בן 23, נישא שם לאתלה אלבאום בת ה-20; שני האבות נכחו בטקס וחתמו על התעודה בכתב ידם. באותה תעודה הוא נרשם «סוחר», ואביו «מחזיק מסחר בתבואה». כשנפטר אביו ב-1833 ירש ברק את העסק: בינואר 1834, בלידת בנו הראשון, הוא «סוחר תבואה» - ומ-1836 ואילך, בכל תעודה, «חנווני». ידועים לנו עשרה מילדיו, כולם מאותה אישה: מושקו תיוול (1834), מלה (1836), רוחלה (1838), חיה (1839), לייבה (1840), יוסף (1843), רייזלה (1844), שלמה שמואל (1846), פרלה (1849) וגיטלה (1851). בכל אחת מהלידות האלה הוא בא בעצמו אל הפקיד וחתם. הגיל שהפקיד רשם לו נע בין 33 ל-43 באותו עשור, ולכן הוא קובע עשור ולא שנה. בשנות ה-30 חיה בקרסנוברוד גם משפחת ליבל שנייה - וולף ליבל ואשתו, שגם היא נקראה אתלה - ולכן בדקנו כל שנה בנפרד; באינדקסים של 1844 עד 1851 מופיע «ליבל» אחד בלבד בכל שנה, וכל ארבע הלידות האלה הן שלו ושל אתלה שלנו. ב-10 בספטמבר 1862 נכח בחתונת יוסף בזמושץ' וחתם באותיות עבריות: «בעריל ליבל». בארבע התעודות של 1844 עד 1851 הוא חותם באותיות עבריות **«בערק ליבל»**, ובכל ארבען באותה יד ממש - וזו ראיה בפני עצמה שארבע הלידות הן של בית אחד. שם המשפחה כתוב בדיוק כפי שכתבו אותו הפקידים הפולנים, ליבל, והשם הפרטי הוא «ברק» עצמו ולא דב או בער. הוא חותם שם ושם משפחה בלבד, בלי «בן X», ולכן החתימות האלה אינן נותנות את שם אביו. הקריאה של 1862, «בעריל», שונה באות האחרונה מזו של ארבע הלידות, «בערק» - שתי צורות של אותו כינוי, ושווה לבדוק את שתיהן שוב זו מול זו. הוא נפטר בקרסנוברוד ב-28 בנובמבר 1867, אלמן בן 59.",
+      "biography": "ברק ליבל נולד בקרסנוברוד בערך ב-1807, בנם של לייבה ומלה ליבל. ב-12 בינואר 1830, בן 23, נישא שם לאתלה אלבאום בת ה-20; שני האבות נכחו בטקס וחתמו על התעודה בכתב ידם. באותה תעודה הוא נרשם «סוחר», ואביו «מחזיק מסחר בתבואה». כשנפטר אביו ב-1833 ירש ברק את העסק: בינואר 1834, בלידת בנו הראשון, הוא «סוחר תבואה» - ומ-1836 ואילך, בכל תעודה, «חנווני». ידועים לנו עשרה מילדיו, כולם מאותה אישה: מושקו תיוול (1834), מלה (1836), רוחלה (1838), חיה (1839), לייבה (1840), יוסף (1843), רייזלה (1844), שלמה שמואל (1846), פרלה (1849) וגיטלה (1851). בכל אחת מהלידות האלה הוא בא בעצמו אל הפקיד וחתם. הגיל שהפקיד רשם לו נע בין 33 ל-43 באותו עשור, ולכן הוא קובע עשור ולא שנה. בשנות ה-30 חיה בקרסנוברוד גם משפחת ליבל שנייה - וולף ליבל ואשתו, שגם היא נקראה אתלה - ולכן בדקנו כל שנה בנפרד; באינדקסים של 1844 עד 1851 מופיע «ליבל» אחד בלבד בכל שנה, וכל ארבע הלידות האלה הן שלו ושל אתלה שלנו. ב-10 בספטמבר 1862 נכח בחתונת יוסף בזמושץ' וחתם באותיות עבריות: «בעריל ליבל». בארבע התעודות של 1844 עד 1851 הוא חותם באותן אותיות בדיוק, **«בעריל ליבל»**, ובכל ארבען באותה יד ממש - וזו ראיה בפני עצמה שארבע הלידות הן של בית אחד. כלומר הוא קרא לעצמו **בעריל**, בדיוק כפי שחתם בזמושץ' ב-1862, ו«ברקו» שבפי הפקידים הוא אותו שם עם סיומת סלאבית. שם המשפחה כתוב בדיוק כפי שכתבו אותו הפקידים, ליבל. הוא חותם שם ושם משפחה בלבד, בלי «בן X», ולכן החתימות האלה אינן נותנות את שם אביו. הוא נפטר בקרסנוברוד ב-28 בנובמבר 1867, אלמן בן 59.",
       "vitals": [
         {
           "field": "דור",
@@ -20939,7 +20939,7 @@ window.GENEALOGY_DATA = {
       "locationLabel": "קרסנוברוד, פולין",
       "archive": "AP Zamość, 88/777/0/2.1/6 (szukajwarchiwach, יחידה 32684370, סריקה 9)",
       "language": "פולנית בכתב יד",
-      "summary": "«שמואל גורטלר, רוכל תושב קרסנוברוד, בן 22, יליד קרסנוברוד, בנם של תיוול ורבקה גורטלר, בני זוג המתגוררים כאן ומחזיקים שחיטת פרות; ובינה, רווקה בת 17, בתם של לייזור לנגפלד הקצב ושל סורה, שניהם כבר נפטרו». התעודה המוקדמת ביותר בכל ענף גורטלר, והיחידה שבה תיוול ורבקה מופיעים בחייהם - וגם זו שמגלה שהיו קצבים. תיוול חתם בכתב ידו, וחתימתו נקראה: **גורטלר**. הרב של קרסנוברוד, שהפקיד רשם «ואהט», חותם בעצמו **וואהל**. הסריקה מכילה גם את מעשה #3, שאינו שלנו.",
+      "summary": "«שמואל גורטלר, רוכל תושב קרסנוברוד, בן 22, יליד קרסנוברוד, בנם של תיוול ורבקה גורטלר, בני זוג המתגוררים כאן ומחזיקים שחיטת פרות; ובינה, רווקה בת 17, בתם של לייזור לנגפלד הקצב ושל סורה, שניהם כבר נפטרו». התעודה המוקדמת ביותר בכל ענף גורטלר, והיחידה שבה תיוול ורבקה מופיעים בחייהם - וגם זו שמגלה שהיו קצבים. תיוול חתם בכתב ידו, וחתימתו נקראה: **«טעל גורטלער»**. הרב של קרסנוברוד, שהפקיד רשם «ואהט», חותם בעצמו **וואהל**. הסריקה מכילה גם את מעשה #3, שאינו שלנו.",
       "image": "assets/evidence/krasnobrod_1832_marriage_2_szmul_gortler_bina_langfeld.jpg",
       "vaultImageUrl": "",
       "people": [
@@ -21664,7 +21664,7 @@ window.GENEALOGY_DATA = {
       "verbatim": [
         {
           "label": "Verbatim text",
-          "text": "23. Działo się w Mieście Krasnobrodzie dnia Trzydziestego Czer-\nwca Tysiąc Ośmset Czterdziestego Czwartego roku o go-\ndzinie [skreślone] dziewiątey rano. Stawił się Starozakonny\nBerko Libel Kramarz tu w Krasnobrodzie zamie-\nszkały lat Trzydzieści trzeci liczący, w Obecności\nŚwiadków Starozakonnego Anszla Barana Szkol-\nnika lat Trzydzieści dziewięć, i Josfa Baun\nWyrobnika lat Sześćdziesiąt dwa liczących, tu\nw Krasnobrodzie zamieszkałych, i okazał\nnam dziecię płci Żeńskiey, urodzone tu w\nKrasnobrodzie na dniu dwudziestym drugim\nCzerwca roku bieżącego o godzinie Jedyna-\nstey w nocy z Małżonki Jego Etli z Elbaumów lat\nTrzydzieści pięć liczącej, Któremu przy obrzę-\ndzie Religijnem wczoraj odbatem[?] Imie Rajzla.\nAkt ten Stawającemu i Świadkom przeczyta-\nny i przez Oyca wraz z Świadkami podpi-\nsany został. -\n          Oyciec Berko Libel [בערק ליבל]\nŚwiadkowie { Anszelm Baran [אנשיל באראן]\n           { Josef Baun [יוסף באון]\nUtrzymuiący akta Stanu Cywilnego Burmistrz\n          Jan Wiliński",
+          "text": "23. Działo się w Mieście Krasnobrodzie dnia Trzydziestego Czer-\nwca Tysiąc Ośmset Czterdziestego Czwartego roku o go-\ndzinie [skreślone] dziewiątey rano. Stawił się Starozakonny\nBerko Libel Kramarz tu w Krasnobrodzie zamie-\nszkały lat Trzydzieści trzeci liczący, w Obecności\nŚwiadków Starozakonnego Anszla Barana Szkol-\nnika lat Trzydzieści dziewięć, i Josfa Baun\nWyrobnika lat Sześćdziesiąt dwa liczących, tu\nw Krasnobrodzie zamieszkałych, i okazał\nnam dziecię płci Żeńskiey, urodzone tu w\nKrasnobrodzie na dniu dwudziestym drugim\nCzerwca roku bieżącego o godzinie Jedyna-\nstey w nocy z Małżonki Jego Etli z Elbaumów lat\nTrzydzieści pięć liczącej, Któremu przy obrzę-\ndzie Religijnem wczoraj odbatem[?] Imie Rajzla.\nAkt ten Stawającemu i Świadkom przeczyta-\nny i przez Oyca wraz z Świadkami podpi-\nsany został. -\n          Oyciec Berko Libel [בעריל ליבל]\nŚwiadkowie { Anszelm Baran [אנשיל באראן]\n           { Josef Baun [יוסף באון]\nUtrzymuiący akta Stanu Cywilnego Burmistrz\n          Jan Wiliński",
           "dir": "rtl"
         }
       ],
@@ -21698,7 +21698,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "חתימות",
-          "value": "האב וגם שני העדים חתמו, כל אחד בעברית; הרשם: הבורמיסטר יאן ויליניסקי. החתימות העבריות נקראו: האב חותם בערק ליבל, והעדים אנשיל באראן ויוסף באון"
+          "value": "האב וגם שני העדים חתמו, כל אחד בעברית; הרשם: הבורמיסטר יאן ויליניסקי. החתימות העבריות נקראו: האב חותם בעריל ליבל, והעדים אנשיל באראן ויוסף באון"
         },
         {
           "field": "ארכיון",
@@ -21886,7 +21886,7 @@ window.GENEALOGY_DATA = {
       "verbatim": [
         {
           "label": "Verbatim text",
-          "text": "26. - Działo się w Mieście Krasnobrodzie dnia Dwudziestego Trze-\nciego Czerwca Tysiąc Ośmset Czterdziestego Szostego roku o\ngodzinie pierwszej popołudniu stawił się Starzakonny\nBerko Libel Kramarz tu w Krasnobrodzie Zamieszkały\nlat Czterdzieści jeden liczący, w Obecności Świadkow Sta-\nrozakonnego Anszla Barana i Szkolnika lat Czterdzie-\nści jeden i Josfa Baun Wyrobnika lat Pięćdziesiąt\nCztery liczącego tu w Krasnobrodzie Zamieszkałych i\nokazał nam dziecię płci Męzkiey urodzone tu w Kra-\nsnobrodzie na dniu Piętnastym Miesiąca bieżącego\ni roku o godzinie Piątej rano z Małżonki Jego Etli z\nElbaumów lat Trzydzieści dziewięć mającej; Któremu\nprzy Obrzezaniu nadane zostały Imiona Szloma\nSzmul. Akt ten Stawającym i Świadkom przeczy-\ntany, i przez Ojca wraz z Świadkami podpisany\nzostał.\n          Ojciec Berko Libel [בערק ליבל]\nŚwiadkowie { Anszelm Baran [אנשיל באראן]\n           { Josef Baun [יוסף באון]\nUtrzymuiący akta Stanu Cywilnego Burmistrz\n          Jan Wiliński",
+          "text": "26. - Działo się w Mieście Krasnobrodzie dnia Dwudziestego Trze-\nciego Czerwca Tysiąc Ośmset Czterdziestego Szostego roku o\ngodzinie pierwszej popołudniu stawił się Starzakonny\nBerko Libel Kramarz tu w Krasnobrodzie Zamieszkały\nlat Czterdzieści jeden liczący, w Obecności Świadkow Sta-\nrozakonnego Anszla Barana i Szkolnika lat Czterdzie-\nści jeden i Josfa Baun Wyrobnika lat Pięćdziesiąt\nCztery liczącego tu w Krasnobrodzie Zamieszkałych i\nokazał nam dziecię płci Męzkiey urodzone tu w Kra-\nsnobrodzie na dniu Piętnastym Miesiąca bieżącego\ni roku o godzinie Piątej rano z Małżonki Jego Etli z\nElbaumów lat Trzydzieści dziewięć mającej; Któremu\nprzy Obrzezaniu nadane zostały Imiona Szloma\nSzmul. Akt ten Stawającym i Świadkom przeczy-\ntany, i przez Ojca wraz z Świadkami podpisany\nzostał.\n          Ojciec Berko Libel [בעריל ליבל]\nŚwiadkowie { Anszelm Baran [אנשיל באראן]\n           { Josef Baun [יוסף באון]\nUtrzymuiący akta Stanu Cywilnego Burmistrz\n          Jan Wiliński",
           "dir": "rtl"
         }
       ],
@@ -21920,7 +21920,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "חתימות",
-          "value": "האב ושני העדים חתמו בעברית; הרשם: הבורמיסטר יאן ויליניסקי. החתימות העבריות נקראו: האב חותם בערק ליבל, והעדים אנשיל באראן ויוסף באון"
+          "value": "האב ושני העדים חתמו בעברית; הרשם: הבורמיסטר יאן ויליניסקי. החתימות העבריות נקראו: האב חותם בעריל ליבל, והעדים אנשיל באראן ויוסף באון"
         },
         {
           "field": "ארכיון",
@@ -22015,7 +22015,7 @@ window.GENEALOGY_DATA = {
       "verbatim": [
         {
           "label": "Verbatim text",
-          "text": "35. Działo się w Mieście Krasnobrodzie, dnia trzynastego Wrze-\nśnia, Tysiąc osmset czterdziestego dziewiątego roku, o godzi-\nnie osmej zrana, Stawił się starozakonny Berko Libel\nKramarz w mieście Krasnobrodzie zamieszkały, lat czterdzie-\nści liczący, w obecności Świadkow starozakonnego Anzla\nBarana Szkolnika lat czterdziesci cztery, i Josfa Bank Wyro-\nbnika lat pięćdziesiąt siedem liczącego, tu w Krasnobrodzie\nzamieszkałych, i okazał nam dziecie płci żeńskiej urodzone\ntu w Krasnobrodzie na dniu piątym Września roku bieżącego\no godzinie piątej po południu, z małżonki jego Etli z El-\nbaumow lat trzydziesci pieć mającej, Ktoremu przy obrzedzie\nreligijnym nadane zostało imie Perla. Akt ten Stawającemu\ni świadkom przeczytany, i przez ojca oraz z świadkami podpi-\nsany został. -\n          Ojciec Berko Libel [בערק ליבל]\nŚwiadkowie { Anzelm Baran [אנשיל באראן]\n           { Josef Bank [יוסף באון]\nUtrzymujący Akta Stanu Cywilnego Burmistrz\n          Wawrzyniec Nowak[?]",
+          "text": "35. Działo się w Mieście Krasnobrodzie, dnia trzynastego Wrze-\nśnia, Tysiąc osmset czterdziestego dziewiątego roku, o godzi-\nnie osmej zrana, Stawił się starozakonny Berko Libel\nKramarz w mieście Krasnobrodzie zamieszkały, lat czterdzie-\nści liczący, w obecności Świadkow starozakonnego Anzla\nBarana Szkolnika lat czterdziesci cztery, i Josfa Bank Wyro-\nbnika lat pięćdziesiąt siedem liczącego, tu w Krasnobrodzie\nzamieszkałych, i okazał nam dziecie płci żeńskiej urodzone\ntu w Krasnobrodzie na dniu piątym Września roku bieżącego\no godzinie piątej po południu, z małżonki jego Etli z El-\nbaumow lat trzydziesci pieć mającej, Ktoremu przy obrzedzie\nreligijnym nadane zostało imie Perla. Akt ten Stawającemu\ni świadkom przeczytany, i przez ojca oraz z świadkami podpi-\nsany został. -\n          Ojciec Berko Libel [בעריל ליבל]\nŚwiadkowie { Anzelm Baran [אנשיל באראן]\n           { Josef Bank [יוסף באון]\nUtrzymujący Akta Stanu Cywilnego Burmistrz\n          Wawrzyniec Nowak[?]",
           "dir": "rtl"
         }
       ],
@@ -22049,7 +22049,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "חתימות",
-          "value": "האב ושני העדים חתמו בעברית; הרשם הוא כבר לא יאן ויליניסקי אלא בורמיסטר אחר. החתימות העבריות נקראו: האב חותם בערק ליבל, והעדים אנשיל באראן ויוסף באון - כלומר הרשם טעה כאן בשם המשפחה: הוא כתב «Bank», והאיש עצמו חותם «באון», כמו ב-1844 וב-1846"
+          "value": "האב ושני העדים חתמו בעברית; הרשם הוא כבר לא יאן ויליניסקי אלא בורמיסטר אחר. החתימות העבריות נקראו: האב חותם בעריל ליבל, והעדים אנשיל באראן ויוסף באון - כלומר הרשם טעה כאן בשם המשפחה: הוא כתב «Bank», והאיש עצמו חותם «באון», כמו ב-1844 וב-1846"
         },
         {
           "field": "ארכיון",
@@ -22147,7 +22147,7 @@ window.GENEALOGY_DATA = {
       "verbatim": [
         {
           "label": "Verbatim text",
-          "text": "6. Działo się w mieście Krasnobrodzie, dnia dwudziestego\ndziewiątego marca, Tysiąc osmset pięćdziesiąt pierw-\nszego roku o godzinie dwonastej w południe. Stawił\nsię Starozakonny Berko Libel Kramarz, liczący lat\nczterdziesci trzy, w mieście Krasnobrodzie zamieszkały\nw obecnosci Świadkow Starozakonnego Anzelma Ba-\nrana Szkolnika lat czterdziesci sześć, i Josfa Bank\nWyrobnika lat szescdziesiąt dziewięć liczącego, w\nmieście Krasnobrodzie zamieszkałych; i okazał nam\ndziecię płci żeńskiej, urodzone w mieście Krasno-\nbrodzie na dniu dwodziestym marca roku bieżącego\no godzinie piątej wieczorem, z małżonki jego Etli\nz Elbaumow lat czterdziesci mającej, Ktoremu przy\nobrzedzie religijnym nadane zostało imie Gitla.\nAkt ten stawającemu i świadkom przeczytany\ni przez Ojca wraz z Świadkami podpisany został.\n          Ojciec Berko Libel [בערק ליבל]\nŚwiadkowie { Anzelm Baran [אנשיל באראן]\n           { Josef Bank [יוסף באון]\nUtrzymujący Akta Stanu Cywilnego Burmistrz\n          Wawrzyniec Nowak[?]",
+          "text": "6. Działo się w mieście Krasnobrodzie, dnia dwudziestego\ndziewiątego marca, Tysiąc osmset pięćdziesiąt pierw-\nszego roku o godzinie dwonastej w południe. Stawił\nsię Starozakonny Berko Libel Kramarz, liczący lat\nczterdziesci trzy, w mieście Krasnobrodzie zamieszkały\nw obecnosci Świadkow Starozakonnego Anzelma Ba-\nrana Szkolnika lat czterdziesci sześć, i Josfa Bank\nWyrobnika lat szescdziesiąt dziewięć liczącego, w\nmieście Krasnobrodzie zamieszkałych; i okazał nam\ndziecię płci żeńskiej, urodzone w mieście Krasno-\nbrodzie na dniu dwodziestym marca roku bieżącego\no godzinie piątej wieczorem, z małżonki jego Etli\nz Elbaumow lat czterdziesci mającej, Ktoremu przy\nobrzedzie religijnym nadane zostało imie Gitla.\nAkt ten stawającemu i świadkom przeczytany\ni przez Ojca wraz z Świadkami podpisany został.\n          Ojciec Berko Libel [בעריל ליבל]\nŚwiadkowie { Anzelm Baran [אנשיל באראן]\n           { Josef Bank [יוסף באון]\nUtrzymujący Akta Stanu Cywilnego Burmistrz\n          Wawrzyniec Nowak[?]",
           "dir": "rtl"
         }
       ],
@@ -22181,7 +22181,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "חתימות",
-          "value": "האב ושני העדים חתמו בעברית. החתימות העבריות נקראו: האב חותם בערק ליבל, והעדים אנשיל באראן ויוסף באון - כלומר הרשם טעה כאן בשם המשפחה: הוא כתב «Bank», והאיש עצמו חותם «באון», כמו ב-1844 וב-1846"
+          "value": "האב ושני העדים חתמו בעברית. החתימות העבריות נקראו: האב חותם בעריל ליבל, והעדים אנשיל באראן ויוסף באון - כלומר הרשם טעה כאן בשם המשפחה: הוא כתב «Bank», והאיש עצמו חותם «באון», כמו ב-1844 וב-1846"
         },
         {
           "field": "ארכיון",
