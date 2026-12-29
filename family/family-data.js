@@ -6391,7 +6391,7 @@ window.FAMILY_DATA = {
         "Col_Sarah_Rachel_Kentor_Lockhart"
       ],
       "born": "14 באפריל 1882",
-      "died": "13 ביולי 1959",
+      "died": "13 ביולי 1959, פיטסבורג, פנסילבניה",
       "places": [
         "פיטסבורג",
         "פנסילבניה"
@@ -6452,7 +6452,7 @@ window.FAMILY_DATA = {
         "Col_Boris_Harold_Goldberg",
         "Col_Sarah_Rachel_Kentor_Lockhart"
       ],
-      "born": "1867/1870, ליד קובל, ווהלין",
+      "born": "בערך 1867, ליד קובל, ווהלין",
       "died": "8 במאי 1957, אויל סיטי, פנסילבניה",
       "places": [
         "קובל",
