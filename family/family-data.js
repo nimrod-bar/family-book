@@ -726,16 +726,19 @@ window.FAMILY_DATA = {
         "Dov_Cohen"
       ],
       "siblings": [
+        "Col_Rachel_Aron",
+        "Col_Chancie_Ester_Nadler",
         "Col_Chava_Weissman",
         "Col_Zehava_Fisz"
       ],
-      "born": "10 במאי 1897, רומניה",
+      "born": "28 בינואר 1899, פרובוז'נה",
       "died": "13 בנובמבר 1983, חיפה",
       "places": [
+        "פרובוז'נה",
         "בוקרשט",
         "חיפה"
       ],
-      "story": "מינה כהן נולדה ברומניה, בת יעקב ובלה נדלר, וגרה בבוקרשט, עיר הבירה, עם בעלה דוב. ביחד הם גידלו משפחה גדולה עם הרבה ילדים, ביניהם רפאל, פאני, דורה והארי. אחרי שדוב נפטר היא נשארה אלמנה, ועלתה לארץ לבד עם ששת ילדיה. הם לא הגיעו כולם באותו יום: בנה יוסף הגיע במאי 1948, ומינה ורפאל הגיעו באוגוסט, באונייה ששמה «יונה». הבית הראשון שלה בחיפה היה ברחוב עירק 13. היא גרה עם בתה דורה, וקרוב לאחותה חוה. בכל שבת באה אליה כל המשפחה. המרפסת שלה הייתה קטנה, אז המבוגרים ישבו בה, והילדים עמדו בחוץ ונשענו על המעקה כדי לשמוע ולהשתתף בשיחה. גם חוה הייתה אלמנה, והשתיים היו קשורות מאוד זו לזו.",
+      "story": "מינה כהן נולדה בינואר 1899 בעיירה קטנה ששמה פרובוז'נה, שהיום היא באוקראינה. כשנולדה קראו לה מינדל. אבא שלה, יעקב נדלר, היה חייט. אחר כך עברה המשפחה לבוקרשט, עיר הבירה של רומניה, ושם גרה מינה עם בעלה דוב. ביחד הם גידלו משפחה גדולה עם הרבה ילדים, ביניהם רפאל, פאני, דורה והארי. אחרי שדוב נפטר היא נשארה אלמנה, ועלתה לארץ לבד עם ששת ילדיה. הם לא הגיעו כולם באותו יום: בנה יוסף הגיע במאי 1948, ומינה ורפאל הגיעו באוגוסט, באונייה ששמה «יונה». הבית הראשון שלה בחיפה היה ברחוב עירק 13. היא גרה עם בתה דורה, וקרוב לאחותה חוה. בכל שבת באה אליה כל המשפחה. המרפסת שלה הייתה קטנה, אז המבוגרים ישבו בה, והילדים עמדו בחוץ ונשענו על המעקה כדי לשמוע ולהשתתף בשיחה. גם חוה הייתה אלמנה, והשתיים היו קשורות מאוד זו לזו.",
       "photo": "",
       "pictures": [
         {
@@ -2908,12 +2911,15 @@ window.FAMILY_DATA = {
       "children": [],
       "spouses": [],
       "siblings": [
+        "Col_Rachel_Aron",
+        "Col_Chancie_Ester_Nadler",
         "Mina_Cohen",
         "Col_Zehava_Fisz"
       ],
-      "born": "1 ביוני 1902, פולין",
+      "born": "25 באפריל 1902, פרובוז'נה",
       "died": "6 בינואר 1989, חיפה",
       "places": [
+        "פרובוז'נה",
         "חיפה"
       ],
       "story": "",
@@ -2932,6 +2938,8 @@ window.FAMILY_DATA = {
       "father": null,
       "mother": null,
       "children": [
+        "Col_Rachel_Aron",
+        "Col_Chancie_Ester_Nadler",
         "Mina_Cohen",
         "Col_Chava_Weissman",
         "Col_Zehava_Fisz"
@@ -2941,11 +2949,12 @@ window.FAMILY_DATA = {
       ],
       "siblings": [],
       "born": "",
-      "died": "",
+      "died": "אחרי מרץ 1913",
       "places": [
-        "רומניה"
+        "פרובוז'נה",
+        "בוקרשט"
       ],
-      "story": "יעקב נדלר ואשתו בלה גרו ברומניה לפני יותר מ-100 שנה. היו להם שלוש בנות: מינה, אמא של רפאל, חוה וזהבה. השם של יעקב כתוב על הקבר של מינה בחיפה: «בת יעקב ובלה».",
+      "story": "יעקב נדלר היה חייט. הוא ואשתו בלה גרו בעיירה קטנה ששמה פרובוז'נה, שהיום היא באוקראינה. שם נולדו הבנות שלהם רחל, מינה וחוה. אחר כך עברה המשפחה לבוקרשט, עיר הבירה של רומניה. הייתה להן גם אחות צעירה, זהבה. השם נדלר מתאים מאוד לחייט: ביידיש קוראים למחט «נאָדל». השם של יעקב כתוב על הקבר של מינה בחיפה: «בנות יעקב נדלר».",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -2955,12 +2964,14 @@ window.FAMILY_DATA = {
     },
     "Bella_Nadler": {
       "id": "Bella_Nadler",
-      "name": "בלה נדלר",
+      "name": "בלה נדלר (לבית קובריק)",
       "living": false,
       "probable": false,
-      "father": null,
-      "mother": null,
+      "father": "Mendel_Kubryk",
+      "mother": "Chancie_Ester_Kubryk",
       "children": [
+        "Col_Rachel_Aron",
+        "Col_Chancie_Ester_Nadler",
         "Mina_Cohen",
         "Col_Chava_Weissman",
         "Col_Zehava_Fisz"
@@ -2968,13 +2979,16 @@ window.FAMILY_DATA = {
       "spouses": [
         "Yaakov_Nadler"
       ],
-      "siblings": [],
-      "born": "",
-      "died": "",
-      "places": [
-        "רומניה"
+      "siblings": [
+        "Col_Hersch_Kubrick"
       ],
-      "story": "בלה נדלר ובעלה יעקב גרו ברומניה לפני יותר מ-100 שנה. לבנות שלהם, מינה וחוה, היה קשר חזק מאוד כל החיים, ושתיהן גרו בסוף בחיפה. הייתה להן גם אחות צעירה, זהבה. השם של בלה כתוב על הקבר של מינה.",
+      "born": "",
+      "died": "אחרי מרץ 1913",
+      "places": [
+        "פרובוז'נה",
+        "בוקרשט"
+      ],
+      "story": "בלה נדלר גדלה במשפחה של חייטים: אבא שלה, מנדל קובריק, היה חייט, וגם בעלה יעקב היה חייט. הם גרו בעיירה פרובוז'נה, שהיום היא באוקראינה, ואחר כך עברו לבוקרשט שברומניה. הבנות שלה היו רחל, מינה, חוה וזהבה. למינה ולחוה היה קשר חזק מאוד כל החיים, ושתיהן גרו בסוף בחיפה.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -3079,6 +3093,8 @@ window.FAMILY_DATA = {
       "children": [],
       "spouses": [],
       "siblings": [
+        "Col_Rachel_Aron",
+        "Col_Chancie_Ester_Nadler",
         "Mina_Cohen",
         "Col_Chava_Weissman"
       ],
@@ -7214,6 +7230,147 @@ window.FAMILY_DATA = {
       "line": "gurtler",
       "side": "father",
       "spouseLine": ""
+    },
+    "Mendel_Kubryk": {
+      "id": "Mendel_Kubryk",
+      "name": "מנדל קובריק",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Col_Hersch_Kubrick",
+        "Bella_Nadler"
+      ],
+      "spouses": [
+        "Chancie_Ester_Kubryk"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [
+        "פרובוז'נה",
+        "גליציה"
+      ],
+      "story": "מנדל קובריק היה חייט בעיירה פרובוז'נה, שהיום היא באוקראינה, לפני יותר מ-130 שנה. הוא היה הסבא של מינה כהן. בעיירה היו הרבה חייטים, וגם החתן שלו, יעקב נדלר, היה חייט. לנכדה שלו מינה קראו כשנולדה מינדל, שם שדומה מאוד לשם מנדל. הבן שלו, הירש, הפליג לאמריקה. הנין של הירש היה סטנלי קובריק, במאי סרטים מפורסם מאוד.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "cohen",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Chancie_Ester_Kubryk": {
+      "id": "Chancie_Ester_Kubryk",
+      "name": "חנצ'ה אסתר קובריק (לבית כהן)",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Col_Hersch_Kubrick",
+        "Bella_Nadler"
+      ],
+      "spouses": [
+        "Mendel_Kubryk"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [
+        "פרובוז'נה",
+        "גליציה"
+      ],
+      "story": "חנצ'ה אסתר הייתה אשתו של מנדל החייט, ואמא של בלה נדלר. היא גרה בעיירה פרובוז'נה, שבה היה שוק גדול בכל יום שלישי. בלה קראה לאחת הבנות שלה בדיוק בשם של אמא שלה: חנצ'ה אסתר.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "cohen",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Rachel_Aron": {
+      "id": "Col_Rachel_Aron",
+      "name": "רחל ארון (לבית נדלר)",
+      "living": false,
+      "probable": false,
+      "father": "Yaakov_Nadler",
+      "mother": "Bella_Nadler",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Col_Chancie_Ester_Nadler",
+        "Mina_Cohen",
+        "Col_Chava_Weissman",
+        "Col_Zehava_Fisz"
+      ],
+      "born": "1889, פרובוז'נה",
+      "died": "",
+      "places": [
+        "פרובוז'נה",
+        "בוקרשט"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Chancie_Ester_Nadler": {
+      "id": "Col_Chancie_Ester_Nadler",
+      "name": "חנצ'ה אסתר נדלר",
+      "living": false,
+      "probable": false,
+      "father": "Yaakov_Nadler",
+      "mother": "Bella_Nadler",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Col_Rachel_Aron",
+        "Mina_Cohen",
+        "Col_Chava_Weissman",
+        "Col_Zehava_Fisz"
+      ],
+      "born": "14 בנובמבר 1897, פרובוז'נה",
+      "died": "24 במרץ 1898, פרובוז'נה",
+      "places": [
+        "פרובוז'נה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Hersch_Kubrick": {
+      "id": "Col_Hersch_Kubrick",
+      "name": "הירש קובריק",
+      "living": false,
+      "probable": false,
+      "father": "Mendel_Kubryk",
+      "mother": "Chancie_Ester_Kubryk",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Bella_Nadler"
+      ],
+      "born": "4 באפריל 1852, פרובוז'נה",
+      "died": "31 באוגוסט 1916, ניו יורק",
+      "places": [
+        "פרובוז'נה",
+        "ניו יורק"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
     }
   },
   "fan": {
@@ -7277,6 +7434,8 @@ window.FAMILY_DATA = {
     "77": "Brana_Kagan",
     "78": "Lejzor_Sztemer",
     "79": "Ruchla_Gajst",
+    "86": "Mendel_Kubryk",
+    "87": "Chancie_Ester_Kubryk",
     "120": "Zissel_Bard",
     "121": "Henia_Bard",
     "122": "Yitzhak_Eliyahu_Fosterman",
@@ -7774,6 +7933,38 @@ window.FAMILY_DATA = {
         "Zeev_Welwel_Gurtler",
         "Chaim_Barenblat",
         "Sarah_Barenblat"
+      ]
+    },
+    {
+      "fromYear": 1889,
+      "toYear": 1905,
+      "place": "פרובוז'נה",
+      "textHe": "פרובוז'נה הייתה עיירה קטנה עם בתים נמוכים וכיכר שוק רחבה. בכל יום שלישי היה בה שוק גדול, ואיכרים באו למכור שוורים. גרו בה הרבה בעלי מלאכה: סנדלרים, נפחים, אופה וזגגים, והכי הרבה חייטים.",
+      "people": [
+        "Yaakov_Nadler",
+        "Bella_Nadler",
+        "Mendel_Kubryk",
+        "Chancie_Ester_Kubryk",
+        "Mina_Cohen",
+        "Col_Chava_Weissman",
+        "Col_Rachel_Aron"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_probuzna_rynek_north_1906.jpg",
+          "caption": "כיכר השוק בפרובוז'נה, 1906",
+          "credit": "Public domain (resized), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_probuzna_rynek_shops_1906.jpg",
+          "caption": "חנויות בכיכר השוק, 1906",
+          "credit": "Public domain (resized), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_probuzna_synagogue_2024.jpg",
+          "caption": "מה שנשאר מבית הכנסת של פרובוז'נה. על הארובה בנו חסידות קן",
+          "credit": "Oleksandr Malyon, CC BY-SA 4.0 (resized), Wikimedia Commons"
+        }
       ]
     },
     {

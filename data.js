@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 29.12.2026 · 00:31
+// נבנה בתאריך: 29.12.2026 · 08:30
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -8,15 +8,15 @@ window.GENEALOGY_DATA = {
   "stats": {
     "generationsReached": 9,
     "earliestEra": "1760–1775 בקירוב",
-    "deceasedProfiled": 185,
-    "totalPeopleNodes": 218,
-    "strongSignalCount": 172,
+    "deceasedProfiled": 190,
+    "totalPeopleNodes": 223,
+    "strongSignalCount": 177,
     "moderateSignalCount": 13,
-    "scansArchived": 188,
+    "scansArchived": 194,
     "yizkorPhotosCount": 9,
-    "provenPlaces": 20,
+    "provenPlaces": 21,
     "timelineEvents": 63,
-    "generatedAt": "29.12.2026 · 00:31"
+    "generatedAt": "29.12.2026 · 08:30"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -2173,7 +2173,7 @@ window.GENEALOGY_DATA = {
     "Mina_Cohen": {
       "id": "Mina_Cohen",
       "nameHe": "מינה כהן (לבית נדלר)",
-      "nameOrig": "Mina Cohen née Nadler",
+      "nameOrig": "Mina (Mindel) Cohen née Nadler",
       "initials": "מכ",
       "generation": 4,
       "line": "cohen",
@@ -2181,10 +2181,10 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "10 במאי 1897, רומניה",
+      "bornShort": "28 בינואר 1899, פרובוז'נה",
       "aliyahShort": "30 באוגוסט 1948 (באונייה «יונה»)",
       "diedShort": "13 בנובמבר 1983, חיפה",
-      "originShort": "בוקרשט ← חיפה",
+      "originShort": "פרובוז'נה ← בוקרשט ← חיפה",
       "occupationShort": "",
       "father": "Yaakov_Nadler",
       "mother": "Bella_Nadler",
@@ -2205,18 +2205,21 @@ window.GENEALOGY_DATA = {
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
       "siblings": [
+        "Col_Rachel_Aron",
+        "Col_Chancie_Ester_Nadler",
         "Col_Chava_Weissman",
         "Col_Zehava_Fisz"
       ],
       "hypothesisLinks": [],
       "locations": [
+        "probuzna",
         "bucharest",
         "vienna",
         "haifa"
       ],
       "primaryDoc": "",
-      "summaryHe": "אמו של רפאל כהן ורעייתו של דוב (ברנרד) כהן מבוקרשט. נולדה לבית נדלר ב-10 במאי 1897 ברומניה (בחיפה נרשמה שנת 1898), בת יעקב ובלה. התאלמנה, הגיעה לישראל ב-30 באוגוסט 1948 באונייה «יונה», וגרה בחיפה, קרובה מאוד לאחותה חוה ויסמן, שגם היא הייתה אלמנה. נפטרה ב-13 בנובמבר 1983 ונקברה בחוף הכרמל לצד חוה.",
-      "biography": "מינה נולדה ב-10 במאי 1897 ברומניה ליעקב ובלה נדלר (התאריך המלא מרשימת מחנה העקורים בווינה מ-1947; ברישומי חיפה כתוב רק 1898). נישאה לדוב (ברנרד) כהן, ספר בבוקרשט, וגידלה איתו שישה ילדים: מאיר, פאני, רפאל, יוסף (יונל), דורה ומשה (הארי). ב-1942 גרה המשפחה ב-Prelungirea Bd. Mărășești 1 בבוקרשט. ב-29 בספטמבר 1947 המשפחה רשומה במחנה העקורים «רוטשילד» בווינה, ברשימת הפליטים מרומניה של הג'וינט (ארכיון ארולסן 78805761). ברשימה: מאיר ואשתו אדלה, מינה, רפאל, יוסף ודורינה. ברנרד נקבר בבוקרשט, ומינה, אלמנה, עלתה לארץ לבדה עם ששת ילדיה (עדות המשפחה). לפי רשימות העולים הם לא הגיעו כולם יחד: יוסף, וכנראה גם משה (הארי), הגיעו ב-30 במאי 1948 באונייה «פביאן», ומינה, רפאל וכנראה גם מאיר ב-30 באוגוסט 1948 באונייה «יונה» (ארכיון המדינה). הכתובת הראשונה שלה בחיפה הייתה רחוב עירק 13 (רשימות העולים ועדות המשפחה). היא גרה בחיפה עם בתה דורה. בכל שבת התכנסה אצלה המשפחה; המרפסת הייתה קטנה, ולכן המבוגרים ישבו בה והנכדים נשענו על המעקה מבחוץ כדי להשתתף בשיחה. שם הייתה קשורה מאוד לאחותה חוה ויסמן, שגם היא הייתה אלמנה. מינה נפטרה בז' בכסלו תשמ\"ד (13 בנובמבר 1983), בגיל 85, ונקברה בבית העלמין חוף הכרמל בחיפה (חלקה ג, שורה 6, קבר 27א), לצד חוה. הזיהוי: רישום חברה קדישא חיפה (מינה בת יעקב ובלה, ילידת 1898 ברומניה, לצד אחותה חוה ויסמן לבית נדלר), ונכדתה, בתו של רפאל, מאשרת שמינה וחוה היו אחיות, אלמנות וקשורות מאוד.",
+      "summaryHe": "אמו של רפאל כהן ורעייתו של דוב (ברנרד) כהן מבוקרשט. נולדה לבית נדלר ב-28 בינואר 1899 בפרובוז'נה שבמזרח גליציה (היום אוקראינה), בת יעקב ובלה. התאלמנה, הגיעה לישראל ב-30 באוגוסט 1948 באונייה «יונה», וגרה בחיפה, קרובה מאוד לאחותה חוה ויסמן, שגם היא הייתה אלמנה. נפטרה ב-13 בנובמבר 1983 ונקברה בחוף הכרמל לצד חוה.",
+      "biography": "מינה נולדה ב-28 בינואר 1899 בפרובוז'נה, עיירה במזרח גליציה (אז באוסטרו-הונגריה, היום באוקראינה), ונרשמה בשם מינדל. אביה יעקב (ינקל) נדלר היה חייט, ואמה בלה הייתה בתו של החייט מנדל קובריק. עד מרץ 1913 עברו הוריה לבוקרשט. ברישומים מאוחרים כתובים פרטים אחרים: 10 במאי 1897 ברשימת מחנה העקורים בווינה, ו-1898, רומניה, בחיפה. רישום הלידה נכתב ימים אחדים אחרי שנולדה, ולכן הוא המדויק ביותר. נישאה לדוב (ברנרד) כהן, ספר בבוקרשט, וגידלה איתו שישה ילדים: מאיר, פאני, רפאל, יוסף (יונל), דורה ומשה (הארי). ב-1942 גרה המשפחה ב-Prelungirea Bd. Mărășești 1 בבוקרשט. ב-29 בספטמבר 1947 המשפחה רשומה במחנה העקורים «רוטשילד» בווינה, ברשימת הפליטים מרומניה של הג'וינט (ארכיון ארולסן 78805761). ברשימה: מאיר ואשתו אדלה, מינה, רפאל, יוסף ודורינה. ברנרד נקבר בבוקרשט, ומינה, אלמנה, עלתה לארץ לבדה עם ששת ילדיה (עדות המשפחה). לפי רשימות העולים הם לא הגיעו כולם יחד: יוסף, וכנראה גם משה (הארי), הגיעו ב-30 במאי 1948 באונייה «פביאן», ומינה, רפאל וכנראה גם מאיר ב-30 באוגוסט 1948 באונייה «יונה» (ארכיון המדינה). הכתובת הראשונה שלה בחיפה הייתה רחוב עירק 13 (רשימות העולים ועדות המשפחה). היא גרה בחיפה עם בתה דורה. בכל שבת התכנסה אצלה המשפחה; המרפסת הייתה קטנה, ולכן המבוגרים ישבו בה והנכדים נשענו על המעקה מבחוץ כדי להשתתף בשיחה. שם הייתה קשורה מאוד לאחותה חוה ויסמן, שגם היא הייתה אלמנה. מינה נפטרה בז' בכסלו תשמ\"ד (13 בנובמבר 1983), בגיל 84, ונקברה בבית העלמין חוף הכרמל בחיפה (חלקה ג, שורה 6, קבר 27א), לצד חוה. הזיהוי: רישום חברה קדישא חיפה (מינה בת יעקב ובלה, ילידת 1898 ברומניה, לצד אחותה חוה ויסמן לבית נדלר), ונכדתה, בתו של רפאל, מאשרת שמינה וחוה היו אחיות, אלמנות וקשורות מאוד.",
       "vitals": [
         {
           "field": "שם מלא",
@@ -2248,6 +2251,7 @@ window.GENEALOGY_DATA = {
       "discrepancies": [],
       "disambiguationNotes": [],
       "sources": [
+        "Birth act 8 of 1899, Probużna, AGAD 300/4297, scan 0120 (Research_Log #201)",
         "1942 Bucharest Jewish Male Forced Labor Census (ages 15–16, entry C-28, JewishGen Romania): son Iosif Cohn b. 15-08-1926, parents Bernard & Mina, address Prel. Bd. Mărășești 1, București",
         "Family oral history / Chevra Kadisha Haifa confirmation for son Rafael Cohen (2026-12-25: mother's name Mina / מינה)",
         "Candidate Haifa burial record (unconfirmed husband Dov): kdh.org.il picmaz/51965.jpg — Mina Cohen daughter of Yaakov Nadler, b. 1898 Romania, d. 13 Nov 1983 (7 Kislev 5744), age 85, Hof HaCarmel Sec ג Row 6 Grave 27a beside sister Chava"
@@ -2256,6 +2260,7 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1899_birth_mindel_nadler",
         "doc_1941_frizeria_bernard",
         "doc_1947_vienna_rothschild_cohn",
         "doc_1948_fabian_iosif",
@@ -7312,10 +7317,10 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "1 ביוני 1902, פולין",
+      "bornShort": "25 באפריל 1902, פרובוז'נה",
       "aliyahShort": "1948",
       "diedShort": "6 בינואר 1989, חיפה",
-      "originShort": "חיפה",
+      "originShort": "פרובוז'נה ← חיפה",
       "occupationShort": "",
       "father": "Yaakov_Nadler",
       "mother": "Bella_Nadler",
@@ -7327,16 +7332,19 @@ window.GENEALOGY_DATA = {
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
       "siblings": [
+        "Col_Rachel_Aron",
+        "Col_Chancie_Ester_Nadler",
         "Mina_Cohen",
         "Col_Zehava_Fisz"
       ],
       "hypothesisLinks": [],
       "locations": [
+        "probuzna",
         "haifa"
       ],
       "primaryDoc": "",
-      "summaryHe": "אחותה של מינה כהן, אמו של רפאל, ושל זהבה פיסז. נולדה ב-1902 בפולין לבית נדלר, בת יעקב ובלה, ונישאה ליעקב ויסמן, שנפטר בחוץ לארץ, כנראה ב-1945. עלתה ארצה ב-1948. אלמנה כמו מינה, והשתיים היו קשורות מאוד. נפטרה ב-6 בינואר 1989 ונקברה לצד מינה בחוף הכרמל בחיפה (חלקה ג, שורה 6, קבר 27ב).",
-      "biography": "חוה נולדה ב-1 ביוני 1902 בפולין ליעקב ובלה נדלר, אחותן של מינה (אמו של רפאל) ושל זהבה. בעלה היה יעקב ויסמן בן נתן. על הלוח שלפני קברה כתוב \"לזכר בעלי ואבינו היקר\", ושהוא מת בנכר, כנראה ב-1945. היא עלתה ארצה ב-1948. בחיפה הייתה קשורה מאוד לאחותה מינה, שגם היא הייתה אלמנה. חוה נפטרה בכ\"ט בטבת תשמ\"ט (6 בינואר 1989), בגיל 87, ונקברה בבית העלמין חוף הכרמל (חלקה ג, שורה 6, קבר 27ב), באותה מצבה עם מינה: \"בנות יעקב נדלר\".",
+      "summaryHe": "אחותה של מינה כהן, אמו של רפאל, ושל זהבה פיסז. נולדה ב-25 באפריל 1902 בפרובוז'נה שבמזרח גליציה (היום אוקראינה) לבית נדלר, בת יעקב ובלה, ונישאה ליעקב ויסמן, שנפטר בחוץ לארץ, כנראה ב-1945. עלתה ארצה ב-1948. אלמנה כמו מינה, והשתיים היו קשורות מאוד. נפטרה ב-6 בינואר 1989 ונקברה לצד מינה בחוף הכרמל בחיפה (חלקה ג, שורה 6, קבר 27ב).",
+      "biography": "חוה נולדה ב-25 באפריל 1902 בפרובוז'נה, בבית מס' 278, ליעקב נדלר, חייט, ולבלה לבית קובריק, ונרשמה בשם חוה חיה. בחיפה נרשם תאריך אחר, 1 ביוני 1902, פולין: בין שתי מלחמות העולם הייתה העיירה בפולין. היא אחותן של מינה (אמו של רפאל), של רחל ושל זהבה. בעלה היה יעקב ויסמן בן נתן. על הלוח שלפני קברה כתוב \"לזכר בעלי ואבינו היקר\", ושהוא מת בנכר, כנראה ב-1945. היא עלתה ארצה ב-1948. בחיפה הייתה קשורה מאוד לאחותה מינה, שגם היא הייתה אלמנה. חוה נפטרה בכ\"ט בטבת תשמ\"ט (6 בינואר 1989), בגיל 86, ונקברה בבית העלמין חוף הכרמל (חלקה ג, שורה 6, קבר 27ב), באותה מצבה עם מינה: \"בנות יעקב נדלר\".",
       "vitals": [
         {
           "field": "דור",
@@ -7345,12 +7353,12 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "לידה",
-          "value": "1 ביוני 1902, פולין",
+          "value": "25 באפריל 1902, פרובוז'נה",
           "source": "ארכיון משפחתי"
         },
         {
           "field": "מוצא ומגורים",
-          "value": "חיפה",
+          "value": "פרובוז'נה ← חיפה",
           "source": "ארכיון משפחתי"
         },
         {
@@ -7367,6 +7375,7 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1902_birth_chawe_nadler",
         "doc_headstone_mina_cohen",
         "doc_headstone_chava_weissman"
       ],
@@ -7376,7 +7385,7 @@ window.GENEALOGY_DATA = {
     "Yaakov_Nadler": {
       "id": "Yaakov_Nadler",
       "nameHe": "יעקב נדלר",
-      "nameOrig": "Yaakov Nadler",
+      "nameOrig": "Yaakov (Jankel) Nadler",
       "initials": "ינ",
       "generation": 5,
       "line": "cohen",
@@ -7387,9 +7396,9 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "לא ידוע",
       "aliyahShort": "",
-      "diedShort": "לא ידוע",
-      "originShort": "רומניה",
-      "occupationShort": "",
+      "diedShort": "אחרי מרץ 1913",
+      "originShort": "פרובוז'נה ← בוקרשט",
+      "occupationShort": "חייט",
       "father": null,
       "mother": null,
       "hypothesisFather": null,
@@ -7399,6 +7408,8 @@ window.GENEALOGY_DATA = {
       ],
       "marriageInfo": {},
       "children": [
+        "Col_Rachel_Aron",
+        "Col_Chancie_Ester_Nadler",
         "Mina_Cohen",
         "Col_Chava_Weissman",
         "Col_Zehava_Fisz"
@@ -7407,10 +7418,13 @@ window.GENEALOGY_DATA = {
       "livingSiblingsNote": "",
       "siblings": [],
       "hypothesisLinks": [],
-      "locations": [],
+      "locations": [
+        "probuzna",
+        "bucharest"
+      ],
       "primaryDoc": "",
-      "summaryHe": "אביהן של מינה כהן (אמו של רפאל) של חוה ויסמן ושל זהבה (גולדה) פיסז. שמו ידוע מרישום הקבורה של מינה בחברה קדישא חיפה («בת יעקב ובלה»). מתי חי ואיפה נקבר לא ידוע.",
-      "biography": "אביהן של מינה כהן (אמו של רפאל) של חוה ויסמן ושל זהבה (גולדה) פיסז. שמו ידוע מרישום הקבורה של מינה בחברה קדישא חיפה («בת יעקב ובלה»). מתי חי ואיפה נקבר לא ידוע.",
+      "summaryHe": "אביהן של מינה כהן (אמו של רפאל), רחל, חוה וזהבה. חייט בפרובוז'נה שבמזרח גליציה. ב-1913 כבר גר עם אשתו בלה בבוקרשט.",
+      "biography": "יעקב (ינקל) נדלר היה חייט בפרובוז'נה, עיירה במזרח גליציה (אז באוסטרו-הונגריה, היום באוקראינה). שם נולדו בנותיו רחל (1889), חנצ'ה אסתר (1897, נפטרה תינוקת), מינדל, היא מינה (1899), וחוה (1902). ב-1897 וב-1902 גרה המשפחה בבית מס' 278. במרץ 1913, כשרחל נישאה בבוקרשט, כבר גרו יעקב ובלה בבוקרשט, ברחוב דודשט 51, והוא עדיין היה חייט. מתי נפטר ואיפה נקבר לא ידוע.",
       "vitals": [
         {
           "field": "דור",
@@ -7424,12 +7438,17 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "מוצא ומגורים",
-          "value": "רומניה",
+          "value": "פרובוז'נה ← בוקרשט",
           "source": "ארכיון משפחתי"
         },
         {
           "field": "פטירה",
-          "value": "לא ידוע",
+          "value": "אחרי מרץ 1913",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "עיסוק",
+          "value": "חייט",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -7441,6 +7460,11 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1897_birth_chancie_ester_nadler",
+        "doc_1899_birth_mindel_nadler",
+        "doc_1902_birth_chawe_nadler",
+        "doc_1913_marriage_rachel_nadler",
+        "doc_1913_marriage_rachel_nadler_p2",
         "doc_headstone_mina_cohen",
         "doc_headstone_chava_weissman",
         "doc_headstone_zehava_fisz"
@@ -7450,8 +7474,8 @@ window.GENEALOGY_DATA = {
     },
     "Bella_Nadler": {
       "id": "Bella_Nadler",
-      "nameHe": "בלה נדלר",
-      "nameOrig": "Bella Nadler",
+      "nameHe": "בלה נדלר (לבית קובריק)",
+      "nameOrig": "Bella (Beile) Nadler née Kubryk",
       "initials": "בנ",
       "generation": 5,
       "line": "cohen",
@@ -7462,11 +7486,11 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "לא ידוע",
       "aliyahShort": "",
-      "diedShort": "לא ידוע",
-      "originShort": "רומניה",
+      "diedShort": "אחרי מרץ 1913",
+      "originShort": "פרובוז'נה ← בוקרשט",
       "occupationShort": "",
-      "father": null,
-      "mother": null,
+      "father": "Mendel_Kubryk",
+      "mother": "Chancie_Ester_Kubryk",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [
@@ -7474,18 +7498,25 @@ window.GENEALOGY_DATA = {
       ],
       "marriageInfo": {},
       "children": [
+        "Col_Rachel_Aron",
+        "Col_Chancie_Ester_Nadler",
         "Mina_Cohen",
         "Col_Chava_Weissman",
         "Col_Zehava_Fisz"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
-      "siblings": [],
+      "siblings": [
+        "Col_Hersch_Kubrick"
+      ],
       "hypothesisLinks": [],
-      "locations": [],
+      "locations": [
+        "probuzna",
+        "bucharest"
+      ],
       "primaryDoc": "",
-      "summaryHe": "אמן של מינה כהן (אמו של רפאל) ושל חוה ויסמן. שמה ידוע מרישום הקבורה של מינה בחברה קדישא חיפה («בת יעקב ובלה»). שם נעוריה, מתי חיה ואיפה נקברה לא ידועים.",
-      "biography": "אמן של מינה כהן (אמו של רפאל) ושל חוה ויסמן. שמה ידוע מרישום הקבורה של מינה בחברה קדישא חיפה («בת יעקב ובלה»). שם נעוריה, מתי חיה ואיפה נקברה לא ידועים.",
+      "summaryHe": "אמן של מינה כהן (אמו של רפאל), רחל, חוה וזהבה. בתם של החייט מנדל קובריק ושל חנצ'ה אסתר מפרובוז'נה. ב-1913 גרה בבוקרשט.",
+      "biography": "בלה (בילה) נולדה למנדל קובריק, חייט מפרובוז'נה, ולחנצ'ה אסתר. שם נעוריה ידוע מרישומי הלידה של בנותיה. היו לה אחות, ליבה, ואח, הירש, שהיגר לניו יורק והוא סבא-רבא של במאי הקולנוע סטנלי קובריק. היא נישאה ליעקב נדלר, גם הוא חייט, ונולדו להם רחל, חנצ'ה אסתר שנפטרה תינוקת, מינה, חוה וזהבה. במרץ 1913 גרו בלה ויעקב בבוקרשט, ברחוב דודשט 51. מתי נפטרה ואיפה נקברה לא ידוע.",
       "vitals": [
         {
           "field": "דור",
@@ -7499,12 +7530,12 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "מוצא ומגורים",
-          "value": "רומניה",
+          "value": "פרובוז'נה ← בוקרשט",
           "source": "ארכיון משפחתי"
         },
         {
           "field": "פטירה",
-          "value": "לא ידוע",
+          "value": "אחרי מרץ 1913",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -7516,6 +7547,11 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1897_birth_chancie_ester_nadler",
+        "doc_1899_birth_mindel_nadler",
+        "doc_1902_birth_chawe_nadler",
+        "doc_1913_marriage_rachel_nadler",
+        "doc_1913_marriage_rachel_nadler_p2",
         "doc_headstone_zehava_fisz"
       ],
       "sex": "F",
@@ -7768,6 +7804,8 @@ window.GENEALOGY_DATA = {
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
       "siblings": [
+        "Col_Rachel_Aron",
+        "Col_Chancie_Ester_Nadler",
         "Mina_Cohen",
         "Col_Chava_Weissman"
       ],
@@ -7777,7 +7815,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "אחותן הצעירה של מינה כהן וחוה ויסמן, בת יעקב ובלה נדלר. בני המשפחה זוכרים אותה בשם גולדה (\"זהב\" ביידיש), וזהבה הוא אותו שם בעברית. גרה בשכונת רמת יצחק. נפטרה ב-10 בפברואר 1991 ונקברה בבית העלמין שדה יהושע בחיפה.",
-      "biography": "זהבה (גולדה) נולדה ב-1910 בפולין ליעקב ובלה נדלר, אחותן הצעירה של מינה וחוה. נישאה לאברהם פיסז. לפי הכתוב על מצבתה, בעלה אברהם ובנם טוביה נספו בשואה. עלתה ארצה ב-1948, כמו אחותה חוה. בישראל גרה בשכונת רמת יצחק, ובני המשפחה זוכרים אותה בשם גולדה. נפטרה בכ\"ו בשבט תשנ\"א (10 בפברואר 1991) ונקברה בבית העלמין שדה יהושע בחיפה (חלקה ה, 328א, קבר 57). על המצבה: \"אמנו היקרה, זהבה פיסז (נדלר), בת בילה ויעקב\".",
+      "biography": "זהבה (גולדה) נולדה ב-1910 בפולין ליעקב ובלה נדלר, אחותן הצעירה של רחל, מינה וחוה. בספר הלידות של פרובוז'נה, שבו רשומות אחיותיה, לא נמצא רישום שלה, ולכן אולי נולדה במקום אחר. נישאה לאברהם פיסז. לפי הכתוב על מצבתה, בעלה אברהם ובנם טוביה נספו בשואה. עלתה ארצה ב-1948, כמו אחותה חוה. בישראל גרה בשכונת רמת יצחק, ובני המשפחה זוכרים אותה בשם גולדה. נפטרה בכ\"ו בשבט תשנ\"א (10 בפברואר 1991) ונקברה בבית העלמין שדה יהושע בחיפה (חלקה ה, 328א, קבר 57). על המצבה: \"אמנו היקרה, זהבה פיסז (נדלר), בת בילה ויעקב\".",
       "vitals": [
         {
           "field": "דור",
@@ -18239,6 +18277,389 @@ window.GENEALOGY_DATA = {
       ],
       "sex": "F",
       "photos": []
+    },
+    "Mendel_Kubryk": {
+      "id": "Mendel_Kubryk",
+      "nameHe": "מנדל קובריק",
+      "nameOrig": "Mendel Kubryk · Probużna",
+      "initials": "מק",
+      "generation": 6,
+      "line": "cohen",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לא ידוע",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "פרובוז'נה, גליציה",
+      "occupationShort": "חייט",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Chancie_Ester_Kubryk"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Col_Hersch_Kubrick",
+        "Bella_Nadler"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "probuzna"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אביהם של בלה נדלר ושל הירש קובריק, וסבה של מינה כהן. חייט בפרובוז'נה שבמזרח גליציה (היום אוקראינה).",
+      "biography": "מנדל קובריק ואשתו חנצ'ה אסתר הם הורי בלה נדלר. בנם הירש, גם הוא חייט, היגר לניו יורק, והוא סבא-רבא של במאי הקולנוע סטנלי קובריק. שמותיהם כתובים ברישומי הלידה של שלוש מבנותיה, חנצ'ה אסתר (1897), מינדל, היא מינה (1899), וחוה (1902): «בילה, בת מנדל וחנצ'ה אסתר קובריק, חייט, פרובוז'נה». מתי נולד ומתי נפטר לא ידוע: ספרי הרישום היהודיים של פרובוז'נה ששרדו בארכיון מתחילים ביוני 1890.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "פרובוז'נה, גליציה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "עיסוק",
+          "value": "חייט",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1897_birth_chancie_ester_nadler",
+        "doc_1899_birth_mindel_nadler",
+        "doc_1902_birth_chawe_nadler"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Chancie_Ester_Kubryk": {
+      "id": "Chancie_Ester_Kubryk",
+      "nameHe": "חנצ'ה אסתר קובריק (לבית כהן)",
+      "nameOrig": "Chancie Ester Kubryk née Cohen · Probużna",
+      "initials": "חק",
+      "generation": 6,
+      "line": "cohen",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לא ידוע",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "פרובוז'נה, גליציה",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Mendel_Kubryk"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Col_Hersch_Kubrick",
+        "Bella_Nadler"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "probuzna"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אמה של בלה נדלר וסבתה של מינה כהן, מפרובוז'נה שבמזרח גליציה. שם נעוריה, כהן, ידוע מרישום הפטירה של בנה הירש בניו יורק.",
+      "biography": "חנצ'ה אסתר הייתה אשתו של החייט מנדל קובריק. שמה כתוב ברישומי הלידה של נכדותיה בפרובוז'נה. ב-1897 נולדו לבנה הירש ולבתה בלה שתי תינוקות, ושתיהן נקראו בדיוק בשם הזה, חנצ'ה אסתר. אצל יהודי אירופה נהוג לקרוא לילד על שם קרוב שכבר נפטר, ולכן כנראה הסבתא נפטרה לפני כן. ברישום הפטירה של הירש (ניו יורק, 1916) שמה הוא אסתר כהן.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "פרובוז'נה, גליציה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1897_birth_chancie_ester_nadler",
+        "doc_1899_birth_mindel_nadler",
+        "doc_1902_birth_chawe_nadler"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Rachel_Aron": {
+      "id": "Col_Rachel_Aron",
+      "nameHe": "רחל ארון (לבית נדלר)",
+      "nameOrig": "Rachel Aron née Nadler",
+      "initials": "רא",
+      "generation": 4,
+      "line": "cohen",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "1889, פרובוז'נה",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "פרובוז'נה ← בוקרשט",
+      "occupationShort": "",
+      "father": "Yaakov_Nadler",
+      "mother": "Bella_Nadler",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Col_Chancie_Ester_Nadler",
+        "Mina_Cohen",
+        "Col_Chava_Weissman",
+        "Col_Zehava_Fisz"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "probuzna",
+        "bucharest"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחותה הבכורה של מינה כהן. נולדה בפרובוז'נה ב-1889 ונישאה בבוקרשט ב-14 במרץ 1913 לבר ארון, פועל חייטים מפלטיצ'ן.",
+      "biography": "רחל נולדה בפרובוז'נה ב-1889 (רישום לידה מס' 65). ב-14 במרץ 1913 נישאה בבוקרשט לבר בן איציק ארון, פועל חייטים בן 27, יליד פלטיצ'ן. היא הייתה בת 24, וחתמה באותיות עבריות: «ראחל נאדלער». הוריה, ינקל נדלר, חייט, ובילה, גרו אז בבוקרשט ברחוב דודשט 51. רחל היא אחותן של מינה, חוה וזהבה: שמות ההורים, העיירה והמקצוע של האב זהים לאלה שברישומי הלידה של מינה וחוה. על רישום הנישואין יש חותמת על ויתור על האזרחות הרומנית ב-1964. לא כתוב מי מבני הזוג ויתר, ולא ידוע מה עלה בגורלם.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 4",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "1889, פרובוז'נה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "פרובוז'נה ← בוקרשט",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1913_marriage_rachel_nadler",
+        "doc_1913_marriage_rachel_nadler_p2"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Chancie_Ester_Nadler": {
+      "id": "Col_Chancie_Ester_Nadler",
+      "nameHe": "חנצ'ה אסתר נדלר",
+      "nameOrig": "Chancie Ester Nadler",
+      "initials": "חנ",
+      "generation": 4,
+      "line": "cohen",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "14 בנובמבר 1897, פרובוז'נה",
+      "aliyahShort": "",
+      "diedShort": "24 במרץ 1898, פרובוז'נה",
+      "originShort": "פרובוז'נה",
+      "occupationShort": "",
+      "father": "Yaakov_Nadler",
+      "mother": "Bella_Nadler",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Col_Rachel_Aron",
+        "Mina_Cohen",
+        "Col_Chava_Weissman",
+        "Col_Zehava_Fisz"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "probuzna"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחותה של מינה כהן. נולדה בפרובוז'נה ב-14 בנובמבר 1897 ונפטרה בגיל ארבעה חודשים. נקראה בשם של סבתה, חנצ'ה אסתר קובריק.",
+      "biography": "אחותה של מינה כהן. נולדה בפרובוז'נה ב-14 בנובמבר 1897 ונפטרה בגיל ארבעה חודשים. נקראה בשם של סבתה, חנצ'ה אסתר קובריק.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 4",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "14 בנובמבר 1897, פרובוז'נה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "פרובוז'נה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "24 במרץ 1898, פרובוז'נה",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1897_birth_chancie_ester_nadler"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Hersch_Kubrick": {
+      "id": "Col_Hersch_Kubrick",
+      "nameHe": "הירש קובריק",
+      "nameOrig": "Hersh (Harry) Kubrick / Hersch Kubryk",
+      "initials": "הק",
+      "generation": 5,
+      "line": "cohen",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "4 באפריל 1852, פרובוז'נה",
+      "aliyahShort": "",
+      "diedShort": "31 באוגוסט 1916, ניו יורק",
+      "originShort": "פרובוז'נה ← ניו יורק",
+      "occupationShort": "חייט",
+      "father": "Mendel_Kubryk",
+      "mother": "Chancie_Ester_Kubryk",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Bella_Nadler"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "probuzna"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחיה של בלה נדלר ודודה של מינה כהן. חייט מפרובוז'נה שהיגר לניו יורק. הוא סבא-רבא של במאי הקולנוע סטנלי קובריק.",
+      "biography": "הירש קובריק היה חייט בפרובוז'נה, כמו אביו מנדל. בספר הלידות של העיירה רשומים ילדיו עם אשתו לאה לבית פוקס: חנצ'ה אסתר (1897), מנדל (1898) ויוסף (1900). את שני הראשונים קרא בשמות הוריו. בסביבות 1900 היגרה המשפחה לניו יורק. הירש נפטר שם ב-31 באוגוסט 1916. באינדקס הפטירות של העיר הוא רשום כהארי קובריק, חייט, בן מנדל קובריק ואסתר כהן.\n\nבנו הבכור אליאס, שנולד בפרובוז'נה ב-1877, הוא אביו של ז'ק קובריק, וז'ק הוא אביו של הבמאי סטנלי קובריק («2001: אודיסאה בחלל»). מינה כהן ואליאס קובריק היו בני דודים.\n\nגם באילן יוחסין שבנו חוקרים אחרים באתר FamilySearch רשומים הירש ובלה, אשתו של ינקל נדלר, כאח ואחות.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 5",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "4 באפריל 1852, פרובוז'נה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "פרובוז'נה ← ניו יורק",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "31 באוגוסט 1916, ניו יורק",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "עיסוק",
+          "value": "חייט",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1900_birth_josef_kubryk"
+      ],
+      "sex": "M",
+      "photos": []
     }
   },
   "documents": [
@@ -21194,6 +21615,43 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_1897_birth_chancie_ester_nadler",
+      "title": "רישום לידה #64 בפרובוז'נה (1897) - חנצ'ה אסתר נדלר",
+      "category": "civil_scan",
+      "date": "14 בנובמבר 1897",
+      "year": 1897,
+      "location": "probuzna",
+      "locationLabel": "פרובוז'נה, גליציה (היום אוקראינה)",
+      "archive": "AGAD, ורשה, 300/4297, סריקה 99, עמ' 178",
+      "language": "גרמנית בכתב יד, טופס בגרמנית ובפולנית",
+      "summary": "הרישום השני בעמוד: חנצ'ה אסתר, בתם של ינקל נדלר, חייט, ושל בילה, בת מנדל וחנצ'ה קובריק, חייט בפרובוז'נה. נולדה ב-14 בנובמבר 1897 בבית מס' 278. ליד השם נוסף שהיא נפטרה ב-24 במרץ 1898. בעמודה «לידה חוקית» כתוב «לא חוקית», כי ההורים נישאו בחופה דתית ולא במרשם המדינה. כך נרשמו אז רוב הילדים היהודים בעיירה.",
+      "image": "assets/evidence/probuzna_1897_birth_64_chancie_ester_nadler.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Chancie_Ester_Nadler",
+        "Yaakov_Nadler",
+        "Bella_Nadler",
+        "Mendel_Kubryk",
+        "Chancie_Ester_Kubryk"
+      ],
+      "externalUrl": "http://agadd2.home.net.pl/metrykalia/300_new/album/4297/index.html",
+      "externalLabel": "AGAD (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "1  Zahl: 64\n2  Geburt: vierzehnten November 1897, Probuzna 278\n3  Namensbeilegung: fünfzehnten November 1897, Probuzna 278\n4  Name: Chancie Ester      Geschlecht: weiblich\n   [später:] + gestorb. 24/3 98 Sterbm. S. 11 Zl. 5\n5  Unehelich\n6  Vater: -\n7  Mutter: Beile mos. verh. Tochter des Mendel u. Chancie Kubryk\n   Schneider Probuzny\n8  Zeuge: I. Wikler [?]\n10 Hebamme: Malka Hellmann per me F. Hellmann\n   Anmerkung: Jankel Nadler Schneider in Probuzny bekennt sich zur\n   Vaterschaft. Jankel Nadler per me Kligler [?]",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "מס' 64. נולדה: 14 בנובמבר 1897, פרובוז'נה, בית 278. קיבלה שם: 15 בנובמבר 1897. השם: חנצ'ה אסתר, נקבה. נוסף אחר כך: נפטרה ב-24 במרץ 1898, ספר הפטירות עמ' 11 מס' 5. לא חוקית. האם: בילה, נשואה בטקס יהודי, בת מנדל וחנצ'ה קובריק, חייט, פרובוז'נה. מיילדת: מלכה הלמן. הערה: ינקל נדלר, חייט בפרובוז'נה, מצהיר שהוא האב.\n\n«לא חוקית» (unehelich): ההורים נישאו בחופה דתית בלבד, והמדינה לא הכירה בנישואין כאלה. «mos. verh.» = נשואה בטקס יהודי."
+      ],
+      "facts": [],
+      "notes": []
+    },
+    {
       "id": "doc_1897_birth_ester_liba_libel",
       "title": "תעודת לידה #5 בקרסנוברוד (1897) - אסתר-ליבה ליבל",
       "category": "civil_scan",
@@ -21411,6 +21869,43 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_1899_birth_mindel_nadler",
+      "title": "רישום לידה #8 בפרובוז'נה (1899) - מינדל נדלר, היא מינה כהן",
+      "category": "civil_scan",
+      "date": "28 בינואר 1899",
+      "year": 1899,
+      "location": "probuzna",
+      "locationLabel": "פרובוז'נה, גליציה (היום אוקראינה)",
+      "archive": "AGAD, ורשה, 300/4297, סריקה 120, עמ' 198",
+      "language": "גרמנית בכתב יד, טופס בגרמנית ובפולנית",
+      "summary": "הרישום הראשון (למעלה) בעמוד: מינדל, בתם של ינקל נדלר, חייט, ושל בילה, בת מנדל וחנצ'ה אסתר קובריק, חייט בפרובוז'נה. נולדה ב-28 בינואר 1899 וקיבלה את שמה ב-31 בינואר. זו מינה כהן, אמו של רפאל: שמות ההורים מתאימים לרישומי הקבורה בחיפה, ובאותו ספר רשומה גם אחותה חוה. בעמודה «לידה חוקית» כתוב «לא חוקית», כי ההורים נישאו בחופה דתית ולא במרשם המדינה. כך נרשמו אז רוב הילדים היהודים בעיירה.",
+      "image": "assets/evidence/probuzna_1899_birth_8_mindel_nadler.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Mina_Cohen",
+        "Yaakov_Nadler",
+        "Bella_Nadler",
+        "Mendel_Kubryk",
+        "Chancie_Ester_Kubryk"
+      ],
+      "externalUrl": "http://agadd2.home.net.pl/metrykalia/300_new/album/4297/index.html",
+      "externalLabel": "AGAD (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "1  Zahl: 8\n2  Geburt: acht u. zwanzigsten Jäner 1899, Probuzna\n3  Namensbeilegung: ein u. dreißigsten Jäner 1899, Probuzna\n4  Name: Mindel      Geschlecht: weiblich\n5  Unehelich\n6  Vater: -\n7  Mutter: Beile mos. verh. Tochter des Mendel u. Chancie Ester Kubryk\n   Schneider Probuzny\n8  Zeuge: Isaak Wikler, per me Kligler [?]\n10 Hebamme: Malka Hellmann per me F. Hellmann\n   Anmerkung: Jankel Nadler Schneider in Probuzny bekennt sich zur\n   Vaterschaft. Jankel Nadler per me Kligler [?]",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "מס' 8. נולדה: 28 בינואר 1899, פרובוז'נה. קיבלה שם: 31 בינואר 1899. השם: מינדל, נקבה. לא חוקית. האם: בילה, נשואה בטקס יהודי, בת מנדל וחנצ'ה אסתר קובריק, חייט, פרובוז'נה. עד: איזאק ויקלר. מיילדת: מלכה הלמן. הערה: ינקל נדלר, חייט בפרובוז'נה, מצהיר שהוא האב.\n\n«לא חוקית» (unehelich): ההורים נישאו בחופה דתית בלבד, והמדינה לא הכירה בנישואין כאלה. «mos. verh.» = נשואה בטקס יהודי."
+      ],
+      "facts": [],
+      "notes": []
+    },
+    {
       "id": "doc_1899_birth",
       "title": "תעודת לידה #26 בקרסנוברוד (1899) — שלמה גורטלר",
       "category": "civil_scan",
@@ -21475,6 +21970,39 @@ window.GENEALOGY_DATA = {
       "notes": [
         "Genealogical Significance\n1. Corroborates Exact Birth Years for Generation 5: Both Jankel's recorded age (29 -> b. 1869) and Mindla's recorded age (28 -> b. 1870) align cleanly with 1890 Krasnobród Marriage Act #5 (ages 21 and 19), 1869 Krasnobród Birth Act #14 (Jankel Gortler), and 1870 Tyszowce Birth Act #2 (Mindla Frysz).\n2. Documents a Previously Unknown Brother of Great-Grandfather Shmuel Gurtler: Establishes exact birth date (17 June 1899) for Szlema (Shlomo) Gortler, born between Mojsze-Mordko (19 Aug 1895) and Perla (1902) / Shmuel (ca. 1901 to 1904). Whether Szlema survived to adulthood (note Mojsze-Mordko named a son Szlomo #14945614, which could suggest Szlema died young, or could be named after an earlier ancestor) should be checked in post-1899 Krasnobród death records."
       ]
+    },
+    {
+      "id": "doc_1900_birth_josef_kubryk",
+      "title": "רישום לידה #43 בפרובוז'נה (1900) - יוסף קובריק",
+      "category": "civil_scan",
+      "date": "21 ביולי 1900",
+      "year": 1900,
+      "location": "probuzna",
+      "locationLabel": "פרובוז'נה, גליציה (היום אוקראינה)",
+      "archive": "AGAD, ורשה, 300/4297, סריקה 146, עמ' 224",
+      "language": "גרמנית בכתב יד, טופס בגרמנית ובפולנית",
+      "summary": "הרישום הראשון (למעלה) בעמוד: יוסף, בנם של הירש קובריק, חייט בפרובוז'נה, ושל לאה, בת הירש וגולדה פוקס מחורוסטקוב. נולד ב-21 ביולי 1900. גם בביוגרפיה של סטנלי קובריק כתוב שלסבא-רבא שלו הירש נולד בן בשם יוסף ביולי 1900, וכך יודעים שזה אותו אדם.",
+      "image": "assets/evidence/probuzna_1900_birth_43_josef_kubryk.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Hersch_Kubrick"
+      ],
+      "externalUrl": "http://agadd2.home.net.pl/metrykalia/300_new/album/4297/index.html",
+      "externalLabel": "AGAD (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "1  Zahl: 43\n2  Geburt: ein u. zwanzigsten Juli 1900, Probuzna 125\n3  Beschneidung: acht u. zwanzigsten Juli 1900, Probuzna 125\n4  Name: Josef      Geschlecht: männlich\n5  Unehelich\n6  Vater: -\n7  Mutter: Lea mos. verh. Tochter des Hersch u. Golde Fuchs\n   aus Chorostkow\n9  Beschneider: Feitel Schöchter per me F. Hellmann\n10 Hebamme: Malka Hellmann per me F. Hellmann\n   Anmerkung: Hersch Kubryk Schneider in Probuzna bekennt sich zur\n   Vaterschaft. Hersz Kubryk per me F. Hellmann",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "מס' 43. נולד: 21 ביולי 1900, פרובוז'נה, בית 125. נימול: 28 ביולי 1900. השם: יוסף, זכר. לא חוקי. האם: לאה, נשואה בטקס יהודי, בת הירש וגולדה פוקס מחורוסטקוב. מוהל: פייטל שוכטר. מיילדת: מלכה הלמן. הערה: הירש קובריק, חייט בפרובוז'נה, מצהיר שהוא האב.\n\n«לא חוקי» (unehelich): ההורים נישאו בחופה דתית בלבד, והמדינה לא הכירה בנישואין כאלה."
+      ],
+      "facts": [],
+      "notes": []
     },
     {
       "id": "doc_1900_birth_serka_wajsman",
@@ -21551,6 +22079,43 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_1902_birth_chawe_nadler",
+      "title": "רישום לידה #22 בפרובוז'נה (1902) - חוה חיה נדלר",
+      "category": "civil_scan",
+      "date": "25 באפריל 1902",
+      "year": 1902,
+      "location": "probuzna",
+      "locationLabel": "פרובוז'נה, גליציה (היום אוקראינה)",
+      "archive": "AGAD, ורשה, 300/4297, סריקה 170, עמ' 250",
+      "language": "גרמנית בכתב יד, טופס בגרמנית ובפולנית",
+      "summary": "הרישום השלישי בעמוד: חוה חיה, בתם של ינקל נדלר, חייט, ושל בילה, בת מנדל וחנצ'ה אסתר קובריק, חייט בפרובוז'נה. נולדה ב-25 באפריל 1902 בבית מס' 278. זו חוה ויסמן, אחותה של מינה כהן. בעמודה «לידה חוקית» כתוב «לא חוקית», כי ההורים נישאו בחופה דתית ולא במרשם המדינה. כך נרשמו אז רוב הילדים היהודים בעיירה.",
+      "image": "assets/evidence/probuzna_1902_birth_22_chawe_nadler.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Chava_Weissman",
+        "Yaakov_Nadler",
+        "Bella_Nadler",
+        "Mendel_Kubryk",
+        "Chancie_Ester_Kubryk"
+      ],
+      "externalUrl": "http://agadd2.home.net.pl/metrykalia/300_new/album/4297/index.html",
+      "externalLabel": "AGAD (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "1  Zahl: 22\n2  Geburt: fünf u. zwanzigsten April 1902, Probuzna 278\n3  Namensbeilegung: acht u. zwanzigsten April 1902, Probuzna 278\n4  Name: Chawe Chaje      Geschlecht: weiblich\n5  Unehelich\n6  Vater: -\n7  Mutter: Beile mos. verh. Tochter des Mendel u. Chancie Ester Kubryk\n   Schneider in Probuzny\n8  Zeuge: Seide Wassermann\n10 Hebamme: Lyby Rosenberg per me F. Hellmann\n   Anmerkung: Jankel Nadler Schneider in Probuzny bekennt sich zur\n   Vaterschaft. Jankel Nadler",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "מס' 22. נולדה: 25 באפריל 1902, פרובוז'נה, בית 278. קיבלה שם: 28 באפריל 1902. השם: חוה חיה, נקבה. לא חוקית. האם: בילה, נשואה בטקס יהודי, בת מנדל וחנצ'ה אסתר קובריק, חייט בפרובוז'נה. עד: זיידה וסרמן. מיילדת: ליבה רוזנברג. הערה: ינקל נדלר, חייט בפרובוז'נה, מצהיר שהוא האב.\n\n«לא חוקית» (unehelich): ההורים נישאו בחופה דתית בלבד, והמדינה לא הכירה בנישואין כאלה. «mos. verh.» = נשואה בטקס יהודי."
+      ],
+      "facts": [],
+      "notes": []
+    },
+    {
       "id": "doc_1902_birth_ruvin",
       "title": "תעודת לידה #25 בקרסנוברוד (1902) - ראובן גורטלר",
       "category": "civil_scan",
@@ -21623,6 +22188,76 @@ window.GENEALOGY_DATA = {
       "notes": [
         "Significance\nראובן הוא בן של יעקב (ינקל) גורטלר ומינדל לבית פריש שלא היה ידוע לפני שנמצאה התעודה. לכן הוא אחיו למחצה של שמואל גורטלר (הסבא-רבא, בן יעקב מאשתו השנייה אתלה). התעודה מראה גם שמינדל הייתה עדיין בחיים באוגוסט 1902. מה עלה בגורלו של ראובן לא ידוע."
       ]
+    },
+    {
+      "id": "doc_1913_marriage_rachel_nadler",
+      "title": "רישום נישואין #762 בבוקרשט (1913) - רחל נדלר ובר ארון",
+      "category": "civil_scan",
+      "date": "14 במרץ 1913",
+      "year": 1913,
+      "location": "bucharest",
+      "locationLabel": "בוקרשט, רומניה",
+      "archive": "הארכיון הלאומי של רומניה, נישואין בוקרשט 1913, MB-F-00078-1913-31, מס' 762, עמ' 367",
+      "language": "רומנית, טופס מודפס במילוי יד",
+      "summary": "בר בן איציק ארון, פועל חייטים בן 27, ורחל נדלר, בת 24, ילידת פרובוז'נה, נישאו בבוקרשט ב-14 במרץ 1913. הוריה של רחל, ינקל נדלר, חייט, ובילה, גרו בבוקרשט ברחוב דודשט 51. רישום הלידה שלה: מס' 65 משנת 1889, פרובוז'נה. שמות ההורים, העיירה והמקצוע זהים לרישומי הלידה של מינה וחוה, ולכן רחל היא אחותן.",
+      "image": "assets/evidence/bucharest_1913_marriage_762_rachel_nadler_p1.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Rachel_Aron",
+        "Yaakov_Nadler",
+        "Bella_Nadler"
+      ],
+      "externalUrl": "https://descopera.arhivelenationale.ro/cota/?cid=12966362",
+      "externalLabel": "הארכיון הלאומי של רומניה (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "[367] No. 762\nDin anul una mie nouă sute treisprezece, luna Martie ziua patrusprezece,\nla orele zece ante meridiane.\nAct de căsătoria Domnului Ber Iţic sin Aron, june, de ani douăzeci şapte,\nprofesie lucrător croitor, născut în Comuna Fălticeni (Suceava), domiciliat\nîn Comuna Bucureşti strada Crucea de Piatră No. 11, fiu al Deced. Iţic sin\nAron şi al Deced. Rifca I. sin Aron, şi a D-rei Rachel I. Nadler, jună, de\nani douăzeci patru, de profesie fără, născută în Comuna Probuzna (Austria),\ndomiciliată în Comuna Bucureşti strada Dudeşti No. 51, fiică a D. Iankel\nNadler, de profesie croitor, domiciliat în Comuna Bucureşti strada Dudeşti\nNo. 51, şi a D. Beile I. Nadler, de profesie fără, domiciliată în Comuna\nBucureşti strada Dudeşti No. 51.\n[...] contract de căsătorie autentif. de Jud. Ocol 4 Bucureşti la No. 339/913.\nActele preliminarii: I) Publicaţiunea [...] douăzeci nouă ale lunii Ianuarie\nanul 1913; II) Extract No. 104/886 de vârsta soţului liberat de Prim. Com.\nFălticeni (Suceava); III) Extract No. 65/889 de vârsta soţiei liberat din\nregistru circom. matriculare din Probuzna (Austria), tradus şi vizat de\nMinisterul de Externe la No. 637/913 [...]\n[margine, ştampilă] Renunţat la cetăţenia R.P.R. conform decretului\nPrezidiului [...] din 3-7-964 [...]\n[368] [...] se căsătoresc acum ambii soţi pentru prima oară. [...]\nMartori: Iorgu Constantinescu, de ani 52; Ion Ionescu, de ani 42.\nSoţi: Ber I. sin Aron / ראחל נאדלער",
+          "dir": "rtl"
+        }
+      ],
+      "translations": [
+        "רישום 762, 14 במרץ 1913, 10 בבוקר. החתן: בר בן איציק ארון, רווק, בן 27, פועל חייטים, יליד פלטיצ'ן (סוצ'אבה), גר בבוקרשט, רחוב קרוצ'ה דה פיאטרה 11, בנם של המנוחים איציק ורפקה. הכלה: רחל נדלר, רווקה, בת 24, בלי מקצוע, ילידת פרובוז'נה (אוסטריה), גרה בבוקרשט, רחוב דודשט 51, בתם של ינקל נדלר, חייט, ושל בילה, שגרים באותה כתובת. רישום הלידה של הכלה: מס' 65 משנת 1889, פרובוז'נה. נישואין ראשונים לשניהם. חותמת בשוליים: ויתור על האזרחות הרומנית, צו מ-3 ביולי 1964 (לא כתוב של מי). הכלה חתמה באותיות עבריות."
+      ],
+      "facts": [],
+      "notes": []
+    },
+    {
+      "id": "doc_1913_marriage_rachel_nadler_p2",
+      "title": "רישום נישואין #762 בבוקרשט (1913) - רחל נדלר ובר ארון (עמוד 2)",
+      "category": "civil_scan",
+      "date": "14 במרץ 1913",
+      "year": 1913,
+      "location": "bucharest",
+      "locationLabel": "בוקרשט, רומניה",
+      "archive": "הארכיון הלאומי של רומניה, נישואין בוקרשט 1913, MB-F-00078-1913-31, מס' 762, עמ' 368",
+      "language": "רומנית, טופס מודפס במילוי יד",
+      "summary": "העמוד השני של רישום הנישואין, עם החתימות. רחל חתמה באותיות עבריות: «ראחל נאדלער». זה הנישואין הראשון של שניהם.",
+      "image": "assets/evidence/bucharest_1913_marriage_762_rachel_nadler_p2.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Rachel_Aron",
+        "Yaakov_Nadler",
+        "Bella_Nadler"
+      ],
+      "externalUrl": "https://descopera.arhivelenationale.ro/cota/?cid=12966362",
+      "externalLabel": "הארכיון הלאומי של רומניה (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "[367] No. 762\nDin anul una mie nouă sute treisprezece, luna Martie ziua patrusprezece,\nla orele zece ante meridiane.\nAct de căsătoria Domnului Ber Iţic sin Aron, june, de ani douăzeci şapte,\nprofesie lucrător croitor, născut în Comuna Fălticeni (Suceava), domiciliat\nîn Comuna Bucureşti strada Crucea de Piatră No. 11, fiu al Deced. Iţic sin\nAron şi al Deced. Rifca I. sin Aron, şi a D-rei Rachel I. Nadler, jună, de\nani douăzeci patru, de profesie fără, născută în Comuna Probuzna (Austria),\ndomiciliată în Comuna Bucureşti strada Dudeşti No. 51, fiică a D. Iankel\nNadler, de profesie croitor, domiciliat în Comuna Bucureşti strada Dudeşti\nNo. 51, şi a D. Beile I. Nadler, de profesie fără, domiciliată în Comuna\nBucureşti strada Dudeşti No. 51.\n[...] contract de căsătorie autentif. de Jud. Ocol 4 Bucureşti la No. 339/913.\nActele preliminarii: I) Publicaţiunea [...] douăzeci nouă ale lunii Ianuarie\nanul 1913; II) Extract No. 104/886 de vârsta soţului liberat de Prim. Com.\nFălticeni (Suceava); III) Extract No. 65/889 de vârsta soţiei liberat din\nregistru circom. matriculare din Probuzna (Austria), tradus şi vizat de\nMinisterul de Externe la No. 637/913 [...]\n[margine, ştampilă] Renunţat la cetăţenia R.P.R. conform decretului\nPrezidiului [...] din 3-7-964 [...]\n[368] [...] se căsătoresc acum ambii soţi pentru prima oară. [...]\nMartori: Iorgu Constantinescu, de ani 52; Ion Ionescu, de ani 42.\nSoţi: Ber I. sin Aron / ראחל נאדלער",
+          "dir": "rtl"
+        }
+      ],
+      "translations": [
+        "רישום 762, 14 במרץ 1913, 10 בבוקר. החתן: בר בן איציק ארון, רווק, בן 27, פועל חייטים, יליד פלטיצ'ן (סוצ'אבה), גר בבוקרשט, רחוב קרוצ'ה דה פיאטרה 11, בנם של המנוחים איציק ורפקה. הכלה: רחל נדלר, רווקה, בת 24, בלי מקצוע, ילידת פרובוז'נה (אוסטריה), גרה בבוקרשט, רחוב דודשט 51, בתם של ינקל נדלר, חייט, ושל בילה, שגרים באותה כתובת. רישום הלידה של הכלה: מס' 65 משנת 1889, פרובוז'נה. נישואין ראשונים לשניהם. חותמת בשוליים: ויתור על האזרחות הרומנית, צו מ-3 ביולי 1964 (לא כתוב של מי). הכלה חתמה באותיות עבריות."
+      ],
+      "facts": [],
+      "notes": []
     },
     {
       "id": "doc_1913_death_bencjon_wajsman",
@@ -23535,7 +24170,7 @@ window.GENEALOGY_DATA = {
       "locationLabel": "מחנה העקורים «רוטשילד», וינה, אוסטריה",
       "archive": "ארכיון ארולסן, מסמך 78805761 (רשימת הג'וינט S-1049, עמ' 13)",
       "language": "גרמנית",
-      "summary": "רשימת הפליטים מרומניה בווינה: מאיר, אשתו אדלה, מינה, רפאל, יוסף ודורינה כהן, זה אחר זה. תאריכי הלידה של רפאל ויוסף זהים למה שכבר ידענו. זה המקור לתאריך הלידה המלא של מינה: 10 במאי 1897.",
+      "summary": "רשימת הפליטים מרומניה בווינה: מאיר, אשתו אדלה, מינה, רפאל, יוסף ודורינה כהן, זה אחר זה. תאריכי הלידה של רפאל ויוסף זהים למה שכבר ידענו. כאן כתוב שמינה נולדה ב-10 במאי 1897, אבל לפי רישום הלידה שלה היא נולדה ב-28 בינואר 1899.",
       "image": "assets/evidence/arolsen_1947_vienna_rothschild_cohn.jpg",
       "vaultImageUrl": "",
       "people": [
@@ -30778,7 +31413,7 @@ window.GENEALOGY_DATA = {
       },
       "line": "cohen",
       "period": "1885 בקירוב – 1949",
-      "summary": "קהילת האם של שני ענפי הצד האמהי: משפחת הכהנים של דוב ומינה כהן (בנם רפאל יליד 1922 ואחיו פאני, יונל, דורה וחארי) ומשפחת שמעון ורחל ← אברהם וקלרה מרקו (ילדיהם פאולה/פנינה, סמל יצחק ולזר). דורה כהן נישאה לינקו, קרוב משפחה של פאולה מרקו!",
+      "summary": "קהילת האם של שני ענפי הצד האמהי: משפחת הכהנים של דוב ומינה כהן (בנם רפאל יליד 1922 ואחיו פאני, יונל, דורה וחארי) ומשפחת שמעון ורחל ← אברהם וקלרה מרקו (ילדיהם פאולה/פנינה, סמל יצחק ולזר). דורה כהן נישאה לינקו, קרוב משפחה של פאולה מרקו! הורי מינה, יעקב ובלה נדלר, הגיעו לכאן מפרובוז'נה, וב-1913 גרו ברחוב דודשט 51.",
       "archivalFond": "אתר «יזכור» (סמל יצחק מרקו, יליד בוקרשט); מניפסטים של ארכיון המדינה (1948 «דולורס», 1949 «טרנסילבניה»); מפקד בוקרשט 1942.",
       "links": [
         {
@@ -30832,12 +31467,17 @@ window.GENEALOGY_DATA = {
         "Dov_Cohen",
         "Mina_Cohen",
         "Clara_Unknown_Surname",
+        "Col_Rachel_Aron",
+        "Bella_Nadler",
+        "Yaakov_Nadler",
         "Rachel_Marko",
         "Rachel_Feibish",
         "Shmuel_Feibish",
         "Shimon_Marko"
       ],
       "documents": [
+        "doc_1913_marriage_rachel_nadler",
+        "doc_1913_marriage_rachel_nadler_p2",
         "doc_1941_frizeria_bernard",
         "doc_yv_forced_labor_rafael_p1",
         "doc_yv_forced_labor_rafael_p2"
@@ -31960,6 +32600,72 @@ window.GENEALOGY_DATA = {
         "doc_1932_death_serka_berenblat"
       ],
       "firstYear": 1932
+    },
+    {
+      "id": "probuzna",
+      "name": "פרובוז'נה, גליציה (היום אוקראינה)",
+      "nativeName": "Probużna · Пробіжна",
+      "region": "מזרח גליציה, מחוז הוסיאטין (אז באוסטרו-הונגריה); היום מחוז טרנופול, אוקראינה",
+      "status": "proven",
+      "statusLabel": "עיירת הולדתן של מינה כהן ואחיותיה (רישומי לידה, 1897-1902)",
+      "lat": 49.0194,
+      "lng": 25.9808,
+      "mainMap": {
+        "x": 388,
+        "y": 178
+      },
+      "line": "cohen",
+      "period": "עד 1902 לפחות",
+      "summary": "כאן נולדה מינה כהן, אמו של רפאל, ב-28 בינואר 1899, וכאן נולדו גם אחיותיה רחל וחוה. אביהן יעקב נדלר היה חייט, וגם סבן מנדל קובריק היה חייט. בפרובוז'נה גרו ב-1880 כ-2,400 איש. בכל יום שלישי היה בה יריד גדול, בעיקר של שוורים, והחייטים היו קבוצת בעלי המלאכה הגדולה ביותר בעיירה. עד 1918 היא הייתה באוסטרו-הונגריה, בין המלחמות בפולין, והיום היא כפר באוקראינה. גם משפחתו של במאי הקולנוע סטנלי קובריק באה מכאן: סבא-רבא שלו, הירש קובריק, היה אחיה של בלה, אמה של מינה.",
+      "archivalFond": "ארכיון AGAD בוורשה, חטיבה 300, יחידה 4297: ספר הלידות של הקהילה היהודית בפרובוז'נה, יוני 1890 עד אוגוסט 1922.",
+      "links": [
+        {
+          "label": "ספר הלידות, כל הסריקות (AGAD)",
+          "url": "http://agadd2.home.net.pl/metrykalia/300_new/album/4297/index.html"
+        },
+        {
+          "label": "פרובוז'נה בוויקיפדיה (בפולנית)",
+          "url": "https://pl.wikipedia.org/wiki/Probu%C5%BCna"
+        }
+      ],
+      "atmosphere": [
+        {
+          "src": "family/img/place_probuzna_rynek_north_1906.jpg",
+          "caption": "כיכר השוק בפרובוז'נה, גלויה, 1906",
+          "anecdote": "מינה הייתה בת 7 בערך כשהגלויה הזו הודפסה. האנשים והילדים עמדו והסתכלו אל המצלמה.",
+          "credit": "Public domain (resized), Wikimedia Commons"
+        },
+        {
+          "src": "family/img/place_probuzna_rynek_shops_1906.jpg",
+          "caption": "חנויות בכיכר השוק של פרובוז'נה, גלויה, 1906",
+          "anecdote": "על הבית משמאל אפשר לקרוא את השם של בעל החנות: יוזף שפיצר.",
+          "credit": "Public domain (resized), Wikimedia Commons"
+        },
+        {
+          "src": "family/img/place_probuzna_synagogue_2024.jpg",
+          "caption": "מה שנשאר מבית הכנסת של פרובוז'נה, 2024",
+          "anecdote": "הגג איננו, אבל הקירות עדיין עומדים. על הארובה בנו חסידות קן.",
+          "credit": "Oleksandr Malyon, CC BY-SA 4.0 (resized), Wikimedia Commons"
+        }
+      ],
+      "people": [
+        "Col_Chava_Weissman",
+        "Col_Chancie_Ester_Nadler",
+        "Mina_Cohen",
+        "Col_Rachel_Aron",
+        "Bella_Nadler",
+        "Col_Hersch_Kubrick",
+        "Yaakov_Nadler",
+        "Chancie_Ester_Kubryk",
+        "Mendel_Kubryk"
+      ],
+      "documents": [
+        "doc_1897_birth_chancie_ester_nadler",
+        "doc_1899_birth_mindel_nadler",
+        "doc_1900_birth_josef_kubryk",
+        "doc_1902_birth_chawe_nadler"
+      ],
+      "firstYear": 1902
     }
   ],
   "mapRoutes": [
@@ -32141,6 +32847,51 @@ window.GENEALOGY_DATA = {
           "kind": "documented",
           "note": "המשפחה התיישבה בטבריה. לזר חי מאוחר יותר במגדל העמק (זיכרון משפחתי).",
           "source": "אתר יזכור"
+        }
+      ]
+    },
+    {
+      "id": "nadler",
+      "titleHe": "משפחת נדלר: מפרובוז'נה לבוקרשט",
+      "line": "cohen",
+      "people": [
+        "Yaakov_Nadler",
+        "Bella_Nadler",
+        "Mina_Cohen"
+      ],
+      "legs": [
+        {
+          "from": "probuzna",
+          "to": "bucharest",
+          "year": 1913,
+          "yearLabel": "בין 1902 ל-1913",
+          "kind": "documented",
+          "note": "בתם חוה נולדה בפרובוז'נה באפריל 1902. במרץ 1913, כשבתם רחל נישאה, גרו יעקב ובלה נדלר בבוקרשט, ברחוב דודשט 51. מינה כנראה הייתה איתם.",
+          "source": ""
+        },
+        {
+          "from": "bucharest",
+          "to": "vienna",
+          "year": 1947,
+          "yearLabel": "עד ספטמבר 1947",
+          "kind": "documented",
+          "people": [
+            "Mina_Cohen"
+          ],
+          "note": "מינה וילדיה מאיר, רפאל, יוסף ודורינה רשומים ב-29 בספטמבר 1947 במחנה העקורים «רוטשילד» בווינה.",
+          "source": ""
+        },
+        {
+          "from": "vienna",
+          "to": "haifa",
+          "year": 1948,
+          "yearLabel": "30 באוגוסט 1948",
+          "kind": "documented",
+          "people": [
+            "Mina_Cohen"
+          ],
+          "note": "מינה הגיעה לישראל באונייה «יונה», כמו בנה רפאל. באיזו דרך הגיעה מווינה לאונייה לא ידוע.",
+          "source": ""
         }
       ]
     },
