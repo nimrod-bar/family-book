@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 29.12.2026 · 22:34
+// נבנה בתאריך: 29.12.2026 · 23:08
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -8,15 +8,15 @@ window.GENEALOGY_DATA = {
   "stats": {
     "generationsReached": 9,
     "earliestEra": "1760–1775 בקירוב",
-    "deceasedProfiled": 214,
-    "totalPeopleNodes": 247,
-    "strongSignalCount": 180,
+    "deceasedProfiled": 215,
+    "totalPeopleNodes": 248,
+    "strongSignalCount": 181,
     "moderateSignalCount": 13,
-    "scansArchived": 204,
+    "scansArchived": 212,
     "yizkorPhotosCount": 9,
     "provenPlaces": 21,
     "timelineEvents": 63,
-    "generatedAt": "29.12.2026 · 22:34"
+    "generatedAt": "29.12.2026 · 23:08"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -3171,7 +3171,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "רעייתו של טבל חיים גורטלר ואמו של לייזור. בתעודת הפטירה (1854, #23) נכתב שהיא בת 60, אלמנה ופועלת, ושמות הוריה אינם זכורים.",
-      "biography": "רבקה נולדה סביב 1794, נישאה לטבל חיים גורטלר בקרסנוברוד, ונפטרה כאלמנה ב-14 בדצמבר 1854 (תעודת פטירה #23). בתעודה עצמה היא נקראת רק «ריפקה גורטלר»; שם הנעורים לרנר ידוע מאינדקס תעודת הנישואין של בתה איטה (1849, #14).",
+      "biography": "רבקה נולדה סביב 1794, נישאה לטבל חיים גורטלר בקרסנוברוד, ונפטרה כאלמנה ב-14 בדצמבר 1854 (תעודת פטירה #23). בתעודה עצמה היא נקראת רק «ריפקה גורטלר»; שם הנעורים לרנר ידוע מאינדקס תעודת הנישואין של בתה איטה (1849, #14). בתעודת הנישואין של בנה שמואל (1832) נרשמו היא ובעלה כמחזיקי **שחיטת הבקר** בקרסנוברוד - הפרנסה היחידה שידועה לנו עליה.",
       "vitals": [
         {
           "field": "שם מלא",
@@ -3229,6 +3229,7 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1832_marriage_szmul_gortler_bina_langfeld",
         "doc_1842_marriage_lejzor_chaja",
         "doc_1848_death_tewel_chaim",
         "doc_1854_krasnobrod_death23_index_scan23",
@@ -3779,7 +3780,7 @@ window.GENEALOGY_DATA = {
       "aliyahShort": "",
       "diedShort": "13 בנובמבר 1848, קרסנוברוד (#35)",
       "originShort": "קרסנוברוד",
-      "occupationShort": "משגיח (גבאי) בית הכנסת",
+      "occupationShort": "שוחט בקר, וגבאי בית הכנסת",
       "father": "Wolf_Gortler_Elder",
       "mother": "Tyta_Gortler",
       "hypothesisFather": null,
@@ -3801,7 +3802,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "בנו של וולף גורטלר הזקן ובעלה של רבקה לרנר. מייד לאחר פטירתו בשנת 1848, ארבעה מילדיו — לייזור, שמואל, רובין ואיטה — קראו לבניהם הנולדים «חיים טבל» על שמו!",
-      "biography": "טבל חיים גורטלר, בן וולף וטיטה, נפטר בקרסנוברוד ב-13 בנובמבר 1848 בגיל 51 (תעודת פטירה 35), ולכן נולד בערך ב-1797. בתעודה הוא נקרא \"Dozorca Bóżniczny\", משגיח (גבאי) בית הכנסת, ובחתונת בנו לייזור ב-1842 נכח, נתן את הסכמתו וחתם בעברית. הוא האב הקדמון המשותף של שני ענפי משפחת גורטלר בקרסנוברוד (דרך בניו לייזור ושמואל). אשתו רבקה נפטרה כאלמנה ב-1854. חתונת בנו שמואל ב-1832 - התעודה המוקדמת ביותר שיש לנו בענף - נותנת לשמואל גיל 22, ולכן טבל חיים נולד כנראה כמה שנים לפני 1797; הגיל שנרשם בתעודת הפטירה שלו הוקטן.",
+      "biography": "טבל חיים גורטלר, בן וולף וטיטה, נפטר בקרסנוברוד ב-13 בנובמבר 1848 בגיל 51 (תעודת פטירה 35), ולכן נולד בערך ב-1797. בתעודה הוא נקרא \"Dozorca Bóżniczny\", משגיח (גבאי) בית הכנסת, ובחתונת בנו לייזור ב-1842 נכח, נתן את הסכמתו וחתם בעברית. הוא האב הקדמון המשותף של שני ענפי משפחת גורטלר בקרסנוברוד (דרך בניו לייזור ושמואל). אשתו רבקה נפטרה כאלמנה ב-1854. חתונת בנו שמואל ב-1832 - התעודה המוקדמת ביותר שיש לנו בענף - נותנת לשמואל גיל 22, ולכן טבל חיים נולד כנראה כמה שנים לפני 1797; הגיל שנרשם בתעודת הפטירה שלו הוקטן. אותה תעודה מוסיפה גם את פרנסת הבית: טבל חיים ורבקה **החזיקו בשחיטת הבקר** בעיירה, והוא חתם עליה בכתב ידו.",
       "vitals": [
         {
           "field": "שם מלא",
@@ -3855,6 +3856,7 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1832_marriage_szmul_gortler_bina_langfeld",
         "doc_1842_marriage_lejzor_chaja",
         "doc_1848_death_tewel_chaim"
       ],
@@ -7936,8 +7938,8 @@ window.GENEALOGY_DATA = {
     },
     "Rachel_Feibish": {
       "id": "Rachel_Feibish",
-      "nameHe": "רחל פייביש",
-      "nameOrig": "Rachel Feibish",
+      "nameHe": "צרנה רחל פייביש",
+      "nameOrig": "Czarna Rachel Feibish / פייבוש / פייריש",
       "initials": "רפ",
       "generation": 5,
       "line": "cohen",
@@ -7948,10 +7950,10 @@ window.GENEALOGY_DATA = {
       "evidenceTier": "strong_signal",
       "bornShort": "לא ידוע",
       "aliyahShort": "",
-      "diedShort": "לא ידוע",
+      "diedShort": "5 בינואר 1955 (י\"א בטבת תשט\"ו), ירושלים",
       "originShort": "בוקרשט",
       "occupationShort": "",
-      "father": null,
+      "father": "Avraham_Unknown_Surname_Bucharest",
       "mother": null,
       "hypothesisFather": null,
       "hypothesisMother": null,
@@ -7971,8 +7973,8 @@ window.GENEALOGY_DATA = {
         "bucharest"
       ],
       "primaryDoc": "",
-      "summaryHe": "אמם של קלרה מרקו (אמה של פנינה) ושל יעקב (ינקו) פייביש, ממשפחת פייביש בבוקרשט. שמה חרות על שתי מצבות - של קלרה בטבריה ושל ינקו בחיפה.",
-      "biography": "רחל פייביש הייתה אמם של קלרה מרקו (לבית פייביש) ושל יעקב (ינקו) פייביש, ולפי המשפחה חיה עם בעלה שמואל בבוקרשט. שמה הוא היחיד משם שני ההורים שנחרת על שתי מצבות: על מצבתה של בתה קלרה בטבריה כתוב «הצנועה והמסורה, קלרה מרקו, בת רחל ז\"ל», וזה המסמך הראשון שנותן ישירות את שם אמה של קלרה; ועל המצבה הזוגית של ינקו ודורה בתל רגב בחיפה כתוב «יעקב (ינקו) בן שמואל ורחל ז\"ל». שם משפחתה לפני הנישואין אינו ידוע. לפי המשפחה נפטרה בשנה שבה נולדה נינתה, שנקראה על שמה. מכאן שרחל הייתה עוד בחיים כשלנכדתה פנינה כבר היו ילדים, וייתכן שהגיעה לישראל, אך קברה טרם נמצא.",
+      "summaryHe": "אמם של קלרה מרקו (אמה של פנינה) ושל יעקב (ינקו) פייביש, ממשפחת פייביש בבוקרשט. נפטרה ב-5 בינואר 1955 וקבורה בהר המנוחות בירושלים.",
+      "biography": "רחל פייביש הייתה אמם של קלרה מרקו (לבית פייביש) ושל יעקב (ינקו) פייביש, ולפי המשפחה חיה עם בעלה שמואל בבוקרשט. שמה הוא היחיד משני ההורים שנחרת על שתי מצבות של ילדיה: על מצבתה של בתה קלרה בטבריה כתוב «הצנועה והמסורה, קלרה מרקו, בת רחל ז\"ל», וזה המסמך הראשון שנתן ישירות את שם אמה של קלרה; ועל המצבה הזוגית של ינקו ודורה בתל רגב בחיפה כתוב «יעקב (ינקו) בן שמואל ורחל ז\"ל». בדצמבר 2026 נמצא גם קברה שלה, לפי רישום חברה קדישא קהילות ירושלים: **הר המנוחות בירושלים**, חלקה יח, גוש ג, שורה ז, מקום 2, ועליו נפטרה **ב-י\"א בטבת תשט\"ו, 5 בינואר 1955**. המצבה שחוקה, ובשורה שמתחת לשם נראה «בת ר' א...» - ושני מקורות נפרדים משלימים אותו: רישום חברה קדישא, ותמלול המצבה שצולמה בינואר 2016 בפרויקט BillionGraves. שניהם אומרים **בת אברהם**, וזה שמו של אביה - דור נוסף בענף פייביש שלא היה לנו קודם. התמלול מוסיף שני דברים: שמה המלא היה **צרנה רחל**, ושעל האבן כתוב «מ- רומניה». שם המשפחה נקרא בשלוש צורות - פייביש, פייבוש, פייריש - והאות ב שנשחקה נקראה פעם כ-ר. **צרנה** הוא גם מה שסוגר את המעגל: נינתה, שנקראה על שמה, כונתה בילדותה «צרנה» - כלומר קיבלה את השם המלא, והמשפחה השתמשה בחציו הראשון. הזיהוי כמעט ודאי: שם המשפחה, התקופה, והתאמה לעדות המשפחה על מועד פטירתה. ירושלים עצמה מפתיעה - ילדיה חיו בחיפה ובטבריה - ואיך הגיעה לשם איננו יודעים. קברו של בעלה שמואל טרם נמצא, והקברים שלצידה הם המקום הראשון לחפש בו.",
       "vitals": [
         {
           "field": "דור",
@@ -7991,7 +7993,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "פטירה",
-          "value": "לא ידוע",
+          "value": "5 בינואר 1955 (י\"א בטבת תשט\"ו), ירושלים",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -17719,6 +17721,7 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1845_birth_ester_liba_jegerhorn",
         "doc_1862_marriage_josef_libel_ester_jegerhorn"
       ],
       "sex": "F",
@@ -17772,7 +17775,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "חנווני בקרסנוברוד, אביו של יוסף ליבל. נישא לאתלה אלבאום בינואר 1830.",
-      "biography": "ברק ליבל נולד בקרסנוברוד בערך ב-1807, בנם של לייבה ומלה ליבל. ב-12 בינואר 1830, בן 23, נישא שם לאתלה אלבאום בת ה-20; שני האבות נכחו בטקס וחתמו על התעודה בכתב ידם. באותה תעודה הוא נרשם «סוחר», ואביו «מחזיק מסחר בתבואה». כשנפטר אביו ב-1833 ירש ברק את העסק: בינואר 1834, בלידת בנו הראשון, הוא «סוחר תבואה» - ומ-1836 ואילך, בכל תעודה, «חנווני». ידועים לנו עשרה מילדיו, כולם מאותה אישה: מושקו תיוול (1834), מלה (1836), רוחלה (1838), חיה (1839), לייבה (1840), יוסף (1843), רייזלה (1844), שלמה שמואל (1846), פרלה (1849) וגיטלה (1851). בכל אחת מהלידות האלה הוא בא בעצמו אל הפקיד וחתם. בשנות ה-30 חיה בקרסנוברוד גם משפחת ליבל שנייה - וולף ליבל ואשתו, שגם היא נקראה אתלה - ולכן בדקנו כל שנה בנפרד; באינדקסים של 1844 עד 1851 מופיע «ליבל» אחד בלבד בכל שנה, וכל ארבע הלידות האלה הן שלו ושל אתלה שלנו. ב-10 בספטמבר 1862 נכח בחתונת יוסף בזמושץ' וחתם באותיות עבריות: «בעריל ליבל». הוא נפטר בקרסנוברוד ב-28 בנובמבר 1867, אלמן בן 59.",
+      "biography": "ברק ליבל נולד בקרסנוברוד בערך ב-1807, בנם של לייבה ומלה ליבל. ב-12 בינואר 1830, בן 23, נישא שם לאתלה אלבאום בת ה-20; שני האבות נכחו בטקס וחתמו על התעודה בכתב ידם. באותה תעודה הוא נרשם «סוחר», ואביו «מחזיק מסחר בתבואה». כשנפטר אביו ב-1833 ירש ברק את העסק: בינואר 1834, בלידת בנו הראשון, הוא «סוחר תבואה» - ומ-1836 ואילך, בכל תעודה, «חנווני». ידועים לנו עשרה מילדיו, כולם מאותה אישה: מושקו תיוול (1834), מלה (1836), רוחלה (1838), חיה (1839), לייבה (1840), יוסף (1843), רייזלה (1844), שלמה שמואל (1846), פרלה (1849) וגיטלה (1851). בכל אחת מהלידות האלה הוא בא בעצמו אל הפקיד וחתם. הגיל שהפקיד רשם לו נע בין 33 ל-43 באותו עשור, ולכן הוא קובע עשור ולא שנה. בשנות ה-30 חיה בקרסנוברוד גם משפחת ליבל שנייה - וולף ליבל ואשתו, שגם היא נקראה אתלה - ולכן בדקנו כל שנה בנפרד; באינדקסים של 1844 עד 1851 מופיע «ליבל» אחד בלבד בכל שנה, וכל ארבע הלידות האלה הן שלו ושל אתלה שלנו. ב-10 בספטמבר 1862 נכח בחתונת יוסף בזמושץ' וחתם באותיות עבריות: «בעריל ליבל». הוא נפטר בקרסנוברוד ב-28 בנובמבר 1867, אלמן בן 59.",
       "vitals": [
         {
           "field": "דור",
@@ -17811,6 +17814,10 @@ window.GENEALOGY_DATA = {
         "doc_1830_marriage_berek_libel_etla_elbaum",
         "doc_1833_death_lejba_libel",
         "doc_1843_birth_josef_libel",
+        "doc_1844_birth_rajzla_libel",
+        "doc_1846_birth_szloma_szmul_libel",
+        "doc_1849_birth_perla_libel",
+        "doc_1851_birth_gitla_libel",
         "doc_1855_death_mala_libel",
         "doc_1862_marriage_josef_libel_ester_jegerhorn",
         "doc_1867_death_berko_libel"
@@ -17900,6 +17907,10 @@ window.GENEALOGY_DATA = {
         "doc_1830_marriage_berek_libel_etla_elbaum",
         "doc_1831_death_tewel_elbaum",
         "doc_1843_birth_josef_libel",
+        "doc_1844_birth_rajzla_libel",
+        "doc_1846_birth_szloma_szmul_libel",
+        "doc_1849_birth_perla_libel",
+        "doc_1851_birth_gitla_libel",
         "doc_1855_death_zejftla_elbaum",
         "doc_1855_death_mala_libel",
         "doc_1862_marriage_josef_libel_ester_jegerhorn"
@@ -17923,7 +17934,7 @@ window.GENEALOGY_DATA = {
       "aliyahShort": "",
       "diedShort": "אחרי מאי 1863",
       "originShort": "זמושץ'",
-      "occupationShort": "צבע בזמושץ'",
+      "occupationShort": "בנאי בזמושץ'",
       "father": "Berek_Laufer",
       "mother": "Ita_Laufer",
       "hypothesisFather": null,
@@ -17946,8 +17957,8 @@ window.GENEALOGY_DATA = {
         "zamosc"
       ],
       "primaryDoc": "",
-      "summaryHe": "אביה של אסתר ליבה ליבל. צבע בזמושץ', ממשפחת לאופר.",
-      "biography": "ב-9 במרץ 1842 נישא בזמושץ' «נוסן לאופר, ובשמו החדש שאומץ - יגרהורן», בן 22 (תעודה #5). השורה הזאת פותרת את שם המשפחה: המשפחה נקראה לאופר, ויגרהורן הוא שם שאומץ זה לא מכבר - כנראה בעקבות חוק 1821 שחייב יהודי פולין הקונגרסאית לקבוע שם משפחה. הוריו, ברק ואיטה לאופר, כבר לא היו בחיים באותו יום. מקצועו נכתב «malarz» - צַבָּע - בשלוש תעודות נפרדות: בחתונתו (1842), בלידת בתו (1845) ובפטירת בתו הקטנה (1863); בתעודת 1862 קראנו «mularz», בנאי, שתי מילים הנבדלות באות אחת, וכנראה זו אותה מילה שנקראה פעם אחת אחרת. הוא גר ב«נובה אוסדה», השכונה היהודית שמחוץ לחומות זמושץ'. בלידת אסתר ליבה ב-1845 נכתב עליו שאינו יודע לכתוב, ואילו בחתונתה ב-1862 הוא חתם באותיות לטיניות - ייתכן שלמד בינתיים, וייתכן שאחת משתי השורות היא נוסח קבוע של הפקיד. העדות האחרונה שיש לנו עליו היא 9 במאי 1863, כשבתו התינוקת רבקה נפטרה ושני ההורים נרשמו כחיים בזמושץ'. את רישומי הפטירה של זמושץ' מ-1862 עד 1870 קראנו אות-אות, ואין בהם לא יגרהורן ולא לאופר מלבד התינוקת - כלומר נוסן ושרה עזבו את העיר, או נפטרו אחרי 1870. הזיהוי בין תעודת 1842 לתעודות המאוחרות נשען על העיר, על שני השמות הפרטיים, על שם המשפחה, על המקצוע ועל הגיל שמתאים בכולן.",
+      "summaryHe": "אביה של אסתר ליבה ליבל. בנאי בזמושץ', ממשפחת לאופר.",
+      "biography": "ב-9 במרץ 1842 נישא בזמושץ' «נוסן לאופר, ובשמו החדש שאומץ - יגרהורן», בן 22 (תעודה #5). השורה הזאת פותרת את שם המשפחה: המשפחה נקראה לאופר, ויגרהורן הוא שם שאומץ זה לא מכבר - כנראה בעקבות חוק 1821 שחייב יהודי פולין הקונגרסאית לקבוע שם משפחה. הוריו, ברק ואיטה לאופר, כבר לא היו בחיים באותו יום. מקצועו: **בנאי**. המילה «mularz» חוזרת בארבע תעודות נפרדות - בחתונתו (1842: «z professyi Mularskiey»), בלידת בתו (1845), בחתונת בתו (1862) ובפטירת בתו הקטנה (1863). היא נקראה תחילה «malarz», צַבָּע - שתי מילים הנבדלות באות אחת - עד שהתעודות נקראו בהגדלה ובניגודיות: האות השנייה היא u ברורה בכל אחת מהן. הוא גר ב«נובה אוסדה», השכונה היהודית שמחוץ לחומות זמושץ'. בלידת אסתר ליבה ב-1845 נכתב עליו שאינו יודע לכתוב, ואילו בחתונתה ב-1862 הוא חתם באותיות לטיניות - ייתכן שלמד בינתיים, וייתכן שאחת משתי השורות היא נוסח קבוע של הפקיד. העדות האחרונה שיש לנו עליו היא 9 במאי 1863, כשבתו התינוקת רבקה נפטרה ושני ההורים נרשמו כחיים בזמושץ'. את רישומי הפטירה של זמושץ' מ-1862 עד 1870 קראנו אות-אות, ואין בהם לא יגרהורן ולא לאופר מלבד התינוקת - כלומר נוסן ושרה עזבו את העיר, או נפטרו אחרי 1870. הזיהוי בין תעודת 1842 לתעודות המאוחרות נשען על העיר, על שני השמות הפרטיים, על שם המשפחה, על המקצוע ועל הגיל שמתאים בכולן.",
       "vitals": [
         {
           "field": "דור",
@@ -17971,7 +17982,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "עיסוק",
-          "value": "צבע בזמושץ'",
+          "value": "בנאי בזמושץ'",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -17983,7 +17994,10 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
-        "doc_1862_marriage_josef_libel_ester_jegerhorn"
+        "doc_1842_marriage_nusyn_laufer_sura_burak",
+        "doc_1845_birth_ester_liba_jegerhorn",
+        "doc_1862_marriage_josef_libel_ester_jegerhorn",
+        "doc_1863_death_rywka_jegerhorn"
       ],
       "sex": "M",
       "photos": []
@@ -18004,7 +18018,7 @@ window.GENEALOGY_DATA = {
       "aliyahShort": "",
       "diedShort": "אחרי מאי 1863",
       "originShort": "זמושץ'",
-      "occupationShort": "",
+      "occupationShort": "בנאית בזמושץ'",
       "father": "Dawid_Burak",
       "mother": "Frayda_Burak",
       "hypothesisFather": null,
@@ -18028,7 +18042,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "אמה של אסתר ליבה ליבל. בת דוד בוראק מזמושץ'.",
-      "biography": "שם נעוריה כתוב בשתי צורות: בחתונתה שלה (זמושץ', 9 במרץ 1842, תעודה #5) הוא נכתב **בוראק** - שם, בת 18, היא «בתו של דוד בוראק, פועל יומי בזמושץ', ושל פריידה שכבר נפטרה» - ובלידת בתה (1845) ובחתונת בתה (1862) הוא נכתב **בורג**. שתי הצורות מתייחסות לאותה משפחה; התעודה שבה אביה עצמו נוכח היא זו שכותבת «בוראק». בלידת אסתר ליבה הייתה בת 22, ובאביב 1863 ילדה עוד בת, רבקה, שנפטרה בת שלושה חודשים. בכל רישומי הפטירה של זמושץ' מ-1862 עד 1870 אין זכר לה או לבעלה.",
+      "biography": "שם נעוריה כתוב בשתי צורות: בחתונתה שלה (זמושץ', 9 במרץ 1842, תעודה #5) הוא נכתב **בוראק** - שם, בת 18, היא «בתו של דוד בוראק, פועל יומי בזמושץ', ושל פריידה שכבר נפטרה» - ובלידת בתה (1845) ובחתונת בתה (1862) הוא נכתב **בורג**. שתי הצורות מתייחסות לאותה משפחה; התעודה שבה אביה עצמו נוכח היא זו שכותבת «בוראק». בלידת אסתר ליבה הייתה בת 22, ובאביב 1863 ילדה עוד בת, רבקה, שנפטרה בת שלושה חודשים. בכל רישומי הפטירה של זמושץ' מ-1862 עד 1870 אין זכר לה או לבעלה. ברישום הפטירה של בתה התינוקת, ב-1863, נכתב על שני ההורים יחד «Jegerhorn Mularzy» - בנאים - כלומר **גם שרה עבדה במקצוע**, ולא רק בעלה.",
       "vitals": [
         {
           "field": "דור",
@@ -18049,6 +18063,11 @@ window.GENEALOGY_DATA = {
           "field": "פטירה",
           "value": "אחרי מאי 1863",
           "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "עיסוק",
+          "value": "בנאית בזמושץ'",
+          "source": "ארכיון משפחתי"
         }
       ],
       "anecdotes": [],
@@ -18059,7 +18078,10 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
-        "doc_1862_marriage_josef_libel_ester_jegerhorn"
+        "doc_1842_marriage_nusyn_laufer_sura_burak",
+        "doc_1845_birth_ester_liba_jegerhorn",
+        "doc_1862_marriage_josef_libel_ester_jegerhorn",
+        "doc_1863_death_rywka_jegerhorn"
       ],
       "sex": "F",
       "photos": []
@@ -19792,7 +19814,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "בתם של ברק ואתלה ליבל, אחותו של יוסף.",
-      "biography": "רייזלה נולדה בקרסנוברוד ב-22 ביוני 1844 (תעודה #23). אביה, חנווני בן 36, בא לרשום אותה בעצמו וחתם על הדף; אמה אתלה הייתה אז בת 35. מה עלה בגורלה עדיין לא ידוע.",
+      "biography": "רייזלה נולדה בקרסנוברוד ב-22 ביוני 1844, באחת עשרה בלילה (תעודה #23). אביה, חנווני בן 33, בא לרשום אותה בעצמו וחתם על הדף; אמה אתלה הייתה אז בת 35. מה עלה בגורלה עדיין לא ידוע.",
       "vitals": [
         {
           "field": "דור",
@@ -19822,7 +19844,9 @@ window.GENEALOGY_DATA = {
       "externalUrls": [],
       "vaultFile": "",
       "vaultUrl": "",
-      "documents": [],
+      "documents": [
+        "doc_1844_birth_rajzla_libel"
+      ],
       "sex": "F",
       "photos": []
     },
@@ -19899,7 +19923,9 @@ window.GENEALOGY_DATA = {
       "externalUrls": [],
       "vaultFile": "",
       "vaultUrl": "",
-      "documents": [],
+      "documents": [
+        "doc_1846_birth_szloma_szmul_libel"
+      ],
       "sex": "M",
       "photos": []
     },
@@ -19976,7 +20002,9 @@ window.GENEALOGY_DATA = {
       "externalUrls": [],
       "vaultFile": "",
       "vaultUrl": "",
-      "documents": [],
+      "documents": [
+        "doc_1849_birth_perla_libel"
+      ],
       "sex": "F",
       "photos": []
     },
@@ -20053,7 +20081,9 @@ window.GENEALOGY_DATA = {
       "externalUrls": [],
       "vaultFile": "",
       "vaultUrl": "",
-      "documents": [],
+      "documents": [
+        "doc_1851_birth_gitla_libel"
+      ],
       "sex": "F",
       "photos": []
     },
@@ -20124,7 +20154,9 @@ window.GENEALOGY_DATA = {
       "externalUrls": [],
       "vaultFile": "",
       "vaultUrl": "",
-      "documents": [],
+      "documents": [
+        "doc_1842_marriage_nusyn_laufer_sura_burak"
+      ],
       "sex": "M",
       "photos": []
     },
@@ -20195,7 +20227,9 @@ window.GENEALOGY_DATA = {
       "externalUrls": [],
       "vaultFile": "",
       "vaultUrl": "",
-      "documents": [],
+      "documents": [
+        "doc_1842_marriage_nusyn_laufer_sura_burak"
+      ],
       "sex": "F",
       "photos": []
     },
@@ -20266,7 +20300,9 @@ window.GENEALOGY_DATA = {
       "externalUrls": [],
       "vaultFile": "",
       "vaultUrl": "",
-      "documents": [],
+      "documents": [
+        "doc_1842_marriage_nusyn_laufer_sura_burak"
+      ],
       "sex": "M",
       "photos": []
     },
@@ -20337,7 +20373,9 @@ window.GENEALOGY_DATA = {
       "externalUrls": [],
       "vaultFile": "",
       "vaultUrl": "",
-      "documents": [],
+      "documents": [
+        "doc_1842_marriage_nusyn_laufer_sura_burak"
+      ],
       "sex": "F",
       "photos": []
     },
@@ -20406,7 +20444,9 @@ window.GENEALOGY_DATA = {
       "externalUrls": [],
       "vaultFile": "",
       "vaultUrl": "",
-      "documents": [],
+      "documents": [
+        "doc_1863_death_rywka_jegerhorn"
+      ],
       "sex": "F",
       "photos": []
     },
@@ -20514,7 +20554,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "אחיו של לייזור גורטלר, ואב הענף השני של המשפחה בקרסנוברוד.",
-      "biography": "שמואל גורטלר נישא בקרסנוברוד ב-1832, «רוכל בן 22, בנם של תיוול ורבקה גורטלר» (תעודה #2) - וזו התעודה המוקדמת ביותר שיש לנו בכל ענף גורטלר. שידענו על קיומו ידענו כבר קודם: אחרי פטירת האב ב-1848 ארבעה מילדיו, ובהם שמואל, קראו לבניהם «חיים טבל» על שמו, ומענף שמואל יצא הענף השני של המשפחה בעיירה. התעודה הזאת גם פותחת שאלה: אם שמואל היה בן 22 ב-1832 הוא נולד בערך ב-1810, ואילו תעודת הפטירה של אביו אומרת שהאב נולד בערך ב-1797 - בן 13 בלידת בנו, מה שאינו אפשרי. אחד משני הגילים שגוי, וסביר יותר שגילו של האב בתעודת הפטירה הוקטן: הוא כנראה נולד כמה שנים לפני 1797.",
+      "biography": "שמואל גורטלר נישא בקרסנוברוד ב-1832, «רוכל בן 22, בנם של תיוול ורבקה גורטלר, המחזיקים בשחיטת הבקר» (תעודה #2) - וזו התעודה המוקדמת ביותר שיש לנו בכל ענף גורטלר. כלתם, בינה לנגפלד, הייתה בת 17, יתומה, וחיה בבית גיסה איצק ריימן. שידענו על קיומו ידענו כבר קודם: אחרי פטירת האב ב-1848 ארבעה מילדיו, ובהם שמואל, קראו לבניהם «חיים טבל» על שמו, ומענף שמואל יצא הענף השני של המשפחה בעיירה. התעודה הזאת גם פותחת שאלה: אם שמואל היה בן 22 ב-1832 הוא נולד בערך ב-1810, ואילו תעודת הפטירה של אביו אומרת שהאב נולד בערך ב-1797 - בן 13 בלידת בנו, מה שאינו אפשרי. אחד משני הגילים שגוי, וסביר יותר שגילו של האב בתעודת הפטירה הוקטן: הוא כנראה נולד כמה שנים לפני 1797.",
       "vitals": [
         {
           "field": "דור",
@@ -20529,6 +20569,77 @@ window.GENEALOGY_DATA = {
         {
           "field": "מוצא ומגורים",
           "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1832_marriage_szmul_gortler_bina_langfeld"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Avraham_Unknown_Surname_Bucharest": {
+      "id": "Avraham_Unknown_Surname_Bucharest",
+      "nameHe": "אברהם, אביה של רחל",
+      "nameOrig": "Avraham, father of Rachel Feibish",
+      "initials": "אב",
+      "generation": 6,
+      "line": "cohen",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לא ידוע",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "כנראה רומניה",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [
+        "Rachel_Feibish"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "bucharest"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אביה של רחל פייביש. שמו נמצא ברישום הקבורה של בתו בהר המנוחות - «בת אברהם» - ושם משפחתו אינו ידוע.",
+      "biography": "אברהם הוא אביה של רחל פייביש, סבה של קלרה מרקו. את שמו גילה רישום הקבורה של בתו בהר המנוחות בירושלים, שבו היא «בת אברהם», וכך גם חרות על מצבתה בשורה שמתחת לשמה. זה כל מה שידוע עליו: שם פרטי, ומכך שבתו חיה בבוקרשט - גם המשפחה שאליה נולדה הייתה כנראה רומנית. שם משפחתו אינו ידוע, שכן «פייביש» הוא שם נישואיה של בתו, ואין בידינו שום מסמך אחר שמזכיר אותו.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "כנראה רומניה",
           "source": "ארכיון משפחתי"
         },
         {
@@ -20815,6 +20926,80 @@ window.GENEALOGY_DATA = {
       ],
       "notes": [
         "Significance\nתיוול אלבאום הוא אביה של אתלה, אשתו של ברק ליבל - כלומר סבה של אתלה גורטלר מצד אמה של משפחת ליבל. התעודה נותנת את גילו, את מקצועו, ואת תאריך פטירתו המדויק, שנה וארבעה חודשים אחרי שחתם על תעודת הנישואין של בתו.\n\nהיא גם נותנת לו שני אחים, בשמם ובגילם: מושקו ושימון אלבאום, שניהם עגלונים. מחקר שפורסם על משפחת אלבאום מקרסנוברוד אינו מונה את תיוול בין האחים הידועים - אם ברשימה שלו יש מושקו ושימון בני אותן שנים, תיוול נכנס לשם בדיוק."
+      ]
+    },
+    {
+      "id": "doc_1832_marriage_szmul_gortler_bina_langfeld",
+      "title": "תעודת נישואין #2 בקרסנוברוד (1832) - שמואל גורטלר ובינה לנגפלד",
+      "category": "civil_scan",
+      "date": "28 ביוני 1832",
+      "year": 1832,
+      "location": "krasnobrod",
+      "locationLabel": "קרסנוברוד, פולין",
+      "archive": "AP Zamość, 88/777/0/2.1/6 (szukajwarchiwach, יחידה 32684370, סריקה 9)",
+      "language": "פולנית בכתב יד",
+      "summary": "«שמואל גורטלר, רוכל תושב קרסנוברוד, בן 22, יליד קרסנוברוד, בנם של תיוול ורבקה גורטלר, בני זוג המתגוררים כאן ומחזיקים שחיטת פרות; ובינה, רווקה בת 17, בתם של לייזור לנגפלד הקצב ושל סורה, שניהם כבר נפטרו». התעודה המוקדמת ביותר בכל ענף גורטלר, והיחידה שבה תיוול ורבקה מופיעים בחייהם - וגם זו שמגלה שהיו קצבים. תיוול חתם בכתב ידו. הסריקה מכילה גם את מעשה #3, שאינו שלנו.",
+      "image": "assets/evidence/krasnobrod_1832_marriage_2_szmul_gortler_bina_langfeld.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Szmul_Gortler",
+        "Tewel_Chaim_Gortler",
+        "Ryfka_Lerner_Gortler"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32684370",
+      "externalLabel": "szukajwarchiwach (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "2. Działo się w mieście Krasnobrodzie dnia dwudziestego\nósmego Czerwca Tysiąc ośmset Trzydziestego drugiego roku\no godzinie ósmey rano - Stawił się Starozakonny Moszko\nWaht Rabin tuteyszy, wraz z Starozakonnym Szmu-\nlem Gortler handlarzem w Krasnobrodzie zamieszkałym,\nlat dwadzieścia dwa liczącym; Urodzonym tu w Krasnobrodzie\nz Tewla i Ryfki Gortler małżonków, tu w Krasnobrodzie\nmieszkaiących, Rzeź krów utrzymuiących; i z Biną Panną\nlat Siedmnaście maiącą z Leyzora Langfeld Rzeźnika\ni Sory Małżonków tu mieszkaiących [?] zmarłych zrodzoną,\ndotąd przy Szwagrze Icku Rayman zostaiącą, i w przy-\ntomności Tewla Gortler Oyca Szmula, tudzież Icka Ray-\nman Szwagra Biny, tudzież w obecności Świadków\nLeyzora Joerfeld[?] Szynkarza Trunków lat pięćdziesiąt\nSześć i Maiera Sterkberg forlegra[?] lat Trzydzieści trzy\nliczącego, także tu mieszkałych, oświadczył; że przed\nNim na dniu dzisieyszym między Szmulem Gortler i\nBiną Langfeld Religijnie zawarte zostało małżeństwo,\nże takowe poprzedziły trzy Zapowiedzi w dniach dziesiątym,\nSiedmnastym i dwudziestym Czwartym Czerwca roku bie-\nżącego nastąpione w Krasnobrodzie, że na to małżeństwo\nnastąpiło zezwolenie ustne obecnych tu, Tewla Gortler\nOyca i Icka Rayman Szwagra Osob nowo Zaślubionych,\ni że tamowanie Małżeństwa nie zaszło. Małżonkowie\nNowi oświadczyli przytem, że nie zawarli żadney umowy\nprzedślubney; Akt ten Stawaiącym i Świadkom przeczytany\ni przez Rabina Moszka Waht, Tewla Gortler Oyca Szmu-\nla, i Icka Rayman Szwagra Biny i Świadków podpisanym zo-\nstał. -\n          moszko waht Rabin\n          Tewel Gortler oyciec\n          Icko Rayman szwagier\nŚwiadkowie { Leyzor Joerfeld[?]\n           { Maier Sterkberg\nBurmistrz utrzymuiący Akta Stanu Cywilne\n          Ignacy Piętasiński",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "נעשה בעיר קרסנוברוד ב-28 ביוני 1832, בשמונה בבוקר. התייצב היהודי משקו ואהט, רבה של המקום, יחד עם היהודי שמואל גורטלר, רוכל תושב קרסנוברוד, בן 22, יליד קרסנוברוד, בנם של תיוול ורבקה גורטלר, בני זוג המתגוררים כאן בקרסנוברוד ומחזיקים שחיטת פרות; ועם בינה, רווקה בת 17, בתם של לייזור לנגפלד הקצב ושל סורה, בני זוג שהתגוררו כאן ואינם בחיים, שחיה עד כה אצל גיסה איצק ריימן. בנוכחות תיוול גורטלר, אביו של שמואל, ואיצק ריימן, גיסה של בינה, ובנוכחות העדים לייזור יוארפלד[?], מוזג משקאות בן 56, ומאיר שטרקברג, «פורלגר»[?] בן 33, גם הם תושבי המקום - הצהיר שהיום נערכו לפניו נישואין כדת בין שמואל גורטלר לבינה לנגפלד, שקדמו להם שלוש הכרזות בקרסנוברוד ב-10, ב-17 וב-24 ביוני השנה, ושהאב תיוול גורטלר והגיס איצק ריימן נתנו את הסכמתם בעל פה, ושלא הייתה התנגדות. בני הזוג הצהירו שלא ערכו הסכם ממון. התעודה הוקראה והוחתמה בידי הרב משקו ואהט, תיוול גורטלר האב, איצק ריימן הגיס והעדים."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "רישום נישואין, קרסנוברוד, מעשה מס' 2, שנת 1832"
+        },
+        {
+          "field": "תאריך",
+          "value": "28 ביוני 1832, בשמונה בבוקר"
+        },
+        {
+          "field": "החתן",
+          "value": "שמואל גורטלר, רוכל (handlarz), בן 22 (נולד בערך 1810), יליד קרסנוברוד"
+        },
+        {
+          "field": "הורי החתן",
+          "value": "תיוול ורבקה גורטלר, שניהם בחיים, תושבי קרסנוברוד, מחזיקים שחיטת פרות (Rzeź krów utrzymuiących)"
+        },
+        {
+          "field": "הכלה",
+          "value": "בינה לנגפלד, רווקה, בת 17 (נולדה בערך 1815)"
+        },
+        {
+          "field": "הורי הכלה",
+          "value": "לייזור לנגפלד, קצב, ושרה (סורה) - שניהם כבר נפטרו; הכלה חיה אצל גיסה איצק ריימן"
+        },
+        {
+          "field": "עדים",
+          "value": "לייזור יוארפלד[?], מוזג, 56; מאיר שטרקברג, 33. המצהיר: משקו ואהט, רב קרסנוברוד"
+        },
+        {
+          "field": "חתמו",
+          "value": "הרב, תיוול גורטלר, איצק ריימן והעדים; הרשם: הבורמיסטר איגנצי פיֶנטָשִׁינסקי"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość, 88/777/0/2.1/6 (szukajwarchiwach, יחידה 32684370, סריקה 9)"
+        }
+      ],
+      "notes": [
+        "Significance\nזו התעודה המוקדמת ביותר שיש לנו בכל ענף גורטלר - היא מקדימה בשש שנים את כל שאר התיעוד של המשפחה בקרסנוברוד, והיא המקור היחיד שבו תיוול חיים ורבקה גורטלר מופיעים בחייהם ולא ברישום פטירה.\n\nשני פרטים חדשים יוצאים ממנה. הראשון: בני הזוג גורטלר היו קצבים - «מחזיקים שחיטת פרות». זה מקצוע קהילתי מובהק, שדורש רישיון והסמכה דתית, והוא מסביר את מעמדם בקהילה. השני: התעודה חתומה בכתב ידו של תיוול גורטלר עצמו, כלומר הוא ידע לכתוב - דבר שאינו מובן מאליו בשכבה הזאת.\n\nגם משפחת הכלה מתועדת כאן: בינה לנגפלד הייתה בת 17, יתומה משני הוריה, וחיה אצל גיסה. אביה לייזור לנגפלד היה אף הוא קצב - כלומר הנישואין חיברו שתי משפחות מאותו ענף מקצועי."
       ]
     },
     {
@@ -21299,6 +21484,87 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_1842_marriage_nusyn_laufer_sura_burak",
+      "title": "תעודת נישואין #5 בזמושץ' (1842) - נוסן לאופר («יגרהורן») ושרה בוראק",
+      "category": "civil_scan",
+      "date": "9 במרץ 1842",
+      "year": 1842,
+      "location": "zamosc",
+      "locationLabel": "זמושץ', פולין",
+      "archive": "AP Zamość, 88/788/0/1.2/10 (szukajwarchiwach, יחידה 32687909, סריקה 143)",
+      "language": "פולנית בכתב יד",
+      "summary": "«נוסן לאופר, ובשמו החדש שאומץ - יגרהורן, רווק, המתפרנס ממקצוע הבנאות, בן 22, יליד זמושץ', בנם של ברק ואיטה לאופר, שניהם אינם בחיים; ושרה בוראק, רווקה בת 18, בתם של דוד בוראק - פועל יומי, בחיים - ופריידה שנפטרה». המסמך היחיד הקיים לארבעה אבות קדמונים ישירים, והמקור לשם המשפחה יגרהורן. נוסן ושרה הצהירו שאינם יודעים לכתוב. הסריקה היא עמוד שלם ובו גם מעשה #6, שאינו שלנו.",
+      "image": "assets/evidence/zamosc_1842_marriage_5_nusyn_laufer_sura_burak.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Nusyn_Jegerhorn",
+        "Sura_Burg",
+        "Berek_Laufer",
+        "Ita_Laufer",
+        "Dawid_Burak",
+        "Frayda_Burak"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32687909",
+      "externalLabel": "szukajwarchiwach (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "5. Działo się w Mieście Zamościu dnia Dziewiątego Marca Tysiąc Ośmset Czter-\ndziestego drugiego roku, o godzinie Szostey popołudniu stawił się Starozakonny\nMojżesz Wahll Zastępca Rabina tuteyszego, wraz z Starozakonnym Nusymem\nLaufer, a znowo przybranego Nazwiska Jegerhorn Kawalerem, z professyi Mu-\nlarskiey utrzymuiącym się w Zamościu zamieszkałym, lat Dwadzieścia dwa\nliczącym, urodzonym w Zamościu z Berka i Ity Małżonkow Laufer, oboyga\nnieżyiących - i Surą Burak Panną lat Ośmnaście maiącą, z Dawida\ni Fraydy Małżonkow Burak, ojca żyiącego w Zamościu zamieszkałego z Wy-\nrobku utrzymuiącego się, Matki nieżyiącey zrodzoną, dotąd przy Oycu zostaią-\ncą, i w przytomności Dawida Burak Ojca Sury Burak, tudzież w obecności\nŚwiadkow Starozakonnego Herszka Eyzensztat Szkolnika lat pięćdziesiąt ośm\ni Szlomy Gebeth Szkolnika lat Czterdzieści ośm liczącego, tu w Zamościu\nmieszkaiących, Oświadczył, że przed nim w dniu dzisieyszym, między Nu-\nsymem Jegerhorn i Surą Burak, religijne zawarte zostało Małżeń-\nstwo, że takowe poprzedziły trzy Zapowiedzi w dniach Dziewiętnastym\nDwudziestym Szostym Lutego, i piątym Marca roku bieżącego w Bożnicy Mia-\nsta Zamościa, że na to Małżeństwo nastąpiło zezwolenie ustne obecnego\ntu Dawida Burak Ojca nowo zaślubioney - i że tamowanie Małżeńs-\ntwa nie zaszło. Małżonkowie nowi oświadczyli przytem, że nie zawarli\nżadney umowy przedślubney - Akt ten Stawaiącym i Świadkom przeczy-\ntany, i przez Zastępcę Rabina Mojżesza Wahll, Herszka Eyzensztat\ni Szlomę Gebeth podpisany został. inni Stawaiący oświadczyli że\npisać nie umieią -\nMoyżesz Wahll\nHerszko Eyzensztat [חתימה בעברית]\nSzloma Gebeth [חתימה בעברית]\n                                        [חתימת הרשם, בלתי קריאה]",
+          "dir": "rtl"
+        }
+      ],
+      "translations": [
+        "נעשה בעיר זמושץ' ב-9 במרץ 1842, בשש אחר הצהריים. התייצב היהודי משה ואהל, ממלא מקום הרב של המקום, יחד עם היהודי נוסן לאופר, ובשמו החדש שאומץ - יגרהורן, רווק, המתפרנס ממקצוע הבנאות, תושב זמושץ', בן 22, יליד זמושץ', בנם של ברק ואיטה לאופר, שניהם אינם בחיים; ועם שרה בוראק, רווקה בת 18, בתם של דוד ופריידה בוראק - האב בחיים, מתגורר בזמושץ' ומתפרנס מעבודת יומו, האם נפטרה - שחיה עד כה אצל אביה. בנוכחות דוד בוראק, אביה של שרה, ובנוכחות העדים הרשקו אייזנשטט, שמש בן 58, ושלמה גבת, שמש בן 48, תושבי זמושץ' - הצהיר שהיום נערכו לפניו נישואין כדת בין נוסן יגרהורן לשרה בוראק, שקדמו להם שלוש הכרזות בבית הכנסת של זמושץ' ב-19 וב-26 בפברואר וב-5 במרץ השנה, ושדוד בוראק, אביה של הכלה, שנכח כאן, נתן את הסכמתו בעל פה, ושלא הייתה התנגדות. בני הזוג הצהירו שלא ערכו הסכם ממון. התעודה הוקראה ונחתמה בידי ממלא מקום הרב משה ואהל, הרשקו אייזנשטט ושלמה גבת; שאר המתייצבים הצהירו שאינם יודעים לכתוב."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "רישום נישואין, זמושץ', מעשה מס' 5, שנת 1842"
+        },
+        {
+          "field": "תאריך",
+          "value": "9 במרץ 1842, בשש אחר הצהריים"
+        },
+        {
+          "field": "החתן",
+          "value": "נוסן לאופר, «בשם החדש שאומץ - יגרהורן», רווק, בן 22 (נולד בערך 1819-1820), יליד זמושץ'"
+        },
+        {
+          "field": "מקצועו",
+          "value": "**mularz - בנאי** (לא «צבע»; ראו להלן)"
+        },
+        {
+          "field": "הורי החתן",
+          "value": "ברק ואיטה לאופר, שניהם כבר נפטרו לפני מרץ 1842"
+        },
+        {
+          "field": "הכלה",
+          "value": "שרה בוראק, רווקה, בת 18 (נולדה בערך 1823-1824), חיה אצל אביה"
+        },
+        {
+          "field": "הורי הכלה",
+          "value": "דוד בוראק, בחיים, פועל יומי (wyrobnik) בזמושץ'; פריידה, כבר נפטרה"
+        },
+        {
+          "field": "הכרזות",
+          "value": "19 ו-26 בפברואר, 5 במרץ 1842, בבית הכנסת של זמושץ'"
+        },
+        {
+          "field": "עדים",
+          "value": "הרשקו אייזנשטט, שמש, 58; שלמה גבת, שמש, 48. המצהיר: משה ואהל, ממלא מקום הרב"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość, 88/788/0/1.2/10 (szukajwarchiwach, יחידה 32687909, סריקה 143)"
+        }
+      ],
+      "notes": [
+        "Significance\nזו התעודה החשובה ביותר בענף יגרהורן, ולמעשה המסמך היחיד שקיים לארבעה אבות קדמונים ישירים - ברק ואיטה לאופר מצד אחד, דוד ופריידה בוראק מצד שני. ארבעתם מופיעים כאן פעם אחת בלבד בכל התיעוד שנמצא עד היום, ושלושה מהם כבר מתים ברגע שהם נכתבים.\n\nהיא גם המקור לשם המשפחה. השורה «Nusymem Laufer, a znowo przybranego Nazwiska Jegerhorn» - נוסן לאופר, ובשם החדש שאומץ יגרהורן - מסבירה למה חיפוש אחרי «יגרהורן» בשנים שלפני 1842 לא מעלה דבר: המשפחה נקראה לאופר, והשם יגרהורן אומץ רק סמוך לחתונה.\n\nתיקון למה שנרשם קודם: מקצועו של נוסן נקרא כאן בטעות «צַבָּע». הכתוב הוא z professyi Mularskiey - מקצוע הבנאות. אותה קריאה חוזרת בשתי התעודות האחרות של המשפחה: בלידת אסתר ליבה (1845) הוא Mularz, וברישום פטירת רבקה (1863) בני הזוג הם Mularzy. גם תעודת הנישואין של אסתר ליבה (1862), שתורגמה בשעתו «בנאים», אומרת את אותו הדבר. נוסן ושרה היו בנאים בזמושץ', לא צבעים."
+      ]
+    },
+    {
       "id": "doc_1843_birth_josef_libel",
       "title": "תעודת לידה #2 בקרסנוברוד (1843) - יוסף ליבל",
       "category": "civil_scan",
@@ -21370,6 +21636,76 @@ window.GENEALOGY_DATA = {
       ],
       "notes": [
         "Significance\nזו תעודת הלידה של יוסף ליבל, אביה של אתלה ליבל. היא נותנת תאריך לידה מדויק, ותואמת את תעודת הנישואין שלו מ-1862: בן 19, יליד קרסנוברוד, בנם של ברק החנווני ואתלה. לפי הגילים, הוריו נולדו בראשית המאה ה-19, בערך ב-1805 וב-1807."
+      ]
+    },
+    {
+      "id": "doc_1844_birth_rajzla_libel",
+      "title": "תעודת לידה #23 בקרסנוברוד (1844) - רייזלה ליבל",
+      "category": "civil_scan",
+      "date": "30 ביוני 1844 (הלידה: 22 ביוני 1844)",
+      "year": 1844,
+      "location": "krasnobrod",
+      "locationLabel": "קרסנוברוד, פולין",
+      "archive": "AP Zamość, 88/777/0/2.1/18 (szukajwarchiwach, יחידה 32684382, סריקה 9)",
+      "language": "פולנית בכתב יד",
+      "summary": "«ברקו ליבל, חנווני תושב קרסנוברוד, בן 33 ... הראה לנו תינוקת שנולדה כאן ב-22 ביוני השנה באחת עשרה בלילה, מאשתו אתלה לבית אלבאום בת 35, ושניתן לה השם רייזלה». האב ושני העדים - אנשיל בארן השמש ויוסף באון הפועל - חתמו בעברית. הסריקה היא כפולת עמודים ובה גם מעשים 21, 22 ו-24, שאינם שלנו.",
+      "image": "assets/evidence/krasnobrod_1844_birth_23_rajzla_libel.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Rajzla_Libel",
+        "Berek_Libel",
+        "Etla_Libel_Elder"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32684382",
+      "externalLabel": "szukajwarchiwach (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "23. Działo się w Mieście Krasnobrodzie dnia Trzydziestego Czer-\nwca Tysiąc Ośmset Czterdziestego Czwartego roku o go-\ndzinie [skreślone] dziewiątey rano. Stawił się Starozakonny\nBerko Libel Kramarz tu w Krasnobrodzie zamie-\nszkały lat Trzydzieści trzeci liczący, w Obecności\nŚwiadków Starozakonnego Anszla Barana Szkol-\nnika lat Trzydzieści dziewięć, i Josfa Baun\nWyrobnika lat Sześćdziesiąt dwa liczących, tu\nw Krasnobrodzie zamieszkałych, i okazał\nnam dziecię płci Żeńskiey, urodzone tu w\nKrasnobrodzie na dniu dwudziestym drugim\nCzerwca roku bieżącego o godzinie Jedyna-\nstey w nocy z Małżonki Jego Etli z Elbaumów lat\nTrzydzieści pięć liczącej, Któremu przy obrzę-\ndzie Religijnem wczoraj odbatem[?] Imie Rajzla.\nAkt ten Stawającemu i Świadkom przeczyta-\nny i przez Oyca wraz z Świadkami podpi-\nsany został. -\n          Oyciec Berko Libel [חתימה בעברית]\nŚwiadkowie { Anszelm Baran [חתימה בעברית]\n           { Josef Baun [חתימה בעברית]\nUtrzymuiący akta Stanu Cywilnego Burmistrz\n          Jan Wiliński",
+          "dir": "rtl"
+        }
+      ],
+      "translations": [
+        "נעשה בעיר קרסנוברוד ב-30 ביוני 1844, בתשע בבוקר. התייצב היהודי ברקו ליבל, חנווני תושב קרסנוברוד, בן 33, בנוכחות העדים אנשיל בארן, שמש בן 39, ויוסף באון, פועל יומי בן 62, שניהם תושבי קרסנוברוד; והראה לנו תינוקת, שנולדה כאן בקרסנוברוד ב-22 ביוני השנה, באחת עשרה בלילה, מאשתו אתלה לבית אלבאום, בת 35, ושבטקס הדתי שנערך אתמול[?] ניתן לה השם רייזלה. התעודה הוקראה למתייצב ולעדים, ונחתמה בידי האב יחד עם העדים."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "רישום לידה, קרסנוברוד, מעשה מס' 23, שנת 1844"
+        },
+        {
+          "field": "תאריך הרישום",
+          "value": "30 ביוני 1844, בתשע בבוקר"
+        },
+        {
+          "field": "הילדה",
+          "value": "רייזלה ליבל, נולדה 22 ביוני 1844 בשעה 11 בלילה, בקרסנוברוד"
+        },
+        {
+          "field": "האב",
+          "value": "ברקו (ברק) ליבל, חנווני (kramarz), בן 33 לפי התעודה"
+        },
+        {
+          "field": "האם",
+          "value": "אתלה לבית אלבאום, בת 35"
+        },
+        {
+          "field": "עדים",
+          "value": "אנשיל בארן, שמש (szkolnik), 39; יוסף באון, פועל יומי (wyrobnik), 62"
+        },
+        {
+          "field": "חתימות",
+          "value": "האב וגם שני העדים חתמו, כל אחד בעברית; הרשם: הבורמיסטר יאן ויליניסקי"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość, 88/777/0/2.1/18 (szukajwarchiwach, יחידה 32684382, סריקה 9)"
+        }
+      ],
+      "notes": [
+        "Significance\nרייזלה היא הילדה השישית הידועה לנו של ברק ואתלה, ותעודת הלידה שלה היא אחת מארבע תעודות שנמצאו באותו מהלך - 1844, 1846, 1849 ו-1851 - שכולן חתומות באותם שני עדים, אנשיל בארן ויוסף באון. חזרה כזאת היא עצמה ראיה: אלה רישומים של אותו בית אב, ולא של משפחת ליבל השנייה שחיה אז בקרסנוברוד (וולף ליבל ואתלה אחרת).\n\nשימו לב לגיל האב. התעודה כותבת «בן 33», ואילו בתעודות 1846, 1849 ו-1851 הוא בן 41, 40 ו-43 בהתאמה. לפי תעודת נישואיו (ינואר 1830, בן 23) הוא נולד סביב 1807, כלומר ביוני 1844 היה בן 37. הפערים האלה אופייניים - גיל הוא הפרט הכי פחות אמין בתעודות האלה, והתאריכים הם שקובעים."
       ]
     },
     {
@@ -21455,6 +21791,146 @@ window.GENEALOGY_DATA = {
       ]
     },
     {
+      "id": "doc_1845_birth_ester_liba_jegerhorn",
+      "title": "תעודת לידה #131 בזמושץ' (1845) - אסתר ליבה יגרהורן",
+      "category": "civil_scan",
+      "date": "28 באוקטובר 1845 (הלידה: 19 באוקטובר 1845)",
+      "year": 1845,
+      "location": "zamosc",
+      "locationLabel": "זמושץ', פולין",
+      "archive": "AP Zamość, 88/788/0/1.1/4 (szukajwarchiwach, יחידה 32687905, סריקה 99)",
+      "language": "פולנית בכתב יד",
+      "summary": "«נוסן יגרהורן, בנאי, תושב נובה אוסדה שבזמושץ', בן 26 ... הראה לנו תינוקת שנולדה כאן ב-19 בחודש בשמונה בבוקר, מאשתו שרה לבית בורג בת 22, ושניתנו לה השמות אסתר ליבה. האב אינו יודע לכתוב». תעודת הלידה של האם הקדמונית של ענף ליבל-גורטלר. הסריקה היא עמוד שלם ובו גם מעשים 129, 130 ו-132, שאינם שלנו.",
+      "image": "assets/evidence/zamosc_1845_birth_131_ester_liba_jegerhorn.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Ester_Liba_Jegerhorn",
+        "Nusyn_Jegerhorn",
+        "Sura_Burg"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32687905",
+      "externalLabel": "szukajwarchiwach (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "131. Działo się w Mieście Zamościu dnia Dwudziestego osmego Października Tysiąc Osm-\nset Czterdziestego piątego roku, o godzinie trzeciey zpołudnia Stawił się Starozakonny\nNusyn Jegerhorn Mularz, w Nowey Osadzie Zamościu zamieszkały, lat Dwadzieścia\nsześć liczący, w Obecności Świadkow Starozakonnego Szaję Szatkiemer Spekulanta lat Siedm-\ndziesiąt trzy i Borucha Starfen Szkolnika lat Siedmdziesiąt jeden liczących, tu w Zamo-\nściu zamieszkałych, i okazał Nam Dziecię płci Żeńskiey, urodzone tu w Zamościu\nna dniu Dziewietnastym bieżącego Miesiąca i roku, o godzinie Osmey rano z Małżonki\njego Sury z Burgow lat dwadzieścia dwa maiącey, Ktoremu nadane zostały Imiona\nEster Liba - Akt ten Stawaiącemu i Świadkom przeczytany, i przez Świadkow\npodpisany został. Oyciec pisać nie umie -\nSzaia Szatkiemer    [חתימה בעברית]\nBoruch Starfen      [חתימה בעברית]\n                                        [חתימת הרשם, בלתי קריאה]",
+          "dir": "rtl"
+        }
+      ],
+      "translations": [
+        "נעשה בעיר זמושץ' ב-28 באוקטובר 1845, בשלוש אחר הצהריים. התייצב היהודי נוסן יגרהורן, בנאי, תושב «האחוזה החדשה» (Nowa Osada) שבזמושץ', בן 26, בנוכחות העדים שאיה שאטקיימר, ספקולנט בן 73, וברוך שטארפן, שמש בן 71, תושבי זמושץ'; והראה לנו תינוקת, שנולדה כאן בזמושץ' ב-19 בחודש הנוכחי, בשמונה בבוקר, מאשתו שרה לבית בורג, בת 22, ושניתנו לה השמות אסתר ליבה. התעודה הוקראה למתייצב ולעדים ונחתמה בידי העדים. האב אינו יודע לכתוב."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "רישום לידה, זמושץ', מעשה מס' 131, שנת 1845"
+        },
+        {
+          "field": "תאריך הרישום",
+          "value": "28 באוקטובר 1845, בשלוש אחר הצהריים"
+        },
+        {
+          "field": "הילדה",
+          "value": "אסתר ליבה יגרהורן, נולדה 19 באוקטובר 1845 בשמונה בבוקר, בזמושץ'"
+        },
+        {
+          "field": "האב",
+          "value": "נוסן יגרהורן, *בנאי (Mularz), בן 26 (נולד בערך 1819 - תואם את «בן 22» במרץ 1842), אינו יודע לכתוב*"
+        },
+        {
+          "field": "האם",
+          "value": "שרה לבית בורג (z Burgow), בת 22 (נולדה בערך 1823)"
+        },
+        {
+          "field": "מגורים",
+          "value": "נובה אוסדה (Nowa Osada), הפרבר היהודי מחוץ לחומות זמושץ'"
+        },
+        {
+          "field": "עדים",
+          "value": "שאיה שאטקיימר, «ספקולנט», 73; ברוך שטארפן, שמש, 71"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość, 88/788/0/1.1/4 (szukajwarchiwach, יחידה 32687905, סריקה 99)"
+        }
+      ],
+      "notes": [
+        "Significance\nזו תעודת הלידה של אסתר ליבה, האם הקדמונית של ענף ליבל-גורטלר - האישה שבשנת 1862, בגיל 17, נישאה ליוסף ליבל מקרסנוברוד. עד שנמצאה, שנת לידתה הייתה הערכה בלבד.\n\nהיא גם מקבעת שני פרטים על הוריה. הראשון: שם הנעורים של שרה נכתב כאן «בורג», בעוד שבתעודת נישואיה שלה (1842) הוא נכתב «בוראק». שתי הצורות מתועדות, ושתיהן של אותה אישה - ההורים, הגילים והמקצוע זהים. השני: נוסן אינו יודע לכתוב - התעודה אומרת זאת במפורש, וגם תעודת הנישואין שלו אומרת שהוא וכלתו «אינם יודעים לכתוב».\n\nתיקון למה שנרשם קודם: מקצועו נקרא בשעתו «צַבָּע» (malarz). הכתוב הוא **Mularz - בנאי*. אותה מילה חוזרת ברישום פטירת בתם רבקה (1863, «małżonkow Jegerhorn Mularzy»), ובתעודת הנישואין שלו (1842) כתוב z professyi Mularskiey*.\n\nולבסוף, המשפחה גרה בנובה אוסדה ולא בתוך העיר המבוצרת - פרט שמוסיף להם מקום של ממש."
+      ]
+    },
+    {
+      "id": "doc_1846_birth_szloma_szmul_libel",
+      "title": "תעודת לידה #26 בקרסנוברוד (1846) - שלמה שמואל ליבל",
+      "category": "civil_scan",
+      "date": "23 ביוני 1846 (הלידה: 15 ביוני 1846)",
+      "year": 1846,
+      "location": "krasnobrod",
+      "locationLabel": "קרסנוברוד, פולין",
+      "archive": "AP Zamość, 88/777/0/2.1/20 (szukajwarchiwach, יחידה 32684384, סריקה 10)",
+      "language": "פולנית בכתב יד",
+      "summary": "«ברקו ליבל, חנווני תושב קרסנוברוד, בן 41 ... הראה לנו תינוק זכר שנולד כאן ב-15 בחודש בחמש בבוקר, מאשתו אתלה לבית אלבאום בת 39, ושבברית המילה ניתנו לו השמות שלמה שמואל». אותם שני עדים של 1844, 1849 ו-1851. הסריקה היא כפולת עמודים ובה גם מעשים 23, 24 ו-25, שאינם שלנו.",
+      "image": "assets/evidence/krasnobrod_1846_birth_26_szloma_szmul_libel.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Szloma_Szmul_Libel",
+        "Berek_Libel",
+        "Etla_Libel_Elder"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32684384",
+      "externalLabel": "szukajwarchiwach (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "26. - Działo się w Mieście Krasnobrodzie dnia Dwudziestego Trze-\nciego Czerwca Tysiąc Ośmset Czterdziestego Szostego roku o\ngodzinie pierwszej popołudniu stawił się Starzakonny\nBerko Libel Kramarz tu w Krasnobrodzie Zamieszkały\nlat Czterdzieści jeden liczący, w Obecności Świadkow Sta-\nrozakonnego Anszla Barana i Szkolnika lat Czterdzie-\nści jeden i Josfa Baun Wyrobnika lat Pięćdziesiąt\nCztery liczącego tu w Krasnobrodzie Zamieszkałych i\nokazał nam dziecię płci Męzkiey urodzone tu w Kra-\nsnobrodzie na dniu Piętnastym Miesiąca bieżącego\ni roku o godzinie Piątej rano z Małżonki Jego Etli z\nElbaumów lat Trzydzieści dziewięć mającej; Któremu\nprzy Obrzezaniu nadane zostały Imiona Szloma\nSzmul. Akt ten Stawającym i Świadkom przeczy-\ntany, i przez Ojca wraz z Świadkami podpisany\nzostał.\n          Ojciec Berko Libel [חתימה בעברית]\nŚwiadkowie { Anszelm Baran [חתימה בעברית]\n           { Josef Baun [חתימה בעברית]\nUtrzymuiący akta Stanu Cywilnego Burmistrz\n          Jan Wiliński",
+          "dir": "rtl"
+        }
+      ],
+      "translations": [
+        "נעשה בעיר קרסנוברוד ב-23 ביוני 1846, באחת אחר הצהריים. התייצב היהודי ברקו ליבל, חנווני תושב קרסנוברוד, בן 41, בנוכחות העדים אנשיל בארן, שמש בן 41, ויוסף באון, פועל יומי בן 54, שניהם תושבי קרסנוברוד; והראה לנו תינוק זכר, שנולד כאן בקרסנוברוד ב-15 בחודש הנוכחי, בחמש בבוקר, מאשתו אתלה לבית אלבאום, בת 39, ושבברית המילה ניתנו לו השמות שלמה שמואל. התעודה הוקראה למתייצבים ולעדים, ונחתמה בידי האב יחד עם העדים."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "רישום לידה, קרסנוברוד, מעשה מס' 26, שנת 1846"
+        },
+        {
+          "field": "תאריך הרישום",
+          "value": "23 ביוני 1846, באחת אחר הצהריים"
+        },
+        {
+          "field": "הילד",
+          "value": "שלמה שמואל ליבל, נולד 15 ביוני 1846 בחמש בבוקר, בקרסנוברוד"
+        },
+        {
+          "field": "האב",
+          "value": "ברקו (ברק) ליבל, חנווני (kramarz), בן 41 לפי התעודה"
+        },
+        {
+          "field": "האם",
+          "value": "אתלה לבית אלבאום, בת 39"
+        },
+        {
+          "field": "עדים",
+          "value": "אנשיל בארן, שמש, 41; יוסף באון, פועל יומי, 54"
+        },
+        {
+          "field": "חתימות",
+          "value": "האב ושני העדים חתמו בעברית; הרשם: הבורמיסטר יאן ויליניסקי"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość, 88/777/0/2.1/20 (szukajwarchiwach, יחידה 32684384, סריקה 10)"
+        }
+      ],
+      "notes": [
+        "Significance\nשלמה שמואל הוא הבן השלישי הידוע לנו של ברק ואתלה ליבל, ונולד שנתיים אחרי רייזלה. התעודה היא חלק מרצף של ארבעה רישומי לידה (1844, 1846, 1849, 1851) שכולם חתומים באותם שני עדים - אנשיל בארן ויוסף באון - וזו הראיה שמחברת את ארבעתם לאותו בית אב.\n\nהבדל קטן אך אמיתי בין התעודות: אצל הבן נכתב שהשם ניתן בברית המילה, ואצל שלוש הבנות (רייזלה, פרלה, גיטלה) נכתב «בטקס הדתי». הפקיד הכיר את ההבדל והקפיד עליו."
+      ]
+    },
+    {
       "id": "doc_1848_death_tewel_chaim",
       "title": "תעודת פטירה #35 בקרסנוברוד (1848) - טבל חיים גורטלר",
       "category": "civil_scan",
@@ -21511,6 +21987,76 @@ window.GENEALOGY_DATA = {
       ],
       "notes": [
         "Significance\nכאן נמצא לראשונה שם אמו של טבל חיים, טיטה: אישה בדור 9 של העץ. הגיל 51 מקדים את שנת הלידה המשוערת שלו לבערך 1797."
+      ]
+    },
+    {
+      "id": "doc_1849_birth_perla_libel",
+      "title": "תעודת לידה #35 בקרסנוברוד (1849) - פרלה ליבל",
+      "category": "civil_scan",
+      "date": "13 בספטמבר 1849 (הלידה: 5 בספטמבר 1849)",
+      "year": 1849,
+      "location": "krasnobrod",
+      "locationLabel": "קרסנוברוד, פולין",
+      "archive": "AP Zamość, 88/777/0/2.1/23 (szukajwarchiwach, יחידה 32684387, סריקה 12)",
+      "language": "פולנית בכתב יד",
+      "summary": "«ברקו ליבל, חנווני תושב קרסנוברוד, בן 40 ... הראה לנו תינוקת שנולדה כאן ב-5 בספטמבר השנה בחמש אחר הצהריים, מאשתו אתלה לבית אלבאום בת 35, ושבטקס הדתי ניתן לה השם פרלה». כתב היד הברור ביותר מבין ארבע לידות הרצף, ולכן גם הראיה הנקייה ביותר ששם האב ברקו ולא וולף. הסריקה היא כפולת עמודים ובה גם מעשים 36, 37 ו-38, שאינם שלנו.",
+      "image": "assets/evidence/krasnobrod_1849_birth_35_perla_libel.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Perla_Libel",
+        "Berek_Libel",
+        "Etla_Libel_Elder"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32684387",
+      "externalLabel": "szukajwarchiwach (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "35. Działo się w Mieście Krasnobrodzie, dnia trzynastego Wrze-\nśnia, Tysiąc osmset czterdziestego dziewiątego roku, o godzi-\nnie osmej zrana, Stawił się starozakonny Berko Libel\nKramarz w mieście Krasnobrodzie zamieszkały, lat czterdzie-\nści liczący, w obecności Świadkow starozakonnego Anzla\nBarana Szkolnika lat czterdziesci cztery, i Josfa Bank Wyro-\nbnika lat pięćdziesiąt siedem liczącego, tu w Krasnobrodzie\nzamieszkałych, i okazał nam dziecie płci żeńskiej urodzone\ntu w Krasnobrodzie na dniu piątym Września roku bieżącego\no godzinie piątej po południu, z małżonki jego Etli z El-\nbaumow lat trzydziesci pieć mającej, Ktoremu przy obrzedzie\nreligijnym nadane zostało imie Perla. Akt ten Stawającemu\ni świadkom przeczytany, i przez ojca oraz z świadkami podpi-\nsany został. -\n          Ojciec Berko Libel [חתימה בעברית]\nŚwiadkowie { Anzelm Baran [חתימה בעברית]\n           { Josef Bank [חתימה בעברית]\nUtrzymujący Akta Stanu Cywilnego Burmistrz\n          Wawrzyniec Nowak[?]",
+          "dir": "rtl"
+        }
+      ],
+      "translations": [
+        "נעשה בעיר קרסנוברוד ב-13 בספטמבר 1849, בשמונה בבוקר. התייצב היהודי ברקו ליבל, חנווני תושב קרסנוברוד, בן 40, בנוכחות העדים אנזל בארן, שמש בן 44, ויוסף בנק, פועל יומי בן 57, שניהם תושבי קרסנוברוד; והראה לנו תינוקת, שנולדה כאן בקרסנוברוד ב-5 בספטמבר השנה, בחמש אחר הצהריים, מאשתו אתלה לבית אלבאום, בת 35, ושבטקס הדתי ניתן לה השם פרלה. התעודה הוקראה למתייצב ולעדים, ונחתמה בידי האב יחד עם העדים."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "רישום לידה, קרסנוברוד, מעשה מס' 35, שנת 1849"
+        },
+        {
+          "field": "תאריך הרישום",
+          "value": "13 בספטמבר 1849, בשמונה בבוקר"
+        },
+        {
+          "field": "הילדה",
+          "value": "פרלה ליבל, נולדה 5 בספטמבר 1849 בחמש אחר הצהריים, בקרסנוברוד"
+        },
+        {
+          "field": "האב",
+          "value": "ברקו (ברק) ליבל, חנווני (kramarz), בן 40 לפי התעודה"
+        },
+        {
+          "field": "האם",
+          "value": "אתלה לבית אלבאום, בת 35"
+        },
+        {
+          "field": "עדים",
+          "value": "אנזל(ם) בארן, שמש, 44; יוסף בנק, פועל יומי, 57"
+        },
+        {
+          "field": "חתימות",
+          "value": "האב ושני העדים חתמו בעברית; הרשם הוא כבר לא יאן ויליניסקי אלא בורמיסטר אחר"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość, 88/777/0/2.1/23 (szukajwarchiwach, יחידה 32684387, סריקה 12)"
+        }
+      ],
+      "notes": [
+        "Significance\nפרלה היא הילדה התשיעית הידועה לנו של ברק ואתלה ליבל. התעודה כתובה בכתב יד ברור בהרבה משל שנות הארבעים המוקדמות, ולכן היא גם הראיה הנקייה ביותר מבין הארבע לכך שהאב הוא ברקו ולא וולף - שאלה שחשובה כאן, כי בקרסנוברוד של אותן שנים חיה משפחת ליבל שנייה.\n\nגם כאן חותמים אנשיל בארן ויוסף בנק (באון), אותם שני עדים של 1844, 1846 ו-1851. גילו של יוסף בנק בתעודה הזאת הוא 57 - שלוש שנים אחרי שנרשם בן 54 (1846) ושנתיים לפני שנרשם בן 69 (1851). הסתירה היא של הפקיד, לא שלנו."
       ]
     },
     {
@@ -21573,6 +22119,76 @@ window.GENEALOGY_DATA = {
       ],
       "notes": [
         "Significance\nאישוש ראשוני בלתי תלוי שני להורי דור 8 לייבה וחנה פריימן מאיזביצה: ברק פריימן (נולד ~1798, אופה) היה אחיו הצעיר של הרשק פריימן (נולד ~1787, נפטר 1854, מעשה 67). שתי תעודות הפטירה קובעות בנפרד ובבהירות כי שניהם בני המנוחים לייבה וחנה פריימן, ומקדימות את מועד פטירתם של לייבה וחנה ללפני אפריל 1850."
+      ]
+    },
+    {
+      "id": "doc_1851_birth_gitla_libel",
+      "title": "תעודת לידה #6 בקרסנוברוד (1851) - גיטלה ליבל",
+      "category": "civil_scan",
+      "date": "29 במרץ 1851 (הלידה: 20 במרץ 1851)",
+      "year": 1851,
+      "location": "krasnobrod",
+      "locationLabel": "קרסנוברוד, פולין",
+      "archive": "AP Zamość, 88/777/0/2.1/25 (szukajwarchiwach, יחידה 32684389, סריקה 4)",
+      "language": "פולנית בכתב יד",
+      "summary": "«ברקו ליבל, חנווני, בן 43 ... הראה לנו תינוקת שנולדה בקרסנוברוד ב-20 במרץ השנה בחמש אחר הצהריים, מאשתו אתלה לבית אלבאום בת 40, ושבטקס הדתי ניתן לה השם גיטלה». הצעירה מבין עשרת הילדים הידועים של ברק ואתלה. הסריקה היא כפולת עמודים ובה גם מעשים 3, 4 ו-5, שאינם שלנו.",
+      "image": "assets/evidence/krasnobrod_1851_birth_6_gitla_libel.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Gitla_Libel",
+        "Berek_Libel",
+        "Etla_Libel_Elder"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32684389",
+      "externalLabel": "szukajwarchiwach (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "6. Działo się w mieście Krasnobrodzie, dnia dwudziestego\ndziewiątego marca, Tysiąc osmset pięćdziesiąt pierw-\nszego roku o godzinie dwonastej w południe. Stawił\nsię Starozakonny Berko Libel Kramarz, liczący lat\nczterdziesci trzy, w mieście Krasnobrodzie zamieszkały\nw obecnosci Świadkow Starozakonnego Anzelma Ba-\nrana Szkolnika lat czterdziesci sześć, i Josfa Bank\nWyrobnika lat szescdziesiąt dziewięć liczącego, w\nmieście Krasnobrodzie zamieszkałych; i okazał nam\ndziecię płci żeńskiej, urodzone w mieście Krasno-\nbrodzie na dniu dwodziestym marca roku bieżącego\no godzinie piątej wieczorem, z małżonki jego Etli\nz Elbaumow lat czterdziesci mającej, Ktoremu przy\nobrzedzie religijnym nadane zostało imie Gitla.\nAkt ten stawającemu i świadkom przeczytany\ni przez Ojca wraz z Świadkami podpisany został.\n          Ojciec Berko Libel [חתימה בעברית]\nŚwiadkowie { Anzelm Baran [חתימה בעברית]\n           { Josef Bank [חתימה בעברית]\nUtrzymujący Akta Stanu Cywilnego Burmistrz\n          Wawrzyniec Nowak[?]",
+          "dir": "rtl"
+        }
+      ],
+      "translations": [
+        "נעשה בעיר קרסנוברוד ב-29 במרץ 1851, בשתים עשרה בצהריים. התייצב היהודי ברקו ליבל, חנווני, בן 43, תושב קרסנוברוד, בנוכחות העדים אנזלם בארן, שמש בן 46, ויוסף בנק, פועל יומי בן 69, שניהם תושבי קרסנוברוד; והראה לנו תינוקת, שנולדה בעיר קרסנוברוד ב-20 במרץ השנה, בחמש אחר הצהריים, מאשתו אתלה לבית אלבאום, בת 40, ושבטקס הדתי ניתן לה השם גיטלה. התעודה הוקראה למתייצב ולעדים, ונחתמה בידי האב יחד עם העדים."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "רישום לידה, קרסנוברוד, מעשה מס' 6, שנת 1851"
+        },
+        {
+          "field": "תאריך הרישום",
+          "value": "29 במרץ 1851, בשתים עשרה בצהריים"
+        },
+        {
+          "field": "הילדה",
+          "value": "גיטלה ליבל, נולדה 20 במרץ 1851 בחמש אחר הצהריים, בקרסנוברוד"
+        },
+        {
+          "field": "האב",
+          "value": "ברקו (ברק) ליבל, חנווני (kramarz), בן 43 לפי התעודה"
+        },
+        {
+          "field": "האם",
+          "value": "אתלה לבית אלבאום, בת 40"
+        },
+        {
+          "field": "עדים",
+          "value": "אנזלם בארן, שמש, 46; יוסף בנק, פועל יומי, 69"
+        },
+        {
+          "field": "חתימות",
+          "value": "האב ושני העדים חתמו בעברית"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość, 88/777/0/2.1/25 (szukajwarchiwach, יחידה 32684389, סריקה 4)"
+        }
+      ],
+      "notes": [
+        "Significance\nגיטלה היא הצעירה מבין עשרת הילדים הידועים לנו של ברק ואתלה ליבל, ולידתה סוגרת רצף של כשבע עשרה שנות לידות (1834-1851). אתלה הייתה אז בת 40 לפי התעודה.\n\nהתעודה היא הרביעית והאחרונה ברצף שחתומים עליו אנשיל בארן ויוסף בנק. לפי גילי האם לאורך הרצף - 35 (1844), 39 (1846), 35 (1849), 40 (1851) - גם אצלה הפקידים לא דייקו; תעודת נישואיה (1830, בת 20) מצביעה על לידה סביב 1810, כלומר ב-1851 הייתה בת כ-41. התאריכים מדויקים, הגילים לא."
       ]
     },
     {
@@ -22708,6 +23324,72 @@ window.GENEALOGY_DATA = {
       ],
       "notes": [
         "Significance\nהתעודה כותבת במפורש שיאנקל לייטרר הוא אחיה של מלכה, בתו של ברק, ומראה שאותו אדם נקרא באותו דף גם לייטרר וגם לייטר. רישום הפטירה של ברק מ-1857 (מעשה 7) מאשר את הקשר: הוא מונה את ילדיו יאנקל, רבקה ומלכה. אמה של מלכה היא חנה-לאה, וכנראה היא גם אמו של יאנקל, אף שבתעודת הנישואין שלו מ-1844 כתוב שם אחר, רבקה."
+      ]
+    },
+    {
+      "id": "doc_1863_death_rywka_jegerhorn",
+      "title": "תעודת פטירה #31 בזמושץ' (1863) - רבקה יגרהורן",
+      "category": "civil_scan",
+      "date": "11 במאי 1863 (הפטירה: 9 במאי 1863)",
+      "year": 1863,
+      "location": "zamosc",
+      "locationLabel": "זמושץ', פולין",
+      "archive": "AP Zamość, 88/788/0/1.3/24 (szukajwarchiwach, יחידה 32687917, סריקה 126)",
+      "language": "פולנית בכתב יד",
+      "summary": "«ב-9 בחודש בשמונה בבוקר נפטרה רבקה יגרהורן, בת שלושה חודשים, ילידת זמושץ', בתם של נוסן ושרה יגרהורן, בני זוג בנאים המתגוררים בזמושץ'». מגלה אחות קטנה של אסתר ליבה שלא ידענו עליה, והנקודה המאוחרת ביותר שבה נוסן ושרה מתועדים בחיים. הסריקה היא עמוד שלם ובו גם מעשים 29, 30 ו-32, שאינם שלנו.",
+      "image": "assets/evidence/zamosc_1863_death_31_rywka_jegerhorn.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Rywka_Jegerhorn",
+        "Nusyn_Jegerhorn",
+        "Sura_Burg"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32687917",
+      "externalLabel": "szukajwarchiwach (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "31. Działo się w Mieście Zamościu dnia Jedenastego Maja, Tysiąc osmset Szescdziesiątego trzeciego\nroku, o godzinie dziesiątey zrana, Stawili się Starozakonni Leyba Koenig Kramarz lat Siedm-\ndziesiąt jeden, i Icek Szatkiemer handlerz zboża handlarz zboża lat pięćdziesiąt osm liczący,\ntu w Zamościu zamieszkali, i oświadczyli że w dniu Dziewiątym bieżącego miesiąca i roku o go-\ndzinie osmey zrana, Umarła Rywka Jegerhorn miesięcy trzy maiąca, urodzona w Zamo-\nściu, corka Nusyna i Sury małżonkow Jegerhorn Mularzy w Zamościu zamieszkałych,\npo przekonaniu się naocznie o zeyściu Rywki Jegerhorn, Akt ten Stawaiącym przeczyta-\nny i przez tychże podpisany został. -\nLeyba Koenig\nIcek Szatkiemer [חתימה בעברית]\n                                        [חתימת הרשם, בלתי קריאה]",
+          "dir": "rtl"
+        }
+      ],
+      "translations": [
+        "נעשה בעיר זמושץ' ב-11 במאי 1863, בעשר בבוקר. התייצבו היהודים לייבה קניג, חנווני בן 71, ואיצק שאטקיימר, סוחר תבואה בן 58, תושבי זמושץ', והצהירו שב-9 בחודש הנוכחי, בשמונה בבוקר, נפטרה רבקה יגרהורן, בת שלושה חודשים, ילידת זמושץ', בתם של נוסן ושרה יגרהורן, בני זוג בנאים המתגוררים בזמושץ'. לאחר שנוכחו במו עיניהם בפטירתה של רבקה יגרהורן, הוקראה להם התעודה והם חתמו עליה."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "רישום פטירה, זמושץ', מעשה מס' 31, שנת 1863"
+        },
+        {
+          "field": "תאריך הרישום",
+          "value": "11 במאי 1863, בעשר בבוקר"
+        },
+        {
+          "field": "הנפטרת",
+          "value": "רבקה יגרהורן, בת שלושה חודשים (נולדה בערך פברואר 1863), ילידת זמושץ'"
+        },
+        {
+          "field": "תאריך הפטירה",
+          "value": "9 במאי 1863, בשמונה בבוקר"
+        },
+        {
+          "field": "ההורים",
+          "value": "נוסן ושרה יגרהורן, *בנאים (Mularzy), מתגוררים בזמושץ' - שניהם בחיים* במאי 1863"
+        },
+        {
+          "field": "מצהירים",
+          "value": "לייבה קניג, חנווני, 71; איצק שאטקיימר, סוחר תבואה, 58"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość, 88/788/0/1.3/24 (szukajwarchiwach, יחידה 32687917, סריקה 126)"
+        }
+      ],
+      "notes": [
+        "Significance\nהתעודה מגלה ילדה שלא ידענו עליה: רבקה, אחותה הקטנה של אסתר ליבה, שנולדה בזמושץ' בערך בפברואר 1863 - שמונה עשרה שנה אחרי אסתר ליבה, ושבעה חודשים אחרי חתונתה של אסתר ליבה (ספטמבר 1862) - ומתה בת שלושה חודשים.\n\nהיא גם הנקודה המאוחרת ביותר שבה נוסן ושרה מתועדים בחיים. במאי 1863 שניהם עדיין בזמושץ' ועדיין בנאים. סריקה שיטתית של מפתחות הפטירה של זמושץ' לשנים 1862-1870 לא העלתה אף פטירה שלהם ואף «לאופר» כלשהו, כך שהם מתו אחרי 1870 או במקום אחר.\n\nתיקון למה שנרשם קודם: בני הזוג נקראו בשעתו «צבעים». הכתוב הוא **Mularzy - בנאים**, ואותה קריאה חוזרת בשתי התעודות האחרות של המשפחה (1842, 1845)."
       ]
     },
     {
@@ -33635,10 +34317,15 @@ window.GENEALOGY_DATA = {
         "doc_1828_death_mala_libel",
         "doc_1830_marriage_berek_libel_etla_elbaum",
         "doc_1831_death_tewel_elbaum",
+        "doc_1832_marriage_szmul_gortler_bina_langfeld",
         "doc_1833_death_lejba_libel",
         "doc_1842_marriage_lejzor_chaja",
         "doc_1843_birth_josef_libel",
+        "doc_1844_birth_rajzla_libel",
+        "doc_1846_birth_szloma_szmul_libel",
         "doc_1848_death_tewel_chaim",
+        "doc_1849_birth_perla_libel",
+        "doc_1851_birth_gitla_libel",
         "doc_1854_krasnobrod_death23_index_scan23",
         "doc_1854_death_ryfka",
         "doc_1855_death_zejftla_elbaum",
@@ -34045,10 +34732,11 @@ window.GENEALOGY_DATA = {
         "Col_Rachel_Aron",
         "Bella_Nadler",
         "Yaakov_Nadler",
-        "Rachel_Marko",
         "Rachel_Feibish",
+        "Rachel_Marko",
         "Shmuel_Feibish",
-        "Shimon_Marko"
+        "Shimon_Marko",
+        "Avraham_Unknown_Surname_Bucharest"
       ],
       "documents": [
         "doc_1912_socec_nadler_dudesti",
@@ -35118,7 +35806,10 @@ window.GENEALOGY_DATA = {
         "Frayda_Burak"
       ],
       "documents": [
-        "doc_1862_marriage_josef_libel_ester_jegerhorn"
+        "doc_1842_marriage_nusyn_laufer_sura_burak",
+        "doc_1845_birth_ester_liba_jegerhorn",
+        "doc_1862_marriage_josef_libel_ester_jegerhorn",
+        "doc_1863_death_rywka_jegerhorn"
       ],
       "firstYear": 1845
     },
