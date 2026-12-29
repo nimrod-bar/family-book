@@ -2980,7 +2980,8 @@ window.FAMILY_DATA = {
         "Yaakov_Nadler"
       ],
       "siblings": [
-        "Col_Hersch_Kubrick"
+        "Col_Hersch_Kubrick",
+        "Col_Marjem_Kubryk"
       ],
       "born": "",
       "died": "אחרי מרץ 1913",
@@ -7239,6 +7240,7 @@ window.FAMILY_DATA = {
       "father": null,
       "mother": null,
       "children": [
+        "Col_Marjem_Kubryk",
         "Col_Hersch_Kubrick",
         "Bella_Nadler"
       ],
@@ -7268,6 +7270,7 @@ window.FAMILY_DATA = {
       "father": null,
       "mother": null,
       "children": [
+        "Col_Marjem_Kubryk",
         "Col_Hersch_Kubrick",
         "Bella_Nadler"
       ],
@@ -7356,7 +7359,8 @@ window.FAMILY_DATA = {
       "children": [],
       "spouses": [],
       "siblings": [
-        "Bella_Nadler"
+        "Bella_Nadler",
+        "Col_Marjem_Kubryk"
       ],
       "born": "4 באפריל 1852, פרובוז'נה",
       "died": "31 באוגוסט 1916, ניו יורק",
@@ -7423,6 +7427,33 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Marjem_Kubryk": {
+      "id": "Col_Marjem_Kubryk",
+      "name": "מרים קובריק",
+      "living": false,
+      "probable": false,
+      "father": "Mendel_Kubryk",
+      "mother": "Chancie_Ester_Kubryk",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Bella_Nadler",
+        "Col_Hersch_Kubrick"
+      ],
+      "born": "בערך 1855, פרובוז'נה",
+      "died": "25 בנובמבר 1872, פרובוז'נה",
+      "places": [
+        "פרובוז'נה",
+        "גליציה"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
       "side": "father",
       "spouseLine": ""
     }

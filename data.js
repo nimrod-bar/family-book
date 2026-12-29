@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 29.12.2026 · 14:16
+// נבנה בתאריך: 29.12.2026 · 14:36
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -8,15 +8,15 @@ window.GENEALOGY_DATA = {
   "stats": {
     "generationsReached": 9,
     "earliestEra": "1760–1775 בקירוב",
-    "deceasedProfiled": 192,
-    "totalPeopleNodes": 225,
+    "deceasedProfiled": 193,
+    "totalPeopleNodes": 226,
     "strongSignalCount": 179,
     "moderateSignalCount": 13,
-    "scansArchived": 195,
+    "scansArchived": 196,
     "yizkorPhotosCount": 9,
     "provenPlaces": 21,
     "timelineEvents": 63,
-    "generatedAt": "29.12.2026 · 14:16"
+    "generatedAt": "29.12.2026 · 14:36"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -7507,7 +7507,8 @@ window.GENEALOGY_DATA = {
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
       "siblings": [
-        "Col_Hersch_Kubrick"
+        "Col_Hersch_Kubrick",
+        "Col_Marjem_Kubryk"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -7547,6 +7548,7 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1872_death_marjem_kubryk",
         "doc_1897_birth_chancie_ester_nadler",
         "doc_1899_birth_mindel_nadler",
         "doc_1902_birth_chawe_nadler",
@@ -18306,6 +18308,7 @@ window.GENEALOGY_DATA = {
       ],
       "marriageInfo": {},
       "children": [
+        "Col_Marjem_Kubryk",
         "Col_Hersch_Kubrick",
         "Bella_Nadler"
       ],
@@ -18318,7 +18321,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "אביהם של בלה נדלר ושל הירש קובריק, וסבה של מינה כהן. חייט בפרובוז'נה שבמזרח גליציה (היום אוקראינה).",
-      "biography": "מנדל קובריק ואשתו חנצ'ה אסתר הם הורי בלה נדלר. בנם הירש, גם הוא חייט, היגר לניו יורק, והוא סבא-רבא של במאי הקולנוע סטנלי קובריק. שמותיהם כתובים ברישומי הלידה של שלוש מבנותיה, חנצ'ה אסתר (1897), מינדל, היא מינה (1899), וחוה (1902): «בילה, בת מנדל וחנצ'ה אסתר קובריק, חייט, פרובוז'נה». מתי נולד ומתי נפטר לא ידוע: ספרי הרישום היהודיים של פרובוז'נה ששרדו בארכיון מתחילים ביוני 1890.",
+      "biography": "מנדל קובריק ואשתו חנצ'ה אסתר הם הורי בלה נדלר. בנם הירש, גם הוא חייט, היגר לניו יורק, והוא סבא-רבא של במאי הקולנוע סטנלי קובריק. שמותיהם כתובים ברישומי הלידה של שלוש מבנותיה, חנצ'ה אסתר (1897), מינדל, היא מינה (1899), וחוה (1902): «בילה, בת מנדל וחנצ'ה אסתר קובריק, חייט, פרובוז'נה». מתי נולד ומתי נפטר לא ידוע: ספרי הרישום היהודיים של פרובוז'נה ששרדו בארכיון מתחילים ביוני 1890. המשפחה גרה בפרובוז'נה בבית מספר 278: שם נפטרה בתו מרים בטיפוס ב-1872, בת 17, ושם נולדו 25 שנים אחר כך נכדותיו, בנותיה של בלה.",
       "vitals": [
         {
           "field": "דור",
@@ -18354,6 +18357,7 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1872_death_marjem_kubryk",
         "doc_1897_birth_chancie_ester_nadler",
         "doc_1899_birth_mindel_nadler",
         "doc_1902_birth_chawe_nadler"
@@ -18387,6 +18391,7 @@ window.GENEALOGY_DATA = {
       ],
       "marriageInfo": {},
       "children": [
+        "Col_Marjem_Kubryk",
         "Col_Hersch_Kubrick",
         "Bella_Nadler"
       ],
@@ -18399,7 +18404,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "אמה של בלה נדלר וסבתה של מינה כהן, מפרובוז'נה שבמזרח גליציה. שם נעוריה, כהן, ידוע מרישום הפטירה של בנה הירש בניו יורק.",
-      "biography": "חנצ'ה אסתר הייתה אשתו של החייט מנדל קובריק. שמה כתוב ברישומי הלידה של נכדותיה בפרובוז'נה. ב-1897 נולדו לבנה הירש ולבתה בלה שתי תינוקות, ושתיהן נקראו בדיוק בשם הזה, חנצ'ה אסתר. אצל יהודי אירופה נהוג לקרוא לילד על שם קרוב שכבר נפטר, ולכן כנראה הסבתא נפטרה לפני כן. ברישום הפטירה של הירש (ניו יורק, 1916) שמה הוא אסתר כהן.",
+      "biography": "חנצ'ה אסתר הייתה אשתו של החייט מנדל קובריק. שמה כתוב ברישומי הלידה של נכדותיה בפרובוז'נה. ב-1897 נולדו לבנה הירש ולבתה בלה שתי תינוקות, ושתיהן נקראו בדיוק בשם הזה, חנצ'ה אסתר. אצל יהודי אירופה נהוג לקרוא לילד על שם קרוב שכבר נפטר, ולכן כנראה הסבתא נפטרה לפני כן. ברישום הפטירה של הירש (ניו יורק, 1916) שמה הוא אסתר כהן. בתה מרים נפטרה בפרובוז'נה ב-1872, בת 17.",
       "vitals": [
         {
           "field": "דור",
@@ -18430,6 +18435,7 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1872_death_marjem_kubryk",
         "doc_1897_birth_chancie_ester_nadler",
         "doc_1899_birth_mindel_nadler",
         "doc_1902_birth_chawe_nadler"
@@ -18614,7 +18620,8 @@ window.GENEALOGY_DATA = {
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
       "siblings": [
-        "Bella_Nadler"
+        "Bella_Nadler",
+        "Col_Marjem_Kubryk"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -18805,6 +18812,78 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [
         "doc_1867_death_berko_libel"
+      ],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Marjem_Kubryk": {
+      "id": "Col_Marjem_Kubryk",
+      "nameHe": "מרים קובריק",
+      "nameOrig": "Marjem Kubryk · Probużna",
+      "initials": "מק",
+      "generation": 5,
+      "line": "cohen",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "proven",
+      "bornShort": "בערך 1855, פרובוז'נה",
+      "aliyahShort": "",
+      "diedShort": "25 בנובמבר 1872, פרובוז'נה",
+      "originShort": "פרובוז'נה, גליציה",
+      "occupationShort": "",
+      "father": "Mendel_Kubryk",
+      "mother": "Chancie_Ester_Kubryk",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Bella_Nadler",
+        "Col_Hersch_Kubrick"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "probuzna"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "בתם של מנדל וחנצ'ה אסתר קובריק ואחותה של בלה נדלר. נפטרה בטיפוס בגיל 17.",
+      "biography": "מרים קובריק נפטרה בפרובוז'נה ב-25 בנובמבר 1872, בת 17, מטיפוס. פנקס הפטירות של הקהילה היהודית בפרובוז'נה כותב: «מרים קובריק, בתו של מנדל קובריק», בית מספר 278. באותו בית עצמו, 25 שנים אחר כך, נולדו בנותיה של אחותה בלה. מרים היא דודתה של מינה כהן, שנולדה 27 שנים אחרי מותה.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 5",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "בערך 1855, פרובוז'נה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "פרובוז'נה, גליציה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "25 בנובמבר 1872, פרובוז'נה",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1872_death_marjem_kubryk"
       ],
       "sex": "F",
       "photos": []
@@ -21186,6 +21265,73 @@ window.GENEALOGY_DATA = {
       ],
       "notes": [
         "Genealogical Significance\n1. Unlocks Generation 7 Parents of Dawid Frysz: Proves Szloma Frysz and Chaja Ruchla of Łaszczów (г. Лащовъ) as Dawid's parents!\n2. Preserves Authentic 1869 Handwritten Signatures of Two Generation 7 Ancestors: Both Szloma Frysz (שלמה פריש) and Lejba Kryger (לייב קריגר) signed their own names in Hebrew cursive at the bottom of the marriage contract!\n3. Confirms Exact Birth Years & Town Split: Dawid was 19 in June 1869 (b. ca. 1849–1850 in Łaszczów — check JRI-Poland Łaszczów 1849 Birth Act #30!), while Dyna was 16 (b. 1852 in Tyszowce, Birth Act #27). Witness Moszko Borg (age 48, b. ca. 1821, synagogue beadle) is likely a brother or cousin of Malka née Borg!"
+      ]
+    },
+    {
+      "id": "doc_1872_death_marjem_kubryk",
+      "title": "פנקס הפטירות של פרובוז'נה (1872) - מרים קובריק, בת מנדל",
+      "category": "civil_scan",
+      "date": "25 בנובמבר 1872",
+      "year": 1872,
+      "location": "probuzna",
+      "locationLabel": "פרובוז'נה, גליציה (היום אוקראינה)",
+      "archive": "TsDIAL לבוב, פונד 701/1/294, עמוד 42 (פנקס פטירות של הקהילה היהודית בפרובוז'נה, 1817-1876)",
+      "language": "גרמנית בכתב יד",
+      "summary": "«25 בנובמבר 1872, בית 278, מרים קובריק, בתו של מנדל קובריק, נקבה, בת 17, טיפוס». זהו הרישום הראשון שנקרא במו עינינו על משפחת קובריק בפרובוז'נה. בית 278 הוא הבית שבו נולדו 25 שנים אחר כך בנותיה של בלה נדלר, אחותה.",
+      "image": "assets/evidence/probuzna_1872_death_marjem_kubryk.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Marjem_Kubryk",
+        "Mendel_Kubryk",
+        "Chancie_Ester_Kubryk",
+        "Bella_Nadler"
+      ],
+      "externalUrl": "https://archium.tsdial.archives.gov.ua/file-viewer/221237",
+      "externalLabel": "ארכיון TsDIAL (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "[כותרות הטור:] Zeit des Sterbens 1872. Monat | Haus Numer | Namen des Gestorbenen |\nGeschlecht: Männlich / Weiblich | Lebensjahre | Krankheit und Todesart\n[השורה:] den 25t November 1872 | 278 | Marjem Kubryk Tochter des Mendel Kubryk | = | 1. | 17. | Thyphus",
+          "dir": "rtl"
+        }
+      ],
+      "translations": [
+        "25 בנובמבר 1872, בית מספר 278: מרים קובריק, בתו של מנדל קובריק, נקבה, בת 17, טיפוס."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "רישום פטירה בפנקס הפטירות של הקהילה היהודית בפרובוז'נה, עמוד 42"
+        },
+        {
+          "field": "הנפטרת",
+          "value": "מרים (Marjem) קובריק, בת 17 (נולדה בערך ב-1855)"
+        },
+        {
+          "field": "תאריך",
+          "value": "25 בנובמבר 1872"
+        },
+        {
+          "field": "האב",
+          "value": "מנדל קובריק"
+        },
+        {
+          "field": "הבית",
+          "value": "מספר 278 בפרובוז'נה"
+        },
+        {
+          "field": "סיבת המוות",
+          "value": "טיפוס (Thyphus)"
+        },
+        {
+          "field": "הארכיון",
+          "value": "TsDIAL לבוב, פונד 701, סדרה 1, תיק 294 («פנקס מטריקות (פטירות) של הקהילה היהודית בפרובוז'נה», 1817-1876). פתוח לכול באינטרנט, בלי סיסמה"
+        }
+      ],
+      "notes": [
+        "Significance\nמרים היא בתם של מנדל קובריק וחנצ'ה אסתר, כלומר אחותה של בלה נדלר ודודתה של מינה כהן. עד עכשיו ידענו עליה רק מאילן יוחסין של חוקרים אחרים; זהו הרישום עצמו, והוא מאשר את התאריך, את שם האב ואת שנת הלידה בערך 1855.\n\nהבית מספר 278 הוא החוליה החשובה: 25 שנים אחר כך נולדו באותו בית בדיוק בנותיה של בלה נדלר, חנצ'ה אסתר (1897) וחוה (1902). אותו שם משפחה, אותה עיירה, אותו בית: זה מחזק מאוד את הקשר בין משפחת קובריק של מנדל ובין בלה, ודרכה גם את הקשר למשפחתו של הירש קובריק שהיגר לניו יורק.\n\nמרים נפטרה בטיפוס בגיל 17, כנראה במגפה. אחייניתה מינה נולדה 27 שנים אחריה."
       ]
     },
     {
@@ -31629,7 +31775,7 @@ window.GENEALOGY_DATA = {
       },
       "line": "cohen",
       "period": "1885 בקירוב – 1949",
-      "summary": "קהילת האם של שני ענפי הצד האמהי: משפחת הכהנים של דוב ומינה כהן (בנם רפאל יליד 1922 ואחיו פאני, יונל, דורה וחארי) ומשפחת שמעון ורחל ← אברהם וקלרה מרקו (ילדיהם פאולה/פנינה, סמל יצחק ולזר). דורה כהן נישאה לינקו, קרוב משפחה של פאולה מרקו! הורי מינה, יעקב ובלה נדלר, הגיעו לכאן מפרובוז'נה, וב-1913 גרו ברחוב דודשט 51.",
+      "summary": "קהילת האם של שני ענפי הצד האמהי: משפחת הכהנים של דוב ומינה כהן (בנם רפאל יליד 1922 ואחיו פאני, יונל, דורה וחארי) ומשפחת שמעון ורחל ← אברהם וקלרה מרקו (ילדיהם פאולה/פנינה, סמל יצחק ולזר). דורה כהן נישאה לינקו, קרוב משפחה של פאולה מרקו! הורי מינה, יעקב ובלה נדלר, הגיעו לכאן מפרובוז'נה, וב-1913 גרו ברחוב דודשט 51. בספר הכתובות של 1912 יש באותו רחוב שני חייטים בשם נדלר: יעקב בבית 59 ומוריץ בבית 55.",
       "archivalFond": "אתר «יזכור» (סמל יצחק מרקו, יליד בוקרשט); מניפסטים של ארכיון המדינה (1948 «דולורס», 1949 «טרנסילבניה»); מפקד בוקרשט 1942.",
       "links": [
         {
@@ -31649,6 +31795,18 @@ window.GENEALOGY_DATA = {
           "caption": "ילדים משחקים ברחוב מוצף בבוקרשט, שנות ה-30",
           "anecdote": "מראה יומיומי מבוקרשט של שנות ילדותם של פאולה, יצחק ולזר מרקו ושל ילדי משפחת כהן.",
           "credit": "Iosif Berman, Public domain, Wikimedia Commons"
+        },
+        {
+          "src": "family/img/place_bucharest_dudesti_queue_1941.jpg",
+          "caption": "תור ברחוב דודשטי, הרובע היהודי של בוקרשט, מאי 1941",
+          "anecdote": "זהו הרחוב של משפחת נדלר: ב-1912 היו בו שני חייטים בשם נדלר, יעקב בבית 59 ומוריץ בבית 55, וב-1913 גרו יעקב ובלה, הורי מינה, בבית 51. מימין נראה שלט של מספרה.",
+          "credit": "Landesarchiv Baden-Württemberg, Staatsarchiv Freiburg W 134 Nr. 031697b / Willy Pragher, CC BY 4.0"
+        },
+        {
+          "src": "family/img/place_bucharest_dudesti_barber_1941.jpg",
+          "caption": "מספרה שנבזזה ברחוב דודשטי, בפוגרום של ינואר 1941",
+          "anecdote": "בפוגרום של 21-23 בינואר 1941 נהרסו ונבזזו מאות חנויות יהודיות ברובע הזה, ובהן כמה עשרות מספרות. דוב כהן ובנו רפאל היו ספרים בבוקרשט. זו אינה המספרה שבתמונת המשפחה - שלט אחר, חנות אחרת.",
+          "credit": "Landesarchiv Baden-Württemberg, Staatsarchiv Freiburg W 134 Nr. 031380 / Willy Pragher, CC BY 4.0"
         },
         {
           "src": "family/img/place_bucharest_great_synagogue_today.jpg",
@@ -32872,10 +33030,12 @@ window.GENEALOGY_DATA = {
         "Bella_Nadler",
         "Col_Hersch_Kubrick",
         "Yaakov_Nadler",
+        "Col_Marjem_Kubryk",
         "Chancie_Ester_Kubryk",
         "Mendel_Kubryk"
       ],
       "documents": [
+        "doc_1872_death_marjem_kubryk",
         "doc_1897_birth_chancie_ester_nadler",
         "doc_1899_birth_mindel_nadler",
         "doc_1900_birth_josef_kubryk",
