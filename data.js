@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 29.12.2026 · 20:29
+// נבנה בתאריך: 29.12.2026 · 20:45
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -8,15 +8,15 @@ window.GENEALOGY_DATA = {
   "stats": {
     "generationsReached": 9,
     "earliestEra": "1760–1775 בקירוב",
-    "deceasedProfiled": 203,
-    "totalPeopleNodes": 236,
-    "strongSignalCount": 175,
+    "deceasedProfiled": 211,
+    "totalPeopleNodes": 244,
+    "strongSignalCount": 179,
     "moderateSignalCount": 13,
     "scansArchived": 204,
     "yizkorPhotosCount": 9,
     "provenPlaces": 21,
     "timelineEvents": 63,
-    "generatedAt": "29.12.2026 · 20:29"
+    "generatedAt": "29.12.2026 · 20:45"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -17555,7 +17555,11 @@ window.GENEALOGY_DATA = {
         "Col_Mala_Libel",
         "Col_Ruchla_Libel",
         "Col_Chaja_Libel",
-        "Col_Lejba_Libel"
+        "Col_Lejba_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -17715,7 +17719,11 @@ window.GENEALOGY_DATA = {
         "Col_Ruchla_Libel",
         "Col_Chaja_Libel",
         "Col_Lejba_Libel",
-        "Josef_Libel"
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -17728,7 +17736,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "חנווני בקרסנוברוד, אביו של יוסף ליבל. נישא לאתלה אלבאום בינואר 1830.",
-      "biography": "ברק ליבל נולד בקרסנוברוד בערך ב-1807, בנם של לייבה ומלה ליבל. ב-12 בינואר 1830, בן 23, נישא שם לאתלה אלבאום בת ה-20; שני האבות נכחו בטקס וחתמו על התעודה בכתב ידם. באותה תעודה הוא נרשם «סוחר», ואביו «מחזיק מסחר בתבואה». כשנפטר אביו ב-1833 ירש ברק את העסק: בינואר 1834, בלידת בנו הראשון, הוא «סוחר תבואה» - ומ-1836 ואילך, בכל תעודה, «חנווני». ידועים לנו שישה מילדיו: מושקו תיוול (1834), מלה (1836), רוחלה (1838), חיה (1839), לייבה (1840) ויוסף (1843). ב-10 בספטמבר 1862 נכח בחתונת יוסף בזמושץ' וחתם באותיות עבריות: «בעריל ליבל». הוא נפטר בקרסנוברוד ב-28 בנובמבר 1867, אלמן בן 59.",
+      "biography": "ברק ליבל נולד בקרסנוברוד בערך ב-1807, בנם של לייבה ומלה ליבל. ב-12 בינואר 1830, בן 23, נישא שם לאתלה אלבאום בת ה-20; שני האבות נכחו בטקס וחתמו על התעודה בכתב ידם. באותה תעודה הוא נרשם «סוחר», ואביו «מחזיק מסחר בתבואה». כשנפטר אביו ב-1833 ירש ברק את העסק: בינואר 1834, בלידת בנו הראשון, הוא «סוחר תבואה» - ומ-1836 ואילך, בכל תעודה, «חנווני». ידועים לנו עשרה מילדיו, כולם מאותה אישה: מושקו תיוול (1834), מלה (1836), רוחלה (1838), חיה (1839), לייבה (1840), יוסף (1843), רייזלה (1844), שלמה שמואל (1846), פרלה (1849) וגיטלה (1851). בכל אחת מהלידות האלה הוא בא בעצמו אל הפקיד וחתם. בשנות ה-30 חיה בקרסנוברוד גם משפחת ליבל שנייה - וולף ליבל ואשתו, שגם היא נקראה אתלה - ולכן בדקנו כל שנה בנפרד; באינדקסים של 1844 עד 1851 מופיע «ליבל» אחד בלבד בכל שנה, וכל ארבע הלידות האלה הן שלו ושל אתלה שלנו. ב-10 בספטמבר 1862 נכח בחתונת יוסף בזמושץ' וחתם באותיות עבריות: «בעריל ליבל». הוא נפטר בקרסנוברוד ב-28 בנובמבר 1867, אלמן בן 59.",
       "vitals": [
         {
           "field": "דור",
@@ -17805,7 +17813,11 @@ window.GENEALOGY_DATA = {
         "Col_Ruchla_Libel",
         "Col_Chaja_Libel",
         "Col_Lejba_Libel",
-        "Josef_Libel"
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -17816,7 +17828,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "אשתו של ברק ליבל ואמו של יוסף. בתם של תיוול וזייפטלה אלבאום מקרסנוברוד.",
-      "biography": "אתלה אלבאום נישאה לברק ליבל בקרסנוברוד ב-12 בינואר 1830, בת 20, «רווקה שחיה עד כה אצל הוריה». הוריה, תיוול וזייפטלה אלבאום, היו שניהם בחיים באותו יום, ואביה חתם על התעודה. בשתיים מתעודות הלידה של ילדיה הפקיד כותב את שמה במלואו - «אתלה לבית אלבאום» - ולכן הקשר בין שתי המשפחות כתוב על הדף ואינו מסקנה. ידועים לנו שישה ילדים שלה. היא הייתה בחיים ב-21 במרץ 1855, כשנפטרה בתה מלה, ובספטמבר 1862, בחתונת בנה יוסף, כבר לא הייתה בחיים - כך שהיא נפטרה באחת משבע השנים שביניהן. את רישום הפטירה שלה עדיין לא מצאנו, ובכל שנה בטווח הזה כבר חיפשנו את השם «ליבל»; ייתכן שהיא רשומה בשם נעוריה או באיות משובש.",
+      "biography": "אתלה אלבאום נישאה לברק ליבל בקרסנוברוד ב-12 בינואר 1830, בת 20, «רווקה שחיה עד כה אצל הוריה». הוריה, תיוול וזייפטלה אלבאום, היו שניהם בחיים באותו יום, ואביה חתם על התעודה. בשתיים מתעודות הלידה של ילדיה הפקיד כותב את שמה במלואו - «אתלה לבית אלבאום» - ולכן הקשר בין שתי המשפחות כתוב על הדף ואינו מסקנה. ידועים לנו עשרה ילדים שלה, בין 1834 ל-1853. היא הייתה בחיים ב-21 במרץ 1855, כשנפטרה בתה מלה, ובספטמבר 1862, בחתונת בנה יוסף, כבר לא הייתה בחיים - כך שהיא נפטרה באחת משבע השנים שביניהן. את רישום הפטירה שלה עדיין לא מצאנו, ובכל שנה בטווח הזה כבר חיפשנו את השם «ליבל»; ייתכן שהיא רשומה בשם נעוריה או באיות משובש.",
       "vitals": [
         {
           "field": "דור",
@@ -17859,8 +17871,8 @@ window.GENEALOGY_DATA = {
     },
     "Nusyn_Jegerhorn": {
       "id": "Nusyn_Jegerhorn",
-      "nameHe": "נוסן יגרהורן",
-      "nameOrig": "Nusyn Jegerhorn · זמושץ'",
+      "nameHe": "נוסן יגרהורן (לאופר)",
+      "nameOrig": "Nusyn Laufer, «nowo przybrane nazwisko» Jegerhorn · זמושץ'",
       "initials": "ני",
       "generation": 7,
       "line": "gurtler",
@@ -17869,19 +17881,21 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "לפני 1825",
+      "bornShort": "בערך 1820, זמושץ'",
       "aliyahShort": "",
       "diedShort": "אחרי ספטמבר 1862",
       "originShort": "זמושץ'",
-      "occupationShort": "בנאי",
-      "father": null,
-      "mother": null,
+      "occupationShort": "בעל מלאכה בזמושץ'",
+      "father": "Berek_Laufer",
+      "mother": "Ita_Laufer",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [
         "Sura_Burg"
       ],
-      "marriageInfo": {},
+      "marriageInfo": {
+        "Sura_Burg": "נישואין: 9 במרץ 1842, זמושץ' (#5)"
+      },
       "children": [
         "Ester_Liba_Jegerhorn"
       ],
@@ -17893,8 +17907,8 @@ window.GENEALOGY_DATA = {
         "zamosc"
       ],
       "primaryDoc": "",
-      "summaryHe": "אביה של אסתר ליבה ליבל, בנאי בזמושץ'.",
-      "biography": "נוסן יגרהורן היה בנאי בזמושץ'. ב-10 בספטמבר 1862 נכח בחתונת בתו אסתר ליבה עם יוסף ליבל, ובעוד שהחתן ואביו חתמו באותיות עבריות, נוסן חתם באותיות לטיניות (תעודה #35).",
+      "summaryHe": "אביה של אסתר ליבה ליבל. בעל מלאכה בזמושץ', ממשפחת לאופר.",
+      "biography": "ב-9 במרץ 1842 נישא בזמושץ' «נוסן לאופר, ובשמו החדש שאומץ - יגרהורן», בן 22 (תעודה #5). השורה הזאת פותרת את שם המשפחה: המשפחה נקראה לאופר, ויגרהורן הוא שם שאומץ זה לא מכבר - כנראה בעקבות חוק 1821 שחייב יהודי פולין הקונגרסאית לקבוע שם משפחה. הוריו, ברק ואיטה לאופר, כבר לא היו בחיים באותו יום. בתעודת 1842 מקצועו נכתב «malarz» (צַבָּע) ובתעודת 1862 «mularz» (בנאי) - שתי מילים שנבדלות באות אחת, וכנראה מדובר באותה מלאכה שהפקיד כתב פעמיים אחרת. ב-10 בספטמבר 1862 נכח בחתונת בתו אסתר ליבה עם יוסף ליבל, ובעוד שהחתן ואביו חתמו באותיות עבריות, נוסן חתם באותיות לטיניות (תעודה #35). הזיהוי בין שתי התעודות נשען על העיר, על שני השמות הפרטיים, על שם המשפחה ועל העובדה שבאינדקסים של 1834 ו-1836-1841 אין נוסן יגרהורן אחר - אך אין ביניהן הפניה מפורשת, ולכן הוא «כמעט ודאי» ולא «ודאי».",
       "vitals": [
         {
           "field": "דור",
@@ -17903,7 +17917,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "לידה",
-          "value": "לפני 1825",
+          "value": "בערך 1820, זמושץ'",
           "source": "ארכיון משפחתי"
         },
         {
@@ -17918,7 +17932,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "עיסוק",
-          "value": "בנאי",
+          "value": "בעל מלאכה בזמושץ'",
           "source": "ארכיון משפחתי"
         }
       ],
@@ -17937,8 +17951,8 @@ window.GENEALOGY_DATA = {
     },
     "Sura_Burg": {
       "id": "Sura_Burg",
-      "nameHe": "שרה יגרהורן (לבית בורג)",
-      "nameOrig": "Sura Jegerhorn née Burg / Borg · זמושץ'",
+      "nameHe": "שרה יגרהורן (לבית בוראק)",
+      "nameOrig": "Sura Jegerhorn née Burak · זמושץ'",
       "initials": "שי",
       "generation": 7,
       "line": "gurtler",
@@ -17947,19 +17961,21 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "לפני 1828",
+      "bornShort": "בערך 1824, זמושץ'",
       "aliyahShort": "",
       "diedShort": "אחרי ספטמבר 1862",
       "originShort": "זמושץ'",
       "occupationShort": "",
-      "father": null,
-      "mother": null,
+      "father": "Dawid_Burak",
+      "mother": "Frayda_Burak",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [
         "Nusyn_Jegerhorn"
       ],
-      "marriageInfo": {},
+      "marriageInfo": {
+        "Nusyn_Jegerhorn": "נישואין: 9 במרץ 1842, זמושץ' (#5)"
+      },
       "children": [
         "Ester_Liba_Jegerhorn"
       ],
@@ -17971,8 +17987,8 @@ window.GENEALOGY_DATA = {
         "zamosc"
       ],
       "primaryDoc": "",
-      "summaryHe": "אמה של אסתר ליבה ליבל, מזמושץ'.",
-      "biography": "שרה לבית בורג (או בורג' - Burg, Borg) הייתה אשתו של נוסן יגרהורן, בנאי בזמושץ'. שמה כתוב בתעודת הנישואין של בתה אסתר ליבה (1862, #35), ואז הייתה כנראה בחיים.",
+      "summaryHe": "אמה של אסתר ליבה ליבל. בת דוד בוראק מזמושץ'.",
+      "biography": "בתעודת הנישואין של בתה (1862) שמה נכתב «בורג» או «בורג'», ובתעודת הנישואין שלה עצמה (זמושץ', 9 במרץ 1842, תעודה #5) הוא נכתב במלואו: שורה בוראק, בת 18, בתו של דוד בוראק, פועל יומי בזמושץ', ושל פריידה שכבר נפטרה. «בורג» הוא כנראה קיצור של «בוראק» בכתב ידו של פקיד אחר, עשרים שנה אחר כך.",
       "vitals": [
         {
           "field": "דור",
@@ -17981,7 +17997,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "לידה",
-          "value": "לפני 1828",
+          "value": "בערך 1824, זמושץ'",
           "source": "ארכיון משפחתי"
         },
         {
@@ -19335,7 +19351,11 @@ window.GENEALOGY_DATA = {
         "Col_Ruchla_Libel",
         "Col_Chaja_Libel",
         "Col_Lejba_Libel",
-        "Josef_Libel"
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -19408,7 +19428,11 @@ window.GENEALOGY_DATA = {
         "Col_Ruchla_Libel",
         "Col_Chaja_Libel",
         "Col_Lejba_Libel",
-        "Josef_Libel"
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -19483,7 +19507,11 @@ window.GENEALOGY_DATA = {
         "Col_Mala_Libel",
         "Col_Chaja_Libel",
         "Col_Lejba_Libel",
-        "Josef_Libel"
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -19556,7 +19584,11 @@ window.GENEALOGY_DATA = {
         "Col_Mala_Libel",
         "Col_Ruchla_Libel",
         "Col_Lejba_Libel",
-        "Josef_Libel"
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -19629,7 +19661,11 @@ window.GENEALOGY_DATA = {
         "Col_Mala_Libel",
         "Col_Ruchla_Libel",
         "Col_Chaja_Libel",
-        "Josef_Libel"
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -19669,6 +19705,598 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [],
       "sex": "M",
+      "photos": []
+    },
+    "Col_Rajzla_Libel": {
+      "id": "Col_Rajzla_Libel",
+      "nameHe": "רייזלה ליבל",
+      "nameOrig": "Rajzla Libel · קרסנוברוד",
+      "initials": "רל",
+      "generation": 6,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "proven",
+      "bornShort": "22 ביוני 1844, קרסנוברוד",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "",
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel",
+        "Josef_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "בתם של ברק ואתלה ליבל, אחותו של יוסף.",
+      "biography": "רייזלה נולדה בקרסנוברוד ב-22 ביוני 1844 (תעודה #23). אביה, חנווני בן 36, בא לרשום אותה בעצמו וחתם על הדף; אמה אתלה הייתה אז בת 35. מה עלה בגורלה עדיין לא ידוע.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "22 ביוני 1844, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Szloma_Szmul_Libel": {
+      "id": "Col_Szloma_Szmul_Libel",
+      "nameHe": "שלמה שמואל ליבל",
+      "nameOrig": "Szloma Szmul Libel · קרסנוברוד",
+      "initials": "של",
+      "generation": 6,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "proven",
+      "bornShort": "15 ביוני 1846, קרסנוברוד",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "",
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel",
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "בנם של ברק ואתלה ליבל, אחיו של יוסף.",
+      "biography": "שלמה שמואל נולד בקרסנוברוד ב-15 ביוני 1846 (תעודה #26). אביו, חנווני, בא לרשום אותו בעצמו וחתם, ולידו אותם שני עדים שחוזרים בכל לידות המשפחה באותן שנים - אנשל באראן ויוסף באנק. מה עלה בגורלו עדיין לא ידוע.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "15 ביוני 1846, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "M",
+      "photos": []
+    },
+    "Col_Perla_Libel": {
+      "id": "Col_Perla_Libel",
+      "nameHe": "פרלה ליבל",
+      "nameOrig": "Perla Libel · קרסנוברוד",
+      "initials": "פל",
+      "generation": 6,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "proven",
+      "bornShort": "5 בספטמבר 1849, קרסנוברוד",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "",
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel",
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Gitla_Libel"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "בתם של ברק ואתלה ליבל, אחותו של יוסף.",
+      "biography": "פרלה נולדה בקרסנוברוד ב-5 בספטמבר 1849 (תעודה #35). אביה החנווני רשם אותה בעצמו. מה עלה בגורלה עדיין לא ידוע.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "5 בספטמבר 1849, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Gitla_Libel": {
+      "id": "Col_Gitla_Libel",
+      "nameHe": "גיטלה ליבל",
+      "nameOrig": "Gitla Libel · קרסנוברוד",
+      "initials": "גל",
+      "generation": 6,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "proven",
+      "bornShort": "20 במרץ 1851, קרסנוברוד",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "",
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel",
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "בתם של ברק ואתלה ליבל, הצעירה מבין עשרת הילדים הידועים לנו.",
+      "biography": "גיטלה נולדה בקרסנוברוד ב-20 במרץ 1851 (תעודה #6), הילדה האחרונה הידועה לנו של ברק ואתלה - אמה הייתה אז בת 40. אביה, חנווני בן 43, רשם אותה בעצמו. מה עלה בגורלה עדיין לא ידוע.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 6",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "20 במרץ 1851, קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "F",
+      "photos": []
+    },
+    "Berek_Laufer": {
+      "id": "Berek_Laufer",
+      "nameHe": "ברק לאופר",
+      "nameOrig": "Berek Laufer · זמושץ'",
+      "initials": "בל",
+      "generation": 8,
+      "line": "gurtler",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לא ידוע",
+      "aliyahShort": "",
+      "diedShort": "לפני מרץ 1842",
+      "originShort": "זמושץ'",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Ita_Laufer"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Nusyn_Jegerhorn"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "zamosc"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אביו של נוסן. המשפחה נקראה לאופר לפני שאימצה את השם יגרהורן.",
+      "biography": "ברק לאופר היה אביו של נוסן, חמיה של אסתר ליבה. שמו מופיע פעם אחת, בתעודת הנישואין של בנו בזמושץ' במרץ 1842, שבה נרשם שהוא ואשתו איטה כבר אינם בחיים. אותה תעודה היא גם המקום היחיד שבו כתוב שם המשפחה המקורי - לאופר.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 8",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "זמושץ'",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לפני מרץ 1842",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "M",
+      "photos": []
+    },
+    "Ita_Laufer": {
+      "id": "Ita_Laufer",
+      "nameHe": "איטה לאופר",
+      "nameOrig": "Ita Laufer · זמושץ'",
+      "initials": "אל",
+      "generation": 8,
+      "line": "gurtler",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לא ידוע",
+      "aliyahShort": "",
+      "diedShort": "לפני מרץ 1842",
+      "originShort": "זמושץ'",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Berek_Laufer"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Nusyn_Jegerhorn"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "zamosc"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אמו של נוסן, מזמושץ'.",
+      "biography": "איטה לאופר, אמו של נוסן, כבר לא הייתה בחיים כשבנה נישא במרץ 1842. זה כל מה שתעודת הנישואין מספרת עליה.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 8",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "זמושץ'",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לפני מרץ 1842",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "F",
+      "photos": []
+    },
+    "Dawid_Burak": {
+      "id": "Dawid_Burak",
+      "nameHe": "דוד בוראק",
+      "nameOrig": "Dawid Burak · זמושץ'",
+      "initials": "דב",
+      "generation": 8,
+      "line": "gurtler",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לא ידוע",
+      "aliyahShort": "",
+      "diedShort": "אחרי מרץ 1842",
+      "originShort": "זמושץ'",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Frayda_Burak"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Sura_Burg"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "zamosc"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אביה של שרה, פועל יומי בזמושץ'.",
+      "biography": "דוד בוראק היה פועל יומי (wyrobnik) בזמושץ'. במרץ 1842, כשבתו שורה נישאה לנוסן, הוא היה בחיים ונכח ברישום; אשתו פריידה כבר נפטרה.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 8",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "זמושץ'",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "אחרי מרץ 1842",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "M",
+      "photos": []
+    },
+    "Frayda_Burak": {
+      "id": "Frayda_Burak",
+      "nameHe": "פריידה בוראק",
+      "nameOrig": "Frayda Burak · זמושץ'",
+      "initials": "פב",
+      "generation": 8,
+      "line": "gurtler",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לא ידוע",
+      "aliyahShort": "",
+      "diedShort": "לפני מרץ 1842",
+      "originShort": "זמושץ'",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Dawid_Burak"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Sura_Burg"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "zamosc"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אמה של שרה, מזמושץ'.",
+      "biography": "פריידה בוראק, אמה של שרה, נפטרה לפני מרץ 1842 - כך כתוב בתעודת הנישואין של בתה. שם משפחתה שלה אינו ידוע.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 8",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "זמושץ'",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לפני מרץ 1842",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "F",
       "photos": []
     }
   },
@@ -32619,7 +33247,11 @@ window.GENEALOGY_DATA = {
         "Col_Mala_Libel",
         "Col_Ruchla_Libel",
         "Col_Chaja_Libel",
-        "Col_Lejba_Libel"
+        "Col_Lejba_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
       ]
     },
     {
@@ -32716,6 +33348,7 @@ window.GENEALOGY_DATA = {
         "Yaakov_Gurtler",
         "Mindl_Gurtler",
         "Ester_Liba_Jegerhorn",
+        "Col_Gitla_Libel",
         "Wolf_Gortler",
         "Col_Chaja_Libel",
         "Josef_Libel",
@@ -32723,7 +33356,10 @@ window.GENEALOGY_DATA = {
         "Col_Moszko_Tewel_Libel",
         "Col_Mala_Libel",
         "Perla_Buterman_Gortler",
+        "Col_Perla_Libel",
         "Col_Ruchla_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
         "Etla_Libel_Elder",
         "Berek_Libel",
         "Chaja_Kornblit_Gortler",
@@ -34219,8 +34855,12 @@ window.GENEALOGY_DATA = {
         "Chaja_Kornblit_Gortler",
         "Nusyn_Jegerhorn",
         "Sura_Burg",
+        "Ita_Laufer",
+        "Berek_Laufer",
+        "Dawid_Burak",
         "Hena_Kornblit",
-        "Jakob_Kornblit"
+        "Jakob_Kornblit",
+        "Frayda_Burak"
       ],
       "documents": [
         "doc_1862_marriage_josef_libel_ester_jegerhorn"

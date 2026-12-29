@@ -6979,7 +6979,11 @@ window.FAMILY_DATA = {
         "Col_Mala_Libel",
         "Col_Ruchla_Libel",
         "Col_Chaja_Libel",
-        "Col_Lejba_Libel"
+        "Col_Lejba_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
       ],
       "born": "16 בינואר 1843, קרסנוברוד",
       "died": "אחרי ינואר 1897",
@@ -7035,7 +7039,11 @@ window.FAMILY_DATA = {
         "Col_Ruchla_Libel",
         "Col_Chaja_Libel",
         "Col_Lejba_Libel",
-        "Josef_Libel"
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
       ],
       "spouses": [
         "Etla_Libel_Elder"
@@ -7069,7 +7077,11 @@ window.FAMILY_DATA = {
         "Col_Ruchla_Libel",
         "Col_Chaja_Libel",
         "Col_Lejba_Libel",
-        "Josef_Libel"
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
       ],
       "spouses": [
         "Berek_Libel"
@@ -7090,11 +7102,11 @@ window.FAMILY_DATA = {
     },
     "Nusyn_Jegerhorn": {
       "id": "Nusyn_Jegerhorn",
-      "name": "נוסן יגרהורן",
+      "name": "נוסן יגרהורן (לאופר)",
       "living": false,
       "probable": false,
-      "father": null,
-      "mother": null,
+      "father": "Berek_Laufer",
+      "mother": "Ita_Laufer",
       "children": [
         "Ester_Liba_Jegerhorn"
       ],
@@ -7102,12 +7114,12 @@ window.FAMILY_DATA = {
         "Sura_Burg"
       ],
       "siblings": [],
-      "born": "לפני 1825",
+      "born": "בערך 1820, זמושץ'",
       "died": "אחרי ספטמבר 1862",
       "places": [
         "זמושץ'"
       ],
-      "story": "נוסן יגרהורן הוא אבא של אסתר ליבה. הוא היה בנאי בזמושץ' לפני יותר מ-150 שנה, ובנה בתים מלבנים. בשנת 1862 בא לחתונה של הבת שלו וחתם על הדף.",
+      "story": "נוסן הוא אבא של אסתר ליבה. בזמושץ' הוא עבד בבנייה ובצביעה של בתים לפני יותר מ-150 שנה. בדף החתונה שלו, משנת 1842, כתוב סוד קטן: קודם קראו למשפחה לאופר, ורק אחר כך היא קיבלה את השם יגרהורן. בשנת 1862 בא לחתונה של הבת שלו וחתם על הדף.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -7117,11 +7129,11 @@ window.FAMILY_DATA = {
     },
     "Sura_Burg": {
       "id": "Sura_Burg",
-      "name": "שרה יגרהורן (לבית בורג)",
+      "name": "שרה יגרהורן (לבית בוראק)",
       "living": false,
       "probable": false,
-      "father": null,
-      "mother": null,
+      "father": "Dawid_Burak",
+      "mother": "Frayda_Burak",
       "children": [
         "Ester_Liba_Jegerhorn"
       ],
@@ -7129,12 +7141,12 @@ window.FAMILY_DATA = {
         "Nusyn_Jegerhorn"
       ],
       "siblings": [],
-      "born": "לפני 1828",
+      "born": "בערך 1824, זמושץ'",
       "died": "אחרי ספטמבר 1862",
       "places": [
         "זמושץ'"
       ],
-      "story": "שרה היא אמא של אסתר ליבה. לפני החתונה קראו לה שרה בורג. בספר הנישואין משנת 1862 כתוב שהיא ובעלה נוסן עבדו שניהם בבנייה בזמושץ'.",
+      "story": "שרה היא אמא של אסתר ליבה. לפני החתונה קראו לה שרה בוראק, והיא הייתה בת 18 ביום שהתחתנה עם נוסן בזמושץ'. אבא שלה, דוד, עבד בעבודות יום בעיר.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -7624,7 +7636,11 @@ window.FAMILY_DATA = {
         "Col_Ruchla_Libel",
         "Col_Chaja_Libel",
         "Col_Lejba_Libel",
-        "Josef_Libel"
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
       ],
       "born": "29 בינואר 1834, קרסנוברוד",
       "died": "",
@@ -7653,7 +7669,11 @@ window.FAMILY_DATA = {
         "Col_Ruchla_Libel",
         "Col_Chaja_Libel",
         "Col_Lejba_Libel",
-        "Josef_Libel"
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
       ],
       "born": "16 באפריל 1836, קרסנוברוד",
       "died": "21 במרץ 1855, קרסנוברוד",
@@ -7682,7 +7702,11 @@ window.FAMILY_DATA = {
         "Col_Mala_Libel",
         "Col_Chaja_Libel",
         "Col_Lejba_Libel",
-        "Josef_Libel"
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
       ],
       "born": "5 באפריל 1838, קרסנוברוד",
       "died": "",
@@ -7711,7 +7735,11 @@ window.FAMILY_DATA = {
         "Col_Mala_Libel",
         "Col_Ruchla_Libel",
         "Col_Lejba_Libel",
-        "Josef_Libel"
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
       ],
       "born": "20 במאי 1839, קרסנוברוד",
       "died": "",
@@ -7740,7 +7768,11 @@ window.FAMILY_DATA = {
         "Col_Mala_Libel",
         "Col_Ruchla_Libel",
         "Col_Chaja_Libel",
-        "Josef_Libel"
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
       ],
       "born": "18 בנובמבר 1840, קרסנוברוד",
       "died": "",
@@ -7752,6 +7784,246 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Rajzla_Libel": {
+      "id": "Col_Rajzla_Libel",
+      "name": "רייזלה ליבל",
+      "living": false,
+      "probable": false,
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel",
+        "Josef_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
+      ],
+      "born": "22 ביוני 1844, קרסנוברוד",
+      "died": "",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Szloma_Szmul_Libel": {
+      "id": "Col_Szloma_Szmul_Libel",
+      "name": "שלמה שמואל ליבל",
+      "living": false,
+      "probable": false,
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel",
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Perla_Libel",
+        "Col_Gitla_Libel"
+      ],
+      "born": "15 ביוני 1846, קרסנוברוד",
+      "died": "",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Perla_Libel": {
+      "id": "Col_Perla_Libel",
+      "name": "פרלה ליבל",
+      "living": false,
+      "probable": false,
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel",
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Gitla_Libel"
+      ],
+      "born": "5 בספטמבר 1849, קרסנוברוד",
+      "died": "",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Gitla_Libel": {
+      "id": "Col_Gitla_Libel",
+      "name": "גיטלה ליבל",
+      "living": false,
+      "probable": false,
+      "father": "Berek_Libel",
+      "mother": "Etla_Libel_Elder",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Col_Moszko_Tewel_Libel",
+        "Col_Mala_Libel",
+        "Col_Ruchla_Libel",
+        "Col_Chaja_Libel",
+        "Col_Lejba_Libel",
+        "Josef_Libel",
+        "Col_Rajzla_Libel",
+        "Col_Szloma_Szmul_Libel",
+        "Col_Perla_Libel"
+      ],
+      "born": "20 במרץ 1851, קרסנוברוד",
+      "died": "",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Berek_Laufer": {
+      "id": "Berek_Laufer",
+      "name": "ברק לאופר",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Nusyn_Jegerhorn"
+      ],
+      "spouses": [
+        "Ita_Laufer"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "לפני מרץ 1842",
+      "places": [
+        "זמושץ'"
+      ],
+      "story": "ברק לאופר הוא אבא של נוסן. הוא חי בזמושץ', ואת שמו אנחנו מכירים מדף אחד בלבד - דף החתונה של הבן שלו. באותו דף גם כתוב שם המשפחה הישן של המשפחה: לאופר.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Ita_Laufer": {
+      "id": "Ita_Laufer",
+      "name": "איטה לאופר",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Nusyn_Jegerhorn"
+      ],
+      "spouses": [
+        "Berek_Laufer"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "לפני מרץ 1842",
+      "places": [
+        "זמושץ'"
+      ],
+      "story": "איטה היא אמא של נוסן. היא חיה בזמושץ', ועל החיים שלה אנחנו יודעים רק שם - איטה לאופר.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Dawid_Burak": {
+      "id": "Dawid_Burak",
+      "name": "דוד בוראק",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Sura_Burg"
+      ],
+      "spouses": [
+        "Frayda_Burak"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "אחרי מרץ 1842",
+      "places": [
+        "זמושץ'"
+      ],
+      "story": "דוד בוראק הוא אבא של שרה. הוא עבד בעבודות יום בזמושץ', ובשנת 1842 הוא בא לחתונה של הבת שלו.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Frayda_Burak": {
+      "id": "Frayda_Burak",
+      "name": "פריידה בוראק",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Sura_Burg"
+      ],
+      "spouses": [
+        "Dawid_Burak"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "לפני מרץ 1842",
+      "places": [
+        "זמושץ'"
+      ],
+      "story": "פריידה היא אמא של שרה. היא חיה בזמושץ' לפני כמעט 200 שנה, ואנחנו מכירים רק את השם שלה.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
       "side": "father",
       "spouseLine": ""
     }
@@ -7864,6 +8136,10 @@ window.FAMILY_DATA = {
     "297": "Mala_Libel_Elder",
     "298": "Tewel_Elbaum",
     "299": "Zysla_Elbaum",
+    "300": "Berek_Laufer",
+    "301": "Ita_Laufer",
+    "302": "Dawid_Burak",
+    "303": "Frayda_Burak",
     "304": "Wolw_Lajterer",
     "305": "Malka_Lajterer",
     "576": "Wolf_Gortler_Elder",
@@ -8041,6 +8317,10 @@ window.FAMILY_DATA = {
     "297": "gurtler",
     "298": "gurtler",
     "299": "gurtler",
+    "300": "gurtler",
+    "301": "gurtler",
+    "302": "gurtler",
+    "303": "gurtler",
     "304": "gurtler",
     "305": "gurtler",
     "576": "gurtler",
