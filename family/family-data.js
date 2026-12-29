@@ -7020,8 +7020,8 @@ window.FAMILY_DATA = {
       "name": "ברק ליבל",
       "living": false,
       "probable": false,
-      "father": null,
-      "mother": null,
+      "father": "Lejba_Libel_Elder",
+      "mother": "Mala_Libel_Elder",
       "children": [
         "Josef_Libel"
       ],
@@ -7029,8 +7029,8 @@ window.FAMILY_DATA = {
         "Etla_Libel_Elder"
       ],
       "siblings": [],
-      "born": "בערך 1805",
-      "died": "אחרי ספטמבר 1862",
+      "born": "בערך 1806",
+      "died": "28 בנובמבר 1867, קרסנוברוד",
       "places": [
         "קרסנוברוד"
       ],
@@ -7371,6 +7371,60 @@ window.FAMILY_DATA = {
       "line": "neutral",
       "side": "father",
       "spouseLine": ""
+    },
+    "Lejba_Libel_Elder": {
+      "id": "Lejba_Libel_Elder",
+      "name": "לייבה ליבל",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Berek_Libel"
+      ],
+      "spouses": [
+        "Mala_Libel_Elder"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "לפני 1867",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "לייבה ליבל הוא אבא של ברק, שהייתה לו חנות בקרסנוברוד. הוא חי בעיירה הזאת לפני יותר מ-200 שנה, והוא האדם הכי רחוק שאנחנו מכירים בענף הזה של המשפחה. את השם שלו גילינו בדף שנכתב ביום שברק נפטר.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Mala_Libel_Elder": {
+      "id": "Mala_Libel_Elder",
+      "name": "מלה ליבל",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Berek_Libel"
+      ],
+      "spouses": [
+        "Lejba_Libel_Elder"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "לפני 1867",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "מלה ליבל היא אמא של ברק ואשתו של לייבה. היא גרה בקרסנוברוד לפני יותר מ-200 שנה. גם את שמה מצאנו בדף שנכתב ביום שהבן שלה נפטר, כשכבר לא הייתה בחיים.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "gurtler",
+      "side": "father",
+      "spouseLine": ""
     }
   },
   "fan": {
@@ -7477,6 +7531,8 @@ window.FAMILY_DATA = {
     "289": "Ryfka_Lerner_Gortler",
     "290": "Jakob_Kornblit",
     "291": "Hena_Kornblit",
+    "296": "Lejba_Libel_Elder",
+    "297": "Mala_Libel_Elder",
     "304": "Wolw_Lajterer",
     "305": "Malka_Lajterer",
     "576": "Wolf_Gortler_Elder",
@@ -7648,6 +7704,8 @@ window.FAMILY_DATA = {
     "289": "gurtler",
     "290": "gurtler",
     "291": "gurtler",
+    "296": "gurtler",
+    "297": "gurtler",
     "304": "gurtler",
     "305": "gurtler",
     "576": "gurtler",

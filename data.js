@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 29.12.2026 · 08:30
+// נבנה בתאריך: 29.12.2026 · 14:16
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -8,15 +8,15 @@ window.GENEALOGY_DATA = {
   "stats": {
     "generationsReached": 9,
     "earliestEra": "1760–1775 בקירוב",
-    "deceasedProfiled": 190,
-    "totalPeopleNodes": 223,
-    "strongSignalCount": 177,
+    "deceasedProfiled": 192,
+    "totalPeopleNodes": 225,
+    "strongSignalCount": 179,
     "moderateSignalCount": 13,
-    "scansArchived": 194,
+    "scansArchived": 195,
     "yizkorPhotosCount": 9,
     "provenPlaces": 21,
     "timelineEvents": 63,
-    "generatedAt": "29.12.2026 · 08:30"
+    "generatedAt": "29.12.2026 · 14:16"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -17587,6 +17587,7 @@ window.GENEALOGY_DATA = {
       "documents": [
         "doc_1843_birth_josef_libel",
         "doc_1862_marriage_josef_libel_ester_jegerhorn",
+        "doc_1867_death_berko_libel",
         "doc_1897_birth_ester_liba_libel"
       ],
       "sex": "M",
@@ -17680,13 +17681,13 @@ window.GENEALOGY_DATA = {
       "isHypothesis": false,
       "hypothesisOf": null,
       "evidenceTier": "strong_signal",
-      "bornShort": "בערך 1805",
+      "bornShort": "בערך 1806",
       "aliyahShort": "",
-      "diedShort": "אחרי ספטמבר 1862",
+      "diedShort": "28 בנובמבר 1867, קרסנוברוד",
       "originShort": "קרסנוברוד",
       "occupationShort": "חנווני",
-      "father": null,
-      "mother": null,
+      "father": "Lejba_Libel_Elder",
+      "mother": "Mala_Libel_Elder",
       "hypothesisFather": null,
       "hypothesisMother": null,
       "spouses": [
@@ -17705,7 +17706,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "אביו של יוסף ליבל, חנווני בקרסנוברוד.",
-      "biography": "ברק ליבל היה חנווני בקרסנוברוד. בינואר 1843, בן 38, רשם את לידת בנו יוסף (תעודה #2). ב-10 בספטמבר 1862 נכח בחתונה של יוסף בזמושץ' וחתם באותיות עבריות: «בעריל ליבל» (תעודה #35).",
+      "biography": "ברק ליבל היה חנווני בקרסנוברוד. בינואר 1843, בן 38, רשם את לידת בנו יוסף (תעודה #2). ב-10 בספטמבר 1862 נכח בחתונה של יוסף בזמושץ' וחתם באותיות עבריות: «בעריל ליבל» (תעודה #35). הוא נפטר בקרסנוברוד ב-28 בנובמבר 1867, אלמן בן 59 (תעודה #37), ורישום הפטירה מוסיף את שמות הוריו: לייבה ומלה ליבל, שכבר לא היו בחיים. התעודה אינה מזכירה אישה או ילדים, ולכן הזיהוי שלה עם ברק שלנו הוא כנראה, אבל חזק: אותו שם, אותה עיירה, אותו מקצוע ואלמן, בדיוק כמוהו.",
       "vitals": [
         {
           "field": "דור",
@@ -17714,7 +17715,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "לידה",
-          "value": "בערך 1805",
+          "value": "בערך 1806",
           "source": "ארכיון משפחתי"
         },
         {
@@ -17724,7 +17725,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "פטירה",
-          "value": "אחרי ספטמבר 1862",
+          "value": "28 בנובמבר 1867, קרסנוברוד",
           "source": "ארכיון משפחתי"
         },
         {
@@ -17742,7 +17743,8 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [
         "doc_1843_birth_josef_libel",
-        "doc_1862_marriage_josef_libel_ester_jegerhorn"
+        "doc_1862_marriage_josef_libel_ester_jegerhorn",
+        "doc_1867_death_berko_libel"
       ],
       "sex": "M",
       "photos": []
@@ -18659,6 +18661,152 @@ window.GENEALOGY_DATA = {
         "doc_1900_birth_josef_kubryk"
       ],
       "sex": "M",
+      "photos": []
+    },
+    "Lejba_Libel_Elder": {
+      "id": "Lejba_Libel_Elder",
+      "nameHe": "לייבה ליבל",
+      "nameOrig": "Lejba Libel · קרסנוברוד",
+      "initials": "לל",
+      "generation": 8,
+      "line": "gurtler",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לא ידוע",
+      "aliyahShort": "",
+      "diedShort": "לפני 1867",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Mala_Libel_Elder"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Berek_Libel"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אביו של ברק ליבל, הדור הקדום ביותר הידוע בענף ליבל.",
+      "biography": "לייבה ליבל ואשתו מלה הם הוריו של ברק ליבל, החנווני מקרסנוברוד. שמותיהם כתובים ברישום הפטירה של ברק, מדצמבר 1867: «בנם של לייבה ומלה ליבל, שניהם כבר לא היו בחיים». ברק נולד בערך ב-1806, ולכן לייבה ומלה חיו בקרסנוברוד בראשית המאה ה-19. אילן יוחסין של חוקרת אחרת מוסיף שמלה הייתה לבית בראיטנר ושלייבה נפטר ב-1833, אבל זה עדיין לא נקרא באף מסמך.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 8",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לפני 1867",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1867_death_berko_libel"
+      ],
+      "sex": "M",
+      "photos": []
+    },
+    "Mala_Libel_Elder": {
+      "id": "Mala_Libel_Elder",
+      "nameHe": "מלה ליבל",
+      "nameOrig": "Mala Libel · קרסנוברוד",
+      "initials": "מל",
+      "generation": 8,
+      "line": "gurtler",
+      "category": "direct",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "לא ידוע",
+      "aliyahShort": "",
+      "diedShort": "לפני 1867",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Lejba_Libel_Elder"
+      ],
+      "marriageInfo": {},
+      "children": [
+        "Berek_Libel"
+      ],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אמו של ברק ליבל מקרסנוברוד.",
+      "biography": "מלה ליבל הייתה אשתו של לייבה ליבל ואמו של ברק, החנווני מקרסנוברוד. שמה ידוע מרישום הפטירה של בנה, שנרשם בקרסנוברוד ב-1 בדצמבר 1867: שני ההורים כבר לא היו בחיים אז. אילן יוחסין של חוקרת אחרת קורא לה מלה בראיטנר, בת קיווה ולאה, אבל שם המשפחה הזה לא נקרא עדיין באף מסמך שלנו.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 8",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לפני 1867",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1867_death_berko_libel"
+      ],
+      "sex": "F",
       "photos": []
     }
   },
@@ -20666,6 +20814,69 @@ window.GENEALOGY_DATA = {
       ],
       "notes": [
         "Significance\nזהו ממצא חדש שלא היה ידוע במחקר: טמה, אישה מבית גורטלר שנולדה בקרסנוברוד בערך ב-1801, בתם של זוג מבוגר בשם לייזור וחיה גורטלר. אלה אינם לייזור גורטלר (דור 7) ואשתו חיה לבית קורנבליט, שהיו בחיים ביוני 1866 ונישאו רק ב-1842; זהו זוג מדור קדום יותר, אולי קרובי משפחה של טבל חיים גורטלר (דור 8) - הקשר עדיין לא מוכח. הדף נשמר באתר בגלל טמה; מעשה 2 שבו אינו נוגע למשפחה."
+      ]
+    },
+    {
+      "id": "doc_1867_death_berko_libel",
+      "title": "תעודת פטירה #37 בקרסנוברוד (1867) - ברק ליבל",
+      "category": "civil_scan",
+      "date": "28 בנובמבר 1867",
+      "year": 1867,
+      "location": "krasnobrod",
+      "locationLabel": "קרסנוברוד, פולין",
+      "archive": "AP Zamość, 88/777/0/2.1/41 (szukajwarchiwach, יחידה 32684405, סריקה 23)",
+      "language": "פולנית בכתב יד",
+      "summary": "«נפטר בעיר קרסנוברוד ברקו ליבל, אלמן, חנווני, בן 59, יליד קרסנוברוד ותושב העיר, בנם של לייבה ומלה ליבל, שניהם כבר לא בחיים». מכאן שני דברים: תאריך הפטירה של ברק, ושמות הוריו - הדור הקדום ביותר הידוע בענף ליבל.",
+      "image": "assets/evidence/krasnobrod_1867_death_37_berko_libel.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Berek_Libel",
+        "Lejba_Libel_Elder",
+        "Mala_Libel_Elder",
+        "Josef_Libel"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32684405",
+      "externalLabel": "szukajwarchiwach (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "37. Działo się w mieście Krasnobrodzie dnia pierwszego Grudnia tysiąc ośmset\nsześćdziesiątego siódmego roku o godzinie dziewiątej z rana. Stawili się Staro-\nzakonni Moszko Entner Dozorca Bożniczny lat czterdzieści ośm i Szloma Fecher\nSzkolnik lat trzydzieści siedm mający, tu w Krasnobrodzie zamieszkali, i oświad-\nczyli iż dnia dwudziestego ósmego Grudnia [sic] roku bieżącego o godzinie dru-\ngiej z rana umarł w mieście Krasnobrodzie Starozakonny Berko Libel, wdowiec,\nkramarz, lat pięćdziesiąt dziewięć mający, urodzony w mieście Krasnobrodzie\ni zamieszkały, syn Starozakonnych Lejby i Mali małżonków Liblów nieżyjących\nrodziców. Po przekonaniu się Naocznie o Zejściu Starozakonnego Berka Libel\nAkt ten Oznajmiającym Świadkom przeczytany i przez nich podpisany został.\n          Moszko Entner        Szloma Fecher",
+          "dir": "ltr"
+        }
+      ],
+      "translations": [
+        "נעשה בעיר קרסנוברוד ב-1 בדצמבר 1867 בתשע בבוקר. התייצבו היהודים מושקו אנטנר, גבאי בית הכנסת, בן 48, ושלמה פכר, שמש, בן 37, תושבי קרסנוברוד, והצהירו שב-28 בחודש, בשתיים לפנות בוקר, נפטר בעיר קרסנוברוד היהודי ברקו ליבל, אלמן, חנווני, בן 59, יליד קרסנוברוד ותושב העיר, בנם של היהודים לייבה ומלה ליבל, שניהם כבר לא היו בחיים. לאחר שנוכחו במו עיניהם בפטירתו, הוקראה התעודה לעדים ונחתמה בידיהם."
+      ],
+      "facts": [
+        {
+          "field": "סוג המסמך",
+          "value": "רישום פטירה, קרסנוברוד, מעשה מס' 37, שנת 1867"
+        },
+        {
+          "field": "הנפטר",
+          "value": "ברקו (ברק) ליבל, אלמן, חנווני, בן 59 (נולד בערך 1808)"
+        },
+        {
+          "field": "תאריך הפטירה",
+          "value": "28 בנובמבר 1867, בשתיים לפנות בוקר. בתעודה נכתב «דצמבר» בטעות, שהרי התעודה עצמה נרשמה ב-1 בדצמבר"
+        },
+        {
+          "field": "הורי הנפטר",
+          "value": "לייבה ומלה ליבל, שניהם כבר נפטרו"
+        },
+        {
+          "field": "עדים",
+          "value": "מושקו אנטנר, גבאי בית הכנסת, 48; שלמה פכר, שמש, 37"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość, 88/777/0/2.1/41 (szukajwarchiwach, יחידה 32684405, סריקה 23)"
+        }
+      ],
+      "notes": [
+        "Significance\nזהו כנראה ברק ליבל שלנו, אביו של יוסף ליבל וסבה של אתלה גורטלר: אותו שם, אותה עיירה, אותו מקצוע (חנווני, kramarz, גם ב-1843 וגם כאן), והוא אלמן - בדיוק כפי שנכתב בתעודת הנישואין של יוסף ב-1862, שבה האם כבר נפטרה והאב חי. התעודה אינה מזכירה אישה או ילדים, ולכן הזיהוי חזק אך לא מוכח.\n\nמה שהתעודה מוסיפה: הורי ברק, לייבה ומלה ליבל - דור שמונה בשושלת, הדור הקדום ביותר שידוע לנו בענף הזה; וגם תאריך הפטירה שלו, 28 בנובמבר 1867, במקום «אחרי ספטמבר 1862»."
       ]
     },
     {
@@ -23695,7 +23906,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "שם משפחה על השלט",
-          "value": "אין"
+          "value": "אין. הסימנים משני צדי השם הם כנראה מירכאות, ולכן «ברנרד» הוא שם של עסק"
         },
         {
           "field": "כתובת החנות",
@@ -23703,7 +23914,7 @@ window.GENEALOGY_DATA = {
         }
       ],
       "notes": [
-        "Significance\nדוב (ברנרד) כהן, אביו של רפאל כהן, היה ספר בבוקרשט, ולפי עדות המשפחה רפאל המשיך להפעיל את המספרה אחרי מות אביו (כנראה ב-1933). לכן ייתכן שזו המספרה של המשפחה, שנהרסה בפוגרום של ינואר 1941 תחת שם האב, אבל השלט אינו נושא שם משפחה והזיהוי לא הוכח. התמונה מוצגת כאן כרמז בלבד, וגם כעדות לאירועים שעברו על יהודי בוקרשט בזמן שמשפחת כהן חיה שם."
+        "Significance\nדוב (ברנרד) כהן, אביו של רפאל כהן, היה ספר בבוקרשט, ולפי עדות המשפחה רפאל המשיך להפעיל את המספרה אחרי מות אביו (כנראה ב-1933). לכן ייתכן שזו המספרה של המשפחה, שנהרסה בפוגרום של ינואר 1941 תחת שם האב, אבל השלט אינו נושא שם משפחה והזיהוי לא הוכח.\n\nמה נבדק (29.12.2026) ולא אישר את הזיהוי: ברשימת הנפגעים של הפוגרום בספרו של מתתיהו קארפ «הספר השחור» (1,107 שמות לפי רחוב, ובהם כ-41 ספרים) אין אף ספר בשם כהן, כהנא או ברנרד, ואין אף אחד ברחוב מרששטי 1. גם בספר הכתובות «סוצ'ק» של 1925, בפרק הספרים, אין כהן ואין ספר בשדרות מרששטי. הרשימות אינן מלאות, ורשומות לפי הבעלים הרשום, ולכן אין בכך שלילה מוחלטת. התמונה נשארת רמז בלבד, וגם עדות לאירועים שעברו על יהודי בוקרשט בזמן שמשפחת כהן חיה שם."
       ]
     },
     {
@@ -30965,7 +31176,9 @@ window.GENEALOGY_DATA = {
         "Josef_Libel",
         "Ester_Liba_Jegerhorn",
         "Berek_Libel",
-        "Etla_Libel_Elder"
+        "Etla_Libel_Elder",
+        "Lejba_Libel_Elder",
+        "Mala_Libel_Elder"
       ]
     },
     {
@@ -31072,6 +31285,8 @@ window.GENEALOGY_DATA = {
         "Hena_Kornblit",
         "Tewel_Chaim_Gortler",
         "Jakob_Kornblit",
+        "Lejba_Libel_Elder",
+        "Mala_Libel_Elder",
         "Ryfka_Lerner_Gortler",
         "Wolf_Gortler_Elder",
         "Tyta_Gortler"
@@ -31084,6 +31299,7 @@ window.GENEALOGY_DATA = {
         "doc_1854_death_ryfka",
         "doc_1866_marriage_gortler",
         "doc_1866_death_tema_elbaum_gortler",
+        "doc_1867_death_berko_libel",
         "doc_1890_marriage",
         "doc_1895_birth",
         "doc_1897_birth_ester_liba_libel",
