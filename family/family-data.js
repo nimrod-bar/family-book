@@ -193,7 +193,7 @@ window.FAMILY_DATA = {
         "David_Unknown_Surname_Krasnobrod"
       ],
       "siblings": [],
-      "born": "בערך 1872, פולין",
+      "born": "4 באפריל 1873, יוזפוב",
       "died": "9 באוקטובר 1955, חיפה",
       "places": [
         "יוזפוב",
