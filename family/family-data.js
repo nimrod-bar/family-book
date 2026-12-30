@@ -8912,6 +8912,16 @@ window.FAMILY_DATA = {
           "src": "img/map_lublin_region_1790s.jpg",
           "caption": "מפה עתיקה מסוף המאה ה-18 עם עיירות המשפחה בפולין",
           "credit": "F. J. J. von Reilly, Public domain, Wikimedia Commons"
+        },
+        {
+          "src": "img/place_tyszowce_street.jpg",
+          "caption": "רחוב השוק (טרגובה) בטישובצה",
+          "credit": "Bartosz Nadolski, CC0 (resized), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_tarnogrod_jewish_house.jpg",
+          "caption": "בית יהודי מעץ בטרנוגרוד, המאה ה-19",
+          "credit": "Qqerim, CC BY-SA 3.0 (resized), Wikimedia Commons"
         }
       ]
     },
@@ -8959,6 +8969,70 @@ window.FAMILY_DATA = {
           "src": "img/place_bilgoraj_market_1900s.jpg",
           "caption": "כיכר השוק בבילגוראי, לפני כ-120 שנה",
           "credit": "Public domain, Wikimedia Commons"
+        },
+        {
+          "src": "img/place_zamosc_rynek_1934.jpg",
+          "caption": "כיכר השוק הגדולה (רינק) בזמושץ', 1934",
+          "credit": "Jan Bułhak, Public domain, Wikimedia Commons"
+        },
+        {
+          "src": "img/place_zamosc_1903.jpg",
+          "caption": "הגגות של זמושץ' ומגדל העירייה, גלויה, 1903",
+          "credit": "S. Goldman (publisher), National Library of Poland, Public domain (cropped/resized), Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1861,
+      "toYear": 1879,
+      "place": "טורובין",
+      "textHe": "טורובין הייתה עיירה קטנה של בתי עץ, בדרך בין לובלין לזמושץ'. בה נולדה בערך ב-1861 שרה פייגה בראונשטיין, הסבתא רבתא של צפורה ברנבלט. בעיירה גרו אז כתשע מאות יהודים, ורבים מהם היו רוכלים, חנוונים וחייטים. בגיל שמונה עשרה בערך עזבה שרה פייגה לטרנוגרוד והתחתנה שם.",
+      "people": [
+        "Sura_Fajga_Braunsztajn",
+        "Wulf_Braunsztajn",
+        "Maryma_Rendler"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_turobin_rynek_2007.jpg",
+          "caption": "כיכר השוק בטורובין, 2007",
+          "credit": "Qqerim, CC BY-SA 3.0, Wikimedia Commons"
+        },
+        {
+          "src": "img/place_turobin_map1839.jpg",
+          "caption": "טורובין וסביבתה על מפה מ-1839",
+          "credit": "Topographic Map of the Kingdom of Poland, National Library of Poland, Public domain (cropped/resized), Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1877,
+      "toYear": 1897,
+      "place": "קשיבקה, ווהלין",
+      "textHe": "קשיבקה הייתה עיירה קטנה על גדת נהר הסטוכוד, בין קובל ללוצק. בה נולד משה ברד, סבא של רעייה קליימן, ואחריו אחיותיו ואחיו. ב-1897 חיו בעיירה 445 יהודים. העיר הגדולה של האזור הייתה קובל, ואליה נסעו ליריד, לרכבת ולבית הכנסת הגדול.",
+      "people": [
+        "Moshe_Bard",
+        "Zissel_Bard",
+        "Henia_Bard",
+        "Col_Lea_Bard_Fishbein",
+        "Col_Rivka_Bard",
+        "Col_Pinchas_Bard"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_kashivka_02_kovel_judengasse_1916.jpg",
+          "caption": "רחוב היהודים ובית הכנסת הגדול בקובל, עיר המחוז של קשיבקה, 1916",
+          "credit": "Public domain, Wikimedia Commons"
+        },
+        {
+          "src": "img/place_kashivka_01_map1916.jpg",
+          "caption": "קשיבקה על מפה צבאית אוסטרית, 1916",
+          "credit": "Austro-Hungarian Military Mapping Survey, Public domain (cropped), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_kashivka_03_kovel_synagogue_street_1916.jpg",
+          "caption": "ילדים ברחוב בקובל, עיר המחוז של קשיבקה, 1916",
+          "credit": "Public domain, Wikimedia Commons"
         }
       ]
     },
@@ -8998,6 +9072,53 @@ window.FAMILY_DATA = {
           "src": "img/map_volhynia_rafalowka_1913.jpg",
           "caption": "מפת ווהלין (1913) - רפאלובקה, קוסטופול ורובנה",
           "credit": "A. E. Ryabchenko & D. M. Rudnev, Public domain, Wikimedia Commons"
+        },
+        {
+          "src": "img/place_rafalowka_station.jpg",
+          "caption": "תחנת הרכבת ברפאלובקה, על קו קובל-סארני",
+          "credit": "Grzegorz Naumowicz, CC BY-SA 3.0 (resized), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_osowa_01_kostopol_tarbut_1933.jpg",
+          "caption": "בית הספר «תרבות» בקוסטופול, עיר המחוז של אוסובה, 1933",
+          "credit": "Tsurnamal family, CC BY-SA 3.0 (resized), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_osowa_02_kostopol_station.jpg",
+          "caption": "תחנת הרכבת של קוסטופול, עיר המחוז של אוסובה, גלויה ישנה",
+          "credit": "Public domain, Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1889,
+      "toYear": 1905,
+      "place": "פרובוז'נה",
+      "textHe": "פרובוז'נה הייתה עיירה קטנה עם בתים נמוכים וכיכר שוק רחבה. בכל יום שלישי היה בה שוק גדול, ואיכרים באו למכור שוורים. גרו בה הרבה בעלי מלאכה: סנדלרים, נפחים, אופה וזגגים, והכי הרבה חייטים.",
+      "people": [
+        "Yaakov_Nadler",
+        "Bella_Nadler",
+        "Mendel_Kubryk",
+        "Chancie_Ester_Kubryk",
+        "Mina_Cohen",
+        "Col_Chava_Weissman",
+        "Col_Rachel_Aron"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_probuzna_rynek_north_1906.jpg",
+          "caption": "כיכר השוק בפרובוז'נה, 1906",
+          "credit": "Public domain (resized), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_probuzna_rynek_shops_1906.jpg",
+          "caption": "חנויות בכיכר השוק, 1906",
+          "credit": "Public domain (resized), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_probuzna_synagogue_2024.jpg",
+          "caption": "מה שנשאר מבית הכנסת של פרובוז'נה. על הארובה בנו חסידות קן",
+          "credit": "Oleksandr Malyon, CC BY-SA 4.0 (resized), Wikimedia Commons"
         }
       ]
     },
@@ -9046,38 +9167,6 @@ window.FAMILY_DATA = {
       ]
     },
     {
-      "fromYear": 1889,
-      "toYear": 1905,
-      "place": "פרובוז'נה",
-      "textHe": "פרובוז'נה הייתה עיירה קטנה עם בתים נמוכים וכיכר שוק רחבה. בכל יום שלישי היה בה שוק גדול, ואיכרים באו למכור שוורים. גרו בה הרבה בעלי מלאכה: סנדלרים, נפחים, אופה וזגגים, והכי הרבה חייטים.",
-      "people": [
-        "Yaakov_Nadler",
-        "Bella_Nadler",
-        "Mendel_Kubryk",
-        "Chancie_Ester_Kubryk",
-        "Mina_Cohen",
-        "Col_Chava_Weissman",
-        "Col_Rachel_Aron"
-      ],
-      "pictures": [
-        {
-          "src": "img/place_probuzna_rynek_north_1906.jpg",
-          "caption": "כיכר השוק בפרובוז'נה, 1906",
-          "credit": "Public domain (resized), Wikimedia Commons"
-        },
-        {
-          "src": "img/place_probuzna_rynek_shops_1906.jpg",
-          "caption": "חנויות בכיכר השוק, 1906",
-          "credit": "Public domain (resized), Wikimedia Commons"
-        },
-        {
-          "src": "img/place_probuzna_synagogue_2024.jpg",
-          "caption": "מה שנשאר מבית הכנסת של פרובוז'נה. על הארובה בנו חסידות קן",
-          "credit": "Oleksandr Malyon, CC BY-SA 4.0 (resized), Wikimedia Commons"
-        }
-      ]
-    },
-    {
       "fromYear": 1920,
       "toYear": 1947,
       "place": "בוקרשט",
@@ -9113,6 +9202,56 @@ window.FAMILY_DATA = {
           "src": "img/place_bucharest_great_synagogue_today.jpg",
           "caption": "בית הכנסת הגדול בשכונה היהודית הישנה של בוקרשט, היום",
           "credit": "DMY, CC BY-SA 4.0, Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1924,
+      "toYear": 1938,
+      "place": "לוצק, ווהלין",
+      "textHe": "לוצק הייתה העיר הגדולה של ווהלין, על נהר הסטיר. בה נולד משה קליימן ב-1924, ובה גר עם הוריו אליהו וטובה גם ב-1938, כשהיה בן ארבע עשרה. בעיר עמדה טירה עתיקה, ובית כנסת גדול עם מגדל, שנבנה כדי להגן על העיר.",
+      "people": [
+        "Moshe_Kleiman",
+        "Eliyahu_Kleiman",
+        "Tova_Kleiman"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_lutsk_04_castle_1920.jpg",
+          "caption": "טירת לוברט בלוצק, גלויה, 1920",
+          "credit": "Public domain, Wikimedia Commons"
+        },
+        {
+          "src": "img/place_lutsk_02_synagogue_1930.jpg",
+          "caption": "בית הכנסת הגדול של לוצק, גלויה, 1930",
+          "credit": "Public domain, Wikimedia Commons"
+        },
+        {
+          "src": "img/place_lutsk_03_bridge_market.jpg",
+          "caption": "רוכלים ועגלות ליד גשר בלוצק, שנות ה-10 של המאה ה-20",
+          "credit": "Shmul Gorokhovsky (publisher), Public domain, Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1932,
+      "toYear": 1932,
+      "place": "לבוב",
+      "textHe": "לבוב הייתה העיר הגדולה של האזור, ובה עמדו בתי החולים הגדולים. בינואר 1932 הגיעה לשם שרה (סרקה) ברנבלט, אמא של יעקב, ושם נפטרה, בת שלושים ושלוש. למחרת נקברה בבית העלמין היהודי של העיר.",
+      "people": [
+        "Sarah_Barenblat",
+        "Chaim_Barenblat"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_lwow_mariacki_1932.jpg",
+          "caption": "כיכר מריאצקי בלבוב בלילה, ינואר 1932",
+          "credit": "Dawid Nussbaum, «Chwila», Public domain (resized), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_lwow_hospital_1916.jpg",
+          "caption": "בית החולים הכללי של לבוב, גלויה, 1916",
+          "credit": "Public domain, Wikimedia Commons"
         }
       ]
     },
@@ -9197,6 +9336,22 @@ window.FAMILY_DATA = {
     },
     {
       "fromYear": 1946,
+      "toYear": 1946,
+      "place": "לוסאו, בוואריה",
+      "textHe": "לוסאו הוא כפר קטן בגרמניה. אחרי המלחמה הייתה בו חווה שבה צעירים יהודים למדו לעבוד באדמה, כדי להתכונן לחיים בארץ ישראל. בספטמבר 1946 חי בה משה קליימן, שנה לפני שעלה על «אקסודוס».",
+      "people": [
+        "Moshe_Kleiman"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_losau_01_farmland_near_prebitz.jpg",
+          "caption": "שדות ליד אלטנקרויסן, כפר שכן של לוסאו (צילום מ-2017)",
+          "credit": "PeterBraun74, CC BY-SA 4.0 (resized), Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1946,
       "toYear": 1949,
       "place": "קפריסין",
       "textHe": "קפריסין היא אי בים התיכון, לא רחוק מישראל. הבריטים עצרו את הספינות של היהודים ושלחו את האנשים למחנות סגורים בקפריסין. היו שם עשרות אלפי יהודים, וגם הרבה ילדים, עד שיכלו לעלות לארץ.",
@@ -9259,6 +9414,37 @@ window.FAMILY_DATA = {
           "src": "img/place_lubeck_poppendorf_1947.jpg",
           "caption": "מעפילי «אקסודוס» במחנה פפנדורף בגרמניה, 1947",
           "credit": "Yitzhak Portnoy, CC BY-SA 4.0 (resized), Wikimedia Commons"
+        },
+        {
+          "src": "img/ship_exodus_04_crew.jpg",
+          "caption": "אנשי צוות מתנדבים על סיפון «פרזידנט וורפילד» (לימים «אקסודוס 1947»), 1947",
+          "credit": "Avi Livni, CC BY-SA 3.0 (resized), Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "fromYear": 1947,
+      "toYear": 1947,
+      "place": "וינה",
+      "textHe": "בדרך מבוקרשט לארץ ישראל עברו הרבה משפחות דרך וינה. בבית חולים גדול בשם «רוטשילד» נפתחה תחנת מעבר לפליטים, ובספטמבר 1947 רשומים בה מינה כהן וילדיה מאיר, רפאל, יוסף ודורינה, וגם אדלה אשתו של מאיר.",
+      "people": [
+        "Mina_Cohen",
+        "Rafael_Cohen",
+        "Iosif_Cohn",
+        "Col_Meir_Cohen",
+        "Col_Dora_Cohen",
+        "Col_Adela_Cohen"
+      ],
+      "pictures": [
+        {
+          "src": "img/place_vienna_rothschild_01_dp_1946.jpg",
+          "caption": "ילדים במחנה העקורים בבית החולים רוטשילד בווינה, 1946",
+          "credit": "US Army Signal Corps, Public domain (cropped/resized), USHMM / NARA"
+        },
+        {
+          "src": "img/place_vienna_rothschild_02_building_tram.jpg",
+          "caption": "בית החולים רוטשילד בווינה, לפני יותר ממאה שנה",
+          "credit": "Public domain, Wikimedia Commons"
         }
       ]
     },
@@ -9314,6 +9500,11 @@ window.FAMILY_DATA = {
           "src": "img/place_haifa_01_hadar.jpg",
           "caption": "שכונת הדר בחיפה, סביב 1950",
           "credit": "Public domain (PikiWiki Israel), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_shaar_haaliyah_02_laundry_tents.jpg",
+          "caption": "כביסה בין האוהלים במחנה שער העלייה, סביב 1949",
+          "credit": "Willem van de Poll, Public domain (PikiWiki Israel), Wikimedia Commons"
         }
       ]
     },
@@ -9436,6 +9627,11 @@ window.FAMILY_DATA = {
           "src": "img/place_nahal_oz_03_field_work.jpg",
           "caption": "חברי נחל עוז עובדים בשדה, 1954",
           "credit": "Public domain (PikiWiki Israel), Wikimedia Commons"
+        },
+        {
+          "src": "img/place_nahal_oz_02_baby_house.jpg",
+          "caption": "בתינוקייה של נחל עוז, שנות ה-50",
+          "credit": "Boris Carmi, CC BY 4.0 (resized), Wikimedia Commons"
         }
       ]
     },

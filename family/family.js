@@ -85,8 +85,17 @@ function relationOf(id) {
 // the relation as a card shows it; a sibling's husband or wife is named through the sibling
 const relationWord = (person) => relationOf(person.id) || person.spouseLine;
 
-// and as a page says it, from the children: "סבא רבא של יואב וגלי"
-const relationLine = (person) => (relationOf(person.id) ? `${relationOf(person.id)} של ${childrenNames()}` : person.spouseLine);
+// which side a person sits on, said the way the switch above the stairs says it
+const sideWord = (person) => ({ father: "מצד אבא", mother: "מצד אמא" })[person.side] || "";
+
+// and as a page says it, from the children: "סבא רבא של יואב וגלי, מצד אבא". Dad and mum
+// themselves are nobody's side, so they are said without one.
+function relationLine(person) {
+  const relation = relationOf(person.id);
+  if (!relation) return person.spouseLine;
+  const side = fanPlace(person.id).depth > 1 ? sideWord(person) : "";
+  return `${relation} של ${childrenNames()}${side ? `, ${side}` : ""}`;
+}
 
 // people outside the fan sit one generation below a parent who is in it, beside a spouse or
 // a sibling, one generation above a child or below a parent placed that way; null (inner call) or the oldest group when none helps
@@ -179,7 +188,7 @@ function placePicturesHtml(cards) {
     .slice(0, PLACE_PICTURES)
     .map(
       (picture) =>
-        `<figure class="place-pic"><a href="${esc(picture.src)}" target="_blank" rel="noopener"><img src="${esc(picture.src)}" alt="${esc(picture.caption)}" /></a><figcaption>${esc(picture.caption)}<small>${esc(picture.credit)}</small></figcaption></figure>`,
+        `<figure class="place-pic"><button type="button" class="zoom" data-caption="${esc(picture.caption)}"><img src="${esc(picture.src)}" alt="${esc(picture.caption)}" /></button><figcaption>${esc(picture.caption)}<small>${esc(picture.credit)}</small></figcaption></figure>`,
     )
     .join("");
   return figures && section("המקומות בסיפור", `<div class="place-pics">${figures}</div>`, "place-block");
@@ -294,7 +303,7 @@ function stairCard({ g, living, found, who }) {
   return `<div class="card-in">${medallion(who)}<div>
     <p class="rel">${g} דורות אחורה${when ? ` · ${ltrRanges(when)}` : ""}</p>
     <h3>${shortName(who.name)}</h3>
-    ${relation ? `<p class="card-relation">${relation} של ${childrenNames()}</p>` : ""}
+    ${relation ? `<p class="card-relation">${relationLine(who)}</p>` : ""}
     ${first ? `<p>${ltrRanges(first)}</p>` : ""}
     ${hasPage(who) ? `<a class="go-story" href="#story/${who.id}">${who.living ? "לתמונות" : "לסיפור"}</a>` : ""}
   </div></div>`;
@@ -618,7 +627,7 @@ function frame(picture, cls) {
   const marker = picture.marker
     ? `<span class="marker" style="left:${Number(picture.marker.x)}%;top:${Number(picture.marker.y)}%"><i></i><b>${esc(picture.marker.label)}</b></span>`
     : "";
-  return `<figure class="frame ${cls} ${picture.kind}"><span class="tape ${cls === "small" ? "l" : "r"}"></span><div class="pic"><img src="${esc(picture.src)}" alt="${esc(picture.caption)}" />${marker}</div>${picture.caption ? `<figcaption>${esc(picture.caption)}</figcaption>` : ""}</figure>`;
+  return `<figure class="frame ${cls} ${picture.kind}"><span class="tape ${cls === "small" ? "l" : "r"}"></span><div class="pic"><button type="button" class="zoom" data-caption="${esc(picture.caption)}"><img src="${esc(picture.src)}" alt="${esc(picture.caption)}" /></button>${marker}</div>${picture.caption ? `<figcaption>${esc(picture.caption)}</figcaption>` : ""}</figure>`;
 }
 
 // a person's pictures across the spreads of their book: the first spread keeps the pages at a
@@ -923,6 +932,7 @@ function renderStoryList(body) {
 document.addEventListener("keydown", (event) => {
   if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
   if (event.target.closest?.("input, textarea, select, [contenteditable]")) return;
+  if (document.body.classList.contains("lightbox-open")) return;
   if (!openSpreadId()) return;
   if (event.key === "ArrowLeft") turnPage(1);
   if (event.key === "ArrowRight") turnPage(-1);
@@ -1271,6 +1281,60 @@ function renderHome() {
   );
   update();
 }
+
+// ---------- the picture, big ----------
+
+// A picture opens over the page, never in a new tab: a child who taps a photo should not
+// land on a bare image file with no way back to the book.
+let lightbox = null;
+let zoomedFrom = null;
+
+function lightboxEl() {
+  if (lightbox) return lightbox;
+  lightbox = document.createElement("div");
+  lightbox.className = "lightbox";
+  lightbox.hidden = true;
+  lightbox.innerHTML = `<button type="button" class="lb-close" aria-label="סגירה">×</button><figure><img alt="" /><figcaption></figcaption></figure>`;
+  // the backdrop and the × close it; the picture itself does not
+  lightbox.addEventListener("click", (event) => {
+    if (event.target.closest(".lb-close") || !event.target.closest("figure")) closeLightbox();
+  });
+  document.body.append(lightbox);
+  return lightbox;
+}
+
+function openLightbox(src, caption) {
+  const box = lightboxEl();
+  const img = box.querySelector("img");
+  img.src = src;
+  img.alt = caption;
+  const figcaption = box.querySelector("figcaption");
+  figcaption.textContent = caption;
+  figcaption.hidden = !caption;
+  box.hidden = false;
+  document.body.classList.add("lightbox-open");
+  box.querySelector(".lb-close").focus();
+}
+
+function closeLightbox() {
+  if (!lightbox || lightbox.hidden) return;
+  lightbox.hidden = true;
+  document.body.classList.remove("lightbox-open");
+  // back to the picture that was tapped, so the page does not jump
+  zoomedFrom?.focus({ preventScroll: true });
+}
+
+document.addEventListener("click", (event) => {
+  const zoom = event.target.closest(".zoom");
+  if (!zoom) return;
+  zoomedFrom = zoom;
+  const img = zoom.querySelector("img");
+  openLightbox(img.currentSrc || img.src, zoom.dataset.caption || "");
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") closeLightbox();
+});
 
 // one listener for the switch wherever it is drawn
 document.addEventListener("click", (event) => {
