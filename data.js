@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 30.12.2026 · 02:54
+// נבנה בתאריך: 30.12.2026 · 04:08
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -8,15 +8,15 @@ window.GENEALOGY_DATA = {
   "stats": {
     "generationsReached": 9,
     "earliestEra": "1760–1775 בקירוב",
-    "deceasedProfiled": 215,
-    "totalPeopleNodes": 248,
+    "deceasedProfiled": 216,
+    "totalPeopleNodes": 249,
     "strongSignalCount": 181,
-    "moderateSignalCount": 13,
-    "scansArchived": 215,
+    "moderateSignalCount": 14,
+    "scansArchived": 216,
     "yizkorPhotosCount": 9,
     "provenPlaces": 21,
     "timelineEvents": 63,
-    "generatedAt": "30.12.2026 · 02:54"
+    "generatedAt": "30.12.2026 · 04:08"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -17952,7 +17952,9 @@ window.GENEALOGY_DATA = {
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
-      "siblings": [],
+      "siblings": [
+        "Col_Boruch_Laufer"
+      ],
       "hypothesisLinks": [],
       "locations": [
         "zamosc"
@@ -20117,7 +20119,8 @@ window.GENEALOGY_DATA = {
       ],
       "marriageInfo": {},
       "children": [
-        "Nusyn_Jegerhorn"
+        "Nusyn_Jegerhorn",
+        "Col_Boruch_Laufer"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -20164,6 +20167,7 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1817_birth_zamosc_boruch_laufer",
         "doc_1820_birth_zamosc_nusen_laufer",
         "doc_1842_marriage_nusyn_laufer_sura_burak"
       ],
@@ -20196,7 +20200,8 @@ window.GENEALOGY_DATA = {
       ],
       "marriageInfo": {},
       "children": [
-        "Nusyn_Jegerhorn"
+        "Nusyn_Jegerhorn",
+        "Col_Boruch_Laufer"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -20207,7 +20212,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "",
       "summaryHe": "אמו של נוסן. בלידת בנה, בינואר 1820, הייתה בת 26. שם נעוריה: הורוביץ.",
-      "biography": "איטה הייתה אמו של נוסן. **שם נעוריה, הורוביץ, התגלה רק מתעודת הלידה של בנה** (זמושץ', ינואר 1820), שבה היא «איטה לבית הורוביץ, בת 26, אשתו» - כלומר נולדה בערך ב-1793/94. זה גם הפתח היחיד שיש לנו אל הדור שמעליה. כשבנה נישא במרץ 1842 היא כבר לא הייתה בחיים, ובמפתחות הפטירה של זמושץ' מ-1832 עד 1842 אין לאופר - כלומר היא נפטרה לפני 1832.",
+      "biography": "איטה הייתה אמו של נוסן. **שם נעוריה, הורוביץ, התגלה רק מתעודת הלידה של בנה** (זמושץ', ינואר 1820), שבה היא «איטה לבית הורוביץ, בת 26, אשתו» - כלומר נולדה בערך ב-1793/94. זה גם הפתח היחיד שיש לנו אל הדור שמעליה. כשבנה נישא במרץ 1842 היא כבר לא הייתה בחיים, ובמפתחות הפטירה של זמושץ' מ-1832 עד 1842 אין לאופר - כלומר היא נפטרה לפני 1832.\n\nבתעודה מוקדמת יותר, לידת ברוך ב-1817, היא נכתבת **«איטה מאלה לבית מורדקוביץ'»** - שם נעורים אחר. ייתכן שאינה אותה אישה, וייתכן שזה אותו דבר בשתי צורות: נשים יהודיות נרשמו אז לפעמים בשם המשפחה ולפעמים בשם האב, ו«מורדקוביץ'» פירושו «בתו של מורדכי». אם כך, אביה היה אולי מורדקו הורוביץ - השערה בלבד, בלי שום מסמך שתומך בה.",
       "vitals": [
         {
           "field": "דור",
@@ -20238,6 +20243,7 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [
+        "doc_1817_birth_zamosc_boruch_laufer",
         "doc_1820_birth_zamosc_nusen_laufer",
         "doc_1842_marriage_nusyn_laufer_sura_burak"
       ],
@@ -20671,9 +20677,134 @@ window.GENEALOGY_DATA = {
       "documents": [],
       "sex": "M",
       "photos": []
+    },
+    "Col_Boruch_Laufer": {
+      "id": "Col_Boruch_Laufer",
+      "nameHe": "ברוך לאופר",
+      "nameOrig": "Boruch Laufer · זמושץ'",
+      "initials": "בל",
+      "generation": 7,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "moderate_signal",
+      "bornShort": "1 בנובמבר 1817, זמושץ'",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "זמושץ'",
+      "occupationShort": "",
+      "father": "Berek_Laufer",
+      "mother": "Ita_Laufer",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Nusyn_Jegerhorn"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "zamosc"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "כנראה אחיו הבכור של נוסן, גדול ממנו בשנתיים ושלושה חודשים. נולד בזמושץ' ב-1 בנובמבר 1817.",
+      "biography": "ברוך נולד ב-1 בנובמבר 1817 בחמש אחר הצהריים, בבית בלי מספר ב«פרבר החדש» של זמושץ' (תעודה #185). אביו, ברקו לאופר, בן 28, בא בעצמו אל הפקיד וחתם; אמו היא «איטה לבית מורדקוביץ'», בת 25.\n\n**למה כנראה?** ארבעה פרטים מתאימים לתעודת הלידה של נוסן, שנכתבה שנתיים אחר כך: שם האב ברקו לאופר, שם האישה איטה, השכונה, וגילה של האם (25 בנובמבר 1817 מול 26 בינואר 1820). שלושה פרטים לא מתאימים: שם הנעורים של האם נכתב כאן **מורדקוביץ'** ולא הורוביץ, האב הוא **פועל יומי** ולא סוחר, וגילו 28 כאן מול 27 כעבור שנתיים. גיל שקופץ אחורה הוא דבר רגיל בפנקסים האלה, ומעבר מעבודת יומו למסחר בתוך שנתיים הוא סיפור מוכר - בין שתי התעודות הם גם עברו מבית בלי מספר לבית מספר 45, «בית משפחת לאופר». שם הנעורים הוא ההבדל שנשאר פתוח.\n\nמה קרה לו אחר כך לא ידוע. בזמושץ' הוא לא נפטר עד 1825 - כל מפתחות הפטירה של השנים האלה נקראו - ובחתונת אחיו ב-1842 הוא אינו מוזכר, אבל תעודת נישואין אינה מונה אחים.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 7",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "1 בנובמבר 1817, זמושץ'",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "זמושץ'",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [
+        "doc_1817_birth_zamosc_boruch_laufer"
+      ],
+      "sex": "M",
+      "photos": []
     }
   },
   "documents": [
+    {
+      "id": "doc_1817_birth_zamosc_boruch_laufer",
+      "title": "תעודת לידה #185 בזמושץ' (1817) - ברוך לאופר",
+      "category": "civil_scan",
+      "date": "1 בנובמבר 1817",
+      "year": 1817,
+      "location": "zamosc",
+      "locationLabel": "זמושץ', פולין",
+      "archive": "AP Zamość, 88/647/0 (szukajwarchiwach, יחידה 32687955, סריקה 105)",
+      "language": "פולנית בכתב יד",
+      "summary": "«התייצב ברקו לאופר, המתפרנס מעבודת יומו, בן 28, מהפרבר החדש, והראה לנו תינוק זכר שנולד בביתו - בית בלי מספר - ב-1 בנובמבר, מאשתו איטה לבית מורדקוביץ', בת 25; ושמו ברוך». **כנראה אחיו הבכור של נוסן.** שם האב, שם האם, השכונה וגילה של האם מתאימים לתעודת 1820 - אבל שם הנעורים נכתב כאן מורדקוביץ' ולא הורוביץ, והאב הוא פועל יומי ולא סוחר. בשנתיים שבין שתי התעודות הם גם עברו מבית בלי מספר לבית מספר 45.",
+      "image": "assets/evidence/zamosc_1817_birth_185_boruch_laufer.jpg",
+      "vaultImageUrl": "",
+      "people": [
+        "Col_Boruch_Laufer",
+        "Berek_Laufer",
+        "Ita_Laufer"
+      ],
+      "externalUrl": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32687955",
+      "externalLabel": "szukajwarchiwach (מקור)",
+      "vaultTranscriptionFile": "",
+      "vaultTranscriptionUrl": "",
+      "verbatim": [
+        {
+          "label": "Verbatim text",
+          "text": "185. Roku tysiąc osmset siedmnastego, dnia trzeciego miesiąca Listopada, o godzinie\ntrzeciey z południa: Przed Nami Seniorem Wikaryuszow sprawuiącym obowiązki Urzędnika\nStanu Cywilnego, gminy Zamoyskiey Powiatu Zamoyskiego Woiewodztwa Lubelskiego, stawił\nsię Berko Laufer, z Wyrobku utrzymuiący się, liczący lat dwadzieścia osm, w Nowym\nPrzedmieściu zamieszkały, i okazał Nam dziecie płci męzkiey, które urodziło się w domu\niego numerem niemaiącym, na dniu pierwszym Listopada roku bieżącego, o godzinie piątey\npo południu: oświadczaiąc, iż iest spłodzone z niego i Itty Male[?] z Mordkowiczow,\ndwadzieścia pięć lat maiącey iego małżonki, i że życzeniem iego iest nadać mu imie\nBORUCH. Po uczynieniu powyższego oświadczenia i okazania dziecięcia w przytomności\nAbrahama Cwirn[?], liczącego lat pięćdziesiąt, tudzież Herszka Cwirn[?], liczącego lat\nczterdzieści sześć, obydwóch Łazników[?] w Zamościu zamieszkałych; akt ninieyszy\nurodzenia stawaiącym przeczytany i podpisany został przez Nas, i Oyca, Świadkowie\noświadczyli iż pisać nieumieią. - Xiądz Jozef Pleiser[?]\n[חתימה] Berko Laufer  [ובעברית: ...לויפר, השם הפרטי אינו ודאי]",
+          "dir": "rtl"
+        }
+      ],
+      "translations": [
+        "בשנת 1817, ב-3 בנובמבר, בשלוש אחר הצהריים: לפנינו התייצב ברקו לאופר, המתפרנס מעבודת יומו, בן 28, המתגורר ב«פרבר החדש», והראה לנו תינוק זכר, שנולד בביתו - בית בלי מספר - ב-1 בנובמבר השנה, בחמש אחר הצהריים, והצהיר שנולד לו ולאשתו איטה מאלה[?] לבית מורדקוביץ', בת 25, ושרצונו לתת לו את השם ברוך. בנוכחות אברהם צווירן[?], בן 50, והרשקו צווירן[?], בן 46, שניהם בלנים בזמושץ'. התעודה נחתמה בידינו ובידי האב; העדים הצהירו שאינם יודעים לכתוב."
+      ],
+      "facts": [
+        {
+          "field": "הנולד",
+          "value": "ברוך לאופר, 1 בנובמבר 1817, בחמש אחר הצהריים, בבית בלי מספר ב«פרבר החדש» של זמושץ'"
+        },
+        {
+          "field": "האב",
+          "value": "ברקו לאופר, פועל יומי, בן 28"
+        },
+        {
+          "field": "האם",
+          "value": "איטה מאלה[?] לבית מורדקוביץ', בת 25"
+        },
+        {
+          "field": "ארכיון",
+          "value": "AP Zamość, 88/647/0 (szukajwarchiwach, יחידה 32687955, סריקות 105-106)"
+        }
+      ],
+      "notes": [
+        "Significance\nכנראה אחיו הבכור של נוסן, ולא בוודאות. מה שמתאים לתעודת 1820: שם האב ברקו לאופר, שם האישה איטה, אותה שכונה (הפרבר החדש), וגילה של האם - 25 בנובמבר 1817 מול 26 בינואר 1820. מה שלא מתאים: שם הנעורים של האם נכתב כאן מורדקוביץ' ולא הורוביץ; האב הוא פועל יומי ולא סוחר; וגילו 28 כאן מול 27 כעבור שנתיים.\n\nשלושת ההבדלים אינם שווים במשקלם. גיל שקופץ אחורה הוא דבר שכיח בפנקסים האלה, ומעבר מעבודת יומו למסחר בתוך שנתיים הוא סיפור רגיל של משפחה שמתבססת - ובין 1817 ל-1820 הם גם עברו מבית בלי מספר לבית מספר 45, «בית משפחת לאופר». שם הנעורים הוא ההבדל הממשי. הסבר אפשרי, ולא יותר מזה: נשים יהודיות נרשמו באותן שנים לפעמים בשם אביהן ולפעמים בשם המשפחה - «מורדקוביץ'» פירושו «בתו של מורדכי», ואם כך ייתכן ששם אביה של איטה היה מורדקו הורוביץ. זו השערה שאין לה תימוכין, והיא רשומה כאן ככזו.\n\nברוך לאופר לא נפטר בזמושץ' עד 1825 - כל מפתחות הפטירה של השנים האלה נקראו."
+      ]
+    },
     {
       "id": "doc_1820_birth_zamosc_nusen_laufer",
       "title": "תעודת לידה #17 בזמושץ' (1820) - נוסן לאופר",
@@ -36005,6 +36136,7 @@ window.GENEALOGY_DATA = {
         "Ester_Liba_Jegerhorn",
         "Josef_Libel",
         "Col_Rywka_Jegerhorn",
+        "Col_Boruch_Laufer",
         "Chaja_Kornblit_Gortler",
         "Nusyn_Jegerhorn",
         "Sura_Burg",
@@ -36016,6 +36148,7 @@ window.GENEALOGY_DATA = {
         "Frayda_Burak"
       ],
       "documents": [
+        "doc_1817_birth_zamosc_boruch_laufer",
         "doc_1820_birth_zamosc_nusen_laufer",
         "doc_1842_marriage_nusyn_laufer_sura_burak",
         "doc_1845_birth_ester_liba_jegerhorn",

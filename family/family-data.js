@@ -7125,7 +7125,9 @@ window.FAMILY_DATA = {
       "spouses": [
         "Sura_Burg"
       ],
-      "siblings": [],
+      "siblings": [
+        "Col_Boruch_Laufer"
+      ],
       "born": "22 בינואר 1820, זמושץ'",
       "died": "אחרי מרץ 1872",
       "places": [
@@ -7942,7 +7944,8 @@ window.FAMILY_DATA = {
       "father": null,
       "mother": null,
       "children": [
-        "Nusyn_Jegerhorn"
+        "Nusyn_Jegerhorn",
+        "Col_Boruch_Laufer"
       ],
       "spouses": [
         "Ita_Laufer"
@@ -7969,7 +7972,8 @@ window.FAMILY_DATA = {
       "father": null,
       "mother": null,
       "children": [
-        "Nusyn_Jegerhorn"
+        "Nusyn_Jegerhorn",
+        "Col_Boruch_Laufer"
       ],
       "spouses": [
         "Berek_Laufer"
@@ -8139,6 +8143,31 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "marko",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Boruch_Laufer": {
+      "id": "Col_Boruch_Laufer",
+      "name": "ברוך לאופר",
+      "living": false,
+      "probable": true,
+      "father": "Berek_Laufer",
+      "mother": "Ita_Laufer",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Nusyn_Jegerhorn"
+      ],
+      "born": "1 בנובמבר 1817, זמושץ'",
+      "died": "",
+      "places": [
+        "זמושץ'"
+      ],
+      "story": "ברוך נולד בזמושץ' ב-1 בנובמבר 1817, בשעה חמש אחר הצהריים. הוא כנראה האח הגדול של נוסן, גדול ממנו בשנתיים. כשהוא נולד המשפחה גרה בבית בלי מספר, וכשנוסן נולד כבר היה להם בית משלהם, בית מספר 45.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
       "side": "father",
       "spouseLine": ""
     }
