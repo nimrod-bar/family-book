@@ -472,7 +472,8 @@ window.FAMILY_DATA = {
         "Col_Rachela_Lajter",
         "Col_Pesia_Lajter",
         "Col_Mordchaj_Lajter",
-        "Col_Izaak_Lajter"
+        "Col_Izaak_Lajter",
+        "Col_Chana_USA"
       ],
       "born": "1909, יוזפוב (מחוז בילגוראי)",
       "died": "3 בינואר 1991, חיפה",
@@ -3192,7 +3193,8 @@ window.FAMILY_DATA = {
         "Col_Rachela_Lajter",
         "Col_Pesia_Lajter",
         "Col_Mordchaj_Lajter",
-        "Col_Izaak_Lajter"
+        "Col_Izaak_Lajter",
+        "Col_Chana_USA"
       ],
       "born": "15 בינואר 1921, יוזפוב",
       "died": "21 במרץ 1992, גן חיים",
@@ -8267,6 +8269,33 @@ window.FAMILY_DATA = {
       "born": "",
       "died": "",
       "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Chana_USA": {
+      "id": "Col_Chana_USA",
+      "name": "חנה (אחות חורגת של גולדה וצפורה)",
+      "living": false,
+      "probable": true,
+      "father": null,
+      "mother": null,
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Golda_Gurtler",
+        "Col_Tzipora_Sharf"
+      ],
+      "born": "",
+      "died": "אחרי נובמבר 1969",
+      "places": [
+        "פולין",
+        "ארצות הברית"
+      ],
       "story": "",
       "photo": "",
       "pictures": [],
