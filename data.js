@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 30.12.2026 · 10:50
+// נבנה בתאריך: 30.12.2026 · 11:04
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -16,7 +16,7 @@ window.GENEALOGY_DATA = {
     "yizkorPhotosCount": 9,
     "provenPlaces": 22,
     "timelineEvents": 63,
-    "generatedAt": "30.12.2026 · 10:50"
+    "generatedAt": "30.12.2026 · 11:04"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -222,7 +222,10 @@ window.GENEALOGY_DATA = {
         "doc_1866_marriage_gortler"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1866_beniamin_buterman"
+      ]
     },
     "Chaim_Barenblat": {
       "id": "Chaim_Barenblat",
@@ -352,6 +355,9 @@ window.GENEALOGY_DATA = {
           "src": "assets/evidence/tomaszow_barenblat_house_address_today.jpg",
           "caption": "הבניין שעומד היום בטומשוב, במקום שבו גרה כנראה המשפחה של חיים"
         }
+      ],
+      "signatures": [
+        "sig_1926_chaim_barenblat"
       ]
     },
     "Chaja_Kornblit_Gortler": {
@@ -1966,7 +1972,10 @@ window.GENEALOGY_DATA = {
         "doc_1869_marriage_frysz"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1869_lejbus_kryger"
+      ]
     },
     "Lejzor_Gortler": {
       "id": "Lejzor_Gortler",
@@ -2080,7 +2089,10 @@ window.GENEALOGY_DATA = {
         "doc_1866_marriage_gortler"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1866_lejzor_gortler"
+      ]
     },
     "Malka_Borg_Kryger": {
       "id": "Malka_Borg_Kryger",
@@ -3349,7 +3361,10 @@ window.GENEALOGY_DATA = {
         "doc_1952_marriage_certificate_barenblat_gurtler"
       ],
       "sex": "F",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1926_sarah_barenblat"
+      ]
     },
     "Shimon_Marko": {
       "id": "Shimon_Marko",
@@ -3621,6 +3636,9 @@ window.GENEALOGY_DATA = {
           "src": "family/img/youth_krasnobrod.jpg",
           "caption": "בני נוער בקרסנוברוד, לפני המלחמה. ביניהם זאב, האח של שמוליק, וגם גרונה גורטלר"
         }
+      ],
+      "signatures": [
+        "sig_1947_shmuel_gurtler"
       ]
     },
     "Szloma_Borg": {
@@ -3886,7 +3904,11 @@ window.GENEALOGY_DATA = {
         "doc_1848_death_tewel_chaim"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1832_tewel_chaim_gortler",
+        "sig_1842_tewel_chaim_gortler"
+      ]
     },
     "Tzipora_Barenblat": {
       "id": "Tzipora_Barenblat",
@@ -9544,7 +9566,11 @@ window.GENEALOGY_DATA = {
         "doc_kdh_zeev_wolf_weisman"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1879_zelman_wajsman",
+        "sig_1900_zelman_wajsman"
+      ]
     },
     "Sura_Fajga_Braunsztajn": {
       "id": "Sura_Fajga_Braunsztajn",
@@ -9625,7 +9651,10 @@ window.GENEALOGY_DATA = {
         "doc_kdh_zeev_wolf_weisman"
       ],
       "sex": "F",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1879_sura_fajga_braunsztajn"
+      ]
     },
     "Col_Meir_Barenblat": {
       "id": "Col_Meir_Barenblat",
@@ -9786,7 +9815,10 @@ window.GENEALOGY_DATA = {
         "doc_press_1986_moshe_barenblat"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1957_col_moshe_barenblat"
+      ]
     },
     "Col_Chaya_Barenblat": {
       "id": "Col_Chaya_Barenblat",
@@ -10278,7 +10310,10 @@ window.GENEALOGY_DATA = {
         "doc_kdh_mirel_bronstein"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1869_israel_yaakov_barenblat"
+      ]
     },
     "Chaim_Paltiel_Frajman": {
       "id": "Chaim_Paltiel_Frajman",
@@ -10367,7 +10402,11 @@ window.GENEALOGY_DATA = {
         "doc_headstone_shmuel_barenblat"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1855_chaim_paltiel_frajman",
+        "sig_1874_chaim_paltiel_frajman"
+      ]
     },
     "Rajza_Brucha_Gajperman": {
       "id": "Rajza_Brucha_Gajperman",
@@ -10615,7 +10654,14 @@ window.GENEALOGY_DATA = {
         "doc_1898_marriage_dawid_lajter_chaja_sztemer"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1854_jankiel_lajter",
+        "sig_1856_jankiel_lajter",
+        "sig_1859_jankiel_lajter",
+        "sig_1862_jankiel_lajter",
+        "sig_1866_jankiel_lajter"
+      ]
     },
     "Brana_Kagan": {
       "id": "Brana_Kagan",
@@ -10771,7 +10817,10 @@ window.GENEALOGY_DATA = {
         "doc_1947_dp_chaja_lajter"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1858_lejzor_sztemer"
+      ]
     },
     "Ruchla_Gajst": {
       "id": "Ruchla_Gajst",
@@ -10848,7 +10897,10 @@ window.GENEALOGY_DATA = {
         "doc_1947_dp_chaja_lajter"
       ],
       "sex": "F",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1858_ruchla_gajst"
+      ]
     },
     "Raaya": {
       "id": "Raaya",
@@ -10966,6 +11018,10 @@ window.GENEALOGY_DATA = {
           "src": "family/img/four_generations_raaya.jpg",
           "caption": "ארבעה דורות: רעייה מחזיקה את הנין יואב, הבת צבייה (עומדת משמאל) והנכדה תמי (עומדת מימין)"
         }
+      ],
+      "signatures": [
+        "sig_1955_raaya",
+        "sig_1955_raaya_2"
       ]
     },
     "Shoshana_Brosh": {
@@ -13581,7 +13637,10 @@ window.GENEALOGY_DATA = {
         "doc_1855_marriage_chaim_paltiel_frajman_ita_rajzla_cobel"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1836_boruch_cobel"
+      ]
     },
     "Ita_Mala_Blajser_Cobel": {
       "id": "Ita_Mala_Blajser_Cobel",
@@ -14347,7 +14406,10 @@ window.GENEALOGY_DATA = {
         "doc_1929_marriage_mordchaj_lajter"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1929_col_mordchaj_lajter"
+      ]
     },
     "Col_Henia_Frajman": {
       "id": "Col_Henia_Frajman",
@@ -16800,7 +16862,11 @@ window.GENEALOGY_DATA = {
         "doc_1913_death_bencjon_wajsman"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1879_bencjon_wajsman",
+        "sig_1892_bencjon_wajsman"
+      ]
     },
     "Esterka_Zylbercwajg": {
       "id": "Esterka_Zylbercwajg",
@@ -16950,7 +17016,10 @@ window.GENEALOGY_DATA = {
         "doc_1879_marriage_zelman_wajsman_sura_braunsztajn"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1879_wulf_braunsztajn"
+      ]
     },
     "Maryma_Rendler": {
       "id": "Maryma_Rendler",
@@ -17252,7 +17321,10 @@ window.GENEALOGY_DATA = {
         "doc_1898_death_estera_wajsman"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1833_mendel_zylbercwajg"
+      ]
     },
     "Hinda_Puter": {
       "id": "Hinda_Puter",
@@ -17403,7 +17475,10 @@ window.GENEALOGY_DATA = {
         "doc_1890_death_mendel_zylbercwajg"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1833_izrael_zylbercwajg"
+      ]
     },
     "Laja_Gitla_Zylbercwajg": {
       "id": "Laja_Gitla_Zylbercwajg",
@@ -17551,7 +17626,10 @@ window.GENEALOGY_DATA = {
         "doc_1892_death_hinda_zylbercwajg"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1833_abus_puter"
+      ]
     },
     "Fajga_Puter": {
       "id": "Fajga_Puter",
@@ -17718,7 +17796,10 @@ window.GENEALOGY_DATA = {
         "doc_1897_birth_ester_liba_libel"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1862_josef_libel"
+      ]
     },
     "Ester_Liba_Jegerhorn": {
       "id": "Ester_Liba_Jegerhorn",
@@ -17895,7 +17976,15 @@ window.GENEALOGY_DATA = {
         "doc_1867_death_berko_libel"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1843_berek_libel",
+        "sig_1844_berek_libel",
+        "sig_1846_berek_libel",
+        "sig_1849_berek_libel",
+        "sig_1851_berek_libel",
+        "sig_1862_berek_libel"
+      ]
     },
     "Etla_Libel_Elder": {
       "id": "Etla_Libel_Elder",
@@ -18076,7 +18165,10 @@ window.GENEALOGY_DATA = {
         "doc_1872_death_zamosc_sura_jegerhorn"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1862_nusyn_jegerhorn"
+      ]
     },
     "Sura_Burg": {
       "id": "Sura_Burg",
@@ -18244,7 +18336,13 @@ window.GENEALOGY_DATA = {
         "doc_1862_marriage_moszko_szwindler_malka_lajterer"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1828_berek_lajterer",
+        "sig_1835_berek_lajterer",
+        "sig_1844_berek_lajterer",
+        "sig_1854_berek_lajterer"
+      ]
     },
     "Chana_Laja_Dychter": {
       "id": "Chana_Laja_Dychter",
@@ -18321,7 +18419,10 @@ window.GENEALOGY_DATA = {
         "doc_1862_marriage_moszko_szwindler_malka_lajterer"
       ],
       "sex": "F",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1854_chana_laja_dychter"
+      ]
     },
     "Wolw_Lajterer": {
       "id": "Wolw_Lajterer",
@@ -18937,7 +19038,11 @@ window.GENEALOGY_DATA = {
         "doc_1867_death_berko_libel"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1828_lejba_libel_elder",
+        "sig_1830_lejba_libel_elder"
+      ]
     },
     "Mala_Libel_Elder": {
       "id": "Mala_Libel_Elder",
@@ -19312,7 +19417,10 @@ window.GENEALOGY_DATA = {
         "doc_1855_death_zejftla_elbaum"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1830_tewel_elbaum"
+      ]
     },
     "Zysla_Elbaum": {
       "id": "Zysla_Elbaum",
@@ -20243,7 +20351,10 @@ window.GENEALOGY_DATA = {
         "doc_1842_marriage_nusyn_laufer_sura_burak"
       ],
       "sex": "M",
-      "photos": []
+      "photos": [],
+      "signatures": [
+        "sig_1820_berek_laufer"
+      ]
     },
     "Ita_Laufer": {
       "id": "Ita_Laufer",
@@ -21743,6 +21854,10 @@ window.GENEALOGY_DATA = {
           "value": "לייבה ליבל, שנותר אלמן. הוא עצמו הצהיר על הפטירה, בן 78 (נולד בערך 1750), ורשום כפועל"
         },
         {
+          "field": "החתימה",
+          "value": "«Leyba Libel» שבתחתית התעודה הוא כתב ידו של הפקיד - כל השמות הלטיניים במעשים 7-10 באותו עמוד נכתבו באותה יד שכתבה את הגוף. חתימתו שלו היא העברית שלצידה, «ליב ליבל» - היד העתיקה ביותר שיש לנו במשפחה, של אדם יליד 1750 בערך, שחותם כאן בגיל 78 בפטירת אשתו. הגרסה הקודמת של התמלול ציטטה רק את הלטינית ולא הזכירה את העברית (תוקן ב-30 בדצמבר 2026)"
+        },
+        {
           "field": "ארכיון",
           "value": "AP Zamość, 88/777/0/2.1/2 (szukajwarchiwach, יחידה 32684366, סריקה 22)"
         }
@@ -21991,7 +22106,7 @@ window.GENEALOGY_DATA = {
       "verbatim": [
         {
           "label": "Verbatim text",
-          "text": "10\nDziało się w Mieście Tomaszowie Dnia dwudziestego szostego\nMarca Tysiąc ośmset trzydziestego trzeciego roku o godzinie\nczwartey z południa stawił się Starozakonny Izaak Nay\ngiebohr [?] Rabin tuteyszy, wraz z starozakonnym Men-\ndlem dawniey Brener teraznieyszego zaś nazwiska Zylbe-\nrcwayg młodzianem w Tomaszowie zamieszkałym lat dwa\ndzieścia liczącym urodzonym w Tarnogrodzie z Junkla i\nGitli małżonkow dawniey Bernerow [?] teraz zaś Zylbercway\ngow w Tarnogrodzie zamieszkałych i z Handlu utrzymu\niących się, i z Hindą Puterowną lat ośmnaście maiącą\nz Abusia i Chany Puterow małżonkow tu w Tomaszowie\nzamieszkałych zrodzoną do tąd przy Rodzicach zostaiącą i\nw przytomności Izraela Zylbercwayg Oyca Mendla Zyl-\nbercwayg tudziesz Abusia Puter Oyca Chany [?] Puterowney\ntudziesz w obecności świadkow Jankla Wider lat pięćdzie\nsiąt trzy i Abrahama Sztepel [?] lat pięćdziesiąt dwa liczą-\ncych szkolnikow także tu mieszkaiących oświadczył\nże takowe poprzedziły trzy zapowiedzie w dniach dru\ngim dziewiątym i szesnastym Marca roku bieżącego\nw Parafiach Tarnogrodzkiey i Tomaszowskiey nastąpione\nże na toż małżeństwo nastąpiło zezwolenie ustne\nObecnych tu Izraela Zylbercwaig i Abusia Puter Oy-\ncow osob Nowo zaslubionych, i że tamowania mał-\nżeństwa nie zaszło Małżonkowie nowi oświadczyli\nprzytem iż żadney umowy przedslubney nie zawarli\nAkt ten stawaiącym i swiadkom przeczytany i przez\ntychże podpisany został\n                              Izak Naygebuch [?]\nMendel Brener Zylbercwayg     מענדל ברענר זילבערצווייג [?]\nHinda Puterowna               הינדי פוטר... [?]\nIzrael Zylbercwayg            ישראל זילבערצווייג [?]\nAbus Puter                    אבוש פוטר [?]\nJankiel Wider                 ...\nAbraham Sztepel [?]           ...\nUtrzymuiący Akta stanu cywilnego\nKaietan ... [?] Bur...",
+          "text": "10\nDziało się w Mieście Tomaszowie Dnia dwudziestego szostego\nMarca Tysiąc ośmset trzydziestego trzeciego roku o godzinie\nczwartey z południa stawił się Starozakonny Izaak Nay\ngiebohr [?] Rabin tuteyszy, wraz z starozakonnym Men-\ndlem dawniey Brener teraznieyszego zaś nazwiska Zylbe-\nrcwayg młodzianem w Tomaszowie zamieszkałym lat dwa\ndzieścia liczącym urodzonym w Tarnogrodzie z Junkla i\nGitli małżonkow dawniey Bernerow [?] teraz zaś Zylbercway\ngow w Tarnogrodzie zamieszkałych i z Handlu utrzymu\niących się, i z Hindą Puterowną lat ośmnaście maiącą\nz Abusia i Chany Puterow małżonkow tu w Tomaszowie\nzamieszkałych zrodzoną do tąd przy Rodzicach zostaiącą i\nw przytomności Izraela Zylbercwayg Oyca Mendla Zyl-\nbercwayg tudziesz Abusia Puter Oyca Chany [?] Puterowney\ntudziesz w obecności świadkow Jankla Wider lat pięćdzie\nsiąt trzy i Abrahama Sztepel [?] lat pięćdziesiąt dwa liczą-\ncych szkolnikow także tu mieszkaiących oświadczył\nże takowe poprzedziły trzy zapowiedzie w dniach dru\ngim dziewiątym i szesnastym Marca roku bieżącego\nw Parafiach Tarnogrodzkiey i Tomaszowskiey nastąpione\nże na toż małżeństwo nastąpiło zezwolenie ustne\nObecnych tu Izraela Zylbercwaig i Abusia Puter Oy-\ncow osob Nowo zaslubionych, i że tamowania mał-\nżeństwa nie zaszło Małżonkowie nowi oświadczyli\nprzytem iż żadney umowy przedslubney nie zawarli\nAkt ten stawaiącym i swiadkom przeczytany i przez\ntychże podpisany został\n                              Izak Naygebuch [?]\nMendel Brener Zylbercwayg     מענדל ברענר זילבערצווייג\nHinda Puterowna               [לא חתמה]\nIzrael Zylbercwayg            ישראל זילבערצווייג\nAbus Puter                    אבוש פוטר [?]\nJankiel Wider                 ...\nAbraham Sztepel [?]           ...\nUtrzymuiący Akta stanu cywilnego\nKaietan ... [?] Bur...",
           "dir": "rtl"
         }
       ],
@@ -22033,7 +22148,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "חתימות",
-          "value": "ליד השמות בפולנית יש חתימות באותיות עבריות"
+          "value": "הפקיד רשם שישה שמות בפולנית, אבל בטור הימני עומדות חמש חתימות עבריות בלבד. בבדיקה חוזרת (30 בדצמבר 2026) קווי הבסיס של החמש מתיישרים עם מנדל, ישראל, אבוש, יאנקל וידר ואברהם שטפל, בסטייה של פחות מ-35 פיקסל; כדי לקרוא אותן מול הינדה צריך להזיז את כולן ב-105 עד 155 פיקסל ולהשאיר את אברהם שטפל בלי חתימה. והמכריע: השורה העברית השנייה, שהתמלול הקודם ייחס להינדה, קוראת בבירור ישראל. כלומר כל החתימות מהשורה השנייה ומטה שייכות לשם אחד למעלה, והינדה פוטר, בת 18, לא חתמה"
         },
         {
           "field": "ארכיון",
@@ -23232,7 +23347,7 @@ window.GENEALOGY_DATA = {
       "verbatim": [
         {
           "label": "Verbatim text",
-          "text": "16.\nDziało się w Mieście Juzefowie Ordynackim dnia Dwudziestego\npiątego Lipca Tysiąc Ośmset Pięćdziesiątego czwartego roku o godzinie\ndziewiątey rano, stawił się Starozakonny Ankiel Lajterer piekarz\nw Mieście Juzefowie zamieszkały [na marginesie: lat trzydzieś=\nci dwa mający] w Obecności świadków starozakon=\nnych Herszka Sztab Dzierżawcy Targowego lat trzydzieści siedm i\nMoszka Szechter Handlarza lat szeździesiąt sześć liczących\ntu w Juzefowie zamieszkałych, i Okazał Nam dziecię płci\nżenskiey urodzone tu w Juzefowie na dniu siedmnastym\nLipca roku bieżącego o godzinie szostey wieczor, z Małżonki jego\nFrajdy z Obersztelow lat trzydzieści mającey, ktoremu nadane\nzostało Imie Marya Syma - Akt ten stawającemu\ni Świadkom przeczytany i przez nich podpisany został.-\nOjciec Ankiel Lajterer      יענקיל לייטריר [?]\nSwiadkowie { Herszko Sztab\n           { Moszko Szechter    משה שעכטיר [?]\nUtrzymujący Akta Stanu Cywilnego Burmistrz",
+          "text": "16.\nDziało się w Mieście Juzefowie Ordynackim dnia Dwudziestego\npiątego Lipca Tysiąc Ośmset Pięćdziesiątego czwartego roku o godzinie\ndziewiątey rano, stawił się Starozakonny Ankiel Lajterer piekarz\nw Mieście Juzefowie zamieszkały [na marginesie: lat trzydzieś=\nci dwa mający] w Obecności świadków starozakon=\nnych Herszka Sztab Dzierżawcy Targowego lat trzydzieści siedm i\nMoszka Szechter Handlarza lat szeździesiąt sześć liczących\ntu w Juzefowie zamieszkałych, i Okazał Nam dziecię płci\nżenskiey urodzone tu w Juzefowie na dniu siedmnastym\nLipca roku bieżącego o godzinie szostey wieczor, z Małżonki jego\nFrajdy z Obersztelow lat trzydzieści mającey, ktoremu nadane\nzostało Imie Marya Syma - Akt ten stawającemu\ni Świadkom przeczytany i przez nich podpisany został.-\nOjciec Ankiel Lajterer      יענקיל לייטריר\nSwiadkowie { Herszko Sztab\n           { Moszko Szechter    משה שעכטיר [?]\nUtrzymujący Akta Stanu Cywilnego Burmistrz",
           "dir": "rtl"
         }
       ],
@@ -23270,7 +23385,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "חתימות",
-          "value": "האב חתם באותיות עבריות, כנראה \"יענקיל לייטריר\""
+          "value": "האב חתם בעצמו באותיות עבריות. בהגדלה שם המשפחה ברור אות-אות - ל-י-י-ט-ר-י-ר - ולכן לייטריר נקרא בוודאות; השם הפרטי פחות חד אך מתיישב עם «יענקיל». «Ojciec Ankiel Lajterer» שלצידו הוא כתב ידו של הפקיד (נבדק מחדש ב-30 בדצמבר 2026)"
         },
         {
           "field": "ארכיון",
@@ -24227,7 +24342,7 @@ window.GENEALOGY_DATA = {
       "verbatim": [
         {
           "label": "Verbatim text",
-          "text": "4. Działo się w Miescie Josefowie ordynackim dnia czwarte\ngo Sierpnia Tysiąc osiemset sześćdziesiątego drugiego roku o go\ndzinie dziewiątej wieczor stawił się starozakonny Szaja\nWax Duchowny Zastępujący Rabina Miasta tutejszego Jose\nfowa wraz z starozakonnym Moszkiem Szwindler Ka\nwalerem lat dwadzieścia pięc mającym synem Borucha\nzmarłego i Pejsi żyjącej z wyrobku w mieście Krasnobro\ndzie utrzymujący się i starozakonną Małką Lajterer Pan\nną lat dwadzieścia dwa mającą corką zmarłych rodzi\ncow Berka i Chany Łai małżonków Lajterow przy bracie\nAnklu Lajterer utrzymująca się - Oswiadczył że przed nim\nw dniu dzisiejszym zawarte zostało religijne małżeń\nstwo o godzinie piątej po południu, między staroza\nkonnym Moszkiem Szwindlerem Kawalerem i panną\nMałką Lajterer w obecności swiadków Staroza\nkonnych Moszka Rener szkolnika lat pięćdziesiąt\ntrzy i Herszka Sztab Dzierzawcy Targowego lat\ntrzydzieści osm liczących tu w Josefowie zamie\nszkałych, że takowe poprzedzili trzy zapowie\ndzie przedslubne w synagogach Josefowskiej i Kras\nnobrodzkiej w dniach szabasowych dwudziesty\nosmy Czerwca, piąty i jedenasty Lipca roku bie\nżącego, ogłoszone były, w czasie którego to głoszenia\nżadna przeszkoda tamująca małżenstwo nie zaszła\nże na też małżenstwo nastąpiło zezwolenie ustne obe\ncnych tu krewnych nowo zaslubionych.- Małżonko=\nwie nowi oswiadczyli przytem że żadnej umowy przed\nslubnej pomiędzy sobą nie zawarli prócz ustne [?].-\nAkt ten stawającym i swiadkom przeczytany i przez\nnich podpisanym został.-\n                    Duchowny Szaja Wax\nNowo zaslubieni { Moszko Szwindler   משה שווינדלר [?]\n                { Małka Lajterer     ooo\nKrewni zaslubionych { Jankiel Lajter  יענקב לייטר [?]\n                    { Wolf Ferszt     וואלף פערשט [?]\nSwiadkowie { Moszko Rener    משה רענר [?]\n           { Herszko Sztab   צבי שטאב [?]\nUtrzymujący Akta Stanu Cywilnego Burmistrz\nTrembiński",
+          "text": "4. Działo się w Miescie Josefowie ordynackim dnia czwarte\ngo Sierpnia Tysiąc osiemset sześćdziesiątego drugiego roku o go\ndzinie dziewiątej wieczor stawił się starozakonny Szaja\nWax Duchowny Zastępujący Rabina Miasta tutejszego Jose\nfowa wraz z starozakonnym Moszkiem Szwindler Ka\nwalerem lat dwadzieścia pięc mającym synem Borucha\nzmarłego i Pejsi żyjącej z wyrobku w mieście Krasnobro\ndzie utrzymujący się i starozakonną Małką Lajterer Pan\nną lat dwadzieścia dwa mającą corką zmarłych rodzi\ncow Berka i Chany Łai małżonków Lajterow przy bracie\nAnklu Lajterer utrzymująca się - Oswiadczył że przed nim\nw dniu dzisiejszym zawarte zostało religijne małżeń\nstwo o godzinie piątej po południu, między staroza\nkonnym Moszkiem Szwindlerem Kawalerem i panną\nMałką Lajterer w obecności swiadków Staroza\nkonnych Moszka Rener szkolnika lat pięćdziesiąt\ntrzy i Herszka Sztab Dzierzawcy Targowego lat\ntrzydzieści osm liczących tu w Josefowie zamie\nszkałych, że takowe poprzedzili trzy zapowie\ndzie przedslubne w synagogach Josefowskiej i Kras\nnobrodzkiej w dniach szabasowych dwudziesty\nosmy Czerwca, piąty i jedenasty Lipca roku bie\nżącego, ogłoszone były, w czasie którego to głoszenia\nżadna przeszkoda tamująca małżenstwo nie zaszła\nże na też małżenstwo nastąpiło zezwolenie ustne obe\ncnych tu krewnych nowo zaslubionych.- Małżonko=\nwie nowi oswiadczyli przytem że żadnej umowy przed\nslubnej pomiędzy sobą nie zawarli prócz ustne [?].-\nAkt ten stawającym i swiadkom przeczytany i przez\nnich podpisanym został.-\n                    Duchowny Szaja Wax\nNowo zaslubieni { Moszko Szwindler   משה שווינדלר [?]\n                { Małka Lajterer     ooo\nKrewni zaslubionych { Jankiel Lajter  יענקב לייטר\n                    { Wolf Ferszt     וואלף פערשט [?]\nSwiadkowie { Moszko Rener    משה רענר [?]\n           { Herszko Sztab   צבי שטאב [?]\nUtrzymujący Akta Stanu Cywilnego Burmistrz\nTrembiński",
           "dir": "rtl"
         }
       ],
@@ -24273,7 +24388,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "חתימות",
-          "value": "הכלה סימנה שלושה עיגולים במקום חתימה. ליד שמות שאר המשתתפים יש חתימות באותיות עבריות"
+          "value": "הכלה סימנה שלושה עיגולים במקום חתימה. ליד שמות שאר המשתתפים יש חתימות באותיות עבריות. חתימת האח נקראה מחדש בהגדלה ויצאה נקייה - יענקב לייטר - וסימן השאלה הוסר. שימו לב שכאן הוא מקצר את שם המשפחה ל«לייטר», בעוד שב-1854 חתם «לייטריר»: אותו אדם, שתי צורות (נבדק מחדש ב-30 בדצמבר 2026)"
         },
         {
           "field": "הערה על ההכרזות",
@@ -24502,7 +24617,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "חתימות",
-          "value": "לייזר גורטלר ובנימין בוטרמן חתמו בעברית"
+          "value": "לייזר גורטלר ובנימין בוטרמן חתמו בעברית - «לייזר גארטלער» ו«בנימין באטערמאן», כפי שהם עצמם כתבו. החתן עצמו לא חתם: נוסח הסיום של התעודה מונה אותו בין החותמים, אבל טור החתימות ריק מול שורתו, בדיוק כפי שהוא ריק מול שורתו של ממלא מקום הרב - בטור יש ארבע חתימות בלבד, שתיים עבריות ושתיים לטיניות, ועוד חתימת ראש העיר (נבדק מחדש ב-30 בדצמבר 2026)"
         },
         {
           "field": "ארכיון",
@@ -24744,7 +24859,7 @@ window.GENEALOGY_DATA = {
       "verbatim": [
         {
           "label": "Verbatim text",
-          "text": "14  Состоялось въ городѣ Грабовцу Апрѣля восемнадцатого\nдня тысяча восемьсотъ шестдесятъ девятого года въ\nдевять часовъ утра. Явился лично Еврей Сруль Янкель\nБеренблядъ [?] промышленникъ жительствующій въ дерев-\nни Міончинѣ девятнадцати лѣтъ отъ роду въ присут-\nствіи Гершка Лейба Фукса школьника сорока девяти\nлѣтъ, а также Хаима Айля торговщика пятдесяти\nвосьми лѣтъ отъ роду жительствующихъ въ городѣ Гра-\nбовцу и предъявилъ намъ младенца мужескаго пола объяв-\nляя что онъ родился въ селеніи Міончинѣ Апрѣля\nдесятого дня текущаго года въ шесть часовъ ночи отъ\nзаконной его жены Рейзли Брухи урожденной Гайпермано-\nвой двадцати лѣтъ отъ роду. Младенцу этому при\nисполненіи религіозныхъ обрядовъ дано имя Шмуль.\nАктъ сей объявляющему и свидѣтелямъ прочитанъ\nи за тѣмъ нами и присутствующими подписанъ.\nОтецъ Сруль Янкель Беренблатъ     [חתימה בעברית, לא נקראה]\nСвидѣтели { Гершъ Лейбъ Фуксъ     [חתימה בעברית, לא נקראה]\n          { Хаимъ Айлъ            [חתימה בעברית: חיים אי[ל]?]\nСодержащій акты гражданскаго состоянія\n          Осипъ [?] Сѣдовичъ [?]  [חתימה]",
+          "text": "14  Состоялось въ городѣ Грабовцу Апрѣля восемнадцатого\nдня тысяча восемьсотъ шестдесятъ девятого года въ\nдевять часовъ утра. Явился лично Еврей Сруль Янкель\nБеренблядъ [?] промышленникъ жительствующій въ дерев-\nни Міончинѣ девятнадцати лѣтъ отъ роду въ присут-\nствіи Гершка Лейба Фукса школьника сорока девяти\nлѣтъ, а также Хаима Айля торговщика пятдесяти\nвосьми лѣтъ отъ роду жительствующихъ въ городѣ Гра-\nбовцу и предъявилъ намъ младенца мужескаго пола объяв-\nляя что онъ родился въ селеніи Міончинѣ Апрѣля\nдесятого дня текущаго года въ шесть часовъ ночи отъ\nзаконной его жены Рейзли Брухи урожденной Гайпермано-\nвой двадцати лѣтъ отъ роду. Младенцу этому при\nисполненіи религіозныхъ обрядовъ дано имя Шмуль.\nАктъ сей объявляющему и свидѣтелямъ прочитанъ\nи за тѣмъ нами и присутствующими подписанъ.\nОтецъ Сруль Янкель Беренблатъ     [חתימה בעברית: שם המשפחה «בערענבלאט»; השם הפרטי מוסתר בסימן המים של הארכיון]\nСвидѣтели { Гершъ Лейбъ Фуксъ     [חתימה בעברית, לא נקראה]\n          { Хаимъ Айлъ            [חתימה בעברית: חיים אי[ל]?]\nСодержащій акты гражданскаго состоянія\n          Осипъ [?] Сѣдовичъ [?]  [חתימה]",
           "dir": "rtl"
         }
       ],
@@ -24782,7 +24897,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "חתימות",
-          "value": "האב והעדים חתמו בעברית"
+          "value": "האב והעדים חתמו בעברית. הקירילית «Отецъ Сруль Янкель Беренблатъ» היא כתב ידו של הפקיד; חתימתו שלו היא העברית שמימינה. בהגדלה אפשר לקרוא ממנה את שם המשפחה, תשע אותיות שנקראות בערענבלאט, אך לא את השם הפרטי - אות ה-W האפורה של סימן המים של הארכיון שרופה לתוך הסריקה ואי אפשר להסירה בלי לאכול את הדיו (נבדק מחדש ב-30 בדצמבר 2026)"
         },
         {
           "field": "ארכיון",
@@ -25191,7 +25306,7 @@ window.GENEALOGY_DATA = {
       "verbatim": [
         {
           "label": "Verbatim text",
-          "text": "6. Состоялось въ посадѣ Тарногродѣ третяго /: пятнадцатаго:/\nІюня, тысяча восемьсотъ семьдесятъ девятаго года, въ три часа\nпо полудни, объявляемъ что въ присутствіи свидѣтелей\nМордка Мантеля тридцати двухъ лѣтъ, и Берка Кноблюха\nсорока четыре лѣтъ, торговщиковъ, жительствующихъ въ\nпосадѣ Тарногродѣ, заключено сего числа, религіоз-\nный брачный союзъ между между Зельманемъ Пинква-\nсомъ, Вайсманемъ /: Zelmanem Pinkwasem Wajsmanem:/\nдевятнадцати лѣтъ холостымъ, урожденцемъ Люблин-\nской Губерніи, Бѣлгорайскаго Уѣзда, въ посадѣ Тарно-\nгродѣ, сыномъ находящихся въ живыхъ, Бенціона\nи Эстерки урожденной Зыльберцвайгъ, супруговъ Вайсма-\nновъ, жительствующимъ при родителяхъ въ посадѣ\nТарногродѣ, а Сурою Файгою Браунштайнъ /: Su-\nrą Fajgą Braunsztajn:/ дѣвицею родившеюся Люб-\nлинской Губерніи Красноставскаго Уѣзда въ посадѣ Ту-\nробинѣ, дочерью находящихся въ живыхъ Вульфа и\nМаримы Шайндли урожденной Рендлеръ супруговъ\nБраунштайновъ, жительствующею отъ малолѣтства\nпри родителяхъ въ посадѣ Тарногродѣ, восемнадца\nти лѣтъ. отъ роду имѣющею, Браку сему предшество-\nвало три оглашенія публикованныя въ здѣшней\nбольшей Сынагогѣ двадцать четвертаго Февраля\n/восьмаго Марта:/ третяго /: пятнадцатаго:/ и десятаго\n/: двадцать втораго:/ Марта текущаго года, Позволеніе\nже присутствующихъ лично при брачномъ актѣ Отца\nЖениха и Отца Невѣсты заявлено словесно, Новобрач\nные объявляютъ, что они до заключенія брака не сдѣла\nли никаго договора, Религіозный обрядъ бракосочетанія\nсовершенъ Раввиномъ посада Тарногрода Пинквасомъ Фрай\nлихомъ, актъ сей по прочтеніи нами и присутствующи\nми при ономъ подписанъ. -\n\n[חתימות, צד שמאל]\n[Ч]иновникъ Граж[д]анскаго Состоянія    Rabin\nИгнатій Филимовичъ [?]    Pinkwos Fraylich [?]\n\n[חתימות, צד ימין]\nВольфъ Бронштайнъ\nSura Faiga Bronsztejn [?]\nПинквасъ Вайсманъ\nBenc Wajsman\nMordko Mantel\nBerko Knobluch [?]",
+          "text": "6. Состоялось въ посадѣ Тарногродѣ третяго /: пятнадцатаго:/\nІюня, тысяча восемьсотъ семьдесятъ девятаго года, въ три часа\nпо полудни, объявляемъ что въ присутствіи свидѣтелей\nМордка Мантеля тридцати двухъ лѣтъ, и Берка Кноблюха\nсорока четыре лѣтъ, торговщиковъ, жительствующихъ въ\nпосадѣ Тарногродѣ, заключено сего числа, религіоз-\nный брачный союзъ между между Зельманемъ Пинква-\nсомъ, Вайсманемъ /: Zelmanem Pinkwasem Wajsmanem:/\nдевятнадцати лѣтъ холостымъ, урожденцемъ Люблин-\nской Губерніи, Бѣлгорайскаго Уѣзда, въ посадѣ Тарно-\nгродѣ, сыномъ находящихся въ живыхъ, Бенціона\nи Эстерки урожденной Зыльберцвайгъ, супруговъ Вайсма-\nновъ, жительствующимъ при родителяхъ въ посадѣ\nТарногродѣ, а Сурою Файгою Браунштайнъ /: Su-\nrą Fajgą Braunsztajn:/ дѣвицею родившеюся Люб-\nлинской Губерніи Красноставскаго Уѣзда въ посадѣ Ту-\nробинѣ, дочерью находящихся въ живыхъ Вульфа и\nМаримы Шайндли урожденной Рендлеръ супруговъ\nБраунштайновъ, жительствующею отъ малолѣтства\nпри родителяхъ въ посадѣ Тарногродѣ, восемнадца\nти лѣтъ. отъ роду имѣющею, Браку сему предшество-\nвало три оглашенія публикованныя въ здѣшней\nбольшей Сынагогѣ двадцать четвертаго Февраля\n/восьмаго Марта:/ третяго /: пятнадцатаго:/ и десятаго\n/: двадцать втораго:/ Марта текущаго года, Позволеніе\nже присутствующихъ лично при брачномъ актѣ Отца\nЖениха и Отца Невѣсты заявлено словесно, Новобрач\nные объявляютъ, что они до заключенія брака не сдѣла\nли никаго договора, Религіозный обрядъ бракосочетанія\nсовершенъ Раввиномъ посада Тарногрода Пинквасомъ Фрай\nлихомъ, актъ сей по прочтеніи нами и присутствующи\nми при ономъ подписанъ. -\n\n[חתימות, צד שמאל]\n[Ч]иновникъ Граж[д]анскаго Состоянія    Rabin\nИгнатій Филимовичъ [?]    Pinkwos Fraylich [?]\n\n[חתימות, צד ימין]\nВольфъ Бронштайнъ\nSura Faiga Bronsztejn\nПинквасъ Вайсманъ\nBenc Wajsman\nMordko Mantel\nBerko Knobluch [?]",
           "dir": "rtl"
         }
       ],
@@ -25233,7 +25348,7 @@ window.GENEALOGY_DATA = {
         },
         {
           "field": "חתימות",
-          "value": "החתן, הכלה ושני האבות חתמו בעצמם. החתן חתם ברוסית \"פינקוואס וייסמן\", בלי השם זלמן; אביו חתם \"Benc Wajsman\"; אבי הכלה חתם ברוסית בצורה \"ברונשטיין\""
+          "value": "החתן, הכלה ושני האבות חתמו בעצמם. החתן חתם ברוסית \"פינקוואס וייסמן\", בלי השם זלמן; אביו חתם \"Benc Wajsman\"; אבי הכלה חתם ברוסית בצורה \"ברונשטיין\". הכלה, בת 18, חתמה בעצמה באותיות לטיניות: «sura Faiga Bronsztejn» - באיות שלה, ולא בצורה Браунштайнъ שבגוף התעודה (נבדק מחדש ב-30 בדצמבר 2026)"
         },
         {
           "field": "ארכיון",
@@ -35635,6 +35750,356 @@ window.GENEALOGY_DATA = {
   ],
   "signatures": [
     {
+      "id": "sig_1820_berek_laufer",
+      "person": "Berek_Laufer",
+      "personName": "ברק לאופר",
+      "year": 1820,
+      "docId": "doc_1820_birth_zamosc_nusen_laufer",
+      "script": "לטינית פולנית ועברית",
+      "reading": "Berko Laufer / בערל לויפר",
+      "image": "assets/signatures/sig_1820_berek_laufer.png"
+    },
+    {
+      "id": "sig_1828_berek_lajterer",
+      "person": "Berek_Lajterer",
+      "personName": "ברק לייטרר",
+      "year": 1828,
+      "docId": "doc_1828_birth_dawid_lajterer",
+      "script": "עברית",
+      "reading": "Oyciec Berko Layterer.",
+      "image": "assets/signatures/sig_1828_berek_lajterer.png"
+    },
+    {
+      "id": "sig_1828_lejba_libel_elder",
+      "person": "Lejba_Libel_Elder",
+      "personName": "לייבה ליבל",
+      "year": 1828,
+      "docId": "doc_1828_death_mala_libel",
+      "script": "לטינית פולנית",
+      "reading": "Leyba Libel · ליב ליבל",
+      "image": "assets/signatures/sig_1828_lejba_libel_elder.png"
+    },
+    {
+      "id": "sig_1830_lejba_libel_elder",
+      "person": "Lejba_Libel_Elder",
+      "personName": "לייבה ליבל",
+      "year": 1830,
+      "docId": "doc_1830_marriage_berek_libel_etla_elbaum",
+      "script": "לטינית פולנית ועברית",
+      "reading": "ליב ליבל",
+      "image": "assets/signatures/sig_1830_lejba_libel_elder.png"
+    },
+    {
+      "id": "sig_1830_tewel_elbaum",
+      "person": "Tewel_Elbaum",
+      "personName": "תיוול אלבאום",
+      "year": 1830,
+      "docId": "doc_1830_marriage_berek_libel_etla_elbaum",
+      "script": "לטינית פולנית ועברית",
+      "reading": "טעויל אלב׳",
+      "image": "assets/signatures/sig_1830_tewel_elbaum.png"
+    },
+    {
+      "id": "sig_1832_tewel_chaim_gortler",
+      "person": "Tewel_Chaim_Gortler",
+      "personName": "טבל חיים גורטלר",
+      "year": 1832,
+      "docId": "doc_1832_marriage_szmul_gortler_bina_langfeld",
+      "script": "לטינית פולנית ועברית",
+      "reading": "Tewel Gortler oyciec · טעל גורטלער",
+      "image": "assets/signatures/sig_1832_tewel_chaim_gortler.png"
+    },
+    {
+      "id": "sig_1833_abus_puter",
+      "person": "Abus_Puter",
+      "personName": "אבוש (אברהם) פוטר",
+      "year": 1833,
+      "docId": "doc_1833_marriage_mendel_zylbercwajg_hinda_puter",
+      "script": "עברית",
+      "reading": "אבוש פוטר",
+      "image": "assets/signatures/sig_1833_abus_puter.png"
+    },
+    {
+      "id": "sig_1833_izrael_zylbercwajg",
+      "person": "Izrael_Zylbercwajg",
+      "personName": "ישראל זילברצווייג (קודם: ברנר)",
+      "year": 1833,
+      "docId": "doc_1833_marriage_mendel_zylbercwajg_hinda_puter",
+      "script": "עברית",
+      "reading": "ישראל זילבערצווייג",
+      "image": "assets/signatures/sig_1833_izrael_zylbercwajg.png"
+    },
+    {
+      "id": "sig_1833_mendel_zylbercwajg",
+      "person": "Mendel_Zylbercwajg",
+      "personName": "מנדל זילברצווייג (קודם: ברנר)",
+      "year": 1833,
+      "docId": "doc_1833_marriage_mendel_zylbercwajg_hinda_puter",
+      "script": "עברית",
+      "reading": "מענדל ברענר זילבערצווייג",
+      "image": "assets/signatures/sig_1833_mendel_zylbercwajg.png"
+    },
+    {
+      "id": "sig_1835_berek_lajterer",
+      "person": "Berek_Lajterer",
+      "personName": "ברק לייטרר",
+      "year": 1835,
+      "docId": "doc_1835_birth_ryfka_lajterer",
+      "script": "עברית",
+      "reading": "בער לייטערער",
+      "image": "assets/signatures/sig_1835_berek_lajterer.png"
+    },
+    {
+      "id": "sig_1836_boruch_cobel",
+      "person": "Boruch_Cobel",
+      "personName": "ברוך צובל",
+      "year": 1836,
+      "docId": "doc_1836_birth_ita_rayzla_cobel",
+      "script": "עברית",
+      "reading": "Oyciec Boruch Sobel · ברוך סאביל",
+      "image": "assets/signatures/sig_1836_boruch_cobel.png"
+    },
+    {
+      "id": "sig_1842_tewel_chaim_gortler",
+      "person": "Tewel_Chaim_Gortler",
+      "personName": "טבל חיים גורטלר",
+      "year": 1842,
+      "docId": "doc_1842_marriage_lejzor_chaja",
+      "script": "עברית",
+      "reading": "טעביל גארטליר",
+      "image": "assets/signatures/sig_1842_tewel_chaim_gortler.png"
+    },
+    {
+      "id": "sig_1843_berek_libel",
+      "person": "Berek_Libel",
+      "personName": "ברק ליבל",
+      "year": 1843,
+      "docId": "doc_1843_birth_josef_libel",
+      "script": "עברית",
+      "reading": "בעריל ליבל",
+      "image": "assets/signatures/sig_1843_berek_libel.png"
+    },
+    {
+      "id": "sig_1844_berek_libel",
+      "person": "Berek_Libel",
+      "personName": "ברק ליבל",
+      "year": 1844,
+      "docId": "doc_1844_birth_rajzla_libel",
+      "script": "עברית",
+      "reading": "Oyciec Berko Libel · בעריל ליבל",
+      "image": "assets/signatures/sig_1844_berek_libel.png"
+    },
+    {
+      "id": "sig_1844_berek_lajterer",
+      "person": "Berek_Lajterer",
+      "personName": "ברק לייטרר",
+      "year": 1844,
+      "docId": "doc_1844_marriage_jankiel_lajterer_frajda_obersztele",
+      "script": "עברית",
+      "reading": "דוב לייטערר",
+      "image": "assets/signatures/sig_1844_berek_lajterer.png"
+    },
+    {
+      "id": "sig_1846_berek_libel",
+      "person": "Berek_Libel",
+      "personName": "ברק ליבל",
+      "year": 1846,
+      "docId": "doc_1846_birth_szloma_szmul_libel",
+      "script": "עברית",
+      "reading": "בעריל ליבל",
+      "image": "assets/signatures/sig_1846_berek_libel.png"
+    },
+    {
+      "id": "sig_1849_berek_libel",
+      "person": "Berek_Libel",
+      "personName": "ברק ליבל",
+      "year": 1849,
+      "docId": "doc_1849_birth_perla_libel",
+      "script": "עברית",
+      "reading": "Ojciec Berko Libel · בעריל ליבל",
+      "image": "assets/signatures/sig_1849_berek_libel.png"
+    },
+    {
+      "id": "sig_1851_berek_libel",
+      "person": "Berek_Libel",
+      "personName": "ברק ליבל",
+      "year": 1851,
+      "docId": "doc_1851_birth_gitla_libel",
+      "script": "עברית",
+      "reading": "בעריל ליבל",
+      "image": "assets/signatures/sig_1851_berek_libel.png"
+    },
+    {
+      "id": "sig_1854_berek_lajterer",
+      "person": "Berek_Lajterer",
+      "personName": "ברק לייטרר",
+      "year": 1854,
+      "docId": "doc_1854_marriage_wolf_ferszt_ryfka_lajterer",
+      "script": "עברית",
+      "reading": "בער לייטערער",
+      "image": "assets/signatures/sig_1854_berek_lajterer.png"
+    },
+    {
+      "id": "sig_1854_chana_laja_dychter",
+      "person": "Chana_Laja_Dychter",
+      "personName": "חנה לאה לייטרר (לבית דיכטר)",
+      "year": 1854,
+      "docId": "doc_1854_marriage_wolf_ferszt_ryfka_lajterer",
+      "script": "עברית",
+      "reading": "חנה לאה",
+      "image": "assets/signatures/sig_1854_chana_laja_dychter.png"
+    },
+    {
+      "id": "sig_1854_jankiel_lajter",
+      "person": "Jankiel_Lajter",
+      "personName": "יאנקל לייטר",
+      "year": 1854,
+      "docId": "doc_1854_birth_marya_syma_lajterer",
+      "script": "עברית",
+      "reading": "Ojciec Ankiel Lajterer · יענקיל לייטריר",
+      "image": "assets/signatures/sig_1854_jankiel_lajter.png"
+    },
+    {
+      "id": "sig_1855_chaim_paltiel_frajman",
+      "person": "Chaim_Paltiel_Frajman",
+      "personName": "חיים פלטיאל פריימן",
+      "year": 1855,
+      "docId": "doc_1855_marriage_chaim_paltiel_frajman_ita_rajzla_cobel",
+      "script": "לטינית פולנית ועברית",
+      "reading": "חיים פאלטיעל פריימאן",
+      "image": "assets/signatures/sig_1855_chaim_paltiel_frajman.png"
+    },
+    {
+      "id": "sig_1856_jankiel_lajter",
+      "person": "Jankiel_Lajter",
+      "personName": "יאנקל לייטר",
+      "year": 1856,
+      "docId": "doc_1856_birth_mordko_josef_lajterer",
+      "script": "עברית",
+      "reading": "יענקיל לייט…",
+      "image": "assets/signatures/sig_1856_jankiel_lajter.png"
+    },
+    {
+      "id": "sig_1858_lejzor_sztemer",
+      "person": "Lejzor_Sztemer",
+      "personName": "אליעזר (לייזר) שטמר",
+      "year": 1858,
+      "docId": "doc_1858_marriage_lejzor_sztemer_ruchla_gajst",
+      "script": "עברית",
+      "reading": "Lejzor Sztemer",
+      "image": "assets/signatures/sig_1858_lejzor_sztemer.png"
+    },
+    {
+      "id": "sig_1858_ruchla_gajst",
+      "person": "Ruchla_Gajst",
+      "personName": "רוחלה שטמר (לבית גייסט)",
+      "year": 1858,
+      "docId": "doc_1858_marriage_lejzor_sztemer_ruchla_gajst",
+      "script": "עברית",
+      "reading": "Ruchla Gajst · רחל גייסט",
+      "image": "assets/signatures/sig_1858_ruchla_gajst.png"
+    },
+    {
+      "id": "sig_1859_jankiel_lajter",
+      "person": "Jankiel_Lajter",
+      "personName": "יאנקל לייטר",
+      "year": 1859,
+      "docId": "doc_1859_birth_mendel_berko_lajterer",
+      "script": "עברית",
+      "reading": "יענקיל לייט...",
+      "image": "assets/signatures/sig_1859_jankiel_lajter.png"
+    },
+    {
+      "id": "sig_1862_berek_libel",
+      "person": "Berek_Libel",
+      "personName": "ברק ליבל",
+      "year": 1862,
+      "docId": "doc_1862_marriage_josef_libel_ester_jegerhorn",
+      "script": "עברית",
+      "reading": "בעריל ליבל",
+      "image": "assets/signatures/sig_1862_berek_libel.png"
+    },
+    {
+      "id": "sig_1862_jankiel_lajter",
+      "person": "Jankiel_Lajter",
+      "personName": "יאנקל לייטר",
+      "year": 1862,
+      "docId": "doc_1862_marriage_moszko_szwindler_malka_lajterer",
+      "script": "עברית",
+      "reading": "Jankiel Lajter · יענקב לייטר",
+      "image": "assets/signatures/sig_1862_jankiel_lajter.png"
+    },
+    {
+      "id": "sig_1862_josef_libel",
+      "person": "Josef_Libel",
+      "personName": "יוסף ליבל",
+      "year": 1862,
+      "docId": "doc_1862_marriage_josef_libel_ester_jegerhorn",
+      "script": "עברית",
+      "reading": "יוסף ליבל",
+      "image": "assets/signatures/sig_1862_josef_libel.png"
+    },
+    {
+      "id": "sig_1862_nusyn_jegerhorn",
+      "person": "Nusyn_Jegerhorn",
+      "personName": "נוסן יגרהורן (לאופר)",
+      "year": 1862,
+      "docId": "doc_1862_marriage_josef_libel_ester_jegerhorn",
+      "script": "אותיות לטיניות",
+      "reading": "Nusyn Jegieshorn",
+      "image": "assets/signatures/sig_1862_nusyn_jegerhorn.png"
+    },
+    {
+      "id": "sig_1866_beniamin_buterman",
+      "person": "Beniamin_Buterman",
+      "personName": "בנימין בוטרמן",
+      "year": 1866,
+      "docId": "doc_1866_marriage_gortler",
+      "script": "עברית",
+      "reading": "בנימין באטערמאן",
+      "image": "assets/signatures/sig_1866_beniamin_buterman.png"
+    },
+    {
+      "id": "sig_1866_jankiel_lajter",
+      "person": "Jankiel_Lajter",
+      "personName": "יאנקל לייטר",
+      "year": 1866,
+      "docId": "doc_1866_birth_dawid_szloma_lajter",
+      "script": "עברית",
+      "reading": "יעקב לייטר",
+      "image": "assets/signatures/sig_1866_jankiel_lajter.png"
+    },
+    {
+      "id": "sig_1866_lejzor_gortler",
+      "person": "Lejzor_Gortler",
+      "personName": "לייזור (אליעזר) גורטלר",
+      "year": 1866,
+      "docId": "doc_1866_marriage_gortler",
+      "script": "עברית",
+      "reading": "לייזר גארטלער",
+      "image": "assets/signatures/sig_1866_lejzor_gortler.png"
+    },
+    {
+      "id": "sig_1869_israel_yaakov_barenblat",
+      "person": "Israel_Yaakov_Barenblat",
+      "personName": "ישראל יעקב ברנבלט",
+      "year": 1869,
+      "docId": "doc_1869_birth_szmul_berenblat",
+      "script": "עברית",
+      "reading": "Отецъ Сруль Янкель Беренблатъ",
+      "image": "assets/signatures/sig_1869_israel_yaakov_barenblat.png"
+    },
+    {
+      "id": "sig_1869_lejbus_kryger",
+      "person": "Lejbus_Kryger",
+      "personName": "לייבוש (לייב) קריגר",
+      "year": 1869,
+      "docId": "doc_1869_marriage_frysz",
+      "script": "קירילית ועברית",
+      "reading": "לייב קריגר",
+      "image": "assets/signatures/sig_1869_lejbus_kryger.png"
+    },
+    {
       "id": "sig_1869_szloma_frysz",
       "person": "Szloma_Frysz",
       "personName": "שלמה פריש",
@@ -35643,6 +36108,146 @@ window.GENEALOGY_DATA = {
       "script": "קירילית ועברית",
       "reading": "שלמה פריש",
       "image": "assets/signatures/sig_1869_szloma_frysz.png"
+    },
+    {
+      "id": "sig_1874_chaim_paltiel_frajman",
+      "person": "Chaim_Paltiel_Frajman",
+      "personName": "חיים פלטיאל פריימן",
+      "year": 1874,
+      "docId": "doc_1874_birth_bajla_frajman",
+      "script": "עברית",
+      "reading": "Пантвель Фрайманъ / פלטיאל פריימאן",
+      "image": "assets/signatures/sig_1874_chaim_paltiel_frajman.png"
+    },
+    {
+      "id": "sig_1879_bencjon_wajsman",
+      "person": "Bencjon_Wajsman",
+      "personName": "בנציון וייסמן",
+      "year": 1879,
+      "docId": "doc_1879_marriage_zelman_wajsman_sura_braunsztajn",
+      "script": "אותיות לטיניות",
+      "reading": "Benc Wajsman",
+      "image": "assets/signatures/sig_1879_bencjon_wajsman.png"
+    },
+    {
+      "id": "sig_1879_wulf_braunsztajn",
+      "person": "Wulf_Braunsztajn",
+      "personName": "וולף בראונשטיין",
+      "year": 1879,
+      "docId": "doc_1879_marriage_zelman_wajsman_sura_braunsztajn",
+      "script": "קירילית",
+      "reading": "Вольфъ Бронштайнъ",
+      "image": "assets/signatures/sig_1879_wulf_braunsztajn.png"
+    },
+    {
+      "id": "sig_1879_zelman_wajsman",
+      "person": "Zelman_Wajsman",
+      "personName": "זלמן פינחס וייסמן",
+      "year": 1879,
+      "docId": "doc_1879_marriage_zelman_wajsman_sura_braunsztajn",
+      "script": "קירילית",
+      "reading": "Пинквасъ Вайсманъ",
+      "image": "assets/signatures/sig_1879_zelman_wajsman.png"
+    },
+    {
+      "id": "sig_1879_sura_fajga_braunsztajn",
+      "person": "Sura_Fajga_Braunsztajn",
+      "personName": "שרה פייגה וייסמן (לבית בראונשטיין)",
+      "year": 1879,
+      "docId": "doc_1879_marriage_zelman_wajsman_sura_braunsztajn",
+      "script": "לטינית פולנית",
+      "reading": "sura Faiga Bronsztejn",
+      "image": "assets/signatures/sig_1879_sura_fajga_braunsztajn.png"
+    },
+    {
+      "id": "sig_1892_bencjon_wajsman",
+      "person": "Bencjon_Wajsman",
+      "personName": "בנציון וייסמן",
+      "year": 1892,
+      "docId": "doc_1892_death_hinda_zylbercwajg",
+      "script": "אותיות לטיניות",
+      "reading": "Benc Wajsman",
+      "image": "assets/signatures/sig_1892_bencjon_wajsman.png"
+    },
+    {
+      "id": "sig_1900_zelman_wajsman",
+      "person": "Zelman_Wajsman",
+      "personName": "זלמן פינחס וייסמן",
+      "year": 1900,
+      "docId": "doc_1900_birth_serka_wajsman",
+      "script": "קירילית",
+      "reading": "Отецъ Пинквасъ Вайсманъ",
+      "image": "assets/signatures/sig_1900_zelman_wajsman.png"
+    },
+    {
+      "id": "sig_1926_chaim_barenblat",
+      "person": "Chaim_Barenblat",
+      "personName": "חיים פלטיאל ברנבלט",
+      "year": 1926,
+      "docId": "doc_1926_marriage_berenblat_wajsman",
+      "script": "לטינית פולנית",
+      "reading": "chaim Berenblat",
+      "image": "assets/signatures/sig_1926_chaim_barenblat.png"
+    },
+    {
+      "id": "sig_1926_sarah_barenblat",
+      "person": "Sarah_Barenblat",
+      "personName": "שרה (סרקה) ברנבלט (לבית וייסמן)",
+      "year": 1926,
+      "docId": "doc_1926_marriage_berenblat_wajsman",
+      "script": "לטינית פולנית",
+      "reading": "Serka Waisman",
+      "image": "assets/signatures/sig_1926_sarah_barenblat.png"
+    },
+    {
+      "id": "sig_1929_col_mordchaj_lajter",
+      "person": "Col_Mordchaj_Lajter",
+      "personName": "מרדכי לייטר",
+      "year": 1929,
+      "docId": "doc_1929_marriage_mordchaj_lajter",
+      "script": "לטינית פולנית",
+      "reading": "Mordku Lajter",
+      "image": "assets/signatures/sig_1929_col_mordchaj_lajter.png"
+    },
+    {
+      "id": "sig_1947_shmuel_gurtler",
+      "person": "Shmuel_Gurtler",
+      "personName": "שמואל (שמוליק) גורטלר",
+      "year": 1947,
+      "docId": "doc_1947_dp_gortler_p3",
+      "script": "לטינית פולנית",
+      "reading": "Gortler Szmul",
+      "image": "assets/signatures/sig_1947_shmuel_gurtler.png"
+    },
+    {
+      "id": "sig_1955_raaya",
+      "person": "Raaya",
+      "personName": "רעייה קליימן (לבית ברד)",
+      "year": 1955,
+      "docId": "doc_yv_pot_roza_bard_340210",
+      "script": "עברית",
+      "reading": "קליימן רחל",
+      "image": "assets/signatures/sig_1955_raaya.png"
+    },
+    {
+      "id": "sig_1955_raaya_2",
+      "person": "Raaya",
+      "personName": "רעייה קליימן (לבית ברד)",
+      "year": 1955,
+      "docId": "doc_yv_pot_tzvi_bard_591116",
+      "script": "עברית",
+      "reading": "קליימן רחל",
+      "image": "assets/signatures/sig_1955_raaya_2.png"
+    },
+    {
+      "id": "sig_1957_col_moshe_barenblat",
+      "person": "Col_Moshe_Barenblat",
+      "personName": "משה ברנבלט",
+      "year": 1957,
+      "docId": "doc_yv_pot_josef_cwi_bernblat_1357797",
+      "script": "עברית",
+      "reading": "[חתימת משה ברנבלט]",
+      "image": "assets/signatures/sig_1957_col_moshe_barenblat.png"
     }
   ],
   "referenceDocs": [
