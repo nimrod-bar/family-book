@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 30.12.2026 · 08:50
+// נבנה בתאריך: 30.12.2026 · 09:07
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -8,15 +8,15 @@ window.GENEALOGY_DATA = {
   "stats": {
     "generationsReached": 9,
     "earliestEra": "1760–1775 בקירוב",
-    "deceasedProfiled": 220,
-    "totalPeopleNodes": 254,
+    "deceasedProfiled": 224,
+    "totalPeopleNodes": 258,
     "strongSignalCount": 182,
-    "moderateSignalCount": 17,
+    "moderateSignalCount": 21,
     "scansArchived": 220,
     "yizkorPhotosCount": 9,
     "provenPlaces": 21,
     "timelineEvents": 63,
-    "generatedAt": "30.12.2026 · 08:50"
+    "generatedAt": "30.12.2026 · 09:07"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -648,7 +648,11 @@ window.GENEALOGY_DATA = {
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
       "siblings": [
-        "Col_Yanku"
+        "Col_Yanku",
+        "Col_Lucia_Feibish",
+        "Col_Moshe_Feibish",
+        "Col_Maria_Feibish",
+        "Col_Adolf_Feibish"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -658,7 +662,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "doc_1949_transilvania",
       "summaryHe": "נולדה לבית פייביש בבוקרשט בשנת 1903, רעייתו של אברהם מרקו ואמם של פאולה (פנינה), סמל יצחק ולזר מרקו. עלתה ארצה ב-23 בנובמבר 1949 באונייה «טרנסילבניה» והתיישבה בטבריה.",
-      "biography": "קלרה מרקו נולדה בשנת 1903 בבוקרשט למשפחת פייביש. הוריה היו שמואל ורחל פייביש: על מצבתה כתוב \"בת רחל\", ועל מצבת אחיה ינקו בתל רגב \"בן שמואל ורחל\". היו לה אחיות, לוצה ומריה, ואחים: אדולף, ינקו (יעקב פייביש, שנישא לדורה אחות רפאל) ואח נוסף שגר בכרמיאל. שלחה את ילדיה הגדולים פאולה (בת 16) ויצחק (בן 14) בעליית הנוער ב-1947, ושנתיים לאחר מכן (23 בנובמבר 1949) הפליגה בעצמה עם בעלה אברהם ובנם הצעיר לזר באונייה S.S. Transilvania אל שער העלייה בחיפה. התיישבה עם המשפחה בטבריה, ושם היא קבורה עם אברהם. על מצבתה: \"הצנועה והמסורה, קלרה מרקו, בת רחל ז\"ל, נ' בגיל 80, ביום ב' תשרי תשמ\"ד\" (כנראה 9 בספטמבר 1983; הצילום קטן והקריאה של היום והשנה לא ודאית).",
+      "biography": "קלרה מרקו נולדה בשנת 1903 בבוקרשט למשפחת פייביש. הוריה היו שמואל ורחל פייביש: על מצבתה כתוב \"בת רחל\", ועל מצבת אחיה ינקו בתל רגב \"בן שמואל ורחל\". היו לה אחיות, לוצ'ה ומריה, ואחים: אדולף, משה, ינקו (יעקב פייביש, שנישא לדורה אחות רפאל) ואח נוסף שגר בכרמיאל. בדצמבר 2026 נוספו ארבעתם לעץ, ונודע שלוצ'ה ומשה חיו בירושלים - מה שמסביר סוף סוף למה אמם קבורה שם. שלחה את ילדיה הגדולים פאולה (בת 16) ויצחק (בן 14) בעליית הנוער ב-1947, ושנתיים לאחר מכן (23 בנובמבר 1949) הפליגה בעצמה עם בעלה אברהם ובנם הצעיר לזר באונייה S.S. Transilvania אל שער העלייה בחיפה. התיישבה עם המשפחה בטבריה, ושם היא קבורה עם אברהם. על מצבתה: \"הצנועה והמסורה, קלרה מרקו, בת רחל ז\"ל, נ' בגיל 80, ביום ב' תשרי תשמ\"ד\" (כנראה 9 בספטמבר 1983; הצילום קטן והקריאה של היום והשנה לא ודאית).",
       "vitals": [
         {
           "field": "שם מלא",
@@ -2675,7 +2679,7 @@ window.GENEALOGY_DATA = {
       ],
       "primaryDoc": "doc_headstone_pnina",
       "summaryHe": "נולדה בבוקרשט ב-8 ביולי 1931 לאברהם וקלרה מרקו. עזבה את רומניה ב-1947 במסגרת עליית הנוער, שהתה במחנות המעצר בקפריסין והגיעה לנמל חיפה ב-25 במרץ 1948 באונייה «דולורס» בגיל 16!",
-      "biography": "פאולה (פנינה) נולדה בבוקרשט, רומניה ב-8 ביולי 1931 לאברהם וקלרה מרקו. שם נעוריה (מרקו / Marcu) נחשף בזכות דף ה«יזכור» של אחיה סמל יצחק מרקו ואומת במניפסט העלייה המקורי של ארכיון המדינה משנת 1948: לאחר שיצאה מרומניה ב-1947 ונעצרה בקפריסין, הפליגה באונייה «דולורס» והגיעה לחיפה ב-25 במרץ 1948 — שבעה שבועות לפני הקמת המדינה. בחתונת דודה ינקו פייביש, אחי אמה, הכירה את רפאל כהן, ונישאה לו באולם «בית הרופא» בחיפה. נפטרה בערב י\"ג באב תשמ\"ט (13 באוגוסט 1989) בגיל 58. ב-1976 היא רשומה בשם «פנינה», עקרת בית, גרה בחיפה (תעודת נישואין, המועצה הדתית חיפה, 1976 (עותק משפחתי)).",
+      "biography": "פאולה (פנינה) נולדה בבוקרשט, רומניה ב-8 ביולי 1931 לאברהם וקלרה מרקו. שם נעוריה (מרקו / Marcu) נחשף בזכות דף ה«יזכור» של אחיה סמל יצחק מרקו ואומת במניפסט העלייה המקורי של ארכיון המדינה משנת 1948: לאחר שיצאה מרומניה ב-1947 ונעצרה בקפריסין, הפליגה באונייה «דולורס» והגיעה לחיפה ב-25 במרץ 1948 — שבעה שבועות לפני הקמת המדינה. בחתונת דודה ינקו פייביש, אחי אמה, הכירה את רפאל כהן, ונישאה לו באולם «בית הרופא» בחיפה. נפטרה בערב י\"ג באב תשמ\"ט (13 באוגוסט 1989) בגיל 58. ב-1976 היא רשומה בשם «פנינה», עקרת בית, גרה בחיפה (תעודת נישואין, המועצה הדתית חיפה, 1976 (עותק משפחתי)). לפי המשפחה, אחרי שהגיעה ארצה בעליית הנוער היא שובצה בקיבוץ, ודודתה **לוצ'ה** - אחותה של אמה קלרה - לקחה אותה אליה לירושלים כשעלתה ארצה בעצמה (נמרוד, דצמבר 2026). הפרט מתיישב עם מסלול עליית הנוער, שנהג לשכן את הנערים בקיבוצים.",
       "vitals": [
         {
           "field": "שם מלא",
@@ -6617,7 +6621,11 @@ window.GENEALOGY_DATA = {
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
       "siblings": [
-        "Clara_Unknown_Surname"
+        "Clara_Unknown_Surname",
+        "Col_Lucia_Feibish",
+        "Col_Moshe_Feibish",
+        "Col_Maria_Feibish",
+        "Col_Adolf_Feibish"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -7917,7 +7925,11 @@ window.GENEALOGY_DATA = {
       "marriageInfo": {},
       "children": [
         "Clara_Unknown_Surname",
-        "Col_Yanku"
+        "Col_Yanku",
+        "Col_Lucia_Feibish",
+        "Col_Moshe_Feibish",
+        "Col_Maria_Feibish",
+        "Col_Adolf_Feibish"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -7989,7 +8001,11 @@ window.GENEALOGY_DATA = {
       "marriageInfo": {},
       "children": [
         "Clara_Unknown_Surname",
-        "Col_Yanku"
+        "Col_Yanku",
+        "Col_Lucia_Feibish",
+        "Col_Moshe_Feibish",
+        "Col_Maria_Feibish",
+        "Col_Adolf_Feibish"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -7999,8 +8015,8 @@ window.GENEALOGY_DATA = {
         "bucharest"
       ],
       "primaryDoc": "",
-      "summaryHe": "אמם של קלרה מרקו (אמה של פנינה) ושל יעקב (ינקו) פייביש, ממשפחת פייביש בבוקרשט. נפטרה ב-5 בינואר 1955 וקבורה בהר המנוחות בירושלים.",
-      "biography": "רחל פייביש הייתה אמם של קלרה מרקו (לבית פייביש) ושל יעקב (ינקו) פייביש, ולפי המשפחה חיה עם בעלה שמואל בבוקרשט. שמה הוא היחיד משני ההורים שנחרת על שתי מצבות של ילדיה: על מצבתה של בתה קלרה בטבריה כתוב «הצנועה והמסורה, קלרה מרקו, בת רחל ז\"ל», וזה המסמך הראשון שנתן ישירות את שם אמה של קלרה; ועל המצבה הזוגית של ינקו ודורה בתל רגב בחיפה כתוב «יעקב (ינקו) בן שמואל ורחל ז\"ל». בדצמבר 2026 נמצא גם קברה שלה, לפי רישום חברה קדישא קהילות ירושלים: **הר המנוחות בירושלים**, חלקה יח, גוש ג, שורה ז, מקום 2, ועליו נפטרה **ב-י\"א בטבת תשט\"ו, 5 בינואר 1955**. המצבה שחוקה, ובשורה שמתחת לשם נראה «בת ר' א...» - ושני מקורות נפרדים משלימים אותו: רישום חברה קדישא, ותמלול המצבה שצולמה בינואר 2016 בפרויקט BillionGraves. שניהם אומרים **בת אברהם**, וזה שמו של אביה - דור נוסף בענף פייביש שלא היה לנו קודם. התמלול מוסיף שני דברים: שמה המלא היה **צרנה רחל**, ושעל האבן כתוב «מ- רומניה». שם המשפחה נקרא בשלוש צורות - פייביש, פייבוש, פייריש - והאות ב שנשחקה נקראה פעם כ-ר. **צרנה** הוא גם מה שסוגר את המעגל: נינתה נקראה על שמה בשם הכפול **רחל צרנה**, כך בדיוק כפי שהוא חרות על האבן, ובילדותה כונתה «צרנה»; בבגרותה ויתרה על החלק השני והשאירה רק את רחל (עדות משפחתית, דצמבר 2026). השם הכפול הנדיר הזה עבר במשפחה שלם, וזו ראיה עצמאית לכך שהמצבה בהר המנוחות היא אכן שלה. הזיהוי כמעט ודאי: שם המשפחה, התקופה, והתאמה לעדות המשפחה על מועד פטירתה. ירושלים עצמה מפתיעה - ילדיה חיו בחיפה ובטבריה - ואיך הגיעה לשם איננו יודעים. קברו של בעלה שמואל טרם נמצא, והקברים שלצידה הם המקום הראשון לחפש בו.",
+      "summaryHe": "אמם של קלרה מרקו (אמה של פנינה) ושל יעקב (ינקו) פייביש, ממשפחת פייביש בבוקרשט. נפטרה ב-5 בינואר 1955 וקבורה בהר המנוחות בירושלים, העיר שבה חיו שניים מילדיה.",
+      "biography": "רחל פייביש הייתה אמם של קלרה מרקו (לבית פייביש) ושל יעקב (ינקו) פייביש, ולפי המשפחה חיה עם בעלה שמואל בבוקרשט. שמה הוא היחיד משני ההורים שנחרת על שתי מצבות של ילדיה: על מצבתה של בתה קלרה בטבריה כתוב «הצנועה והמסורה, קלרה מרקו, בת רחל ז\"ל», וזה המסמך הראשון שנתן ישירות את שם אמה של קלרה; ועל המצבה הזוגית של ינקו ודורה בתל רגב בחיפה כתוב «יעקב (ינקו) בן שמואל ורחל ז\"ל». בדצמבר 2026 נמצא גם קברה שלה, לפי רישום חברה קדישא קהילות ירושלים: **הר המנוחות בירושלים**, חלקה יח, גוש ג, שורה ז, מקום 2, ועליו נפטרה **ב-י\"א בטבת תשט\"ו, 5 בינואר 1955**. המצבה שחוקה, ובשורה שמתחת לשם נראה «בת ר' א...» - ושני מקורות נפרדים משלימים אותו: רישום חברה קדישא, ותמלול המצבה שצולמה בינואר 2016 בפרויקט BillionGraves. שניהם אומרים **בת אברהם**, וזה שמו של אביה - דור נוסף בענף פייביש שלא היה לנו קודם. התמלול מוסיף שני דברים: שמה המלא היה **צרנה רחל**, ושעל האבן כתוב «מ- רומניה». שם המשפחה נקרא בשלוש צורות - פייביש, פייבוש, פייריש - והאות ב שנשחקה נקראה פעם כ-ר. **צרנה** הוא גם מה שסוגר את המעגל: נינתה נקראה על שמה בשם הכפול **רחל צרנה**, כך בדיוק כפי שהוא חרות על האבן, ובילדותה כונתה «צרנה»; בבגרותה ויתרה על החלק השני והשאירה רק את רחל (עדות משפחתית, דצמבר 2026). השם הכפול הנדיר הזה עבר במשפחה שלם, וזו ראיה עצמאית לכך שהמצבה בהר המנוחות היא אכן שלה. הזיהוי כמעט ודאי: שם המשפחה, התקופה, והתאמה לעדות המשפחה על מועד פטירתה. **ירושלים חדלה להיות תעלומה בדצמבר 2026.** עד אז היא נראתה מוזרה, כי ילדיה הידועים חיו בחיפה ובטבריה; אלא שלפי המשפחה שניים מילדיה האחרים חיו דווקא **בירושלים** - בתה לוצ'ה ובנה משה. כלומר העיר שבה נקברה היא העיר שבה חיו שניים מילדיה. קברו של בעלה שמואל טרם נמצא, והקברים שלצידה הם המקום הראשון לחפש בו.",
       "vitals": [
         {
           "field": "דור",
@@ -21111,6 +21127,278 @@ window.GENEALOGY_DATA = {
         "doc_photo_chana_usa_1969"
       ],
       "sex": "F",
+      "photos": []
+    },
+    "Col_Lucia_Feibish": {
+      "id": "Col_Lucia_Feibish",
+      "nameHe": "לוצ'ה פייביש",
+      "nameOrig": "Lucia (Lucza) Feibish",
+      "initials": "לפ",
+      "generation": 4,
+      "line": "cohen",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "moderate_signal",
+      "bornShort": "",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "בוקרשט ← ירושלים",
+      "occupationShort": "",
+      "father": "Shmuel_Feibish",
+      "mother": "Rachel_Feibish",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Clara_Unknown_Surname",
+        "Col_Yanku",
+        "Col_Moshe_Feibish",
+        "Col_Maria_Feibish",
+        "Col_Adolf_Feibish"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "bucharest"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "בתם של שמואל ורחל פייביש, אחותה של קלרה מרקו. חיה בירושלים, ולקחה אליה את אחייניתה פאולה מהקיבוץ.",
+      "biography": "לוצ'ה הייתה בתם של שמואל ורחל פייביש ואחותה של קלרה מרקו. שמה נמסר מזמן ברשימת אחיה ואחיותיה של קלרה, אבל רק בדצמבר 2026 נודע היכן חיה: **בירושלים**. באותה עדות נמסר גם שכשעלתה ארצה לקחה אליה את אחייניתה פאולה מהקיבוץ שאליו שובצה בעליית הנוער (נמרוד, דצמבר 2026). שנת לידתה, שם נישואיה ומועד פטירתה אינם ידועים.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 4",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "בוקרשט ← ירושלים",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Moshe_Feibish": {
+      "id": "Col_Moshe_Feibish",
+      "nameHe": "משה פייביש",
+      "nameOrig": "Moshe Feibish",
+      "initials": "מפ",
+      "generation": 4,
+      "line": "cohen",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "moderate_signal",
+      "bornShort": "",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "בוקרשט ← ירושלים",
+      "occupationShort": "",
+      "father": "Shmuel_Feibish",
+      "mother": "Rachel_Feibish",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Clara_Unknown_Surname",
+        "Col_Yanku",
+        "Col_Lucia_Feibish",
+        "Col_Maria_Feibish",
+        "Col_Adolf_Feibish"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "bucharest"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "בנם של שמואל ורחל פייביש, אחיה של קלרה מרקו. חי בירושלים.",
+      "biography": "משה היה בנם של שמואל ורחל פייביש ואחיה של קלרה מרקו. לפי המשפחה חי בירושלים (נמרוד, דצמבר 2026). לידתו, נישואיו ומועד פטירתו אינם ידועים לנו.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 4",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "בוקרשט ← ירושלים",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "M",
+      "photos": []
+    },
+    "Col_Maria_Feibish": {
+      "id": "Col_Maria_Feibish",
+      "nameHe": "מריה פייביש",
+      "nameOrig": "Maria Feibish",
+      "initials": "מרפ",
+      "generation": 4,
+      "line": "cohen",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "moderate_signal",
+      "bornShort": "",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "בוקרשט",
+      "occupationShort": "",
+      "father": "Shmuel_Feibish",
+      "mother": "Rachel_Feibish",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Clara_Unknown_Surname",
+        "Col_Yanku",
+        "Col_Lucia_Feibish",
+        "Col_Moshe_Feibish",
+        "Col_Adolf_Feibish"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "bucharest"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "בתם של שמואל ורחל פייביש, אחותה של קלרה מרקו. ידועה בשמה בלבד.",
+      "biography": "מריה הייתה בתם של שמואל ורחל פייביש ואחותה של קלרה מרקו. שמה מופיע ברשימת האחים והאחיות שנמסרה מהמשפחה, ומעבר לכך לא ידוע עליה דבר - לא שנת לידה, לא שם נישואין ולא היכן חיה.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 4",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "בוקרשט",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Adolf_Feibish": {
+      "id": "Col_Adolf_Feibish",
+      "nameHe": "אדולף פייביש",
+      "nameOrig": "Adolf Feibish",
+      "initials": "אפ",
+      "generation": 4,
+      "line": "cohen",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "moderate_signal",
+      "bornShort": "",
+      "aliyahShort": "",
+      "diedShort": "לא ידוע",
+      "originShort": "בוקרשט",
+      "occupationShort": "",
+      "father": "Shmuel_Feibish",
+      "mother": "Rachel_Feibish",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Clara_Unknown_Surname",
+        "Col_Yanku",
+        "Col_Lucia_Feibish",
+        "Col_Moshe_Feibish",
+        "Col_Maria_Feibish"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "bucharest"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "בנם של שמואל ורחל פייביש, אחיה של קלרה מרקו. ידוע בשמו בלבד.",
+      "biography": "אדולף היה בנם של שמואל ורחל פייביש ואחיה של קלרה מרקו. שמו מופיע ברשימת האחים והאחיות שנמסרה מהמשפחה, ומעבר לכך לא ידוע עליו דבר. במשפחה זכור גם אח נוסף שחי בכרמיאל, ששמו לא נמסר; ייתכן שהוא אחד מהאחים הרשומים כאן וייתכן שלא.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 4",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "בוקרשט",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "לא ידוע",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "M",
       "photos": []
     }
   },
@@ -35631,8 +35919,12 @@ window.GENEALOGY_DATA = {
         "Col_Fanny_Cohen",
         "Rafael_Cohen",
         "Avraham_Unknown_Surname",
+        "Col_Adolf_Feibish",
         "Dov_Cohen",
+        "Col_Lucia_Feibish",
         "Mina_Cohen",
+        "Col_Maria_Feibish",
+        "Col_Moshe_Feibish",
         "Clara_Unknown_Surname",
         "Col_Rachel_Aron",
         "Bella_Nadler",

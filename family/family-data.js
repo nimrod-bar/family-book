@@ -229,7 +229,11 @@ window.FAMILY_DATA = {
         "Avraham_Unknown_Surname"
       ],
       "siblings": [
-        "Col_Yanku"
+        "Col_Yanku",
+        "Col_Lucia_Feibish",
+        "Col_Moshe_Feibish",
+        "Col_Maria_Feibish",
+        "Col_Adolf_Feibish"
       ],
       "born": "1903, בוקרשט",
       "died": "כנראה 9 בספטמבר 1983 (ב' בתשרי תשמ\"ד); קבורה בטבריה",
@@ -2619,7 +2623,11 @@ window.FAMILY_DATA = {
         "Col_Dora_Cohen"
       ],
       "siblings": [
-        "Clara_Unknown_Surname"
+        "Clara_Unknown_Surname",
+        "Col_Lucia_Feibish",
+        "Col_Moshe_Feibish",
+        "Col_Maria_Feibish",
+        "Col_Adolf_Feibish"
       ],
       "born": "1 ביולי 1923, רומניה",
       "died": "6 באוגוסט 2019, חיפה",
@@ -3126,7 +3134,11 @@ window.FAMILY_DATA = {
       "mother": null,
       "children": [
         "Clara_Unknown_Surname",
-        "Col_Yanku"
+        "Col_Yanku",
+        "Col_Lucia_Feibish",
+        "Col_Moshe_Feibish",
+        "Col_Maria_Feibish",
+        "Col_Adolf_Feibish"
       ],
       "spouses": [
         "Rachel_Feibish"
@@ -3154,7 +3166,11 @@ window.FAMILY_DATA = {
       "mother": null,
       "children": [
         "Clara_Unknown_Surname",
-        "Col_Yanku"
+        "Col_Yanku",
+        "Col_Lucia_Feibish",
+        "Col_Moshe_Feibish",
+        "Col_Maria_Feibish",
+        "Col_Adolf_Feibish"
       ],
       "spouses": [
         "Shmuel_Feibish"
@@ -3165,7 +3181,7 @@ window.FAMILY_DATA = {
       "places": [
         "בוקרשט"
       ],
-      "story": "רחל פייביש ובעלה שמואל גרו בבוקרשט לפני יותר מ-100 שנה. הבת שלהם קלרה היא אמא של פנינה, והבן שלהם ינקו התחתן בישראל עם דורה, אחות של רפאל, ובחתונה הזאת הכירו רפאל ופנינה. השם רחל כתוב גם על הקבר של קלרה בטבריה וגם על הקבר של ינקו בחיפה, וככה אנחנו יודעים מי הייתה אמא שלהם. עכשיו מצאנו גם את הקבר שלה עצמה, בהר המנוחות בירושלים. על האבן כתוב השם המלא שלה, צרנה רחל, וגם «מ- רומניה» - ושם אבא שלה, אברהם. הנינה שלה קיבלה את שני השמות יחד, רחל צרנה, ובילדות קראו לה צרנה.",
+      "story": "רחל פייביש ובעלה שמואל גרו בבוקרשט לפני יותר מ-100 שנה. הבת שלהם קלרה היא אמא של פנינה, והבן שלהם ינקו התחתן בישראל עם דורה, אחות של רפאל, ובחתונה הזאת הכירו רפאל ופנינה. השם רחל כתוב גם על הקבר של קלרה בטבריה וגם על הקבר של ינקו בחיפה, וככה אנחנו יודעים מי הייתה אמא שלהם. עכשיו מצאנו גם את הקבר שלה עצמה, בהר המנוחות בירושלים. על האבן כתוב השם המלא שלה, צרנה רחל, וגם «מ- רומניה» - ושם אבא שלה, אברהם. הנינה שלה קיבלה את שני השמות יחד, רחל צרנה, ובילדות קראו לה צרנה. הרבה זמן לא הבנו למה היא קבורה בירושלים, כי הילדים שהכרנו גרו בחיפה ובטבריה. עכשיו יודעים: שניים מהילדים שלה, לוצ'ה ומשה, גרו בירושלים.",
       "photo": "",
       "pictures": [],
       "newWord": null,
@@ -8296,6 +8312,114 @@ window.FAMILY_DATA = {
         "פולין",
         "ארצות הברית"
       ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Lucia_Feibish": {
+      "id": "Col_Lucia_Feibish",
+      "name": "לוצ'ה פייביש",
+      "living": true,
+      "probable": true,
+      "father": "Shmuel_Feibish",
+      "mother": "Rachel_Feibish",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Clara_Unknown_Surname",
+        "Col_Yanku",
+        "Col_Moshe_Feibish",
+        "Col_Maria_Feibish",
+        "Col_Adolf_Feibish"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Moshe_Feibish": {
+      "id": "Col_Moshe_Feibish",
+      "name": "משה פייביש",
+      "living": true,
+      "probable": true,
+      "father": "Shmuel_Feibish",
+      "mother": "Rachel_Feibish",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Clara_Unknown_Surname",
+        "Col_Yanku",
+        "Col_Lucia_Feibish",
+        "Col_Maria_Feibish",
+        "Col_Adolf_Feibish"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Maria_Feibish": {
+      "id": "Col_Maria_Feibish",
+      "name": "מריה פייביש",
+      "living": true,
+      "probable": true,
+      "father": "Shmuel_Feibish",
+      "mother": "Rachel_Feibish",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Clara_Unknown_Surname",
+        "Col_Yanku",
+        "Col_Lucia_Feibish",
+        "Col_Moshe_Feibish",
+        "Col_Adolf_Feibish"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Adolf_Feibish": {
+      "id": "Col_Adolf_Feibish",
+      "name": "אדולף פייביש",
+      "living": true,
+      "probable": true,
+      "father": "Shmuel_Feibish",
+      "mother": "Rachel_Feibish",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Clara_Unknown_Surname",
+        "Col_Yanku",
+        "Col_Lucia_Feibish",
+        "Col_Moshe_Feibish",
+        "Col_Maria_Feibish"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
       "story": "",
       "photo": "",
       "pictures": [],
