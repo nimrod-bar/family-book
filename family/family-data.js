@@ -8297,9 +8297,9 @@ window.FAMILY_DATA = {
     },
     "Col_Chana_USA": {
       "id": "Col_Chana_USA",
-      "name": "חנה (אחות חורגת של גולדה וצפורה)",
+      "name": "חנה פטשר (לבית לייטר)",
       "living": false,
-      "probable": true,
+      "probable": false,
       "father": null,
       "mother": null,
       "children": [],
@@ -8308,7 +8308,7 @@ window.FAMILY_DATA = {
         "Golda_Gurtler",
         "Col_Tzipora_Sharf"
       ],
-      "born": "",
+      "born": "1880, יוזפוב",
       "died": "אחרי נובמבר 1969",
       "places": [
         "פולין",
