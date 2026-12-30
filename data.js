@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 30.12.2026 · 09:07
+// נבנה בתאריך: 30.12.2026 · 09:18
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -14,9 +14,9 @@ window.GENEALOGY_DATA = {
     "moderateSignalCount": 21,
     "scansArchived": 220,
     "yizkorPhotosCount": 9,
-    "provenPlaces": 21,
+    "provenPlaces": 22,
     "timelineEvents": 63,
-    "generatedAt": "30.12.2026 · 09:07"
+    "generatedAt": "30.12.2026 · 09:18"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -8012,7 +8012,8 @@ window.GENEALOGY_DATA = {
       "siblings": [],
       "hypothesisLinks": [],
       "locations": [
-        "bucharest"
+        "bucharest",
+        "jerusalem"
       ],
       "primaryDoc": "",
       "summaryHe": "אמם של קלרה מרקו (אמה של פנינה) ושל יעקב (ינקו) פייביש, ממשפחת פייביש בבוקרשט. נפטרה ב-5 בינואר 1955 וקבורה בהר המנוחות בירושלים, העיר שבה חיו שניים מילדיה.",
@@ -21164,7 +21165,8 @@ window.GENEALOGY_DATA = {
       ],
       "hypothesisLinks": [],
       "locations": [
-        "bucharest"
+        "bucharest",
+        "jerusalem"
       ],
       "primaryDoc": "",
       "summaryHe": "בתם של שמואל ורחל פייביש, אחותה של קלרה מרקו. חיה בירושלים, ולקחה אליה את אחייניתה פאולה מהקיבוץ.",
@@ -21232,7 +21234,8 @@ window.GENEALOGY_DATA = {
       ],
       "hypothesisLinks": [],
       "locations": [
-        "bucharest"
+        "bucharest",
+        "jerusalem"
       ],
       "primaryDoc": "",
       "summaryHe": "בנם של שמואל ורחל פייביש, אחיה של קלרה מרקו. חי בירושלים.",
@@ -36220,6 +36223,33 @@ window.GENEALOGY_DATA = {
         "doc_press_1971_yitzhak_marko"
       ],
       "firstYear": 1949
+    },
+    {
+      "id": "jerusalem",
+      "name": "ירושלים (הר המנוחות)",
+      "nativeName": "ירושלים · Jerusalem",
+      "region": "הרי יהודה, ישראל",
+      "status": "proven",
+      "statusLabel": "מקום קבורתה של צרנה רחל, והעיר של שניים מילדיה (שנות ה-50)",
+      "lat": 31.7683,
+      "lng": 35.2137,
+      "mainMap": {
+        "x": 582,
+        "y": 471
+      },
+      "line": "cohen",
+      "period": "שנות ה-1950",
+      "summary": "העיר שבה נקברה צרנה רחל פייביש ב-5 בינואר 1955, בהר המנוחות. במשך חודשים זו הייתה תעלומה - ילדיה הידועים חיו בחיפה ובטבריה - עד שהמשפחה סיפרה ששניים מילדיה האחרים, לוצ'ה ומשה, חיו דווקא בירושלים. לוצ'ה אף לקחה אליה את אחייניתה פאולה מהקיבוץ שאליו שובצה בעליית הנוער.",
+      "archivalFond": "רישום חברה קדישא קהילות ירושלים: חלקה יח, גוש ג, שורה ז, מקום 2; ותמלול המצבה בפרויקט BillionGraves (ינואר 2016).",
+      "links": [],
+      "atmosphere": [],
+      "people": [
+        "Col_Lucia_Feibish",
+        "Col_Moshe_Feibish",
+        "Rachel_Feibish"
+      ],
+      "documents": [],
+      "firstYear": 1950
     },
     {
       "id": "ramat_gan",

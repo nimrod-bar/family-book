@@ -1058,7 +1058,7 @@
           if (isLublin && loc.id !== "krasnobrod") {
             return `<circle data-dot-loc="${esc(loc.id)}" cx="${pt.x}" cy="${pt.y}" r="3.5" fill="${fill}" opacity="0.85" />`;
           }
-          const toRight = loc.id === "tiberias_migdal";
+          const toRight = loc.id === "tiberias_migdal" || loc.id === "jerusalem";
           // Haifa's name sits left of the arrowheads that end on it, Krasnobród's clear of the
           // small dots of the towns around it
           const lx = toRight ? pt.x + 12 : loc.id === "haifa" ? pt.x - 15 : loc.id === "bucharest" ? pt.x - 12 : loc.id === "krasnobrod" ? pt.x - 24 : pt.x - 14;
