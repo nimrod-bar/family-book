@@ -3179,7 +3179,9 @@ window.FAMILY_DATA = {
       "probable": false,
       "father": "David_Unknown_Surname_Krasnobrod",
       "mother": "Chaya_Unknown_Surname_Krasnobrod",
-      "children": [],
+      "children": [
+        "Living_Shlomo_Sharf"
+      ],
       "spouses": [
         "Col_Moshe_Sharf"
       ],
@@ -8184,7 +8186,9 @@ window.FAMILY_DATA = {
       "probable": false,
       "father": null,
       "mother": null,
-      "children": [],
+      "children": [
+        "Living_Shlomo_Sharf"
+      ],
       "spouses": [
         "Col_Tzipora_Sharf"
       ],
@@ -8249,6 +8253,27 @@ window.FAMILY_DATA = {
       "line": "neutral",
       "side": "father",
       "spouseLine": "אשתו של ברוך"
+    },
+    "Living_Shlomo_Sharf": {
+      "id": "Living_Shlomo_Sharf",
+      "name": "שלמה שרף (בן צפורה ומשה)",
+      "living": true,
+      "probable": false,
+      "father": "Col_Moshe_Sharf",
+      "mother": "Col_Tzipora_Sharf",
+      "children": [],
+      "spouses": [],
+      "siblings": [],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
     }
   },
   "fan": {
