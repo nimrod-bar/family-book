@@ -2040,7 +2040,7 @@
     document.getElementById("sigIntro").textContent =
       mine.length === 1
         ? `חתימה אחת בכתב ידו של בן משפחה, משנת ${first}. כל השאר במסמכים שלנו הן של הרשם, של ראש העיר או של עד זר.`
-        : `${mine.length} חתימות בכתב ידם של בני המשפחה, מ-${first} עד ${last}. זה הדבר היחיד בארכיון שאינו פקיד שכותב עליהם, אלא הם עצמם.`;
+        : `${mine.length} בני משפחה שחתמו בכתב ידם, מ-${first} עד ${last} - חתימה אחת לכל אחד, הברורה שבהן. זה הדבר היחיד בארכיון שאינו פקיד שכותב עליהם, אלא הם עצמם.`;
     document.getElementById("sigFoot").textContent =
       "אלה הידיים ששרדו. באותם פנקסים עצמם רשום על קרובים אחרים שלא ידעו לחתום, והפקיד חתם במקומם - גם זו עובדה על חייהם, לא חסר במחקר שלנו.";
 
@@ -2660,7 +2660,7 @@
       .map(
         (sg) => `<figure class="dr-sig">
         <img src="${esc(sg.image)}" alt="${esc("החתימה של " + sg.personName)}" loading="lazy" />
-        <figcaption>${esc([String(sg.year), sg.script].filter(Boolean).join(" · "))}${sg.reading ? ` — נקרא «${esc(sg.reading)}»` : ""}</figcaption>
+        <figcaption>${esc([String(sg.year), sg.script].filter(Boolean).join(" · "))}${sg.reading ? ` · נקרא «${esc(sg.reading)}»` : ""}</figcaption>
       </figure>`
       )
       .join("");
@@ -2670,9 +2670,9 @@
       ${
         sigHtml
           ? drawerSection(
-              mySigs.length > 1 ? "החתימות" : "החתימה",
+              "החתימה",
               `<div class="dr-sigs">${sigHtml}</div><p class="dr-sig-note">הדיו הזה הונח על הנייר ביד עצמה - לא פקיד שכותב עליהם, אלא הם.</p>`,
-              mySigs.length > 1 ? `${mySigs.length} חתימות` : ""
+              ""
             )
           : ""
       }

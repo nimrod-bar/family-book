@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 30.12.2026 · 11:24
+// נבנה בתאריך: 30.12.2026 · 11:30
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -16,7 +16,7 @@ window.GENEALOGY_DATA = {
     "yizkorPhotosCount": 9,
     "provenPlaces": 22,
     "timelineEvents": 63,
-    "generatedAt": "30.12.2026 · 11:24"
+    "generatedAt": "30.12.2026 · 11:30"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -3906,8 +3906,7 @@ window.GENEALOGY_DATA = {
       "sex": "M",
       "photos": [],
       "signatures": [
-        "sig_1832_tewel_chaim_gortler",
-        "sig_1842_tewel_chaim_gortler"
+        "sig_1832_tewel_chaim_gortler"
       ]
     },
     "Tzipora_Barenblat": {
@@ -9568,7 +9567,6 @@ window.GENEALOGY_DATA = {
       "sex": "M",
       "photos": [],
       "signatures": [
-        "sig_1879_zelman_wajsman",
         "sig_1900_zelman_wajsman"
       ]
     },
@@ -10404,8 +10402,7 @@ window.GENEALOGY_DATA = {
       "sex": "M",
       "photos": [],
       "signatures": [
-        "sig_1855_chaim_paltiel_frajman",
-        "sig_1874_chaim_paltiel_frajman"
+        "sig_1855_chaim_paltiel_frajman"
       ]
     },
     "Rajza_Brucha_Gajperman": {
@@ -10656,11 +10653,7 @@ window.GENEALOGY_DATA = {
       "sex": "M",
       "photos": [],
       "signatures": [
-        "sig_1854_jankiel_lajter",
-        "sig_1856_jankiel_lajter",
-        "sig_1859_jankiel_lajter",
-        "sig_1862_jankiel_lajter",
-        "sig_1866_jankiel_lajter"
+        "sig_1862_jankiel_lajter"
       ]
     },
     "Brana_Kagan": {
@@ -11020,8 +11013,7 @@ window.GENEALOGY_DATA = {
         }
       ],
       "signatures": [
-        "sig_1955_raaya",
-        "sig_1955_raaya_2"
+        "sig_1955_raaya"
       ]
     },
     "Shoshana_Brosh": {
@@ -16864,7 +16856,6 @@ window.GENEALOGY_DATA = {
       "sex": "M",
       "photos": [],
       "signatures": [
-        "sig_1879_bencjon_wajsman",
         "sig_1892_bencjon_wajsman"
       ]
     },
@@ -17978,11 +17969,6 @@ window.GENEALOGY_DATA = {
       "sex": "M",
       "photos": [],
       "signatures": [
-        "sig_1843_berek_libel",
-        "sig_1844_berek_libel",
-        "sig_1846_berek_libel",
-        "sig_1849_berek_libel",
-        "sig_1851_berek_libel",
         "sig_1862_berek_libel"
       ]
     },
@@ -18338,10 +18324,7 @@ window.GENEALOGY_DATA = {
       "sex": "M",
       "photos": [],
       "signatures": [
-        "sig_1828_berek_lajterer",
-        "sig_1835_berek_lajterer",
-        "sig_1844_berek_lajterer",
-        "sig_1854_berek_lajterer"
+        "sig_1835_berek_lajterer"
       ]
     },
     "Chana_Laja_Dychter": {
@@ -19040,8 +19023,7 @@ window.GENEALOGY_DATA = {
       "sex": "M",
       "photos": [],
       "signatures": [
-        "sig_1828_lejba_libel_elder",
-        "sig_1830_lejba_libel_elder"
+        "sig_1828_lejba_libel_elder"
       ]
     },
     "Mala_Libel_Elder": {
@@ -35760,16 +35742,6 @@ window.GENEALOGY_DATA = {
       "image": "assets/signatures/sig_1820_berek_laufer.png"
     },
     {
-      "id": "sig_1828_berek_lajterer",
-      "person": "Berek_Lajterer",
-      "personName": "ברק לייטרר",
-      "year": 1828,
-      "docId": "doc_1828_birth_dawid_lajterer",
-      "script": "עברית",
-      "reading": "Oyciec Berko Layterer.",
-      "image": "assets/signatures/sig_1828_berek_lajterer.png"
-    },
-    {
       "id": "sig_1828_lejba_libel_elder",
       "person": "Lejba_Libel_Elder",
       "personName": "לייבה ליבל",
@@ -35778,16 +35750,6 @@ window.GENEALOGY_DATA = {
       "script": "לטינית פולנית",
       "reading": "Leyba Libel · ליב ליבל",
       "image": "assets/signatures/sig_1828_lejba_libel_elder.png"
-    },
-    {
-      "id": "sig_1830_lejba_libel_elder",
-      "person": "Lejba_Libel_Elder",
-      "personName": "לייבה ליבל",
-      "year": 1830,
-      "docId": "doc_1830_marriage_berek_libel_etla_elbaum",
-      "script": "לטינית פולנית ועברית",
-      "reading": "ליב ליבל",
-      "image": "assets/signatures/sig_1830_lejba_libel_elder.png"
     },
     {
       "id": "sig_1830_tewel_elbaum",
@@ -35860,86 +35822,6 @@ window.GENEALOGY_DATA = {
       "image": "assets/signatures/sig_1836_boruch_cobel.png"
     },
     {
-      "id": "sig_1842_tewel_chaim_gortler",
-      "person": "Tewel_Chaim_Gortler",
-      "personName": "טבל חיים גורטלר",
-      "year": 1842,
-      "docId": "doc_1842_marriage_lejzor_chaja",
-      "script": "עברית",
-      "reading": "טעביל גארטליר",
-      "image": "assets/signatures/sig_1842_tewel_chaim_gortler.png"
-    },
-    {
-      "id": "sig_1843_berek_libel",
-      "person": "Berek_Libel",
-      "personName": "ברק ליבל",
-      "year": 1843,
-      "docId": "doc_1843_birth_josef_libel",
-      "script": "עברית",
-      "reading": "בעריל ליבל",
-      "image": "assets/signatures/sig_1843_berek_libel.png"
-    },
-    {
-      "id": "sig_1844_berek_libel",
-      "person": "Berek_Libel",
-      "personName": "ברק ליבל",
-      "year": 1844,
-      "docId": "doc_1844_birth_rajzla_libel",
-      "script": "עברית",
-      "reading": "Oyciec Berko Libel · בעריל ליבל",
-      "image": "assets/signatures/sig_1844_berek_libel.png"
-    },
-    {
-      "id": "sig_1844_berek_lajterer",
-      "person": "Berek_Lajterer",
-      "personName": "ברק לייטרר",
-      "year": 1844,
-      "docId": "doc_1844_marriage_jankiel_lajterer_frajda_obersztele",
-      "script": "עברית",
-      "reading": "דוב לייטערר",
-      "image": "assets/signatures/sig_1844_berek_lajterer.png"
-    },
-    {
-      "id": "sig_1846_berek_libel",
-      "person": "Berek_Libel",
-      "personName": "ברק ליבל",
-      "year": 1846,
-      "docId": "doc_1846_birth_szloma_szmul_libel",
-      "script": "עברית",
-      "reading": "בעריל ליבל",
-      "image": "assets/signatures/sig_1846_berek_libel.png"
-    },
-    {
-      "id": "sig_1849_berek_libel",
-      "person": "Berek_Libel",
-      "personName": "ברק ליבל",
-      "year": 1849,
-      "docId": "doc_1849_birth_perla_libel",
-      "script": "עברית",
-      "reading": "Ojciec Berko Libel · בעריל ליבל",
-      "image": "assets/signatures/sig_1849_berek_libel.png"
-    },
-    {
-      "id": "sig_1851_berek_libel",
-      "person": "Berek_Libel",
-      "personName": "ברק ליבל",
-      "year": 1851,
-      "docId": "doc_1851_birth_gitla_libel",
-      "script": "עברית",
-      "reading": "בעריל ליבל",
-      "image": "assets/signatures/sig_1851_berek_libel.png"
-    },
-    {
-      "id": "sig_1854_berek_lajterer",
-      "person": "Berek_Lajterer",
-      "personName": "ברק לייטרר",
-      "year": 1854,
-      "docId": "doc_1854_marriage_wolf_ferszt_ryfka_lajterer",
-      "script": "עברית",
-      "reading": "בער לייטערער",
-      "image": "assets/signatures/sig_1854_berek_lajterer.png"
-    },
-    {
       "id": "sig_1854_chana_laja_dychter",
       "person": "Chana_Laja_Dychter",
       "personName": "חנה לאה לייטרר (לבית דיכטר)",
@@ -35950,16 +35832,6 @@ window.GENEALOGY_DATA = {
       "image": "assets/signatures/sig_1854_chana_laja_dychter.png"
     },
     {
-      "id": "sig_1854_jankiel_lajter",
-      "person": "Jankiel_Lajter",
-      "personName": "יאנקל לייטר",
-      "year": 1854,
-      "docId": "doc_1854_birth_marya_syma_lajterer",
-      "script": "עברית",
-      "reading": "Ojciec Ankiel Lajterer · יענקיל לייטריר",
-      "image": "assets/signatures/sig_1854_jankiel_lajter.png"
-    },
-    {
       "id": "sig_1855_chaim_paltiel_frajman",
       "person": "Chaim_Paltiel_Frajman",
       "personName": "חיים פלטיאל פריימן",
@@ -35968,16 +35840,6 @@ window.GENEALOGY_DATA = {
       "script": "לטינית פולנית ועברית",
       "reading": "חיים פאלטיעל פריימאן",
       "image": "assets/signatures/sig_1855_chaim_paltiel_frajman.png"
-    },
-    {
-      "id": "sig_1856_jankiel_lajter",
-      "person": "Jankiel_Lajter",
-      "personName": "יאנקל לייטר",
-      "year": 1856,
-      "docId": "doc_1856_birth_mordko_josef_lajterer",
-      "script": "עברית",
-      "reading": "יענקיל לייט…",
-      "image": "assets/signatures/sig_1856_jankiel_lajter.png"
     },
     {
       "id": "sig_1858_lejzor_sztemer",
@@ -35998,16 +35860,6 @@ window.GENEALOGY_DATA = {
       "script": "עברית",
       "reading": "Ruchla Gajst · רחל גייסט",
       "image": "assets/signatures/sig_1858_ruchla_gajst.png"
-    },
-    {
-      "id": "sig_1859_jankiel_lajter",
-      "person": "Jankiel_Lajter",
-      "personName": "יאנקל לייטר",
-      "year": 1859,
-      "docId": "doc_1859_birth_mendel_berko_lajterer",
-      "script": "עברית",
-      "reading": "יענקיל לייט...",
-      "image": "assets/signatures/sig_1859_jankiel_lajter.png"
     },
     {
       "id": "sig_1862_berek_libel",
@@ -36060,16 +35912,6 @@ window.GENEALOGY_DATA = {
       "image": "assets/signatures/sig_1866_beniamin_buterman.png"
     },
     {
-      "id": "sig_1866_jankiel_lajter",
-      "person": "Jankiel_Lajter",
-      "personName": "יאנקל לייטר",
-      "year": 1866,
-      "docId": "doc_1866_birth_dawid_szloma_lajter",
-      "script": "עברית",
-      "reading": "יעקב לייטר",
-      "image": "assets/signatures/sig_1866_jankiel_lajter.png"
-    },
-    {
       "id": "sig_1866_lejzor_gortler",
       "person": "Lejzor_Gortler",
       "personName": "לייזור (אליעזר) גורטלר",
@@ -36110,26 +35952,6 @@ window.GENEALOGY_DATA = {
       "image": "assets/signatures/sig_1869_szloma_frysz.png"
     },
     {
-      "id": "sig_1874_chaim_paltiel_frajman",
-      "person": "Chaim_Paltiel_Frajman",
-      "personName": "חיים פלטיאל פריימן",
-      "year": 1874,
-      "docId": "doc_1874_birth_bajla_frajman",
-      "script": "עברית",
-      "reading": "Пантвель Фрайманъ / פלטיאל פריימאן",
-      "image": "assets/signatures/sig_1874_chaim_paltiel_frajman.png"
-    },
-    {
-      "id": "sig_1879_bencjon_wajsman",
-      "person": "Bencjon_Wajsman",
-      "personName": "בנציון וייסמן",
-      "year": 1879,
-      "docId": "doc_1879_marriage_zelman_wajsman_sura_braunsztajn",
-      "script": "אותיות לטיניות",
-      "reading": "Benc Wajsman",
-      "image": "assets/signatures/sig_1879_bencjon_wajsman.png"
-    },
-    {
       "id": "sig_1879_wulf_braunsztajn",
       "person": "Wulf_Braunsztajn",
       "personName": "וולף בראונשטיין",
@@ -36138,16 +35960,6 @@ window.GENEALOGY_DATA = {
       "script": "קירילית",
       "reading": "Вольфъ Бронштайнъ",
       "image": "assets/signatures/sig_1879_wulf_braunsztajn.png"
-    },
-    {
-      "id": "sig_1879_zelman_wajsman",
-      "person": "Zelman_Wajsman",
-      "personName": "זלמן פינחס וייסמן",
-      "year": 1879,
-      "docId": "doc_1879_marriage_zelman_wajsman_sura_braunsztajn",
-      "script": "קירילית",
-      "reading": "Пинквасъ Вайсманъ",
-      "image": "assets/signatures/sig_1879_zelman_wajsman.png"
     },
     {
       "id": "sig_1879_sura_fajga_braunsztajn",
@@ -36228,16 +36040,6 @@ window.GENEALOGY_DATA = {
       "script": "עברית",
       "reading": "קליימן רחל",
       "image": "assets/signatures/sig_1955_raaya.png"
-    },
-    {
-      "id": "sig_1955_raaya_2",
-      "person": "Raaya",
-      "personName": "רעייה קליימן (לבית ברד)",
-      "year": 1955,
-      "docId": "doc_yv_pot_tzvi_bard_591116",
-      "script": "עברית",
-      "reading": "קליימן רחל",
-      "image": "assets/signatures/sig_1955_raaya_2.png"
     },
     {
       "id": "sig_1957_col_moshe_barenblat",
