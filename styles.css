@@ -4476,3 +4476,135 @@ table.facts td > bdi > bdi,
 .guardrail dd {
   max-width: 60ch;
 }
+
+/* ==================== כתב ידם: the signatures ==================== */
+
+.sig-section {
+  margin-top: 46px;
+}
+
+.sig-intro {
+  max-width: 62ch;
+  margin: 0 0 6px;
+  font: 15px/1.65 var(--serif, Georgia, serif);
+  color: var(--ink-2);
+}
+
+.sig-gallery {
+  list-style: none;
+  margin: 22px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 26px 22px;
+}
+
+.sig-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.sig-ink {
+  display: block;
+  width: 100%;
+  padding: 14px 12px;
+  border: 0;
+  border-bottom: 1px solid var(--rule-2);
+  background: none;
+  cursor: pointer;
+}
+
+.sig-ink img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 72px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.sig-ink:hover img {
+  opacity: 0.72;
+}
+
+.sig-ink:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.sig-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  font: 12px/1.4 var(--ui);
+  color: var(--ink-3);
+}
+
+.sig-name {
+  font-size: 14px;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule-2);
+}
+
+.sig-name:hover {
+  border-bottom-color: var(--accent);
+}
+
+.sig-doc {
+  align-self: flex-start;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: 11px/1.4 var(--ui);
+  color: var(--ink-3);
+  text-align: start;
+  cursor: pointer;
+}
+
+.sig-doc:hover {
+  color: var(--accent);
+}
+
+.sig-foot {
+  max-width: 62ch;
+  margin: 26px 0 0;
+  font: 13px/1.6 var(--ui);
+  color: var(--ink-3);
+}
+
+/* the same ink, on the person's own page */
+.dr-sigs {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.dr-sig {
+  margin: 0;
+}
+
+.dr-sig img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 64px;
+  object-fit: contain;
+  object-position: right center;
+  mix-blend-mode: multiply;
+}
+
+.dr-sig figcaption {
+  margin-top: 4px;
+  font: 11px/1.4 var(--ui);
+  color: var(--ink-3);
+}
+
+.dr-sig-note {
+  margin: 10px 0 0;
+  font: 12px/1.6 var(--ui);
+  color: var(--ink-3);
+}

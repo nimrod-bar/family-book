@@ -16,6 +16,7 @@
 
   const PEOPLE = DATA.people || {};
   const DOCS = DATA.documents || [];
+  const SIGS = DATA.signatures || [];
   const DOC_BY_ID = Object.fromEntries(DOCS.map((d) => [d.id, d]));
   const LOCATIONS = DATA.locations || [];
   const TIMELINE = DATA.timeline || [];
@@ -2003,6 +2004,8 @@
         .join("");
     }
 
+    renderSignatures();
+
     // Reference PDFs, Yizkor Book Excerpts & Dossiers
     const refGrid = document.getElementById("refDocsGrid");
     // a reference book too is on the lines of its people
@@ -2020,6 +2023,42 @@
         </div>
       </li>`
       )
+      .join("");
+  }
+
+  // כתב ידם: the signatures we hold, oldest first. The same rows also hang on each
+  // person's own page - one dataset, two views.
+  function renderSignatures() {
+    const section = document.getElementById("sigSection");
+    if (!section) return;
+    const mine = SIGS.filter((sg) => meetsCircle([sg.person]) && onLine(state.docLine, linesOf([sg.person])));
+    section.classList.toggle("hidden", mine.length === 0);
+    if (!mine.length) return;
+
+    const first = mine[0].year;
+    const last = mine[mine.length - 1].year;
+    document.getElementById("sigIntro").textContent =
+      mine.length === 1
+        ? `חתימה אחת בכתב ידו של בן משפחה, משנת ${first}. כל השאר במסמכים שלנו הן של הרשם, של ראש העיר או של עד זר.`
+        : `${mine.length} חתימות בכתב ידם של בני המשפחה, מ-${first} עד ${last}. זה הדבר היחיד בארכיון שאינו פקיד שכותב עליהם, אלא הם עצמם.`;
+    document.getElementById("sigFoot").textContent =
+      "אלה הידיים ששרדו. באותם פנקסים עצמם רשום על קרובים אחרים שלא ידעו לחתום, והפקיד חתם במקומם - גם זו עובדה על חייהם, לא חסר במחקר שלנו.";
+
+    document.getElementById("sigGallery").innerHTML = mine
+      .map((sg) => {
+        const doc = DOC_BY_ID[sg.docId];
+        return `<li class="sig-card">
+          <button type="button" class="sig-ink" data-open-person="${esc(sg.person)}" title="${esc(sg.personName)}">
+            <img src="${esc(sg.image)}" alt="${esc("החתימה של " + sg.personName)}" loading="lazy" />
+          </button>
+          <div class="sig-meta">
+            <a href="#" class="sig-name" data-open-person="${esc(sg.person)}">${esc(sg.personName)}</a>
+            <span class="sig-year" dir="ltr">${esc(String(sg.year))}</span>
+            ${sg.script ? `<span class="sig-script">${esc(sg.script)}</span>` : ""}
+          </div>
+          ${doc ? `<button type="button" class="sig-doc" data-open-doc="${esc(doc.id)}">${esc(docTitle(doc))}</button>` : ""}
+        </li>`;
+      })
       .join("");
   }
 
@@ -2615,8 +2654,28 @@
       .filter(Boolean)
       .map((para) => `<p>${esc(para)}</p>`)
       .join("");
+    // כתב ידו: ink this person put on paper themselves
+    const mySigs = (p.signatures || []).map((id) => SIGS.find((sg) => sg.id === id)).filter(Boolean);
+    const sigHtml = mySigs
+      .map(
+        (sg) => `<figure class="dr-sig">
+        <img src="${esc(sg.image)}" alt="${esc("החתימה של " + sg.personName)}" loading="lazy" />
+        <figcaption>${esc([String(sg.year), sg.script].filter(Boolean).join(" · "))}${sg.reading ? ` — נקרא «${esc(sg.reading)}»` : ""}</figcaption>
+      </figure>`
+      )
+      .join("");
+
     const storyHtml = `
       ${p.summaryHe ? `<p class="dr-story">${esc(p.summaryHe)}</p>` : ""}
+      ${
+        sigHtml
+          ? drawerSection(
+              mySigs.length > 1 ? "החתימות" : "החתימה",
+              `<div class="dr-sigs">${sigHtml}</div><p class="dr-sig-note">הדיו הזה הונח על הנייר ביד עצמה - לא פקיד שכותב עליהם, אלא הם.</p>`,
+              mySigs.length > 1 ? `${mySigs.length} חתימות` : ""
+            )
+          : ""
+      }
       ${drawerSection(
         "מסמכים",
         thumbs ? `<div class="dr-thumbs">${thumbs}</div>` : '<p class="dr-empty">עוד לא נמצאו סריקות</p>',
