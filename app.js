@@ -1201,7 +1201,8 @@
         )
         .join("");
 
-      const peopleHtml = (loc.people || []).map((pid) => personPillHtml(pid)).join("");
+      const locPeople = circlePeopleOf(loc);
+      const peopleHtml = locPeople.map((pid) => personPillHtml(pid)).join("");
       const linksHtml = (loc.links || [])
         .filter((lk) => lk.url)
         .map((lk) => `<a href="${esc(lk.url)}" target="_blank" rel="noopener">↗ ${esc(lk.label)}</a>`)
@@ -1232,7 +1233,7 @@
         <div class="loc-fond"><strong>מקורות ארכיוניים:</strong> ${esc(loc.archivalFond)}</div>
         ${atmoHtml}
         ${docThumbs ? `<div><div class="rel-label">סריקות ותצלומים (${loc.documents.length})</div><div class="loc-thumbs">${docThumbs}</div></div>` : ""}
-        ${peopleHtml ? `<div><div class="rel-label">בני משפחה קשורים (${loc.people.length})</div><div class="loc-people-wrap">${peopleHtml}</div></div>` : ""}
+        ${peopleHtml ? `<div><div class="rel-label">בני משפחה קשורים (${locPeople.length})</div><div class="loc-people-wrap">${peopleHtml}</div></div>` : ""}
         ${linksHtml ? `<div class="loc-links">${linksHtml}</div>` : ""}
       </article>`;
     }).join("");
@@ -1344,6 +1345,8 @@
   }
 
   const circleLegs = () => MAP_LEGS.filter((leg) => meetsCircle(leg.people));
+  // a place card names the people of the center's family; in the default view that is everyone
+  const circlePeopleOf = (loc) => (loc.people || []).filter((pid) => !isNarrowed() || circleSet().has(pid));
   // a place is in the family when its people are, or a journey of the family starts or ends there
   const placeInFamily = (loc) =>
     meetsCircle(loc.people || []) || circleLegs().some((leg) => leg.from === loc.id || leg.to === loc.id);
@@ -1525,7 +1528,8 @@
   function placePopupHtml(loc) {
     const badge =
       loc.status === "proven" ? "tier-strong_signal" : loc.status === "oral" ? "tier-moderate_signal" : "tier-hypothesis";
-    const people = (loc.people || []).map(popupPersonHtml).join("");
+    const popPeople = circlePeopleOf(loc);
+    const people = popPeople.map(popupPersonHtml).join("");
     const links = (loc.links || [])
       .filter((lk) => lk.url)
       .map((lk) => `<a href="${esc(lk.url)}" target="_blank" rel="noopener">↗ ${esc(lk.label)}</a>`)
@@ -1538,7 +1542,7 @@
         <button type="button" class="btn-primary" data-card-loc="${esc(loc.id)}">לכרטיס המקום המלא</button>
       </div>
       <p>${esc(loc.summary)}</p>
-      ${people ? `<div class="rel-label">בני משפחה (${loc.people.length})</div><div class="lm-pop-people">${people}</div>` : ""}
+      ${people ? `<div class="rel-label">בני משפחה (${popPeople.length})</div><div class="lm-pop-people">${people}</div>` : ""}
       ${links ? `<div class="loc-links">${links}</div>` : ""}
     </div>`;
   }
