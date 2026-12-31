@@ -174,7 +174,7 @@ img {
   background: var(--paper);
 }
 
-/* wide enough that both relatives in the Krasnobrod photo stay in the frame */
+/* the father half is 1.54 wide, the ratio the 1952 wedding crop is cut to */
 .hero-split {
   order: 2;
   display: grid;
