@@ -8481,7 +8481,7 @@ window.FAMILY_DATA = {
     },
     "Col_Lejb_Grinbaum": {
       "id": "Col_Lejb_Grinbaum",
-      "name": "לייביש (לב) גרינברג / גרינבאום",
+      "name": "לייביש (לב) גרינבאום",
       "living": false,
       "probable": false,
       "father": null,
@@ -8494,14 +8494,16 @@ window.FAMILY_DATA = {
         "Col_Pesia_Lajter"
       ],
       "siblings": [],
-      "born": "1915, זמושץ'",
+      "born": "8 בספטמבר 1916, זמושץ'",
       "died": "",
       "places": [
         "זמושץ'",
-        "סיביר",
-        "גרמניה",
-        "כפר סבא",
-        "ברזיל"
+        "ורשה",
+        "קובל",
+        "אק-קורגן",
+        "ביסק",
+        "נוי-אולם",
+        "ישראל"
       ],
       "story": "",
       "photo": "",
