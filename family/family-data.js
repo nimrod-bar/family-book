@@ -3197,7 +3197,8 @@ window.FAMILY_DATA = {
       "father": "David_Unknown_Surname_Krasnobrod",
       "mother": "Chaya_Unknown_Surname_Krasnobrod",
       "children": [
-        "Living_Shlomo_Sharf"
+        "Living_Shlomo_Sharf",
+        "Living_Sarah_Sharf"
       ],
       "spouses": [
         "Col_Moshe_Sharf"
@@ -8215,7 +8216,8 @@ window.FAMILY_DATA = {
       "father": null,
       "mother": null,
       "children": [
-        "Living_Shlomo_Sharf"
+        "Living_Shlomo_Sharf",
+        "Living_Sarah_Sharf"
       ],
       "spouses": [
         "Col_Tzipora_Sharf"
@@ -8298,7 +8300,9 @@ window.FAMILY_DATA = {
       "mother": "Col_Tzipora_Sharf",
       "children": [],
       "spouses": [],
-      "siblings": [],
+      "siblings": [
+        "Living_Sarah_Sharf"
+      ],
       "born": "",
       "died": "",
       "places": [],
@@ -8587,6 +8591,29 @@ window.FAMILY_DATA = {
       "spouses": [],
       "siblings": [
         "Living_Yaakov_Lajter"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Living_Sarah_Sharf": {
+      "id": "Living_Sarah_Sharf",
+      "name": "שרה שרף (בת צפורה ומשה)",
+      "living": true,
+      "probable": false,
+      "father": "Col_Moshe_Sharf",
+      "mother": "Col_Tzipora_Sharf",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Shlomo_Sharf"
       ],
       "born": "",
       "died": "",
