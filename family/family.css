@@ -174,7 +174,7 @@ img {
   background: var(--paper);
 }
 
-/* the father half is 1.54 wide, the ratio the 1952 wedding crop is cut to */
+/* both halves end up near 0.95 wide-to-tall in either layout; the crops are cut to that */
 .hero-split {
   order: 2;
   display: grid;
@@ -205,6 +205,16 @@ img {
 
 .hero-half:hover img {
   filter: grayscale(1) sepia(0.35) saturate(1.2) brightness(1.18);
+}
+
+/* the 1952 wedding print is already bright: the lift that suits a yizkor-book
+   crop blows it out, so dad's half gets less brightness and more contrast */
+.hero-half[data-side="father"] img {
+  filter: grayscale(1) sepia(0.5) saturate(1.2) contrast(1.08) brightness(0.84);
+}
+
+.hero-half[data-side="father"]:hover img {
+  filter: grayscale(1) sepia(0.32) saturate(1.15) contrast(1.05) brightness(0.92);
 }
 
 .hero-half:focus-visible {
