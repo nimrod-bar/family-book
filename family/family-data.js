@@ -3449,7 +3449,10 @@ window.FAMILY_DATA = {
       "probable": false,
       "father": "David_Unknown_Surname_Krasnobrod",
       "mother": "Chaya_Unknown_Surname_Krasnobrod",
-      "children": [],
+      "children": [
+        "Living_Yaakov_Lajter",
+        "Living_Feiga_Lajter"
+      ],
       "spouses": [
         "Col_Chana_Lajter"
       ],
@@ -3555,8 +3558,13 @@ window.FAMILY_DATA = {
       "probable": false,
       "father": "David_Unknown_Surname_Krasnobrod",
       "mother": "Chaya_Unknown_Surname_Krasnobrod",
-      "children": [],
-      "spouses": [],
+      "children": [
+        "Living_Tzipora_Grinbaum",
+        "Living_Mordechai_Grinbaum"
+      ],
+      "spouses": [
+        "Col_Lejb_Grinbaum"
+      ],
       "siblings": [
         "Golda_Gurtler",
         "Col_Tzipora_Sharf",
@@ -3586,7 +3594,7 @@ window.FAMILY_DATA = {
       "name": "יהודית (בת רחלה)",
       "living": true,
       "probable": false,
-      "father": null,
+      "father": "Col_Yosef_Rapaport",
       "mother": "Col_Rachela_Lajter",
       "children": [],
       "spouses": [],
@@ -3610,7 +3618,7 @@ window.FAMILY_DATA = {
       "name": "ברוך (בן רחלה)",
       "living": true,
       "probable": false,
-      "father": null,
+      "father": "Col_Yosef_Rapaport",
       "mother": "Col_Rachela_Lajter",
       "children": [],
       "spouses": [],
@@ -3634,7 +3642,7 @@ window.FAMILY_DATA = {
       "name": "מרים (בת רחלה)",
       "living": false,
       "probable": false,
-      "father": null,
+      "father": "Col_Yosef_Rapaport",
       "mother": "Col_Rachela_Lajter",
       "children": [],
       "spouses": [],
@@ -8235,7 +8243,11 @@ window.FAMILY_DATA = {
       "probable": true,
       "father": null,
       "mother": null,
-      "children": [],
+      "children": [
+        "Living_Yehudit_Rachela",
+        "Living_Baruch_Rachela",
+        "Col_Miriam_Rachela"
+      ],
       "spouses": [
         "Col_Rachela_Lajter"
       ],
@@ -8258,7 +8270,10 @@ window.FAMILY_DATA = {
       "probable": true,
       "father": null,
       "mother": null,
-      "children": [],
+      "children": [
+        "Living_Yaakov_Lajter",
+        "Living_Feiga_Lajter"
+      ],
       "spouses": [
         "Col_Baruch_Lajter"
       ],
@@ -8457,6 +8472,130 @@ window.FAMILY_DATA = {
       "pictures": [],
       "newWord": null,
       "line": "marko",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Lejb_Grinbaum": {
+      "id": "Col_Lejb_Grinbaum",
+      "name": "לייביש (לב) גרינברג / גרינבאום",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Living_Tzipora_Grinbaum",
+        "Living_Mordechai_Grinbaum"
+      ],
+      "spouses": [
+        "Col_Pesia_Lajter"
+      ],
+      "siblings": [],
+      "born": "1915, זמושץ'",
+      "died": "",
+      "places": [
+        "זמושץ'",
+        "סיביר",
+        "גרמניה",
+        "כפר סבא",
+        "ברזיל"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": "בעלה של פסיה"
+    },
+    "Living_Tzipora_Grinbaum": {
+      "id": "Living_Tzipora_Grinbaum",
+      "name": "צפורה (בת פאשה)",
+      "living": true,
+      "probable": false,
+      "father": "Col_Lejb_Grinbaum",
+      "mother": "Col_Pesia_Lajter",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Mordechai_Grinbaum"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Living_Mordechai_Grinbaum": {
+      "id": "Living_Mordechai_Grinbaum",
+      "name": "מרדכי (בן פאשה)",
+      "living": true,
+      "probable": false,
+      "father": "Col_Lejb_Grinbaum",
+      "mother": "Col_Pesia_Lajter",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Tzipora_Grinbaum"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Living_Yaakov_Lajter": {
+      "id": "Living_Yaakov_Lajter",
+      "name": "יעקב (בן ברוך לייטר)",
+      "living": true,
+      "probable": false,
+      "father": "Col_Baruch_Lajter",
+      "mother": "Col_Chana_Lajter",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Feiga_Lajter"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Living_Feiga_Lajter": {
+      "id": "Living_Feiga_Lajter",
+      "name": "פייגה (בת ברוך לייטר)",
+      "living": true,
+      "probable": false,
+      "father": "Col_Baruch_Lajter",
+      "mother": "Col_Chana_Lajter",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Living_Yaakov_Lajter"
+      ],
+      "born": "",
+      "died": "",
+      "places": [],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
       "side": "father",
       "spouseLine": ""
     }
