@@ -358,7 +358,7 @@ window.FAMILY_DATA = {
       "name": "דוב (ברנרד) כהן",
       "living": false,
       "probable": false,
-      "father": null,
+      "father": "Moshe_Chaim_Cohn",
       "mother": null,
       "children": [
         "Rafael_Cohen",
@@ -377,7 +377,7 @@ window.FAMILY_DATA = {
       "places": [
         "בוקרשט"
       ],
-      "story": "דוב כהן גר בבוקרשט, עיר הבירה של רומניה, והיה אבא למשפחה גדולה עם הרבה ילדים, ביניהם רפאל. ברומנית קראו לו ברנרד, וברשימה ישנה כתוב שמו גם בצורה «בריש». המשפחה זוכרת שהוא היה ספר - גזר שיער לאנשים. היא גם זוכרת שהוא נפטר כשהבן הקטן שלו, הארי, היה תינוק בן 8 חודשים, כנראה בשנת 1933. הוא נקבר בבוקרשט.",
+      "story": "דוב כהן גר בבוקרשט, עיר הבירה של רומניה, והיה אבא למשפחה גדולה עם הרבה ילדים, ביניהם רפאל. ברומנית קראו לו ברנרד, וברשימה ישנה כתוב שמו גם בצורה «בריש». המשפחה זוכרת שהוא היה ספר - גזר שיער לאנשים. הוא נולד כנראה בשנת 1896, ונפטר צעיר, בגיל 35, ב-28 בפברואר 1932, ונקבר בבוקרשט. יש לנו תצלום של המצבה שלו, ועליה כתוב גם השם של אבא שלו: משה חיים.",
       "photo": "",
       "pictures": [],
       "newWord": {
@@ -8627,6 +8627,31 @@ window.FAMILY_DATA = {
       "line": "neutral",
       "side": "father",
       "spouseLine": ""
+    },
+    "Moshe_Chaim_Cohn": {
+      "id": "Moshe_Chaim_Cohn",
+      "name": "משה חיים כהן",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [
+        "Dov_Cohen"
+      ],
+      "spouses": [],
+      "siblings": [],
+      "born": "לפני 1880, כנראה רומניה",
+      "died": "",
+      "places": [
+        "רומניה"
+      ],
+      "story": "משה חיים כהן חי ברומניה לפני יותר מ-100 שנה, והיה אבא של דוב כהן מבוקרשט. את השם שלו גילינו על המצבה של דוב, שכתוב עליה «חיים דוב בן רבי משה חיים». זה כל מה שאנחנו יודעים עליו: את השם שלו, ומי היה הבן שלו.",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "cohen",
+      "side": "father",
+      "spouseLine": ""
     }
   },
   "fan": {
@@ -8664,6 +8689,7 @@ window.FAMILY_DATA = {
     "37": "Etla_Libel_Gortler",
     "38": "David_Unknown_Surname_Krasnobrod",
     "39": "Chaya_Unknown_Surname_Krasnobrod",
+    "40": "Moshe_Chaim_Cohn",
     "42": "Yaakov_Nadler",
     "43": "Bella_Nadler",
     "44": "Shimon_Marko",
