@@ -1873,11 +1873,14 @@
       map.on("zoom", updateZoomClass);
       renderLiveMap();
     });
-    // the canvas may settle after the map is made (the toolbar wraps): fit again
+    // the canvas may settle after the map is made (the toolbar wraps): fit again.
+    // Under load this first idle can land after a popup has already opened, and the
+    // refit would throw the popup back off the canvas - so a popup wins over it.
     map.once("idle", () => {
       if (liveMap.fallback || !liveMap.ready) return;
       map.resize();
-      if (!liveMap.touring && !liveMap.person && liveMap.step < 0) fitPoints(allPlacePoints(), 0);
+      const popupOpen = Object.values(liveMap.markers).some((m) => m.getPopup() && m.getPopup().isOpen());
+      if (!liveMap.touring && !liveMap.person && liveMap.step < 0 && !popupOpen) fitPoints(allPlacePoints(), 0);
     });
   }
 
