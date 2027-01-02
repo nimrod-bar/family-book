@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 02.01.2027 · 13:44
+// נבנה בתאריך: 02.01.2027 · 13:59
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -8,15 +8,15 @@ window.GENEALOGY_DATA = {
   "stats": {
     "generationsReached": 9,
     "earliestEra": "1760–1775 בקירוב",
-    "deceasedProfiled": 228,
-    "totalPeopleNodes": 267,
-    "strongSignalCount": 185,
+    "deceasedProfiled": 231,
+    "totalPeopleNodes": 270,
+    "strongSignalCount": 188,
     "moderateSignalCount": 21,
     "scansArchived": 226,
     "yizkorPhotosCount": 9,
     "provenPlaces": 22,
     "timelineEvents": 63,
-    "generatedAt": "02.01.2027 · 13:44"
+    "generatedAt": "02.01.2027 · 13:59"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -263,7 +263,10 @@ window.GENEALOGY_DATA = {
       "siblings": [
         "Col_Meir_Barenblat",
         "Col_Moshe_Barenblat",
-        "Col_Dvora_Barenblat"
+        "Col_Dvora_Barenblat",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Rechla_Barenblat_Frast",
+        "Col_Laja_Barenblat_Gros"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -9347,7 +9350,10 @@ window.GENEALOGY_DATA = {
         "Chaim_Barenblat",
         "Col_Meir_Barenblat",
         "Col_Moshe_Barenblat",
-        "Col_Dvora_Barenblat"
+        "Col_Dvora_Barenblat",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Rechla_Barenblat_Frast",
+        "Col_Laja_Barenblat_Gros"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -9448,7 +9454,10 @@ window.GENEALOGY_DATA = {
         "Chaim_Barenblat",
         "Col_Meir_Barenblat",
         "Col_Moshe_Barenblat",
-        "Col_Dvora_Barenblat"
+        "Col_Dvora_Barenblat",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Rechla_Barenblat_Frast",
+        "Col_Laja_Barenblat_Gros"
       ],
       "livingChildrenNote": "",
       "livingSiblingsNote": "",
@@ -9715,7 +9724,10 @@ window.GENEALOGY_DATA = {
       "siblings": [
         "Chaim_Barenblat",
         "Col_Moshe_Barenblat",
-        "Col_Dvora_Barenblat"
+        "Col_Dvora_Barenblat",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Rechla_Barenblat_Frast",
+        "Col_Laja_Barenblat_Gros"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -9792,7 +9804,10 @@ window.GENEALOGY_DATA = {
       "siblings": [
         "Chaim_Barenblat",
         "Col_Meir_Barenblat",
-        "Col_Dvora_Barenblat"
+        "Col_Dvora_Barenblat",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Rechla_Barenblat_Frast",
+        "Col_Laja_Barenblat_Gros"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -10031,7 +10046,10 @@ window.GENEALOGY_DATA = {
       "siblings": [
         "Chaim_Barenblat",
         "Col_Meir_Barenblat",
-        "Col_Moshe_Barenblat"
+        "Col_Moshe_Barenblat",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Rechla_Barenblat_Frast",
+        "Col_Laja_Barenblat_Gros"
       ],
       "hypothesisLinks": [],
       "locations": [
@@ -22129,6 +22147,218 @@ window.GENEALOGY_DATA = {
       "vaultUrl": "",
       "documents": [],
       "sex": "M",
+      "photos": []
+    },
+    "Col_Josef_Hersz_Barenblat": {
+      "id": "Col_Josef_Hersz_Barenblat",
+      "nameHe": "יוסף הירש (צבי) ברנבלט הי\"ד",
+      "nameOrig": "Josef Hersz Berenblat · טומשוב לובלסקי",
+      "initials": "יב",
+      "generation": 4,
+      "line": "barenblat",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "",
+      "aliyahShort": "",
+      "diedShort": "נספה בשואה עם בני ביתו",
+      "originShort": "טומשוב לובלסקי",
+      "occupationShort": "",
+      "father": "Szmul_Barenblat",
+      "mother": "Bajla_Frajman",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Chaim_Barenblat",
+        "Col_Meir_Barenblat",
+        "Col_Moshe_Barenblat",
+        "Col_Dvora_Barenblat",
+        "Col_Rechla_Barenblat_Frast",
+        "Col_Laja_Barenblat_Gros"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחיו של חיים פלטיאל ברנבלט, בן שמואל וביילה צרלה. ב-1922 נשא בטומשוב לובלסקי (מעשה 7) את רוחלה דבורה פרל, בת ישראל שולים ורייזלה רפפורט. ברשימת הקדושים של טומשוב לובלסקי (עמ' 838) הוא רשום «יוסף צבי בן שמואל» ולצידו «בני ביתו» - כלומר נספה עם אשתו וילדיו.",
+      "biography": "יוסף הירש ברנבלט היה בנם של שמואל ברנבלט וביילה צרלה לבית פריימן, ואחיו של חיים פלטיאל. מפתח הנישואין של טומשוב לובלסקי מראה אותו מתחתן שם ב-1922, מעשה 7, עם **רוחלה דבורה פרל**, בת ישראל שולים ורייזלה רפפורט - והמעשה נוקב בשני ההורים שלו, שמואל וביילה פריימן, ולכן אין ספק שזה אחיו.\n\nשמו נשמר גם ברשימת הקדושים שבסוף ספר היזכור של טומשוב לובלסקי (עמ' 835–861), אלא ששם הוא קבור תחת תעתיק שגוי: סידור קרא את השם «BERGERBLAT» וברגר קרא «Bernwalt» - שני קריאות של אותה מילה ביידיש, בערנבלאט. בשתיהן כתוב «יוסף צבי בן שמואל», ואצל ברגר גם «ומשפחתו». לוח הזיכרון של אביו בחיפה מזכיר אישה וילדים שנספו, בלי שמות; זה אחד מהם.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 4",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "טומשוב לובלסקי",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "נספה בשואה עם בני ביתו",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "M",
+      "photos": []
+    },
+    "Col_Rechla_Barenblat_Frast": {
+      "id": "Col_Rechla_Barenblat_Frast",
+      "nameHe": "רחלה פרסט (לבית ברנבלט) הי\"ד",
+      "nameOrig": "Rechla Frast née Berenblat · טומשוב לובלסקי",
+      "initials": "רפ",
+      "generation": 4,
+      "line": "barenblat",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "כנראה 1898, טומשוב לובלסקי",
+      "aliyahShort": "",
+      "diedShort": "1943, נספתה בשואה",
+      "originShort": "טומשוב לובלסקי",
+      "occupationShort": "",
+      "father": "Szmul_Barenblat",
+      "mother": "Bajla_Frajman",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Chaim_Barenblat",
+        "Col_Meir_Barenblat",
+        "Col_Moshe_Barenblat",
+        "Col_Dvora_Barenblat",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Laja_Barenblat_Gros"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחותו של חיים פלטיאל ברנבלט, בת שמואל וביילה. ב-1922 נשאה בטומשוב לובלסקי (מעשה 9) את מאיר פרסט, בן פישל ורוחלה לאה לייטר. ברשימת הקדושים של טומשוב (עמ' 838) היא רשומה «רחל בת שמואל», ודף עד ביד ושם (#1030340) נותן לידה ב-1898, אם בשם בילה ומוות ב-1943.",
+      "biography": "רחלה ברנבלט הייתה בתם של שמואל וביילה צרלה לבית פריימן. מפתח הנישואין של טומשוב לובלסקי מראה אותה מתחתנת שם ב-1922, מעשה 9, עם **מאיר פרסט**, בן פישל ורוחלה לאה לבית לייטר, והמעשה נוקב בשני הוריה - שמואל וביילה פריימן.\n\nשלושה מקורות נפרדים מחזיקים אותה: מפתח הנישואין; רשימת הקדושים של ספר היזכור של טומשוב (עמ' 838, «רחל בת שמואל»); ודף עד ביד ושם #1030340, שבו היא ילידת 1898, בת אם בשם בילה, מבילגוראי, שנספתה ב-1943. שמה מופיע בארבעה כתיבים שונים בארבעת המקורות - Rechla, רחל, רכיל ו-רעכיל - והוא גם הקריאה ר[חלה] שעל לוח הזיכרון של אביה בחיפה.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 4",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "לידה",
+          "value": "כנראה 1898, טומשוב לובלסקי",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "טומשוב לובלסקי",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "1943, נספתה בשואה",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "F",
+      "photos": []
+    },
+    "Col_Laja_Barenblat_Gros": {
+      "id": "Col_Laja_Barenblat_Gros",
+      "nameHe": "לאה גרוס (לבית ברנבלט) הי\"ד",
+      "nameOrig": "Łaja Gros née Berenblat · טומשוב לובלסקי",
+      "initials": "לג",
+      "generation": 4,
+      "line": "barenblat",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "",
+      "aliyahShort": "",
+      "diedShort": "נספתה בשואה",
+      "originShort": "טומשוב לובלסקי",
+      "occupationShort": "",
+      "father": "Szmul_Barenblat",
+      "mother": "Bajla_Frajman",
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [
+        "Chaim_Barenblat",
+        "Col_Meir_Barenblat",
+        "Col_Moshe_Barenblat",
+        "Col_Dvora_Barenblat",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Rechla_Barenblat_Frast"
+      ],
+      "hypothesisLinks": [],
+      "locations": [
+        "tomaszow_tarnogrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "אחותו של חיים פלטיאל ברנבלט, בת שמואל וביילה שרלה. ב-1936 נשאה בטומשוב לובלסקי (מעשה 1) את ברוך גרוס, בן פישל ומינדלה טרוי. ברשימת הקדושים של טומשוב (עמ' 838) היא רשומה «לאה בת שמואל».",
+      "biography": "לאה (Łaja) ברנבלט הייתה בתם של שמואל וביילה לבית פריימן, והצעירה מבין שלושת האחים שנשארו בפולין. מפתח הנישואין של טומשוב לובלסקי מראה אותה מתחתנת שם ב-1936, מעשה 1, עם **ברוך גרוס**, בן פישל ומינדלה טרוי; המעשה נוקב בהוריה כ«שמואל וביילה שרלה פריימן», אותו זוג שבמעשה של אחיה יוסף הירש ב-1922 ושל אחותה שמחה דבורה באותה שנה 1936 (מעשה 14).\n\nאת שמה שומרת גם רשימת הקדושים של ספר היזכור של טומשוב לובלסקי (עמ' 838), «לאה בת שמואל», בשורה שלישית אחרי אחיה ואחותה.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 4",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "טומשוב לובלסקי",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "נספתה בשואה",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
+      "sex": "F",
       "photos": []
     }
   },
@@ -36896,7 +37126,10 @@ window.GENEALOGY_DATA = {
         "Izrael_Zylbercwajg",
         "Laja_Gitla_Zylbercwajg",
         "Abus_Puter",
-        "Fajga_Puter"
+        "Fajga_Puter",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Rechla_Barenblat_Frast",
+        "Col_Laja_Barenblat_Gros"
       ]
     },
     {
@@ -36954,7 +37187,10 @@ window.GENEALOGY_DATA = {
         "Izrael_Zylbercwajg",
         "Laja_Gitla_Zylbercwajg",
         "Abus_Puter",
-        "Fajga_Puter"
+        "Fajga_Puter",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Rechla_Barenblat_Frast",
+        "Col_Laja_Barenblat_Gros"
       ]
     }
   ],
@@ -37226,8 +37462,11 @@ window.GENEALOGY_DATA = {
         "Col_Sander_Bronsztajn",
         "Col_Wolf_Wajsman",
         "Chaim_Barenblat",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Laja_Barenblat_Gros",
         "Col_Meir_Barenblat",
         "Col_Moshe_Barenblat",
+        "Col_Rechla_Barenblat_Frast",
         "Sarah_Barenblat",
         "Bajla_Frajman",
         "Col_Henia_Frajman",

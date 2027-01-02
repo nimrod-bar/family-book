@@ -81,7 +81,10 @@ window.FAMILY_DATA = {
       "siblings": [
         "Col_Meir_Barenblat",
         "Col_Moshe_Barenblat",
-        "Col_Dvora_Barenblat"
+        "Col_Dvora_Barenblat",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Rechla_Barenblat_Frast",
+        "Col_Laja_Barenblat_Gros"
       ],
       "born": "בערך 1901, טומשוב לובלסקי",
       "died": "4 בינואר 1972, חיפה",
@@ -3771,7 +3774,10 @@ window.FAMILY_DATA = {
         "Chaim_Barenblat",
         "Col_Meir_Barenblat",
         "Col_Moshe_Barenblat",
-        "Col_Dvora_Barenblat"
+        "Col_Dvora_Barenblat",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Rechla_Barenblat_Frast",
+        "Col_Laja_Barenblat_Gros"
       ],
       "spouses": [
         "Bajla_Frajman"
@@ -3805,7 +3811,10 @@ window.FAMILY_DATA = {
         "Chaim_Barenblat",
         "Col_Meir_Barenblat",
         "Col_Moshe_Barenblat",
-        "Col_Dvora_Barenblat"
+        "Col_Dvora_Barenblat",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Rechla_Barenblat_Frast",
+        "Col_Laja_Barenblat_Gros"
       ],
       "spouses": [
         "Szmul_Barenblat"
@@ -3897,7 +3906,10 @@ window.FAMILY_DATA = {
       "siblings": [
         "Chaim_Barenblat",
         "Col_Moshe_Barenblat",
-        "Col_Dvora_Barenblat"
+        "Col_Dvora_Barenblat",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Rechla_Barenblat_Frast",
+        "Col_Laja_Barenblat_Gros"
       ],
       "born": "26 באפריל 1909",
       "died": "31 באוגוסט 1993, חיפה (חוף הכרמל)",
@@ -3927,7 +3939,10 @@ window.FAMILY_DATA = {
       "siblings": [
         "Chaim_Barenblat",
         "Col_Meir_Barenblat",
-        "Col_Dvora_Barenblat"
+        "Col_Dvora_Barenblat",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Rechla_Barenblat_Frast",
+        "Col_Laja_Barenblat_Gros"
       ],
       "born": "1914",
       "died": "30 בנובמבר 1986, חיפה",
@@ -4012,7 +4027,10 @@ window.FAMILY_DATA = {
       "siblings": [
         "Chaim_Barenblat",
         "Col_Meir_Barenblat",
-        "Col_Moshe_Barenblat"
+        "Col_Moshe_Barenblat",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Rechla_Barenblat_Frast",
+        "Col_Laja_Barenblat_Gros"
       ],
       "born": "בערך 1904-1905, טומשוב לובלסקי",
       "died": "17 בפברואר 1978, חיפה",
@@ -8679,6 +8697,96 @@ window.FAMILY_DATA = {
       "line": "neutral",
       "side": "father",
       "spouseLine": "בעלה של פרלה"
+    },
+    "Col_Josef_Hersz_Barenblat": {
+      "id": "Col_Josef_Hersz_Barenblat",
+      "name": "יוסף הירש (צבי) ברנבלט הי\"ד",
+      "living": false,
+      "probable": false,
+      "father": "Szmul_Barenblat",
+      "mother": "Bajla_Frajman",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Chaim_Barenblat",
+        "Col_Meir_Barenblat",
+        "Col_Moshe_Barenblat",
+        "Col_Dvora_Barenblat",
+        "Col_Rechla_Barenblat_Frast",
+        "Col_Laja_Barenblat_Gros"
+      ],
+      "born": "",
+      "died": "נספה בשואה עם בני ביתו",
+      "places": [
+        "טומשוב לובלסקי"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Rechla_Barenblat_Frast": {
+      "id": "Col_Rechla_Barenblat_Frast",
+      "name": "רחלה פרסט (לבית ברנבלט) הי\"ד",
+      "living": false,
+      "probable": false,
+      "father": "Szmul_Barenblat",
+      "mother": "Bajla_Frajman",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Chaim_Barenblat",
+        "Col_Meir_Barenblat",
+        "Col_Moshe_Barenblat",
+        "Col_Dvora_Barenblat",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Laja_Barenblat_Gros"
+      ],
+      "born": "כנראה 1898, טומשוב לובלסקי",
+      "died": "1943, נספתה בשואה",
+      "places": [
+        "טומשוב לובלסקי"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
+    },
+    "Col_Laja_Barenblat_Gros": {
+      "id": "Col_Laja_Barenblat_Gros",
+      "name": "לאה גרוס (לבית ברנבלט) הי\"ד",
+      "living": false,
+      "probable": false,
+      "father": "Szmul_Barenblat",
+      "mother": "Bajla_Frajman",
+      "children": [],
+      "spouses": [],
+      "siblings": [
+        "Chaim_Barenblat",
+        "Col_Meir_Barenblat",
+        "Col_Moshe_Barenblat",
+        "Col_Dvora_Barenblat",
+        "Col_Josef_Hersz_Barenblat",
+        "Col_Rechla_Barenblat_Frast"
+      ],
+      "born": "",
+      "died": "נספתה בשואה",
+      "places": [
+        "טומשוב לובלסקי"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": ""
     }
   },
   "fan": {
