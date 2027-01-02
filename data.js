@@ -1,5 +1,5 @@
 // קובץ שנוצר אוטומטית על ידי build.py — אל תערוך ידנית.
-// נבנה בתאריך: 02.01.2027 · 13:31
+// נבנה בתאריך: 02.01.2027 · 13:44
 window.GENEALOGY_DATA = {
   "meta": {
     "title": "ארכיון המשפחה וכרוניקת הדורות",
@@ -8,15 +8,15 @@ window.GENEALOGY_DATA = {
   "stats": {
     "generationsReached": 9,
     "earliestEra": "1760–1775 בקירוב",
-    "deceasedProfiled": 227,
-    "totalPeopleNodes": 266,
-    "strongSignalCount": 184,
+    "deceasedProfiled": 228,
+    "totalPeopleNodes": 267,
+    "strongSignalCount": 185,
     "moderateSignalCount": 21,
     "scansArchived": 226,
     "yizkorPhotosCount": 9,
     "provenPlaces": 22,
     "timelineEvents": 63,
-    "generatedAt": "02.01.2027 · 13:31"
+    "generatedAt": "02.01.2027 · 13:44"
   },
   "people": {
     "Avraham_Unknown_Surname": {
@@ -7240,7 +7240,9 @@ window.GENEALOGY_DATA = {
       "mother": "Mindl_Gurtler",
       "hypothesisFather": null,
       "hypothesisMother": null,
-      "spouses": [],
+      "spouses": [
+        "Col_Mosheke_Kam"
+      ],
       "marriageInfo": {},
       "children": [],
       "livingChildrenNote": "",
@@ -7262,8 +7264,8 @@ window.GENEALOGY_DATA = {
         "krasnobrod"
       ],
       "primaryDoc": "",
-      "summaryHe": "אחותו של שמואל גורטלר, נולדה בקרסנוברוד בשנת 1902 (כנראה על שם סבתה פרלה בוטרמן). נישאה למשה'קה קם (שותפו של שמואל להקמת ספריית «תרבות») וילדה את בנם יעקב קם ב-1933. נספתה בשואה באיזביצה (דף עד #440975).",
-      "biography": "פרלה גורטלר נולדה ב-1902 בקרסנוברוד, עסקה במסחר ונישאה למשה'קה קם (נישואין אזרחיים 1931 קרסנוברוד #3). בשנת 1933 נולד בנם יעקב קם — על שם אביה יעקב גורטלר שנפטר זמן קצר קודם לכן. נרצחה באיזביצה בשואה, והונצחה בדף עד שמסר אחיה שמואל ביד ושם.",
+      "summaryHe": "אחותו של שמואל גורטלר, נולדה בקרסנוברוד בשנת 1902 (כנראה על שם סבתה פרלה בוטרמן). נישאה למשה'קה קם (שותפו של שמואל להקמת ספריית «תרבות») וילדה את בנם יעקב קם ב-1933. נספתה בשואה באיזביצה (דף עד #440975), וברשימת הנספים של קרסנוברוד (עמ' 521) היא רשומה «פרל, נשואה, בן זוג משה'קה» - בכתיב הכינוי שהמשפחה זוכרת.",
+      "biography": "פרלה גורטלר נולדה ב-1902 בקרסנוברוד, עסקה במסחר ונישאה למשה'קה קם (נישואין אזרחיים 1931 קרסנוברוד #3). בשנת 1933 נולד בנם יעקב קם — על שם אביה יעקב גורטלר שנפטר זמן קצר קודם לכן. נרצחה באיזביצה בשואה, והונצחה בדף עד שמסר אחיה שמואל ביד ושם. רשימת הנספים בסוף ספר היזכור של קרסנוברוד (עמ' 521, 1,453 שמות) נותנת לה מקור שני ועצמאי מדף העד: «KAM, Perl, נשואה, בן זוג Moshe'ke», ומיד לפניה בעלה - «KAM, Moshke, נשוי, בת זוג Perl». באותו עמוד מופיע גם «KAM, Yakov», בלי שם אב; בנם יעקב נולד ב-1933 והיה בן תשע ב-1942, אבל בלי שם אב אי אפשר לקבוע שזה הוא.",
       "vitals": [
         {
           "field": "דור",
@@ -7304,7 +7306,7 @@ window.GENEALOGY_DATA = {
       "vaultFile": "",
       "vaultUrl": "",
       "documents": [],
-      "sex": "F",
+      "sex": "",
       "photos": []
     },
     "Col_Ruvin_Gortler": {
@@ -14391,8 +14393,8 @@ window.GENEALOGY_DATA = {
         "bilgoraj"
       ],
       "primaryDoc": "",
-      "summaryHe": "אחיה הבכור של גולדה גורטלר (לבית לייטר), נולד ביוזפוב ב-3 בספטמבר 1901 ונישא לרוחלה אולריך ב-23 ביולי 1929 (מעשה 11). תעודת נישואיו מוכיחה שאביו דוד שלמה כבר נפטר לפני יולי 1929.",
-      "biography": "מרדכי לייטר (רשום Lajterer vel Lajter, חתם Mordku Lajter) נולד ביוזפוב ב-3 בספטמבר 1901 לדוד שלמה לייטר וחיה לבית שטמר. ב-23 ביולי 1929 נישא ביוזפוב לרוחלה אולריך (ילידת 3 ביוני 1901 בטומשוב, בת המנוח חיים ופרימטה לבית שץ; ספר נישואין יוזפוב 1929, מעשה 11, סריקת fotolubgens). התעודה מציינת שאביו שלמה כבר אינו בחיים (nieżyjącego Szlomy), ובכך מצמצמת את מועד פטירתו של דוד שלמה לייטר לטווח שבין אוקטובר 1922 ליולי 1929.",
+      "summaryHe": "אחיה הבכור של גולדה גורטלר (לבית לייטר), נולד ביוזפוב ב-3 בספטמבר 1901 ונישא לרוחלה אולריך ב-23 ביולי 1929 (מעשה 11). תעודת נישואיו מוכיחה שאביו דוד שלמה כבר נפטר לפני יולי 1929. ברשימת הנספים של יוזפוב (עמ' 444) מופיע «LEITER, Mordecai» - כנראה הוא, אם כי הרשימה אינה נוקבת בשם אב או בגיל.",
+      "biography": "מרדכי לייטרר (לייטר) בן דוד-שלמה וחיה נולד ביוזפוב ב-3 בספטמבר 1901, אחיה הבכור של גולדה. ב-23 ביולי 1929 נשא ביוזפוב את רוחלה אולריך (מעשה 11), ותעודת הנישואין היא גם הראיה לכך שאביו דוד-שלמה כבר לא היה בחיים באותו קיץ. אחרי כן לא נמצא ממנו דבר: לא ברשימות העולים, לא בפנקסי הניצולים ולא בארכיון ארולסן.\n\nב-3 בינואר 2027 נקראה רשימת הנספים שבסוף ספר הזיכרון של יוזפוב (עמ' 437–453, 913 שמות), ובעמוד 444 עומדים חמישה לייטר: מרדכי, רחל, בת-שבע, יעקב ושלמה. **מרדכי לייטר שברשימה הוא כנראה הוא** - הוא נולד ביוזפוב, נישא בה, ואין לו שום עקבה אחרי 1929 - אבל הטבלה אינה נוקבת בשם אב ולא בגיל, ובאותה עיירה ישבו כמה בתי אב לייטר, ולכן אי אפשר לקבוע זאת. רחל שברשימה כנראה **איננה** אחותו רחלה (ילידת 1916): היא שרדה את המלחמה ונולדו לה ילדים.",
       "vitals": [
         {
           "field": "דור",
@@ -22057,6 +22059,75 @@ window.GENEALOGY_DATA = {
       "documents": [
         "doc_1932_grave_bernhard_cohn"
       ],
+      "sex": "M",
+      "photos": []
+    },
+    "Col_Mosheke_Kam": {
+      "id": "Col_Mosheke_Kam",
+      "nameHe": "משה'קה קם הי\"ד",
+      "nameOrig": "Moshke (Moshe'ke) Kam · מקרסנוברוד",
+      "initials": "מק",
+      "generation": 4,
+      "line": "gurtler",
+      "category": "collateral",
+      "isLiving": false,
+      "isHypothesis": false,
+      "hypothesisOf": null,
+      "evidenceTier": "strong_signal",
+      "bornShort": "",
+      "aliyahShort": "",
+      "diedShort": "נספה בשואה",
+      "originShort": "קרסנוברוד",
+      "occupationShort": "ממייסדי ספריית «תרבות» העברית בקרסנוברוד",
+      "father": null,
+      "mother": null,
+      "hypothesisFather": null,
+      "hypothesisMother": null,
+      "spouses": [
+        "Col_Perla_Kam"
+      ],
+      "marriageInfo": {},
+      "children": [],
+      "livingChildrenNote": "",
+      "livingSiblingsNote": "",
+      "siblings": [],
+      "hypothesisLinks": [],
+      "locations": [
+        "krasnobrod"
+      ],
+      "primaryDoc": "",
+      "summaryHe": "גיסו ושותפו של שמואל גורטלר: יחד איתו הקים בקרסנוברוד סביב 1920 את ספריית «תרבות» העברית המחתרתית, ובנישואין אזרחיים ב-1931 נשא את אחותו פרלה. ברשימת הנספים של קרסנוברוד (עמ' 521) הוא רשום «מושקה, נשוי, בת זוג פרל», ובשורה שאחריה «פרל, נשואה, בן זוג משה'קה» - שניהם נספו.",
+      "biography": "משה'קה קם היה בן קרסנוברוד, גיסו של שמואל גורטלר ושותפו להקמת ספריית «תרבות» העברית בעיירה סביב 1920 - הספרייה שבזמן פשיטות המשטרה הפולנית הוסתרה בבית משפחת גורטלר. ב-1931 נשא בנישואין אזרחיים את פרלה גורטלר (מעשה #3, קרסנוברוד), וב-1933 נולד בנם יעקב. שמו נכתב עד כה אצלנו רק מתוך פרקו של שמואל בספר היזכור; ברשימת הנספים של אותו ספר (עמ' 521) הוא מופיע בזכות עצמו - «KAM, Moshke, נשוי, בת זוג Perl» - ומיד אחריו אשתו, «KAM, Perl, נשואה, בן זוג Moshe'ke», בכתיב הכינוי המדויק שהמשפחה זוכרת. הרשימה היא רשימת נספי קרסנוברוד, ולכן היא גם המקור לכך שהוא עצמו נרצח.",
+      "vitals": [
+        {
+          "field": "דור",
+          "value": "דור 4",
+          "source": "עץ המשפחה"
+        },
+        {
+          "field": "מוצא ומגורים",
+          "value": "קרסנוברוד",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "פטירה",
+          "value": "נספה בשואה",
+          "source": "ארכיון משפחתי"
+        },
+        {
+          "field": "עיסוק",
+          "value": "ממייסדי ספריית «תרבות» העברית בקרסנוברוד",
+          "source": "ארכיון משפחתי"
+        }
+      ],
+      "anecdotes": [],
+      "discrepancies": [],
+      "disambiguationNotes": [],
+      "sources": [],
+      "externalUrls": [],
+      "vaultFile": "",
+      "vaultUrl": "",
+      "documents": [],
       "sex": "M",
       "photos": []
     }
@@ -36711,7 +36782,8 @@ window.GENEALOGY_DATA = {
         "Col_Perla_Libel",
         "Col_Gitla_Libel",
         "Col_Beniamin_Elbaum",
-        "Col_Szmul_Gortler"
+        "Col_Szmul_Gortler",
+        "Col_Mosheke_Kam"
       ]
     },
     {
@@ -36736,6 +36808,153 @@ window.GENEALOGY_DATA = {
         "Living_Genya_Abramovski",
         "Col_Sima_Bard",
         "Col_Michael_Bart"
+      ]
+    },
+    {
+      "id": "ref_yizkor_jozefow",
+      "title": "ספר זיכרון לקהילת יוזפוב ולקדושיה (תל אביב, 1975)",
+      "type": "yizkor",
+      "badge": "רשימת הנספים ברשת",
+      "description": "ספר הזיכרון של העיירה שבה נולדה גולדה לייטר ואחיה, בעריכת עזריאל עומר-למר. רשימת הנספים (עמ' 437–453, 913 שמות) כוללת חמישה לייטר בעמ' 444 - ובהם מרדכי, אחיה הבכור של גולדה - וגם חמישה-עשר גורטלר בעמ' 439–440, כלומר משפחת גורטלר ישבה גם ביוזפוב ולא רק בקרסנוברוד.",
+      "url": "https://www.jewishgen.org/yizkor/Jozefow/Jozefow.html",
+      "secondaryUrl": "https://www.jewishgen.org/yizkor/Jozefow/joz437.html",
+      "secondaryLabel": "רשימת הנספים (עמ' 437–453)",
+      "people": [
+        "Chaya_Unknown_Surname_Krasnobrod",
+        "David_Unknown_Surname_Krasnobrod",
+        "Golda_Gurtler",
+        "Col_Chaya_Barenblat",
+        "Jankiel_Lajter",
+        "Brana_Kagan",
+        "Lejzor_Sztemer",
+        "Ruchla_Gajst",
+        "Ankiel_Sztemer",
+        "Tajba_Sztemer",
+        "Col_Izaak_Lajter",
+        "Col_Mordchaj_Lajter",
+        "Col_Dawid_Saloma_Lajter_Jr",
+        "Berek_Lajterer",
+        "Chana_Laja_Dychter",
+        "Wolw_Lajterer",
+        "Malka_Lajterer"
+      ]
+    },
+    {
+      "id": "ref_yizkor_tomaszow",
+      "title": "ספר יזכור של טומשוב לובלסקי (ברוקלין, 1965)",
+      "type": "yizkor",
+      "badge": "הספר המלא ברשת",
+      "description": "ספר הזיכרון של עיירת ברנבלט, בהוצאת ועד הסיוע של יוצאי טומשוב בברוקלין, ותרגום מלא לאנגלית שהכין יעקב שלמה ברגר (2008). רשימת הקדושים (עמ' 835–861, 1,907 שמות) נוקבת גם בשמות ההורים, ובעמ' 838 עומדים שלושה ילדים של שמואל - יוסף צבי, רחל ולאה - שהם מועמדים לאחיו של חיים פלטיאל ברנבלט שנשארו ונספו.",
+      "url": "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/Tomaszow-Lubelski2.html",
+      "secondaryUrl": "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html",
+      "secondaryLabel": "רשימת הקדושים (עמ' 835–861)",
+      "people": [
+        "Beniamin_Buterman",
+        "Chaim_Barenblat",
+        "Perla_Buterman_Gortler",
+        "Sarah_Barenblat",
+        "Tzvi_Barenblat",
+        "Yaakov_Barenblat",
+        "Ita_Buterman",
+        "Szmul_Barenblat",
+        "Bajla_Frajman",
+        "Zelman_Wajsman",
+        "Sura_Fajga_Braunsztajn",
+        "Col_Meir_Barenblat",
+        "Col_Moshe_Barenblat",
+        "Israel_Yaakov_Barenblat",
+        "Chaim_Paltiel_Frajman",
+        "Ita_Frajman",
+        "Shaul_Berenblat",
+        "Dwojra_Berenblat",
+        "Majer_Gajperman",
+        "Symka_Gajperman",
+        "Herszek_Frajman",
+        "Bajla_Frajman_Elder",
+        "Boruch_Cobel",
+        "Ita_Mala_Blajser_Cobel",
+        "Szloma_Gajst",
+        "Dwojra_Krejtner_Gajst",
+        "Col_Henia_Frajman",
+        "Lejba_Frajman",
+        "Chana_Frajman",
+        "Col_Berek_Frajman",
+        "Col_Chana_Blima_Frajman",
+        "Col_Icek_Jankiel_Frajman",
+        "Col_Wolf_Wajsman",
+        "Col_Merla_Berenblat_Bronsztajn",
+        "Col_Sylka_Berenblat_Goldbart",
+        "Col_Sander_Bronsztajn",
+        "Bencjon_Wajsman",
+        "Esterka_Zylbercwajg",
+        "Wulf_Braunsztajn",
+        "Maryma_Rendler",
+        "Pinkwas_Wajsman",
+        "Serka_Wajsman_Elder",
+        "Mendel_Zylbercwajg",
+        "Hinda_Puter",
+        "Izrael_Zylbercwajg",
+        "Laja_Gitla_Zylbercwajg",
+        "Abus_Puter",
+        "Fajga_Puter"
+      ]
+    },
+    {
+      "id": "ref_yizkor_tarnogrod",
+      "title": "ספר טרנוגרוד - לזיכרון הקהילה היהודית שנחרבה",
+      "type": "yizkor",
+      "badge": "רשימת הנספים ברשת",
+      "description": "ספר הזיכרון של עיירת וייסמן וזילברצווייג, בעריכת שמעון קנץ. ברשימת הנספים מופיע «וייסמן, יהושע בן פיניע» עם בנו בנציון - אותה חלופה של פינחס ובנציון שחוזרת אצלנו באותה עיירה - ובפרק על הקהילה מסופר שמנדל זילברצווייג החזיק את קסרקטין הצבא הרוסי.",
+      "url": "https://www.jewishgen.org/yizkor/Tarnogrod/Tarnogrod.html",
+      "people": [
+        "Beniamin_Buterman",
+        "Chaim_Barenblat",
+        "Perla_Buterman_Gortler",
+        "Sarah_Barenblat",
+        "Tzvi_Barenblat",
+        "Yaakov_Barenblat",
+        "Ita_Buterman",
+        "Szmul_Barenblat",
+        "Bajla_Frajman",
+        "Zelman_Wajsman",
+        "Sura_Fajga_Braunsztajn",
+        "Col_Meir_Barenblat",
+        "Col_Moshe_Barenblat",
+        "Israel_Yaakov_Barenblat",
+        "Chaim_Paltiel_Frajman",
+        "Ita_Frajman",
+        "Shaul_Berenblat",
+        "Dwojra_Berenblat",
+        "Majer_Gajperman",
+        "Symka_Gajperman",
+        "Herszek_Frajman",
+        "Bajla_Frajman_Elder",
+        "Boruch_Cobel",
+        "Ita_Mala_Blajser_Cobel",
+        "Szloma_Gajst",
+        "Dwojra_Krejtner_Gajst",
+        "Col_Henia_Frajman",
+        "Lejba_Frajman",
+        "Chana_Frajman",
+        "Col_Berek_Frajman",
+        "Col_Chana_Blima_Frajman",
+        "Col_Icek_Jankiel_Frajman",
+        "Col_Wolf_Wajsman",
+        "Col_Merla_Berenblat_Bronsztajn",
+        "Col_Sylka_Berenblat_Goldbart",
+        "Col_Sander_Bronsztajn",
+        "Bencjon_Wajsman",
+        "Esterka_Zylbercwajg",
+        "Wulf_Braunsztajn",
+        "Maryma_Rendler",
+        "Pinkwas_Wajsman",
+        "Serka_Wajsman_Elder",
+        "Mendel_Zylbercwajg",
+        "Hinda_Puter",
+        "Izrael_Zylbercwajg",
+        "Laja_Gitla_Zylbercwajg",
+        "Abus_Puter",
+        "Fajga_Puter"
       ]
     }
   ],
@@ -36800,6 +37019,7 @@ window.GENEALOGY_DATA = {
         "Zeev_Welwel_Gurtler",
         "Yocheved_Gurtler_Nus",
         "Col_Mojsze_Mordko_Gortler",
+        "Col_Mosheke_Kam",
         "Col_Perla_Kam",
         "Col_Ruvin_Gortler",
         "Col_Szlema_Gortler",

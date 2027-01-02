@@ -2854,7 +2854,9 @@ window.FAMILY_DATA = {
       "father": "Yaakov_Gurtler",
       "mother": "Mindl_Gurtler",
       "children": [],
-      "spouses": [],
+      "spouses": [
+        "Col_Mosheke_Kam"
+      ],
       "siblings": [
         "Shmuel_Gurtler",
         "Col_Mojsze_Mordko_Gortler",
@@ -8652,6 +8654,31 @@ window.FAMILY_DATA = {
       "line": "cohen",
       "side": "father",
       "spouseLine": ""
+    },
+    "Col_Mosheke_Kam": {
+      "id": "Col_Mosheke_Kam",
+      "name": "משה'קה קם הי\"ד",
+      "living": false,
+      "probable": false,
+      "father": null,
+      "mother": null,
+      "children": [],
+      "spouses": [
+        "Col_Perla_Kam"
+      ],
+      "siblings": [],
+      "born": "",
+      "died": "נספה בשואה",
+      "places": [
+        "קרסנוברוד"
+      ],
+      "story": "",
+      "photo": "",
+      "pictures": [],
+      "newWord": null,
+      "line": "neutral",
+      "side": "father",
+      "spouseLine": "בעלה של פרלה"
     }
   },
   "fan": {
